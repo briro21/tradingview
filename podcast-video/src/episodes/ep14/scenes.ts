@@ -10,6 +10,11 @@ const { red, blue } = theme;
 // Every number and claim is in storybook/ep14/sources.md. Illustrated figures only, no photos.
 // Allegations stay hedged on screen ("reportedly", "?"); no alleged act is ever shown.
 
+const titleArt = (n: string, name: string, scene: string): Beat["items"] => [
+  T(n, 800, 200, { size: 70, color: blue }),   // the chapter chip reads items[0]/[1]: keep the art last
+  T(name, 800, 360, { size: 100 }),
+  SCENE(scene),
+];
 const title = (n: string, name: string, icon: string): Beat["items"] => [
   T(n, 800, 200, { size: 70, color: blue }),
   T(name, 800, 360, { size: 100 }),
@@ -25,11 +30,11 @@ const S00: Beat[] = [
   {
     at: "Eleven days.",
     drawn: true,
-    items: [N(11, 800, 330, { suffix: " DAYS", size: 240, color: red }), H("Jensen Huang out as Nvidia's CEO", 800, 530, { size: 60 })],
+    items: [SCENE("scene_eleven_days"), N(11, 800, 330, { suffix: " DAYS", size: 240, color: red }), H("Jensen Huang out as Nvidia's CEO", 800, 530, { size: 60 })],
   },
   {
     at: "before the board voted unanimously",
-    items: [T("THEN THE BOARD", 800, 300, { size: 110 }), T("VOTED HIM BACK", 800, 450, { size: 120, color: red, at: "unanimously" }), H("unanimously", 800, 580, { size: 60, at: "bring him back" })],
+    items: [SCENE("scene_vote_hands"), T("THEN THE BOARD", 800, 300, { size: 110 }), T("VOTED HIM BACK", 800, 450, { size: 120, color: red, at: "unanimously" }), H("unanimously", 800, 580, { size: 60, at: "bring him back" })],
   },
   {
     at: "The stock jumped 31%",
@@ -37,7 +42,7 @@ const S00: Beat[] = [
   },
   {
     at: "But why would a board",
-    items: [T("TOO BIG TO FIRE?", 800, 300, { size: 120 }), H("a scandal that, according to reports,", 800, 450, { size: 52, at: "according to reports" }), T("TOUCHED NATIONAL SECURITY?", 800, 560, { size: 76, color: red, at: "national security" }), H("his biographer, Stephen Witt, explains", 800, 700, { size: 48 })],
+    items: [SCENE("scene_question_capitol"), T("TOO BIG TO FIRE?", 640, 300, { size: 120 }), H("a scandal that, according to reports,", 640, 450, { size: 52, at: "according to reports" }), T("TOUCHED NATIONAL SECURITY?", 640, 560, { size: 76, color: red, at: "national security" }), H("his biographer, Stephen Witt, explains", 640, 700, { size: 48 })],
   },
   {
     at: "Stephen Witt wrote the biography",
@@ -63,7 +68,7 @@ const S01: Beat[] = [
   },
   {
     at: "Nvidia's finance chief, Colette Kress,",
-    items: [I("chart", 400, 430, 2), H("interim CEO: Colette Kress", 1100, 280, { size: 56 }), T("STOCK SLIDES", 1100, 400, { size: 96, color: red, at: "stock slid" }), H("Nov 17: board says it won't bring him back", 1100, 540, { size: 44, at: "November 17th" })],
+    items: [SCENE("scene_stock_slide"), H("interim CEO: Colette Kress", 1100, 280, { size: 56 }), T("STOCK SLIDES", 1100, 400, { size: 96, color: red, at: "stock slid" }), H("Nov 17: board says it won't bring him back", 1100, 540, { size: 44, at: "November 17th" })],
   },
   {
     at: "Then came the weekend.",
@@ -84,7 +89,7 @@ const S01: Beat[] = [
   },
   {
     at: "saying senior levels of the",
-    items: [I("shield", 400, 430, 2), H("the board: senior levels of the US government", 1100, 280, { size: 44, at: "senior levels" }), H("assured it his return posed", 1100, 380, { size: 50, at: "assured" }), T("\"NO NATIONAL", 1100, 490, { size: 84, color: red, at: "no national" }), T("SECURITY RISK\"", 1100, 600, { size: 84, color: red, at: "security risk" })],
+    items: [SCENE("scene_shield_city"), H("the board: senior levels of the US government", 1100, 280, { size: 44, at: "senior levels" }), H("assured it his return posed", 1100, 380, { size: 50, at: "assured" }), T("\"NO NATIONAL", 1100, 490, { size: 84, color: red, at: "no national" }), T("SECURITY RISK\"", 1100, 600, { size: 84, color: red, at: "security risk" })],
   },
   {
     at: "Nvidia's stock closed up 31%.",
@@ -104,7 +109,7 @@ const S01: Beat[] = [
 ];
 
 const S02: Beat[] = [
-  { at: "Part two. Not an ethics", items: title("PART 2", "NOT AN ETHICS BOARD", "scales") },
+  { at: "Part two. Not an ethics", items: titleArt("PART 2", "NOT AN ETHICS BOARD", "scene_part_ethics") },
   {
     at: "Why bring back a CEO",
     items: [WITT("confident"), T("WHY TAKE HIM BACK?", 1100, 260, { size: 80, color: red }), H("author of The Thinking Machine", 1100, 400, { size: 50, at: "Thinking Machine" }), H("on Hard Fork (NYT)", 1100, 490, { size: 56, at: "Hard Fork" })],
@@ -115,7 +120,7 @@ const S02: Beat[] = [
   },
   {
     at: "And the stock answered.",
-    items: [N(1, 800, 330, { prefix: "+$", suffix: " TRILLION", size: 180, color: red, at: "$1 trillion" }), H("\"the trillion dollar man\"", 800, 500, { size: 64, at: "trillion dollar man" }), T("\"TOO BIG TO FIRE\"", 800, 640, { size: 90, at: "too big to fire" })],
+    items: [SCENE("scene_trillion_coins"), N(1, 800, 330, { prefix: "+$", suffix: " TRILLION", size: 180, color: red, at: "$1 trillion" }), H("\"the trillion dollar man\"", 800, 500, { size: 64, at: "trillion dollar man" }), T("\"TOO BIG TO FIRE\"", 800, 640, { size: 90, at: "too big to fire" })],
   },
   {
     at: "Witt says he was only",
@@ -127,7 +132,7 @@ const S02: Beat[] = [
   },
   {
     at: "And once the president leaned",
-    items: [I("hand", 400, 430, 2), T("THE BOARD'S HAND", 1100, 300, { size: 90 }), T("WAS FORCED", 1100, 420, { size: 100, color: red, at: "hand was forced" }), H("fighting the president = bad for shareholders", 1100, 560, { size: 42, at: "terrible for shareholders" })],
+    items: [SCENE("scene_hand_forced"), T("THE BOARD'S HAND", 1100, 300, { size: 90 }), T("WAS FORCED", 1100, 420, { size: 100, color: red, at: "hand was forced" }), H("fighting the president = bad for shareholders", 1100, 560, { size: 42, at: "terrible for shareholders" })],
   },
   {
     at: "His verdict cuts both ways:",
@@ -135,15 +140,15 @@ const S02: Beat[] = [
   },
   {
     at: "But if the board answers",
-    items: [T("WHY DOES THE STOCK", 800, 320, { size: 110 }), T("ANSWER TO ONE MAN?", 800, 480, { size: 110, color: red, at: "one man" })],
+    items: [SCENE("scene_jacket_string"), T("WHY DOES THE STOCK", 800, 320, { size: 110 }), T("ANSWER TO ONE MAN?", 800, 480, { size: 110, color: red, at: "one man" })],
   },
 ];
 
 const S03: Beat[] = [
-  { at: "Part three. The key man.", items: title("PART 3", "THE KEY MAN", "key") },
+  { at: "Part three. The key man.", items: titleArt("PART 3", "THE KEY MAN", "scene_part_keyman") },
   {
     at: "Every big company carries key-man",
-    items: [I("key", 400, 430, 2), T("KEY-MAN RISK", 1100, 280, { size: 100 }), H("the stock falls if one person leaves", 1100, 400, { size: 48, at: "one person leaves" }), T("FOR THE WHOLE ECONOMY", 1100, 540, { size: 70, color: red, at: "entire global economy" })],
+    items: [SCENE("scene_key_globe"), T("KEY-MAN RISK", 1100, 280, { size: 100 }), H("the stock falls if one person leaves", 1100, 400, { size: 48, at: "one person leaves" }), T("FOR THE WHOLE ECONOMY", 1100, 540, { size: 70, color: red, at: "entire global economy" })],
   },
   {
     at: "His reason isn't the daily",
@@ -167,16 +172,16 @@ const S03: Beat[] = [
   },
   {
     at: "President Trump made the same",
-    items: [I("chip", 400, 430, 2), H("President Trump, on CNBC", 1100, 270, { size: 52, at: "CNBC" }), T("\"CHIPS IN HIS BRAIN", 1100, 400, { size: 80, at: "chips in his brain" }), T("NO ONE HAS SEEN\"", 1100, 520, { size: 80, color: red, at: "no one has seen" })],
+    items: [SCENE("scene_chip_head"), H("President Trump, on CNBC", 1100, 270, { size: 52, at: "CNBC" }), T("\"CHIPS IN HIS BRAIN", 1100, 400, { size: 80, at: "chips in his brain" }), T("NO ONE HAS SEEN\"", 1100, 520, { size: 80, color: red, at: "no one has seen" })],
   },
   {
     at: "So the board was buying",
-    items: [T("WHO SITS ON", 800, 320, { size: 130 }), T("THAT BOARD?", 800, 480, { size: 130, color: red, at: "who sits" })],
+    items: [SCENE("scene_empty_nameplates"), T("WHO SITS ON", 800, 320, { size: 130 }), T("THAT BOARD?", 800, 480, { size: 130, color: red, at: "who sits" })],
   },
 ];
 
 const S04: Beat[] = [
-  { at: "Part four. Old friends.", items: title("PART 4", "OLD FRIENDS", "hand") },
+  { at: "Part four. Old friends.", items: titleArt("PART 4", "OLD FRIENDS", "scene_part_diner") },
   {
     at: "Witt points to the people",
     items: [SHEET("tench_coxe.xlsx", [
@@ -197,7 +202,7 @@ const S04: Beat[] = [
   },
   {
     at: "So his prediction for the",
-    items: [I("crowd", 400, 430, 2), T("ALL-HANDS:", 1100, 280, { size: 90 }), T("STANDING OVATION", 1100, 410, { size: 90, color: red, at: "standing ovation" }), H("a few executives exchanging looks", 1100, 540, { size: 46, at: "exchanging looks" })],
+    items: [SCENE("scene_ovation"), T("ALL-HANDS:", 1100, 280, { size: 90 }), T("STANDING OVATION", 1100, 410, { size: 90, color: red, at: "standing ovation" }), H("a few executives exchanging looks", 1100, 540, { size: 46, at: "exchanging looks" })],
   },
   {
     at: "Witt is just as blunt",
@@ -218,15 +223,15 @@ const S04: Beat[] = [
   },
   {
     at: "But not everyone accepts the",
-    items: [T("IS ONE MAN", 800, 320, { size: 130 }), T("IRREPLACEABLE?", 800, 480, { size: 130, color: red, at: "irreplaceable" })],
+    items: [SCENE("scene_chess_king"), T("IS ONE MAN", 800, 230, { size: 130 }), T("IRREPLACEABLE?", 800, 390, { size: 130, color: red, at: "irreplaceable" })],
   },
 ];
 
 const S05: Beat[] = [
-  { at: "Part five. The other side.", items: title("PART 5", "THE OTHER SIDE", "scales") },
+  { at: "Part five. The other side.", items: titleArt("PART 5", "THE OTHER SIDE", "scene_part_other_side") },
   {
     at: "On Pivot, Scott Galloway rejects",
-    items: [QUOTE("There is no God in business.", "Scott Galloway, Pivot", { at: "no God in business" })],
+    items: [SCENE("scene_empty_pedestal"), QUOTE("There is no God in business.", "Scott Galloway, Pivot", { at: "no God in business" })],
   },
   {
     at: "When Steve Jobs died, people",
@@ -255,7 +260,7 @@ const S05: Beat[] = [
   },
   {
     at: "And the big questions are",
-    items: [T("STILL OPEN", 800, 190, { size: 100 }), H("what did Huang know about chips reportedly reaching China?", 800, 310, { size: 48, at: "What did Huang know" }), H("what will investigators find?", 800, 400, { size: 52, at: "investigators find" }), T("NOT PROVEN", 800, 530, { size: 110, color: red, at: "None of it" }), H("\"far from over\"", 800, 650, { size: 56, at: "far from over" })],
+    items: [SCENE("scene_magnifier_docs"), T("STILL OPEN", 800, 190, { size: 100 }), H("what did Huang know about chips reportedly reaching China?", 800, 310, { size: 48, at: "What did Huang know" }), H("what will investigators find?", 800, 400, { size: 52, at: "investigators find" }), T("NOT PROVEN", 800, 530, { size: 110, color: red, at: "None of it" }), H("\"far from over\"", 800, 650, { size: 56, at: "far from over" })],
   },
   {
     at: "Even so, Galloway still calls",
@@ -268,14 +273,15 @@ const S05: Beat[] = [
 ];
 
 const S06: Beat[] = [
-  { at: "Part six. What it means", items: title("PART 6", "WHAT IT MEANS FOR YOU", "person") },
+  { at: "Part six. What it means", items: titleArt("PART 6", "WHAT IT MEANS FOR YOU", "scene_part_you") },
   {
     at: "If you own a broad",
-    items: [I("coin", 400, 430, 2), H("own a US index fund?", 1100, 280, { size: 56 }), T("YOU OWN NVIDIA", 1100, 400, { size: 96, color: red, at: "own some Nvidia" }), H("one man ≈ $1 trillion, in Witt's math", 1100, 540, { size: 46, at: "one man" })],
+    items: [SCENE("scene_index_fund"), H("own a US index fund?", 1100, 280, { size: 56 }), T("YOU OWN NVIDIA", 1100, 400, { size: 96, color: red, at: "own some Nvidia" }), H("one man ≈ $1 trillion, in Witt's math", 1100, 540, { size: 46, at: "one man" })],
   },
   {
     at: "Watch three things next: the",
     items: [
+      SCENE("scene_watch_next"),
       T("WATCH NEXT", 800, 170, { size: 90, color: red }),
       H("1. Senate hearing, Dec 3", 800, 300, { size: 60, at: "Senate hearing" }),
       H("2. what investigators say", 800, 400, { size: 60, at: "investigators say" }),
@@ -286,6 +292,7 @@ const S06: Beat[] = [
   {
     at: "That was an hour and",
     items: [
+      SCENE("scene_podcast_end"),
       T("90 MIN → 8 MIN", 800, 200, { size: 86 }),
       H("full episodes linked below", 800, 330, { size: 56, at: "linked below" }),
       T("WHICH PODCAST NEXT?", 800, 450, { size: 80, color: red, at: "break down next" }),

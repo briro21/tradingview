@@ -35,8 +35,8 @@ def kind(shot):
     for k in ks:
         if k in RICH:
             return k
-    if "scene" in ks:
-        return "scene"
+    if "scene" in ks:   # a full-frame illustration: two different pictures in a row are not a repeat
+        return "scene:" + next(i["src"] for i in shot["items"] if i["k"] == "scene")
     if "image" in ks:
         return "photo"
     if "expert" in ks:
@@ -68,12 +68,13 @@ def main():
     for i, s in enumerate(shots):
         t1 = shots[i + 1]["t0"] if i + 1 < len(shots) else end
         ev = [s["t0"]]
-        for it in s["items"]:
+        fg = [it for it in s["items"] if it["k"] != "scene"]   # the backdrop is not a reveal
+        for it in fg:
             ev.append(it["t"])
             ev += [r["rt"] for r in it.get("rows", [])]
             if it.get("nt") is not None:
                 ev.append(it["nt"])
-        first = min(it["t"] for it in s["items"]) if s["items"] else t1
+        first = min(it["t"] for it in fg) if fg else t1
         ev = sorted(e for e in ev if s["t0"] <= e < t1)
         ev = [max(e, first) for e in ev] + [t1]       # kinetic words fill the empty stage before `first`
         for x, y in zip(ev, ev[1:]):
