@@ -1,0 +1,111 @@
+1
+00:00:00,000 --> 00:00:01,672
+The official line moved too.
+
+2
+00:00:02,345 --> 00:00:03,971
+At first, Swan says,
+
+3
+00:00:04,203 --> 00:00:06,560
+the White House denied there was any issue.
+
+4
+00:00:07,047 --> 00:00:08,464
+Now, according to Swan,
+
+5
+00:00:08,487 --> 00:00:10,704
+the position is that there may be problems
+
+6
+00:00:10,739 --> 00:00:11,587
+at Nvidia,
+
+7
+00:00:11,947 --> 00:00:13,189
+even criminal ones,
+
+8
+00:00:13,618 --> 00:00:15,801
+but that Huang himself had nothing to do
+
+9
+00:00:15,847 --> 00:00:16,335
+with them.
+
+10
+00:00:17,113 --> 00:00:19,574
+Swan describes it as building a moat around
+
+11
+00:00:19,667 --> 00:00:20,410
+one man.
+
+12
+00:00:21,083 --> 00:00:22,813
+He also sees a win for the tech
+
+13
+00:00:22,895 --> 00:00:23,371
+right,
+
+14
+00:00:23,730 --> 00:00:26,250
+the pro-Trump wing of Silicon Valley,
+
+15
+00:00:26,610 --> 00:00:28,572
+naming investor David Sacks.
+
+16
+00:00:29,245 --> 00:00:31,312
+Their ties to Vice President Vance,
+
+17
+00:00:31,347 --> 00:00:33,727
+he says, are part of why Trump sent
+
+18
+00:00:33,808 --> 00:00:35,434
+Vance to reassure the board.
+
+19
+00:00:35,794 --> 00:00:38,034
+And Swan does not think it ends here.
+
+20
+00:00:38,464 --> 00:00:41,006
+He expects investigations and subpoenas,
+
+21
+00:00:41,239 --> 00:00:43,561
+and says officials have shipping records on the
+
+22
+00:00:43,595 --> 00:00:44,629
+chip transfers.
+
+23
+00:00:45,116 --> 00:00:46,718
+The question, in his words,
+
+24
+00:00:46,765 --> 00:00:49,064
+is how much Huang actually knew about what
+
+25
+00:00:49,099 --> 00:00:51,084
+was going on inside his own company.
+
+26
+00:00:51,758 --> 00:00:53,081
+None of it has been proven.
+
+27
+00:00:53,569 --> 00:00:56,111
+But not everyone accepts the idea that one
+
+28
+00:00:56,146 --> 00:00:57,725
+man is irreplaceable.

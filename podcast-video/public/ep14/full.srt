@@ -643,213 +643,477 @@ start building relationships with moderate Democrats,
 because right now he has almost none.
 
 162
-00:05:42,091 --> 00:05:44,413
-But not everyone accepts the idea that one
+00:05:42,167 --> 00:05:44,361
+And the most powerful friend was in the
 
 163
-00:05:44,460 --> 00:05:46,027
-man is irreplaceable.
+00:05:44,396 --> 00:05:45,046
+White House.
 
 164
-00:05:46,067 --> 00:05:47,100
-Part five.
+00:05:45,534 --> 00:05:47,043
+For that side of the story,
 
 165
-00:05:47,588 --> 00:05:48,598
-The other side.
+00:05:47,241 --> 00:05:49,609
+Hard Fork turned to Jonathan Swan,
 
 166
-00:05:49,504 --> 00:05:52,754
-On Pivot, Scott Galloway rejects the whole idea.
+00:05:49,969 --> 00:05:52,511
+the New York Times White House reporter who
 
 167
-00:05:53,068 --> 00:05:55,576
-"There is no God in business," he says.
+00:05:52,581 --> 00:05:54,520
+broke much of it with Maggie Haberman.
 
 168
-00:05:56,005 --> 00:05:57,503
-When Steve Jobs died,
+00:05:55,193 --> 00:05:58,107
+Swan says Trump sees Huang as more than
 
 169
-00:05:57,631 --> 00:05:59,302
-people thought Apple was finished.
+00:05:58,177 --> 00:05:58,896
+an ally.
 
 170
-00:05:59,732 --> 00:06:02,414
-Galloway says it has since risen about 14
+00:05:59,326 --> 00:06:01,091
+He notes that under Huang,
 
 171
-00:06:02,460 --> 00:06:03,087
-times.
+00:06:01,288 --> 00:06:04,214
+Nvidia gave $25 million toward the new White
 
 172
-00:06:03,575 --> 00:06:06,454
-Microsoft and Netflix kept growing after their founders
+00:06:04,237 --> 00:06:05,096
+House ballroom.
 
 173
-00:06:06,477 --> 00:06:07,267
-stepped back.
+00:06:05,456 --> 00:06:06,315
+But above all,
 
 174
-00:06:08,045 --> 00:06:10,193
-Great founders, in his view,
+00:06:06,350 --> 00:06:09,160
+Trump ties Nvidia's success to the stock market
 
 175
-00:06:10,390 --> 00:06:12,538
-build companies that outlive them.
+00:06:09,241 --> 00:06:10,866
+and the whole US economy.
 
 176
-00:06:13,316 --> 00:06:15,510
-Galloway also predicts a backlash:
+00:06:11,354 --> 00:06:13,270
+To Trump, in Swan's words,
 
 177
-00:06:15,742 --> 00:06:18,796
-congressional hearings, and the anger once aimed at
+00:06:13,397 --> 00:06:15,289
+Huang is "a golden goose."
 
 178
-00:06:18,842 --> 00:06:20,827
-data centers turning toward Nvidia.
+00:06:15,777 --> 00:06:16,787
+According to Swan,
 
 179
-00:06:21,605 --> 00:06:23,370
-The hearings came fast.
+00:06:16,822 --> 00:06:18,772
+Trump was warned months earlier.
 
 180
-00:06:23,730 --> 00:06:25,553
-This week, Huang is due to sit for
+00:06:19,132 --> 00:06:21,826
+He reports that Secretary of State Marco Rubio
 
 181
-00:06:25,622 --> 00:06:27,898
-closed-door interviews with House committees,
+00:06:21,872 --> 00:06:24,554
+wrote a memo on March 30th about Alice
 
 182
-00:06:28,130 --> 00:06:30,917
-then a public Senate hearing on December 3rd.
+00:06:24,589 --> 00:06:27,224
+Huang's alleged contacts with Chinese intelligence,
 
 183
-00:06:31,276 --> 00:06:33,888
-And the criticism is not only from Democrats.
+00:06:27,654 --> 00:06:29,697
+and briefed the president in person.
 
 184
-00:06:34,457 --> 00:06:38,021
-Republican congressman Michael McCaul told ABC News that
+00:06:30,127 --> 00:06:31,776
+In May, Swan says,
 
 185
-00:06:38,056 --> 00:06:40,030
-Trump's intervention was not appropriate.
+00:06:31,903 --> 00:06:34,968
+those concerns helped keep Huang off the president's
 
 186
-00:06:40,390 --> 00:06:42,189
-And the big questions are still open.
+00:06:35,003 --> 00:06:36,095
+trip to China,
 
 187
-00:06:42,863 --> 00:06:45,382
-What did Huang know about chips reportedly reaching
+00:06:36,454 --> 00:06:38,150
+until Trump saw the coverage,
 
 188
-00:06:45,429 --> 00:06:45,974
-China?
+00:06:38,509 --> 00:06:41,006
+called Huang, and told him to meet the
 
 189
-00:06:46,334 --> 00:06:48,157
-What will investigators find?
+00:06:41,052 --> 00:06:42,643
+delegation in Alaska.
 
 190
-00:06:48,726 --> 00:06:50,131
-None of it has been proven,
+00:06:43,002 --> 00:06:43,862
+Trump was told,
 
 191
-00:06:50,154 --> 00:06:51,837
-and both men say the story is far
+00:06:43,885 --> 00:06:47,193
+Swan says, and "he really didn't care."
 
 192
-00:06:51,884 --> 00:06:52,488
-from over.
+00:06:47,553 --> 00:06:50,084
+The cabinet was not united either.
 
 193
-00:06:53,161 --> 00:06:56,760
-Even so, Galloway still calls Nvidia's stock cheap,
+00:06:50,444 --> 00:06:51,524
+In Swan's account,
 
 194
-00:06:57,027 --> 00:07:00,417
-priced below Walmart and Coca-Cola on future earnings.
+00:06:51,756 --> 00:06:53,753
+Rubio was concerned enough to put it in
 
 195
-00:07:00,467 --> 00:07:02,626
-Part six. What it means for you.
+00:06:53,823 --> 00:06:57,387
+writing, while Commerce Secretary Howard Lutnick
 
 196
-00:07:03,404 --> 00:07:06,028
-If you own a broad US index fund,
+00:06:57,747 --> 00:07:01,683
+was not pursuing the Nvidia-related investigations aggressively.
 
 197
-00:07:06,260 --> 00:07:08,513
-you almost certainly own some Nvidia.
+00:07:02,356 --> 00:07:04,528
+And Treasury Secretary Scott Bessent,
 
 198
-00:07:08,942 --> 00:07:10,231
-And in Witt's math,
+00:07:04,887 --> 00:07:07,349
+who had called for a CEO from outside
 
 199
-00:07:10,312 --> 00:07:12,646
-the market valued one man at about $1
+00:07:07,372 --> 00:07:10,611
+Nvidia, was asked about it on television and
 
 200
-00:07:12,727 --> 00:07:15,734
-trillion, and the board followed the market.
+00:07:10,681 --> 00:07:13,107
+said that Huang is technically outside of Nvidia
 
 201
-00:07:16,512 --> 00:07:18,044
-Watch three things next:
+00:07:13,177 --> 00:07:13,792
+now.
 
 202
-00:07:18,277 --> 00:07:20,390
-the Senate hearing on December 3rd,
+00:07:13,833 --> 00:07:15,505
+The official line moved too.
 
 203
-00:07:20,750 --> 00:07:23,257
-what investigators say about the chips,
+00:07:16,178 --> 00:07:17,804
+At first, Swan says,
 
 204
-00:07:23,489 --> 00:07:25,637
-and whether the stock holds its gains.
+00:07:18,036 --> 00:07:20,393
+the White House denied there was any issue.
 
 205
-00:07:26,311 --> 00:07:27,704
-This is their analysis,
+00:07:20,880 --> 00:07:22,297
+Now, according to Swan,
 
 206
-00:07:27,797 --> 00:07:29,248
-not financial advice.
+00:07:22,320 --> 00:07:24,537
+the position is that there may be problems
 
 207
-00:07:29,608 --> 00:07:31,094
-That was an hour and a half of
+00:07:24,572 --> 00:07:25,420
+at Nvidia,
 
 208
-00:07:31,175 --> 00:07:33,125
-podcasts in under ten minutes.
+00:07:25,780 --> 00:07:27,022
+even criminal ones,
 
 209
-00:07:33,555 --> 00:07:35,854
-The full episodes are linked below.
+00:07:27,451 --> 00:07:29,634
+but that Huang himself had nothing to do
 
 210
-00:07:36,121 --> 00:07:38,338
-Which long podcast should we break down next?
+00:07:29,680 --> 00:07:30,168
+with them.
 
 211
-00:07:38,826 --> 00:07:40,033
-Tell us in the comments.
+00:07:30,946 --> 00:07:33,407
+Swan describes it as building a moat around
 
 212
-00:07:40,138 --> 00:07:41,891
-We listen to the long podcasts so you
+00:07:33,500 --> 00:07:34,243
+one man.
 
 213
-00:07:41,926 --> 00:07:42,599
-don't have to.
+00:07:34,916 --> 00:07:36,646
+He also sees a win for the tech
 
 214
-00:07:43,087 --> 00:07:44,132
+00:07:36,728 --> 00:07:37,204
+right,
+
+215
+00:07:37,563 --> 00:07:40,083
+the pro-Trump wing of Silicon Valley,
+
+216
+00:07:40,443 --> 00:07:42,405
+naming investor David Sacks.
+
+217
+00:07:43,078 --> 00:07:45,145
+Their ties to Vice President Vance,
+
+218
+00:07:45,180 --> 00:07:47,560
+he says, are part of why Trump sent
+
+219
+00:07:47,641 --> 00:07:49,267
+Vance to reassure the board.
+
+220
+00:07:49,627 --> 00:07:51,867
+And Swan does not think it ends here.
+
+221
+00:07:52,297 --> 00:07:54,839
+He expects investigations and subpoenas,
+
+222
+00:07:55,072 --> 00:07:57,394
+and says officials have shipping records on the
+
+223
+00:07:57,428 --> 00:07:58,462
+chip transfers.
+
+224
+00:07:58,949 --> 00:08:00,551
+The question, in his words,
+
+225
+00:08:00,598 --> 00:08:02,897
+is how much Huang actually knew about what
+
+226
+00:08:02,932 --> 00:08:04,917
+was going on inside his own company.
+
+227
+00:08:05,591 --> 00:08:06,914
+None of it has been proven.
+
+228
+00:08:07,402 --> 00:08:09,944
+But not everyone accepts the idea that one
+
+229
+00:08:09,979 --> 00:08:11,558
+man is irreplaceable.
+
+230
+00:08:11,600 --> 00:08:12,633
+Part five.
+
+231
+00:08:13,121 --> 00:08:14,131
+The other side.
+
+232
+00:08:15,037 --> 00:08:18,287
+On Pivot, Scott Galloway rejects the whole idea.
+
+233
+00:08:18,601 --> 00:08:21,109
+"There is no God in business," he says.
+
+234
+00:08:21,538 --> 00:08:23,036
+When Steve Jobs died,
+
+235
+00:08:23,164 --> 00:08:24,835
+people thought Apple was finished.
+
+236
+00:08:25,265 --> 00:08:27,947
+Galloway says it has since risen about 14
+
+237
+00:08:27,993 --> 00:08:28,620
+times.
+
+238
+00:08:29,108 --> 00:08:31,987
+Microsoft and Netflix kept growing after their founders
+
+239
+00:08:32,010 --> 00:08:32,800
+stepped back.
+
+240
+00:08:33,578 --> 00:08:35,726
+Great founders, in his view,
+
+241
+00:08:35,923 --> 00:08:38,071
+build companies that outlive them.
+
+242
+00:08:38,849 --> 00:08:41,043
+Galloway also predicts a backlash:
+
+243
+00:08:41,275 --> 00:08:44,329
+congressional hearings, and the anger once aimed at
+
+244
+00:08:44,375 --> 00:08:46,360
+data centers turning toward Nvidia.
+
+245
+00:08:47,138 --> 00:08:48,903
+The hearings came fast.
+
+246
+00:08:49,263 --> 00:08:51,086
+This week, Huang is due to sit for
+
+247
+00:08:51,155 --> 00:08:53,431
+closed-door interviews with House committees,
+
+248
+00:08:53,663 --> 00:08:56,450
+then a public Senate hearing on December 3rd.
+
+249
+00:08:56,809 --> 00:08:59,421
+And the criticism is not only from Democrats.
+
+250
+00:08:59,990 --> 00:09:03,554
+Republican congressman Michael McCaul told ABC News that
+
+251
+00:09:03,589 --> 00:09:05,563
+Trump's intervention was not appropriate.
+
+252
+00:09:05,923 --> 00:09:07,722
+And the big questions are still open.
+
+253
+00:09:08,396 --> 00:09:10,915
+What did Huang know about chips reportedly reaching
+
+254
+00:09:10,962 --> 00:09:11,507
+China?
+
+255
+00:09:11,867 --> 00:09:13,690
+What will investigators find?
+
+256
+00:09:14,259 --> 00:09:15,664
+None of it has been proven,
+
+257
+00:09:15,687 --> 00:09:17,370
+and both men say the story is far
+
+258
+00:09:17,417 --> 00:09:18,021
+from over.
+
+259
+00:09:18,694 --> 00:09:22,293
+Even so, Galloway still calls Nvidia's stock cheap,
+
+260
+00:09:22,560 --> 00:09:25,950
+priced below Walmart and Coca-Cola on future earnings.
+
+261
+00:09:26,000 --> 00:09:28,159
+Part six. What it means for you.
+
+262
+00:09:28,937 --> 00:09:31,561
+If you own a broad US index fund,
+
+263
+00:09:31,793 --> 00:09:34,046
+you almost certainly own some Nvidia.
+
+264
+00:09:34,475 --> 00:09:35,764
+And in Witt's math,
+
+265
+00:09:35,845 --> 00:09:38,179
+the market valued one man at about $1
+
+266
+00:09:38,260 --> 00:09:41,267
+trillion, and the board followed the market.
+
+267
+00:09:42,045 --> 00:09:43,577
+Watch three things next:
+
+268
+00:09:43,810 --> 00:09:45,923
+the Senate hearing on December 3rd,
+
+269
+00:09:46,283 --> 00:09:48,790
+what investigators say about the chips,
+
+270
+00:09:49,022 --> 00:09:51,170
+and whether the stock holds its gains.
+
+271
+00:09:51,844 --> 00:09:53,237
+This is their analysis,
+
+272
+00:09:53,330 --> 00:09:54,781
+not financial advice.
+
+273
+00:09:55,141 --> 00:09:56,627
+That was an hour and a half of
+
+274
+00:09:56,708 --> 00:09:58,658
+podcasts in under ten minutes.
+
+275
+00:09:59,088 --> 00:10:01,387
+The full episodes are linked below.
+
+276
+00:10:01,654 --> 00:10:03,871
+Which long podcast should we break down next?
+
+277
+00:10:04,359 --> 00:10:05,566
+Tell us in the comments.
+
+278
+00:10:05,671 --> 00:10:07,424
+We listen to the long podcasts so you
+
+279
+00:10:07,459 --> 00:10:08,132
+don't have to.
+
+280
+00:10:08,620 --> 00:10:09,665
 Subscribe.

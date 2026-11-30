@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:02,194
+And the most powerful friend was in the
+
+2
+00:00:02,229 --> 00:00:02,879
+White House.
+
+3
+00:00:03,367 --> 00:00:04,876
+For that side of the story,
+
+4
+00:00:05,074 --> 00:00:07,442
+Hard Fork turned to Jonathan Swan,
+
+5
+00:00:07,802 --> 00:00:10,344
+the New York Times White House reporter who
+
+6
+00:00:10,414 --> 00:00:12,353
+broke much of it with Maggie Haberman.
+
+7
+00:00:13,026 --> 00:00:15,940
+Swan says Trump sees Huang as more than
+
+8
+00:00:16,010 --> 00:00:16,729
+an ally.
+
+9
+00:00:17,159 --> 00:00:18,924
+He notes that under Huang,
+
+10
+00:00:19,121 --> 00:00:22,047
+Nvidia gave $25 million toward the new White
+
+11
+00:00:22,070 --> 00:00:22,929
+House ballroom.
+
+12
+00:00:23,289 --> 00:00:24,148
+But above all,
+
+13
+00:00:24,183 --> 00:00:26,993
+Trump ties Nvidia's success to the stock market
+
+14
+00:00:27,074 --> 00:00:28,699
+and the whole US economy.
+
+15
+00:00:29,187 --> 00:00:31,103
+To Trump, in Swan's words,
+
+16
+00:00:31,230 --> 00:00:33,122
+Huang is "a golden goose."
+
+17
+00:00:33,610 --> 00:00:34,620
+According to Swan,
+
+18
+00:00:34,655 --> 00:00:36,605
+Trump was warned months earlier.
+
+19
+00:00:36,965 --> 00:00:39,659
+He reports that Secretary of State Marco Rubio
+
+20
+00:00:39,705 --> 00:00:42,387
+wrote a memo on March 30th about Alice
+
+21
+00:00:42,422 --> 00:00:45,057
+Huang's alleged contacts with Chinese intelligence,
+
+22
+00:00:45,487 --> 00:00:47,530
+and briefed the president in person.
+
+23
+00:00:47,960 --> 00:00:49,609
+In May, Swan says,
+
+24
+00:00:49,736 --> 00:00:52,801
+those concerns helped keep Huang off the president's
+
+25
+00:00:52,836 --> 00:00:53,928
+trip to China,
+
+26
+00:00:54,287 --> 00:00:55,983
+until Trump saw the coverage,
+
+27
+00:00:56,342 --> 00:00:58,839
+called Huang, and told him to meet the
+
+28
+00:00:58,885 --> 00:01:00,476
+delegation in Alaska.
+
+29
+00:01:00,835 --> 00:01:01,695
+Trump was told,
+
+30
+00:01:01,718 --> 00:01:05,026
+Swan says, and "he really didn't care."
+
+31
+00:01:05,386 --> 00:01:07,917
+The cabinet was not united either.
+
+32
+00:01:08,277 --> 00:01:09,357
+In Swan's account,
+
+33
+00:01:09,589 --> 00:01:11,586
+Rubio was concerned enough to put it in
+
+34
+00:01:11,656 --> 00:01:15,220
+writing, while Commerce Secretary Howard Lutnick
+
+35
+00:01:15,580 --> 00:01:19,516
+was not pursuing the Nvidia-related investigations aggressively.
+
+36
+00:01:20,189 --> 00:01:22,361
+And Treasury Secretary Scott Bessent,
+
+37
+00:01:22,720 --> 00:01:25,182
+who had called for a CEO from outside
+
+38
+00:01:25,205 --> 00:01:28,444
+Nvidia, was asked about it on television and
+
+39
+00:01:28,514 --> 00:01:30,940
+said that Huang is technically outside of Nvidia
+
+40
+00:01:31,010 --> 00:01:31,625
+now.
