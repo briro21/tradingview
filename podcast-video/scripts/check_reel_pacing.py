@@ -35,6 +35,8 @@ def kind(shot):
     for k in ks:
         if k in RICH:
             return k
+    if "scene" in ks:
+        return "scene"
     if "image" in ks:
         return "photo"
     if "expert" in ks:

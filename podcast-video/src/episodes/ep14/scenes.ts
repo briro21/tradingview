@@ -1,6 +1,6 @@
 import { Beat } from "../../board/Board";
 import { H, I, N, O, T } from "../../board/dsl";
-import { BARS, EXPERT, FLOW, LINE, QUOTE, SHEET, TIMELINE } from "../../board/charts";
+import { BARS, EXPERT, FLOW, LINE, QUOTE, SCENE, SHEET, TIMELINE } from "../../board/charts";
 import { theme } from "../../theme";
 
 const { red, blue } = theme;
@@ -33,7 +33,7 @@ const S00: Beat[] = [
   },
   {
     at: "The stock jumped 31%",
-    items: [I("arrowUp", 400, 430, 2), T("+31%", 1100, 330, { size: 200, color: red, at: "31%" }), H("in a day", 1100, 500, { size: 64, at: "in a day" })],
+    items: [SCENE("scene_stock_jump"), T("+31%", 800, 360, { size: 230, color: red, at: "31%" }), H("in a day", 800, 560, { size: 70, at: "in a day" })],
   },
   {
     at: "But why would a board",
@@ -99,7 +99,7 @@ const S01: Beat[] = [
   },
   {
     at: "So why would a board",
-    items: [T("WHY DO THIS?", 800, 230, { size: 110, at: "do this" }), H("Jensen's biographer says it starts with", 800, 360, { size: 52, at: "biography" }), T("WHAT A BOARD IS FOR", 800, 500, { size: 110, color: red, at: "what a board is for" })],
+    items: [SCENE("scene_boardroom"), T("WHY DO THIS?", 800, 230, { size: 110, at: "do this" }), H("Jensen's biographer says it starts with", 800, 360, { size: 52, at: "biography" }), T("WHAT A BOARD IS FOR", 800, 500, { size: 110, color: red, at: "what a board is for" })],
   },
 ];
 
@@ -155,7 +155,7 @@ const S03: Beat[] = [
   },
   {
     at: "His example is robots.",
-    items: [I("robot", 400, 430, 2), N(20, 1100, 300, { suffix: " robot makers", size: 110, at: "20 different" }), H("every one on Nvidia's platform", 1100, 440, { size: 52, color: red, at: "every one of them" })],
+    items: [SCENE("scene_robot_chip"), N(20, 1100, 300, { suffix: " robot makers", size: 110, at: "20 different" }), H("every one on Nvidia's platform", 1100, 440, { size: 52, color: red, at: "every one of them" })],
   },
   {
     at: "Why? Because, he says, Huang",
@@ -251,7 +251,7 @@ const S05: Beat[] = [
   },
   {
     at: "And the criticism is not",
-    items: [I("flag", 400, 430, 2), H("Rep. Michael McCaul (R), to ABC News", 1100, 280, { size: 46, at: "Michael McCaul" }), T("TRUMP'S INTERVENTION", 1100, 400, { size: 76 }), T("\"NOT APPROPRIATE\"", 1100, 520, { size: 90, color: red, at: "not appropriate" })],
+    items: [SCENE("scene_senate_hearing"), H("Rep. Michael McCaul (R), to ABC News", 560, 260, { size: 46, at: "Michael McCaul" }), T("TRUMP'S INTERVENTION", 560, 380, { size: 76 }), T("\"NOT APPROPRIATE\"", 560, 500, { size: 90, color: red, at: "not appropriate" })],
   },
   {
     at: "And the big questions are",

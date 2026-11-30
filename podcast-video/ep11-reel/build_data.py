@@ -175,6 +175,12 @@ for sh in shots:
     for it in sh["items"]:
         if it["k"] == "image" and CUTOUT:
             raise SystemExit(f"{sh['id']}: cutout style allows no photos (use EXPERT)")
+        if it["k"] == "scene":
+            f = _assets / f"{it['src']}.jpg"
+            if not f.exists():
+                raise SystemExit(f"{sh['id']}: missing scene illustration assets/scenes/{it['src']}.jpg")
+            it["img"] = f.name
+            images[f.name] = "assets/" + f.name
         if it["k"] == "expert":
             slug = re.sub(r"[^a-z0-9]+", "_", it["name"].lower()).strip("_")
             want = _assets / f"char_{slug}_{it.get('mood', 'neutral')}.png"

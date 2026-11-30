@@ -29,3 +29,6 @@ export const EXPERT = (name: string, mood: Mood, x: number, y: number, s = 1, o:
 /** A direct quote on a paper card. Only words that are in the transcript (scripts/check_script.py). */
 export const QUOTE = (text: string, source: string, o: { at?: string; x?: number; y?: number } = {}): Item =>
   ({ k: "quote", text, source, x: 800, y: 430, ...o }) as unknown as Item;
+
+/** Full-bleed cut-paper illustration behind the shot (cutout films): assets/scenes/<name>.jpg. */
+export const SCENE = (name: string, o: { at?: string } = {}): Item => item({ k: "scene", src: name, ...o });

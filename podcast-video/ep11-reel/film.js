@@ -182,6 +182,7 @@ function fmtNum(v, plain) { const n = Math.round(v); return plain ? String(n) : 
 
 function drawItem(ctx, it, age, P, shotAge) {
   if (age < 0) return;
+  if (it.k === 'scene') return;   // drawn by cutoutBg
   if (it.k === 'expert') { drawExpert(ctx, it, age); return; }
   if (it.k === 'quote') { drawQuote(ctx, it, age); return; }
   if (it.k === 'text') {
@@ -466,6 +467,19 @@ function cutoutInit() {
 }
 function cutoutBg(ctx, t, i) {
   fill(ctx, CUT.bg);
+  const sc = SHOTS[i].items.find((it) => it.k === 'scene'), simg = sc && IMGS[sc.img];
+  if (simg) {
+    // the illustration fills the frame with a slow push-in; navy wash keeps the type readable
+    const age = Math.max(0, t - SHOTS[i].t0), z = 1.03 + 0.012 * age, dir = SHOTS[i].dir || 1;
+    const k = Math.max(W / simg.width, H / simg.height) * z, w = simg.width * k, h = simg.height * k;
+    ctx.drawImage(simg, (W - w) / 2 - dir * 8 * age, (H - h) / 2, w, h);
+    ctx.fillStyle = 'rgba(16,26,46,0.42)'; ctx.fillRect(0, 0, W, H);
+    const v = ctx.createLinearGradient(0, H * 0.55, 0, H);
+    v.addColorStop(0, 'rgba(16,26,46,0)'); v.addColorStop(1, 'rgba(16,26,46,0.85)');
+    ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+    if (GRAIN) ctx.drawImage(GRAIN, 0, 0);
+    return;
+  }
   const gx = W * (0.3 + 0.4 * noise1(t * 0.05 + i, 4)), gy = H * (0.35 + 0.3 * noise1(t * 0.04 + i, 9));
   const g = ctx.createRadialGradient(gx, gy, 0, gx, gy, W * 0.75);
   g.addColorStop(0, '#22345A'); g.addColorStop(1, 'rgba(16,26,46,0)');
@@ -518,8 +532,13 @@ function drawExpert(ctx, it, age) {
   ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.translate(-x, -y);
   const img = it.img && IMGS[it.img];
   if (img) {
+    // idle life: breathing, a slow sway and bob, so a still drawing never sits frozen
+    const seed = (it.name || '').length, tt = NOW + seed;
+    const breathe = 1 + 0.012 * Math.sin(tt * 2.1), sway = 0.018 * Math.sin(tt * 0.9), bob = 5 * s * Math.sin(tt * 1.3);
     const h = 420 * s, w = h * img.width / img.height;
-    ctx.drawImage(img, x - w / 2, y - h * 0.55, w, h);
+    ctx.save(); ctx.translate(x, y + h * 0.45 + bob); ctx.rotate(sway); ctx.scale(1, breathe);
+    ctx.drawImage(img, -w / 2, -h, w, h);
+    ctx.restore();
   } else drawFigure(ctx, x, y - 60 * s, s, it.mood || 'neutral', (it.name || '').length, NOW);
   // name tag
   ctx.font = font(40 * s, 800, UI); const tw = ctx.measureText(it.name || '').width + 48 * s;
@@ -560,7 +579,7 @@ for (const s of SHOTS) for (const it of s.items) {
   const half = 890 / 1.24;
   let room = 2 * Math.min(PX(it.x) - (960 - half), (960 + half) - PX(it.x));
   for (const o of s.items) {
-    if (o === it || o.k === 'path' || o.x == null) continue;
+    if (o === it || o.k === 'path' || o.k === 'scene' || o.x == null) continue;
     const oh = o.k === 'icon' ? 110 * (o.s ?? 1) : o.k === 'image' ? o.h * 0.5 : o.k === 'face' ? o.r : (o.size ?? 64) * 0.7;
     if (Math.abs(o.y - it.y) > oh) continue;
     const dx = Math.abs(PX(o.x) - PX(it.x));
@@ -724,7 +743,7 @@ const FRAMING = SHOTS.map((s) => {
   for (const it of s.items) {
     if (it.k === 'image' && it.anchor !== 'center') continue;
     const h = it.k === 'icon' ? 110 * (it.s ?? 1) : it.k === 'image' ? it.h * 0.5 : it.k === 'face' ? it.r : it.k === 'path' ? 0 : (it.size ?? 64) * 0.6;
-    if (it.k === 'path') continue;
+    if (it.k === 'path' || it.k === 'scene') continue;
     y0 = Math.min(y0, PY(it.y) - h); y1 = Math.max(y1, PY(it.y) + h);
   }
   if (y0 > y1 || s.drawn || s.part || richOf(s)) return { dy: 0, sc: 1 };
