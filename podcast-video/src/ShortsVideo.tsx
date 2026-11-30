@@ -14,6 +14,7 @@ import { SH19, SH20, SH21, SH22 } from "./scenes/EP9Shorts";
 import { SH23, SH24, SH25, SH26 } from "./scenes/EP10Shorts";
 import { SH27, SH28 } from "./scenes/EP12Shorts";
 import { SH29 } from "./scenes/EP13Shorts";
+import { SH30, SH31 } from "./scenes/EP14Shorts";
 import { TIMING } from "./timing";
 import { ShortId } from "./timeline";
 
@@ -52,6 +53,8 @@ const SHORTS: Record<ShortId, { beats: Beat[]; label: string }> = {
   SH27: { beats: SH27, label: "Big Technology · Marcus vs Levie" },
   SH28: { beats: SH28, label: "Big Technology · the bull case" },
   SH29: { beats: SH29, label: "Prof G Markets · Aswath Damodaran" },
+  SH30: { beats: SH30, label: "Hard Fork · Stephen Witt" },
+  SH31: { beats: SH31, label: "Pivot · Scott Galloway" },
 };
 
 // YouTube Shorts 1080×1920.

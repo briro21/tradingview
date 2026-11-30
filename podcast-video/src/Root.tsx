@@ -364,6 +364,24 @@ export const Root: React.FC = () => (
       height={1920}
       durationInFrames={TIMING.SH29.frames}
     />
+    <Composition
+      id="Ep14Short1"
+      component={ShortsVideo}
+      defaultProps={{ id: "SH30" as const }}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      durationInFrames={TIMING.SH30.frames}
+    />
+    <Composition
+      id="Ep14Short2"
+      component={ShortsVideo}
+      defaultProps={{ id: "SH31" as const }}
+      fps={FPS}
+      width={1080}
+      height={1920}
+      durationInFrames={TIMING.SH31.frames}
+    />
     <Still id="Ep11ThumbA" component={V3Ep11A} width={1280} height={720} />
     <Still id="Ep11ThumbB" component={V3Ep11B} width={1280} height={720} />
     <Still id="Ep11ThumbC" component={V3Ep11C} width={1280} height={720} />
