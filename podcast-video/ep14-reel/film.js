@@ -965,7 +965,7 @@ function overlayInit() {
   NEXTS = M.CFG.nexts || []; CTA_AT = M.CFG.ctaAt ?? null; CTA_TXT = M.CFG.cta || '';
   for (const [a] of NEXTS) HITS.push([U(a + 0.05), 'next chip', 'whoosh', { len: 0.3, gain: 0.08, pan: 0.5 }]);
   if (CTA_AT != null) HITS.push([U(CTA_AT + 0.05), 'subscribe card', 'impact', { gain: 0.25 }]);
-  HITS.push([U(DATA.duration + 0.05), 'end screen', 'impact', { gain: 0.4 }]);
+  if ((M.CFG.endVideos || []).length) HITS.push([U(DATA.duration + 0.05), 'end screen', 'impact', { gain: 0.4 }]);
   HITS.sort((p, q) => p[0] - q[0]);
 }
 
@@ -986,7 +986,7 @@ M.film({
   },
   init(ctx, IMG) { IMGS = IMG; overlayInit(); cutoutInit(); for (const s of SHOTS) for (const it of s.items) if (it.k === 'path') pathOf(it.d); for (const n in DATA.icons) for (const st of DATA.icons[n]) pathOf(st.d); },
   draw(ctx, u, t) {
-    if (t >= DATA.duration) { endScreen(ctx, t, t - DATA.duration); return; }
+    if (t >= DATA.duration && (M.CFG.endVideos || []).length) { endScreen(ctx, t, t - DATA.duration); return; }   // no end videos: hold the last shot
     const i = shotIndex(t);
     const s = SHOTS[i];
     const a = t - s.t0;

@@ -100,7 +100,7 @@ const S01: Beat[] = [
   },
   {
     at: "If you want stories like",
-    items: [SCENE("bg_subscribe_bell", { dim: 0.25 }), T("SUBSCRIBE", 1270, 420, { size: 100, color: red, at: "subscribe now" }), H("one story", 1270, 530, { size: 54 }), H("every week", 1270, 610, { size: 54, at: "every week" })],
+    items: [SCENE("bg_subscribe_bell", { dim: 0.25 }), H("stories like this, explained", 1270, 400, { size: 46 }), T("SUBSCRIBE", 1270, 520, { size: 110, color: red, at: "subscribe now" })],
   },
   {
     at: "So why would a board",

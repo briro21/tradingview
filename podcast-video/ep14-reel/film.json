@@ -8,14 +8,10 @@
  "poster": 0,
  "case": 14,
  "date": "Nov 2026",
- "endscreen": 20,
+ "endscreen": 2,
  "targetDurationSeconds": 510,
- "endVideos": [
-  "Damodaran Said Anthropic Was Worth $77. Then It Fell to $79.",
-  "Anthropic IPO, Boom or Bust? Gary Marcus vs Aaron Levie"
- ],
- "endAsk": "Comment below: which podcast should we break down next?",
- "duration": 486.3,
+ "endVideos": [],
+ "duration": 466.2,
  "nexts": [
   [
    75,

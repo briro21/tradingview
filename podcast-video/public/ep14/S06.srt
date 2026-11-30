@@ -75,9 +75,5 @@ We listen to the long podcasts so you
 don't have to.
 
 20
-00:00:42,620 --> 00:00:43,955
-One story every week.
-
-21
-00:00:44,048 --> 00:00:45,093
+00:00:42,620 --> 00:00:43,665
 Subscribe.
