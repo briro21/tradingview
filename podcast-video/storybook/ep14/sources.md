@@ -36,3 +36,16 @@ Podcasts (transcribed with Whisper from the RSS audio; transcripts kept locally 
 - Nov 17: board accepted the resignation and said it did not intend to reinstate Huang | CNN 2026-11-17 | https://www.cnn.com/2026/11/17/tech/nvidia-earnings-jensen-huang-exit
 - Closed-door transcribed interviews with House committees (Tue Dec 1), public Senate Banking hearing Thu Dec 3 | Washington Post 2026-11-29 | https://washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know ; Yahoo Finance | https://finance.yahoo.com/markets/stocks/articles/nvidia-investors-watch-during-jensen-165506619.html
 - Rep. Michael McCaul (R): Trump intervention not appropriate | ABC News | https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296
+
+## S04b: the White House side (Jonathan Swan, NYT, on Hard Fork 14:02-25:20)
+- Swan broke the story with Maggie Haberman | Hard Fork 14:14 (Max Read)
+- Under Huang, Nvidia gave $25 million to the White House ballroom; Trump ties Nvidia to the stock market and economy | Hard Fork 14:34-14:59 (Swan)
+- "Jensen Huang is a golden goose. He must be protected." (Swan, using a "Trumpian phrase") | Hard Fork 15:01
+- Rubio memo on March 30 about the alleged contacts; Rubio briefed Trump verbally | Hard Fork 21:10-21:48 (Swan)
+- May: concerns contributed to not inviting Huang on the China trip; Trump saw the coverage, called Huang, "meet us in Alaska" | Hard Fork 21:24-21:43 (Swan)
+- "Trump was warned, Trump was told about this, he really didn't care" | Hard Fork 21:48 (Swan)
+- Rubio concerned enough to write a memo; Lutnick at Commerce not pursuing the investigations aggressively | Hard Fork 22:27-22:43 (Swan)
+- Bessent had called for an outside CEO; said Huang is "technically" outside Nvidia | Hard Fork 22:05-22:18 (Swan)
+- New White House position: maybe issues at Nvidia, even criminal, but Huang had nothing to do with it; "a moat around Jensen Huang" | Hard Fork 17:33-18:13 (Swan)
+- Huge victory for David Sacks and the tech right; their ties to Vance part of why Trump sent him | Hard Fork 24:44-25:06 (Swan)
+- Investigations and subpoenas expected; officials have shipping records; "how much Jensen Huang actually knew about what was going on inside his own company" | Hard Fork 23:21-24:03 (Swan)

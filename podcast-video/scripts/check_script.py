@@ -8,7 +8,7 @@
 3. QUOTES   every "quoted span" of 4+ words in the narration and every QUOTE("...") in
             src/episodes/<ep>/scenes.ts is found (fuzzy) in the transcripts
 4. MIX      words in context (S00-S01) / guest (S02-S04) / counter (S05-S06): ~25/60/15, warn if off
-5. LENGTH   estimated narration 480-600 s at 137 wpm
+5. LENGTH   estimated narration 600-690 s at 137 wpm (the channel promises ~10 minutes)
 Exit code 1 if 1-3 fail; 4-5 are warnings.
 """
 import argparse
@@ -76,13 +76,13 @@ def main():
     wc = {k: len(v.split()) for k, v in nar.items()}
     total = sum(wc.values()) or 1
     ctx = (wc.get("S00", 0) + wc.get("S01", 0)) / total
-    guest = sum(wc.get(k, 0) for k in ("S02", "S03", "S04")) / total
+    guest = sum(v for k, v in wc.items() if k[:3] in ("S02", "S03", "S04")) / total   # S04b etc. count too
     counter = (wc.get("S05", 0) + wc.get("S06", 0)) / total
     if not (0.15 <= ctx <= 0.35) or guest < 0.5 or counter > 0.30:
         warns.append(f"MIX: context {ctx:.0%} / guest {guest:.0%} / counter {counter:.0%} (target ~25/60/15)")
     secs = total / 137 * 60
-    if not 480 <= secs <= 600:
-        warns.append(f"LENGTH: ~{secs / 60:.1f} min ({total} words); target 8-10 min")
+    if not 600 <= secs <= 690:   # the channel promises ~10 minutes (owner, Nov 30)
+        warns.append(f"LENGTH: ~{secs / 60:.1f} min ({total} words); target 10-11.5 min")
 
     print(f"{a.ep}: {total} words, ~{secs / 60:.1f} min, mix {ctx:.0%}/{guest:.0%}/{counter:.0%}, {len(quotes)} quote(s)")
     for f in fails:
