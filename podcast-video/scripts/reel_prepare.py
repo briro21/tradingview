@@ -7,6 +7,7 @@ audio/vo.wav from public/<ep>/S0*.mp3, trims the looped lofi bed to the episode 
 film.json + beats.json, exports the scenes and runs build_data.py. Re-run after any scene edit.
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -24,6 +25,9 @@ if reel != tpl:
             (shutil.copytree if src.is_dir() else shutil.copy)(src, dst)
 for p in (ROOT / "public/thumbs").glob("photo_*.png"):
     shutil.copy(p, reel / "assets" / p.name)
+# illustrated experts (hybrid format): assets/characters/<slug>/<mood>.png -> <reel>/assets/char_<slug>_<mood>.png
+for p in (ROOT / "assets/characters").glob("*/*.png"):
+    shutil.copy(p, reel / "assets" / f"char_{p.parent.name}_{p.stem}.png")
 
 t = json.loads((ROOT / f"src/episodes/{ep}/timing.json").read_text())
 keys = sorted(t)
@@ -32,7 +36,7 @@ import datetime
 # keep per-episode settings (ctaAt, nexts, endscreen, endVideos...) already in film.json
 fj = reel / "film.json"
 cfg = json.loads(fj.read_text()) if fj.exists() else {}
-cfg.update({"title": title, "formats": ["16x9"], "poster": 0, "case": int(ep[2:])})
+cfg.update({"title": title, "formats": ["16x9"], "poster": 0, "case": int(re.sub(r"\D", "", ep) or 0)})
 cfg.setdefault("date", datetime.date.today().strftime("%b %Y"))
 cfg.setdefault("endscreen", 20)   # seconds of end screen after the narration (YouTube end-screen elements go on top)
 narr = d                          # narration end; the film runs on into the end screen

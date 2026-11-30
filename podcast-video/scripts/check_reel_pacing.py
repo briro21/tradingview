@@ -37,6 +37,10 @@ def kind(shot):
             return k
     if "image" in ks:
         return "photo"
+    if "expert" in ks:
+        return "expert"
+    if "quote" in ks:
+        return "quote"
     if "count" in ks:
         return "counter"
     if "icon" in ks:

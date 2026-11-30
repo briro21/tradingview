@@ -22,6 +22,7 @@ const SC = 1.1;
 // ------------------------------------------------------------ per-shot look
 function look(i) {
   const s = SHOTS[i];
+  if (CUTOUT) { const r = s.part ? null : richOf(s); return r && r.k === 'sheet' ? 'sheet' : 'cut'; }
   const rich = s.part ? null : richOf(s);
   if (rich) return rich.k === 'bars' || rich.k === 'line' ? 'chart' : rich.k === 'sheet' ? 'sheet' : 'dark';
   // cold open look (film.json coldOpenLook): 'dark' (default since Nov 25: Ed #1's dark opening held
@@ -34,8 +35,10 @@ function look(i) {
 const D = { paper: '#F1E6CF', ink: '#1B2A4A', cobalt: '#2F5BD3', pink: '#E85D8C', yellow: '#F2B53B', red: '#D62E2E' };
 let DOSSIER = false;
 const pal = (lk) => lk === 'dossier' ? { bg: D.paper, ink: D.ink, dim: '#3B4A6B', fillc: '#E6D5B0', dossier: true }
-  : lk === 'paper' || lk === 'chart' || lk === 'sheet' ? { bg: C.paper, ink: C.paperInk, dim: '#4A4740', fillc: '#E2DCCF' }
+  : (lk === 'paper' || lk === 'chart' || lk === 'sheet') && !CUTOUT ? { bg: C.paper, ink: C.paperInk, dim: '#4A4740', fillc: '#E2DCCF' }
+  : lk === 'sheet' ? { bg: CUT.bg, ink: CUT.ink, dim: CUT.dim, fillc: CUT.bg2 }
   : lk === 'red' ? { bg: C.accent, ink: '#141414', dim: '#2A0B08', fillc: '#D9302A' }
+  : lk === 'cut' ? { bg: CUT.bg, ink: CUT.ink, dim: CUT.dim, fillc: CUT.bg2 }
   : { bg: C.bg, ink: C.ink, dim: C.dim, fillc: '#2A2A31' };
 const colorOf = (c, P) => (c === RED ? (P.dossier ? D.red : P.bg === C.accent ? '#FFFFFF' : C.accent) : P.ink);
 
@@ -179,6 +182,8 @@ function fmtNum(v, plain) { const n = Math.round(v); return plain ? String(n) : 
 
 function drawItem(ctx, it, age, P, shotAge) {
   if (age < 0) return;
+  if (it.k === 'expert') { drawExpert(ctx, it, age); return; }
+  if (it.k === 'quote') { drawQuote(ctx, it, age); return; }
   if (it.k === 'text') {
     const col = colorOf(it.color, P);
     if (it.font === 'hand') {
@@ -231,7 +236,7 @@ function drawItem(ctx, it, age, P, shotAge) {
 const FACES = { zitron: { src: 'photo_zitron.png', cx: 380, cy: 400, r: 235 }, bartlett: { src: 'photo_bartlett.png', cx: 210, cy: 300, r: 195 }, cuban: { src: 'photo_cuban.png', cx: 420, cy: 470, r: 255 }, marcus: { src: 'photo_marcus.png', cx: 405, cy: 295, r: 175 }, levie: { src: 'photo_levie.png', cx: 371, cy: 268, r: 165 }, damodaran: { src: 'photo_damodaran.png', cx: 400, cy: 372, r: 200 } };
 function faceBadge(ctx, who, x, y, r) {
   const f = FACES[who], img = f && IMGS[f.src];
-  if (!img || r <= 1) return;
+  if (CUTOUT || !img || r <= 1) return;
   ctx.save();
   ctx.beginPath(); ctx.arc(x, y, r + Math.max(3, r * 0.08), 0, M.TAU); ctx.fillStyle = '#FFFFFF'; ctx.fill();
   ctx.beginPath(); ctx.arc(x, y, r, 0, M.TAU); ctx.clip();
@@ -258,6 +263,7 @@ const PAPER = { bg: '#F3EBDD', ink: '#2B2620', grid: 'rgba(43,38,32,0.10)', red:
 const RICH = new Set(['bars', 'line', 'sheet', 'flow', 'timeline']);
 const rp = (r, d = 0.7) => E.outCubic(clamp((NOW - r.rt) / d));
 function paperBg(ctx) {
+  if (CUTOUT) return;
   fill(ctx, PAPER.bg);
   ctx.save(); ctx.fillStyle = PAPER.grid;
   for (let y = 30; y < H; y += 40) for (let x = 30; x < W; x += 40) { ctx.beginPath(); ctx.arc(x, y, 1.6, 0, M.TAU); ctx.fill(); }
@@ -334,7 +340,7 @@ function drawLine(ctx, it) {
   note(ctx, it, 300, 960, PAPER.red);
 }
 function drawSheet(ctx, it) {
-  fill(ctx, '#ECEBE6');
+  if (!CUTOUT) fill(ctx, '#ECEBE6');
   const X = 150, Y = 110, Wd = 1620, cw0 = 90, cwA = 900, cwB = Wd - cw0 - cwA, rh = 112;
   // shell: title bar + formula bar
   ctx.fillStyle = '#DCDBD5'; ctx.fillRect(X, Y, Wd, 56);
@@ -432,6 +438,117 @@ function drawRich(ctx, it) {
   else if (it.k === 'timeline') drawTimeline(ctx, it);
 }
 const richOf = (s) => s.items.find((x) => RICH.has(x.k));
+
+
+// ------------------------------------------------------------ "cutout" style (hybrid format, Nov 30)
+// One look for the whole film: navy paper stage, warm-yellow accent, white type, subtle paper grain.
+// No photos of real people: experts are illustrated characters with a name tag (assets/characters/
+// <slug>/<mood>.png when supplied, otherwise a paper-cutout figure drawn here). Quotes are paper cards.
+let CUTOUT = false, GRAIN = null;
+const CUT = { bg: '#101A2E', bg2: '#1A2742', ink: '#F7F3EA', dim: '#AEB7C8', accent: '#FFC83D', card: '#F4ECD8', cardInk: '#1B2130', suit: '#2E4470', skin: '#F1DDBF', hair: '#2A2420' };
+function cutoutInit() {
+  CUTOUT = (M.CFG.style || '') === 'cutout';
+  if (!CUTOUT) return;
+  Object.assign(C, { bg: CUT.bg, bg2: CUT.bg2, ink: CUT.ink, dim: CUT.dim, accent: CUT.accent, paper: CUT.bg, paperInk: CUT.ink });
+  Object.assign(PAPER, { bg: CUT.bg, ink: CUT.ink, grid: 'rgba(255,255,255,0.07)', red: CUT.accent, blue: '#C9D3E6', pale: '#4A5A78' });
+  // paper grain, drawn once: specks + faint fibres
+  GRAIN = document.createElement('canvas'); GRAIN.width = W; GRAIN.height = H;
+  const g = GRAIN.getContext('2d');
+  for (let k = 0; k < 14000; k++) {
+    const x = hash01(k, 11) * W, y = hash01(k, 23) * H, a = 0.025 + 0.05 * hash01(k, 37);
+    g.fillStyle = hash01(k, 41) > 0.5 ? `rgba(255,255,255,${a})` : `rgba(0,0,0,${a})`; g.fillRect(x, y, 2, 2);
+  }
+  g.strokeStyle = 'rgba(255,255,255,0.025)'; g.lineWidth = 1;
+  for (let k = 0; k < 220; k++) {
+    const x = hash01(k, 5) * W, y = hash01(k, 7) * H, l = 30 + 90 * hash01(k, 9), r = (hash01(k, 13) - 0.5) * 0.6;
+    g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(r) * l, y + Math.sin(r) * l); g.stroke();
+  }
+}
+function cutoutBg(ctx, t, i) {
+  fill(ctx, CUT.bg);
+  const gx = W * (0.3 + 0.4 * noise1(t * 0.05 + i, 4)), gy = H * (0.35 + 0.3 * noise1(t * 0.04 + i, 9));
+  const g = ctx.createRadialGradient(gx, gy, 0, gx, gy, W * 0.75);
+  g.addColorStop(0, '#22345A'); g.addColorStop(1, 'rgba(16,26,46,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  if (GRAIN) ctx.drawImage(GRAIN, 0, 0);
+}
+// a jagged "cut paper" outline around a circle
+function cutCircle(ctx, x, y, r, seed) {
+  ctx.beginPath();
+  for (let k = 0; k <= 48; k++) {
+    const a = (k / 48) * M.TAU, rr = r * (1 + 0.025 * (hash01(seed, k) - 0.5) * 2);
+    const px = x + Math.cos(a) * rr, py = y + Math.sin(a) * rr;
+    k ? ctx.lineTo(px, py) : ctx.moveTo(px, py);
+  }
+  ctx.closePath();
+}
+const MOODS = {   // brows (inner y offset, tilt), eyes (h), mouth (curve, open)
+  neutral: [0, 0, 1, 0.1, 0], confident: [0, -0.15, 0.85, 0.45, 0], smug: [0.05, -0.25, 0.6, 0.35, 0],
+  worried: [-0.12, 0.3, 1, -0.3, 0], panic: [-0.2, 0.45, 1.35, -0.2, 0.6], shocked: [-0.25, 0, 1.4, 0, 0.8],
+  sweating: [-0.1, 0.3, 1.1, -0.15, 0.2], angry: [0.12, -0.45, 0.8, -0.35, 0.15],
+};
+function drawFigure(ctx, x, y, s, mood, seed, t) {
+  const m = MOODS[mood] || MOODS.neutral, R = 92 * s, bob = Math.sin(t * 2.2 + seed) * 3 * s;
+  ctx.save(); ctx.translate(x, y + bob);
+  // body (suit) as a cut-paper shape with a white edge
+  ctx.fillStyle = '#FFFFFF'; rrect(ctx, -R * 1.42, R * 0.92, R * 2.84, R * 1.9, R * 0.7); ctx.fill();
+  ctx.fillStyle = CUT.suit; rrect(ctx, -R * 1.34, R * 1.0, R * 2.68, R * 1.8, R * 0.62); ctx.fill();
+  ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.moveTo(-R * 0.32, R * 1.0); ctx.lineTo(0, R * 1.55); ctx.lineTo(R * 0.32, R * 1.0); ctx.closePath(); ctx.fill();
+  // head
+  ctx.fillStyle = '#FFFFFF'; cutCircle(ctx, 0, 0, R * 1.08, seed); ctx.fill();
+  ctx.fillStyle = CUT.skin; cutCircle(ctx, 0, 0, R, seed + 1); ctx.fill();
+  ctx.fillStyle = CUT.hair; ctx.beginPath(); ctx.ellipse(0, -R * 0.62, R * 0.92, R * 0.42, 0, Math.PI, 0); ctx.fill();
+  // eyes, brows, mouth
+  ctx.fillStyle = CUT.cardInk; ctx.strokeStyle = CUT.cardInk; ctx.lineCap = 'round';
+  const blink = (t * 0.7 + seed) % 4 < 0.08 ? 0.15 : 1;
+  for (const sx of [-1, 1]) {
+    ctx.beginPath(); ctx.ellipse(sx * R * 0.36, -R * 0.05, R * 0.1, R * 0.13 * m[2] * blink, 0, 0, M.TAU); ctx.fill();
+    ctx.lineWidth = R * 0.08; ctx.beginPath();
+    ctx.moveTo(sx * R * 0.18, -R * 0.3 + m[0] * R + m[1] * R * 0.25); ctx.lineTo(sx * R * 0.52, -R * 0.3 + m[0] * R - m[1] * R * 0.25); ctx.stroke();
+  }
+  ctx.lineWidth = R * 0.08;
+  if (m[4] > 0.05) { ctx.beginPath(); ctx.ellipse(0, R * 0.42, R * 0.2, R * 0.2 * m[4] + R * 0.04, 0, 0, M.TAU); ctx.fill(); }
+  else { ctx.beginPath(); ctx.moveTo(-R * 0.3, R * 0.4); ctx.quadraticCurveTo(0, R * 0.4 + m[3] * R * 0.5, R * 0.3, R * 0.4); ctx.stroke(); }
+  if (mood === 'sweating') { ctx.fillStyle = '#7FC3F0'; ctx.beginPath(); ctx.ellipse(R * 0.78, -R * 0.2, R * 0.08, R * 0.13, 0, 0, M.TAU); ctx.fill(); }
+  ctx.restore();
+}
+function drawExpert(ctx, it, age) {
+  const k = Math.min(M.spring(age, SPRING.bouncy), 1.08), x = PX(it.x), y = PY(it.y), s = (it.s || 1) * SC;
+  if (k <= 0) return;
+  ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.translate(-x, -y);
+  const img = it.img && IMGS[it.img];
+  if (img) {
+    const h = 420 * s, w = h * img.width / img.height;
+    ctx.drawImage(img, x - w / 2, y - h * 0.55, w, h);
+  } else drawFigure(ctx, x, y - 60 * s, s, it.mood || 'neutral', (it.name || '').length, NOW);
+  // name tag
+  ctx.font = font(40 * s, 800, UI); const tw = ctx.measureText(it.name || '').width + 48 * s;
+  ctx.translate(x, y + 250 * s); ctx.rotate(-0.03);
+  ctx.fillStyle = CUT.accent; rrect(ctx, -tw / 2, -32 * s, tw, 64 * s, 10 * s); ctx.fill();
+  ctx.fillStyle = CUT.cardInk; ctx.textAlign = 'center'; ctx.fillText(it.name || '', 0, 14 * s);
+  if (it.role) { ctx.font = font(28 * s, 600, UI); ctx.fillStyle = CUT.dim; ctx.fillText(it.role, 0, 66 * s); }
+  ctx.restore();
+}
+function drawQuote(ctx, it, age) {
+  const k = M.spring(age, SPRING.snappy); if (k <= 0) return;
+  const x = PX(it.x ?? 800), y = PY(it.y ?? 430), w = 1300, pad = 70;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(-0.02); ctx.scale(Math.min(k, 1.04), Math.min(k, 1.04));
+  ctx.font = font(58, 600, UI);
+  const words = it.text.split(' '), lines = []; let cur = '';
+  for (const wd of words) { const t2 = cur ? cur + ' ' + wd : wd; if (ctx.measureText(t2).width > w - pad * 2 && cur) { lines.push(cur); cur = wd; } else cur = t2; }
+  lines.push(cur);
+  const h = pad * 2 + lines.length * 74 + 70;
+  ctx.fillStyle = 'rgba(0,0,0,0.35)'; rrect(ctx, -w / 2 + 14, -h / 2 + 18, w, h, 6); ctx.fill();
+  ctx.fillStyle = CUT.card; rrect(ctx, -w / 2, -h / 2, w, h, 6); ctx.fill();
+  ctx.fillStyle = CUT.accent; ctx.font = font(220, 400, DISPLAY); ctx.textAlign = 'left'; ctx.fillText('"', -w / 2 + 24, -h / 2 + 170);
+  const n = Math.floor(it.text.length * clamp(age / Math.max(0.8, it.text.length * 0.028)));
+  let left = n;
+  ctx.font = font(58, 600, UI); ctx.fillStyle = CUT.cardInk;
+  lines.forEach((ln, j) => { const s2 = ln.slice(0, Math.max(0, left)); left -= ln.length + 1; ctx.fillText(s2, -w / 2 + pad + 40, -h / 2 + pad + 50 + j * 74); });
+  ctx.font = `italic 600 40px ${UI}`; ctx.fillStyle = '#5A6275';
+  if (n >= it.text.length) ctx.fillText('— ' + (it.source || ''), -w / 2 + pad + 40, h / 2 - pad + 10);
+  ctx.restore();
+}
 
 let IMGS = {};
 for (const s of SHOTS) { const ic = s.items.filter((x) => x.k === 'icon'); if (ic.length === 1 && (ic[0].s ?? 1) >= 1.8 && !s.part) ic[0].big = true; }
@@ -564,6 +681,7 @@ function chapterChrome(ctx, t, lk) {
 }
 
 function bgOf(ctx, P, t, i, lk) {
+  if (CUTOUT) { cutoutBg(ctx, t, i); return; }
   if (lk === 'dossier') { dossierBg(ctx, t, i); return; }
   if (lk === 'chart') { paperBg(ctx); return; }
   if (lk === 'sheet') { fill(ctx, '#ECEBE6'); return; }
@@ -720,7 +838,7 @@ function drawCaption(ctx, t) {
   // the caption slides right to make room for it
   const who = WHO(c.ws);
   let rise = 0, img = null;
-  if (who && !onScreen(t, who)) {
+  if (who && !CUTOUT && !onScreen(t, who)) {
     const a = M.spring(t - nameTime(c) + 0.08, SPRING.bouncy);
     img = FACES[who] && IMGS[FACES[who].src];
     rise = img ? clamp(a) * (1 - E.inCubic(clamp((t - (c.b + 0.2)) / 0.35))) : 0;
@@ -749,7 +867,7 @@ function drawCaption(ctx, t) {
       ctx.fillStyle = C.accent; ctx.fill();
     }
     ctx.font = f; ctx.textAlign = 'left';
-    ctx.fillStyle = on ? '#FFFFFF' : 'rgba(255,255,255,0.5)';
+    ctx.fillStyle = cur && CUTOUT ? CUT.cardInk : on ? '#FFFFFF' : 'rgba(255,255,255,0.5)';
     ctx.fillText(w[0], x, y);
     x += widths[i] + gap;
   });
@@ -841,13 +959,13 @@ function shotIndex(t) {
 
 M.film({
   fonts: [font(100, 400, DISPLAY), font(40, 600, UI), font(40, 700, UI), font(100, 400, 'Slab'), font(30, 800, 'Mono')],
-  images: { 'photo_zitron.png': 'assets/photo_zitron.png', 'photo_bartlett.png': 'assets/photo_bartlett.png', 'photo_cuban.png': 'assets/photo_cuban.png', 'photo_marcus.png': 'assets/photo_marcus.png', 'photo_levie.png': 'assets/photo_levie.png', 'photo_damodaran.png': 'assets/photo_damodaran.png' },
+  images: { ...(DATA.images || {}), 'photo_zitron.png': 'assets/photo_zitron.png', 'photo_bartlett.png': 'assets/photo_bartlett.png', 'photo_cuban.png': 'assets/photo_cuban.png', 'photo_marcus.png': 'assets/photo_marcus.png', 'photo_levie.png': 'assets/photo_levie.png', 'photo_damodaran.png': 'assets/photo_damodaran.png' },
   hits: HITS,
   samples: (t) => {
     const i = shotIndex(t), a = t - SHOTS[i].t0;
     return a < WHIP + 0.05 && i > 0 ? 8 : 3;   // blur where the whips move fast
   },
-  init(ctx, IMG) { IMGS = IMG; overlayInit(); for (const s of SHOTS) for (const it of s.items) if (it.k === 'path') pathOf(it.d); for (const n in DATA.icons) for (const st of DATA.icons[n]) pathOf(st.d); },
+  init(ctx, IMG) { IMGS = IMG; overlayInit(); cutoutInit(); for (const s of SHOTS) for (const it of s.items) if (it.k === 'path') pathOf(it.d); for (const n in DATA.icons) for (const st of DATA.icons[n]) pathOf(st.d); },
   draw(ctx, u, t) {
     if (t >= DATA.duration) { endScreen(ctx, t, t - DATA.duration); return; }
     const i = shotIndex(t);

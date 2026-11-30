@@ -20,3 +20,12 @@ export const SHEET = (title: string, rows: Row[], o: Common & { formula?: string
 export const FLOW = (center: string, rows: Row[], o: Common & { dir?: "in" | "loop"; amount?: string } = {}): Item => item({ k: "flow", title: center, rows, ...o });
 /** Dated cards on one clock; `hi` card pulses red. */
 export const TIMELINE = (title: string, rows: Row[], o: Common = {}): Item => item({ k: "timeline", title, rows, ...o });
+
+/** An illustrated expert (cutout style): uses assets/characters/<slug>/<mood>.png if it exists,
+ *  else a paper-cutout figure; always with a name tag. No photos of real people in cutout films. */
+export type Mood = "neutral" | "confident" | "smug" | "worried" | "panic" | "shocked" | "sweating" | "angry";
+export const EXPERT = (name: string, mood: Mood, x: number, y: number, s = 1, o: { at?: string; role?: string } = {}): Item =>
+  ({ k: "expert", name, mood, x, y, s, ...o }) as unknown as Item;
+/** A direct quote on a paper card. Only words that are in the transcript (scripts/check_script.py). */
+export const QUOTE = (text: string, source: string, o: { at?: string; x?: number; y?: number } = {}): Item =>
+  ({ k: "quote", text, source, x: 800, y: 430, ...o }) as unknown as Item;

@@ -1,0 +1,14 @@
+{
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "endscreen": 20,
+ "targetDurationSeconds": 510,
+ "title": "cutout test",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 13,
+ "date": "Nov 2026",
+ "duration": 460.233
+}
