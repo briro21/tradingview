@@ -392,7 +392,7 @@ const S06: Beat[] = [
     at: "That was an hour and",
     items: [
       SCENE("scene_podcast_end"),
-      T("90 MIN → 8 MIN", 800, 200, { size: 86 }),
+      T("90 MIN OF PODCASTS → 10 MIN", 800, 200, { size: 80 }),
       H("full episodes linked below", 800, 330, { size: 56, at: "linked below" }),
       T("WHICH PODCAST NEXT?", 800, 450, { size: 80, color: red, at: "break down next" }),
       H("tell us in the comments", 800, 560, { size: 52, at: "comments" }),

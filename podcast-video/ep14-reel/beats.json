@@ -939,8 +939,7 @@
   608.47989,
   609.13207,
   609.78424,
-  610.43641,
-  611.08859
+  610.43641
  ],
  "detected": [
   10.4373,
@@ -1194,7 +1193,7 @@
   },
   {
    "name": "end",
-   "beat": 934
+   "beat": 933
   }
  ],
  "source": "synth lofi D minor 92.0 bpm (beats.py), grid measured on the drum stem (main section looped to 635.3 s)",
@@ -1672,5 +1671,5 @@
   0.1294,
   0.1267
  ],
- "duration": 611.733
+ "duration": 610.767
 }
