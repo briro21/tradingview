@@ -48,11 +48,13 @@ def main():
     new_al = {"characters": [chars[k] for k in keep],
               "character_start_times_seconds": [round(st[k] - (cut if k >= j else 0), 4) for k in keep],
               "character_end_times_seconds": [round(en[k] - (cut if k >= j else 0), 4) for k in keep]}
+    while new_al["characters"] and new_al["characters"][-1].isspace():   # phrase at the very end
+        for kk in new_al: new_al[kk].pop()
     new_spoken = "".join(new_al["characters"])
     raw = txt_path.read_text(encoding="utf-8")
     if raw.count(phrase) != 1:
         raise SystemExit(f'"{phrase}" must occur exactly once in {txt_path}')
-    txt_path.write_text(raw.replace(phrase, "", 1), encoding="utf-8")
+    txt_path.write_text(raw.replace(phrase, "", 1).rstrip() + "\n", encoding="utf-8")
     assert apply_pron(" ".join(txt_path.read_text(encoding="utf-8").split()), pron) == new_spoken, "text and audio disagree"
     k = key_of(new_spoken, voice)
     src_mp3 = meta.with_suffix(".mp3")
