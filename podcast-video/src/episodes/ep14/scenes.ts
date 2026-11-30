@@ -240,7 +240,7 @@ const S04b: Beat[] = [
   },
   {
     at: "For that side of the story,",
-    items: [SCENE("bg_newsroom", { dim: 0.5 }), EXPERT("Jonathan Swan", "confident", 400, 400, 1, { role: "NYT White House reporter" }), H("on Hard Fork", 1100, 280, { size: 56, at: "Hard Fork" }), T("BROKE THE STORY", 1100, 400, { size: 96, color: red, at: "broke much" }), H("with Maggie Haberman", 1100, 520, { size: 52, at: "Maggie Haberman" })],
+    items: [SCENE("bg_newsroom", { dim: 0.45 }), T("JONATHAN SWAN", 800, 260, { size: 110 }), H("New York Times White House reporter, on Hard Fork", 800, 380, { size: 48, at: "Hard Fork" }), T("BROKE THE STORY", 800, 500, { size: 100, color: red, at: "broke much" }), H("with Maggie Haberman", 800, 610, { size: 52, at: "Maggie Haberman" })],
   },
   {
     at: "Swan says Trump sees Huang",
@@ -279,14 +279,17 @@ const S04b: Beat[] = [
     at: "The cabinet was not united",
     items: [
       SCENE("bg_cabinet_table", { dim: 0.55 }),
-      T("A DIVIDED CABINET", 800, 130, { size: 80 }),
-      EXPERT("Marco Rubio", "worried", 330, 360, 0.62, { role: "Secretary of State", at: "Rubio" }),
-      H("concerned: a memo", 330, 610, { size: 42, at: "in writing" }),
-      EXPERT("Howard Lutnick", "neutral", 800, 360, 0.62, { role: "Commerce", at: "Howard Lutnick" }),
-      H("not pushing the probes", 800, 610, { size: 42, at: "not pursuing" }),
-      EXPERT("Scott Bessent", "neutral", 1270, 360, 0.62, { role: "Treasury", at: "Scott Bessent" }),
-      H("had called for an outside CEO", 1270, 610, { size: 38, at: "from outside Nvidia" }),
-      H("now: \"technically outside\"", 1270, 680, { size: 42, color: red, at: "technically outside" }),
+      T("A DIVIDED CABINET", 800, 140, { size: 84 }),
+      T("RUBIO", 330, 330, { size: 80, at: "Rubio" }),
+      H("Secretary of State", 330, 410, { size: 38 }),
+      H("concerned: a memo", 330, 500, { size: 44, color: red, at: "in writing" }),
+      T("LUTNICK", 800, 330, { size: 80, at: "Howard Lutnick" }),
+      H("Commerce", 800, 410, { size: 38 }),
+      H("not pushing the probes", 800, 500, { size: 44, color: red, at: "not pursuing" }),
+      T("BESSENT", 1270, 330, { size: 80, at: "Scott Bessent" }),
+      H("Treasury", 1270, 410, { size: 38 }),
+      H("had called for an outside CEO", 1270, 500, { size: 38, at: "from outside Nvidia" }),
+      H("now: \"technically outside\"", 1270, 580, { size: 44, color: red, at: "technically outside" }),
     ],
   },
 ];
@@ -311,7 +314,7 @@ const S04c: Beat[] = [
   },
   {
     at: "Their ties to Vice President",
-    items: [SCENE("bg_cabinet_table", { dim: 0.55 }), EXPERT("JD Vance", "neutral", 400, 400, 1, { role: "Vice President" }), T("SENT TO", 1100, 320, { size: 100 }), T("REASSURE THE BOARD", 1100, 440, { size: 84, color: red, at: "reassure the board" })],
+    items: [SCENE("bg_cabinet_table", { dim: 0.55 }), T("VICE PRESIDENT VANCE", 800, 280, { size: 90 }), T("SENT TO", 800, 410, { size: 90 }), T("REASSURE THE BOARD", 800, 530, { size: 100, color: red, at: "reassure the board" })],
   },
   {
     at: "And Swan does not think",
