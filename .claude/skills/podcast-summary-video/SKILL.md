@@ -243,3 +243,29 @@ python3 scripts/make_metadata.py epN         # storybook/epN/metadata.md + discl
   to every affected published description.
 - package.json is committed now (it was lost with a container reset once): `npm install` restores
   node_modules; the music bed is rebuilt with motion-reel beats.py --synth (see ep8-reel/audio/loop_music.py).
+
+## Hybrid format (from Nov 30; research/2026-11-30-hybrid-format.md)
+"The story, explained by the people who know it best": one current event or question per video,
+one podcast guest as the main expert, our channel owns the story. Identity line:
+"We listen to the long podcasts so you don't have to. One story every week."
+
+1. Script: templates/hybrid-script.md (S00 cold open + question + who answers, S01 context with a
+   timeline, S02-S04 the guest's argument (chapters open with questions), S05 counterpoints,
+   S06 what it means + ask + CTA). Mix ~25/60/15. 8-10 min. sources.md per episode.
+   Transcripts go to transcripts/<ep>/*.txt (local only, gitignored) for quote checks.
+   `python3 scripts/check_script.py epN` before any voice: numbers in sources.md, accusations hedged
+   ("alleged", "reportedly", "according to"), quotes found in the transcript, mix, length.
+2. Video look: film.json `"style": "cutout"`: one navy palette + yellow accent + paper grain for every
+   shot. No photos of real people: EXPERT("Name", "mood", x, y, s, {role}) characters with name tags
+   (assets/characters/<slug>/<mood>.png when supplied, else a drawn paper figure), QUOTE(text, source)
+   paper cards for verbatim lines. build_data refuses P() photos in cutout films.
+   Part cards say "PART n" (not EXHIBIT) in cutout films.
+3. Thumbnails: thumbnails/<ep>/spec.json {A, B} -> `python3 scripts/make_thumbnails.py epN`.
+   Layouts CloseUp / Versus / HeroProp / BigNumber / BeforeAfter, never the same twice in a row
+   (thumbnails/history.json), A and B differ. 2-4 words that add to the title; mood accent
+   (crisis red, win green, warning yellow, mystery purple); "?" on any unproven accusation;
+   real people only as illustrated characters with expressions, never doing alleged acts.
+4. Titles: event/question first, guest name kept for search ("Why Did Nvidia Take Jensen Huang Back
+   After 10 Days? (Scott Galloway Explains)"). UPLOAD.txt gets a `=== GUEST ===` section;
+   make_metadata.py checks guest in every title, guest not first, no accusation as fact.
+   Check every number in a title against sources.md (the checker can't catch a wrong number).
