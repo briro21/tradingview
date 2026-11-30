@@ -37,7 +37,7 @@ const S00: Beat[] = [
   },
   {
     at: "But why would a board",
-    items: [T("WHY REHIRE HIM?", 800, 300, { size: 120 }), H("a scandal that, according to reports,", 800, 450, { size: 52, at: "according to reports" }), T("TOUCHED NATIONAL SECURITY?", 800, 560, { size: 76, color: red, at: "national security" })],
+    items: [T("TOO BIG TO FIRE?", 800, 300, { size: 120 }), H("a scandal that, according to reports,", 800, 450, { size: 52, at: "according to reports" }), T("TOUCHED NATIONAL SECURITY?", 800, 560, { size: 76, color: red, at: "national security" }), H("his biographer, Stephen Witt, explains", 800, 700, { size: 48 })],
   },
   {
     at: "Stephen Witt wrote the biography",

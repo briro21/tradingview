@@ -15,7 +15,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FILLER = {"the", "a", "an", "of", "on", "in", "to", "for", "and", "or", "vs", "is", "was", "why", "how",
           "what", "who", "this", "that", "it", "its", "then", "with", "after", "says", "warns", "explained",
-          "minutes", "animated", "summary", "podcast", "episode"}
+          "minutes", "animated", "summary", "podcast", "episode", "did", "does", "do", "his", "her",
+          "their", "take", "explains", "explain"}
 norm = lambda s: re.sub(r"[^a-z0-9.$%]", "", s.lower())
 
 
@@ -49,7 +50,8 @@ def main():
     said = " ".join(norm(w[0]) for w in timing["S00"]["words"] if w[1] <= a.seconds)
     s = (ROOT / f"{a.ep}-reel" / "data.js").read_text()
     data = json.JSONDecoder().raw_decode(s[s.index("{"):])[0]
-    shown = " ".join(norm(it.get("text", "")) + " " + norm(it.get("title", "") or "") + " " +
+    count = lambda it: f'{it.get("prefix", "")}{it["to"]}{it.get("suffix", "")}' if it.get("k") == "count" else ""
+    shown = " ".join(norm(it.get("text", "")) + " " + norm(it.get("title", "") or "") + " " + " ".join(norm(w) for w in count(it).split()) + " " +
                      " ".join(norm(r.get("text", "")) + " " + norm(r.get("label", "")) for r in it.get("rows", [])
                               if r.get("rt", 0) <= a.seconds)
                      for sh in data["shots"] if sh["t0"] <= a.seconds for it in sh["items"])

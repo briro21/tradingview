@@ -1,0 +1,6 @@
+{
+ "A": {"layout": "CloseUp", "mood": "warning", "words": ["TOO BIG", "TO FIRE?"],
+       "chars": [{"slug": "jensen_huang", "name": "Jensen Huang", "expression": "smug"}], "prop": "chip"},
+ "B": {"layout": "BigNumber", "mood": "warning", "number": "+31%", "words": ["IN A DAY"],
+       "chars": [{"slug": "jensen_huang", "name": "Jensen Huang", "expression": "confident"}]}
+}
