@@ -64,4 +64,5 @@ And which long podcast should we break down next? Reply with the episode. We rea
 - Video language + title/description language: English
 - Category: News & Politics
 - Altered or synthetic content: No (illustrated characters, AI voice disclosed in the description)
-- Schedule: Wednesday Dec 2, 04:00 WIB (= Tuesday Dec 1, 4 pm New York), before the Dec 3 Senate hearing
+- Schedule: Tuesday Dec 1, 04:00 WIB (= Monday Nov 30, 4 pm New York), before the House interviews (Dec 1) and the Dec 3 Senate hearing
+- Shorts: SH30 (Witt) Wed Dec 2 04:00 WIB; SH31 (Galloway) Thu Dec 3 04:00 WIB, on the day of the Senate hearing
