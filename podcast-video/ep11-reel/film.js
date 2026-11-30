@@ -473,7 +473,7 @@ function cutoutBg(ctx, t, i) {
     const age = Math.max(0, t - SHOTS[i].t0), z = 1.03 + 0.012 * age, dir = SHOTS[i].dir || 1;
     const k = Math.max(W / simg.width, H / simg.height) * z, w = simg.width * k, h = simg.height * k;
     ctx.drawImage(simg, (W - w) / 2 - dir * 8 * age, (H - h) / 2, w, h);
-    ctx.fillStyle = 'rgba(16,26,46,0.42)'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = `rgba(16,26,46,${sc.dim ?? 0.42})`; ctx.fillRect(0, 0, W, H);   // charts pass a heavier dim
     const v = ctx.createLinearGradient(0, H * 0.55, 0, H);
     v.addColorStop(0, 'rgba(16,26,46,0)'); v.addColorStop(1, 'rgba(16,26,46,0.85)');
     ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);

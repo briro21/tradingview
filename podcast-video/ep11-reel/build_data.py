@@ -94,9 +94,9 @@ for sid in order:
                         r["rt"] = round(off + words[j][1] - 0.06, 3)
                     else:
                         r["rt"] = it["t"]
-            if it.get("rows"):   # a rich scene starts on its first data word: until then the
-                # narration runs as big kinetic words instead of an empty chart
-                it["t"] = min(r["rt"] for r in it["rows"])
+            if it.get("rows"):   # a rich scene opens with its frame and title right away (at most
+                # ~1 s of kinetic words), then every row lands on its own word
+                it["t"] = min(min(r["rt"] for r in it["rows"]), round(t + 0.9, 3))
             if it.get("noteAt"):
                 j = find(words, it["noteAt"], w0)
                 assert w0 <= j < w1, (sid, b["at"], "note", it["noteAt"])

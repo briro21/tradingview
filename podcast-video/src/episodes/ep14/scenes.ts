@@ -116,7 +116,7 @@ const S02: Beat[] = [
   },
   {
     at: "The board is not an",
-    items: [QUOTE("The board is not an ethics board. Their job is to make the stock price go up.", "Stephen Witt, Hard Fork", { at: "ethics board" })],
+    items: [SCENE("scene_boardroom"), QUOTE("The board is not an ethics board. Their job is to make the stock price go up.", "Stephen Witt, Hard Fork", { at: "ethics board" })],
   },
   {
     at: "And the stock answered.",
@@ -125,6 +125,7 @@ const S02: Beat[] = [
   {
     at: "Witt says he was only",
     items: [BARS("What Witt expected vs what happened", [
+      { label: "wait for the probe", value: 15, text: "expected", at: "wait for its investigation" },
       { label: "adviser role", value: 30, text: "expected", at: "adviser" },
       { label: "shadow CEO", value: 55, text: "expected", at: "shadow CEO" },
       { label: "full return", value: 100, text: "happened", hi: true, at: "total restoration" },
@@ -185,6 +186,7 @@ const S04: Beat[] = [
   {
     at: "Witt points to the people",
     items: [SHEET("tench_coxe.xlsx", [
+      { label: "Many board members", text: "his oldest friends", color: "amber", at: "oldest friends" },
       { label: "On the board since", text: "1993", at: "first day in 1993" },
       { label: "Nvidia stock held", text: "$4-5 billion", color: "amber", at: "$4 billion" },
       { label: "Vote on Huang's return", text: "YES", color: "red", at: "voted to bring him back" },

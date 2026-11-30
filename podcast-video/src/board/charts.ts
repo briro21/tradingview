@@ -31,4 +31,4 @@ export const QUOTE = (text: string, source: string, o: { at?: string; x?: number
   ({ k: "quote", text, source, x: 800, y: 430, ...o }) as unknown as Item;
 
 /** Full-bleed cut-paper illustration behind the shot (cutout films): assets/scenes/<name>.jpg. */
-export const SCENE = (name: string, o: { at?: string } = {}): Item => item({ k: "scene", src: name, ...o });
+export const SCENE = (name: string, o: { at?: string; dim?: number } = {}): Item => item({ k: "scene", src: name, ...o });
