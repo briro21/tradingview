@@ -177,8 +177,9 @@ for sh in shots:
             raise SystemExit(f"{sh['id']}: cutout style allows no photos (use EXPERT)")
         if it["k"] == "scene":
             f = _assets / f"{it['src']}.jpg"
-            if not f.exists():
-                raise SystemExit(f"{sh['id']}: missing scene illustration assets/scenes/{it['src']}.jpg")
+            if not f.exists():   # art not delivered yet: plain backdrop for now, rebuild when it lands
+                print(f"  waiting for art: {sh['id']} assets/scenes/{it['src']}.jpg")
+                continue
             it["img"] = f.name
             images[f.name] = "assets/" + f.name
         if it["k"] == "expert":

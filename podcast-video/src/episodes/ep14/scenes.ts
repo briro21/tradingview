@@ -72,8 +72,11 @@ const S01: Beat[] = [
   },
   {
     at: "Then came the weekend.",
+    items: [SCENE("bg_oval_office", { dim: 0.5 }), EXPERT("Donald Trump", "smug", 400, 400, 1, { role: "President of the United States" }), T("SUNDAY NIGHT", 1100, 300, { size: 100 }), H("Trump urges the board", 1100, 420, { size: 56, at: "urged the board" }), T("REHIRE HIM", 1100, 540, { size: 100, color: red, at: "rehire him" })],
+  },
+  {
+    at: "According to New York Times reporter",
     items: [SCENE("bg_sunday_night", { dim: 0.62 }), FLOW("THE WEEKEND", [
-      { label: "Sunday: Trump urges rehire", at: "urged the board" },
       { label: "Per NYT's Jonathan Swan", at: "Jonathan Swan" },
       { label: "VP Vance reassures board", hi: true, at: "JD Vance" },
       { label: "\"No national security risk\"", at: "no national security risk" },
@@ -173,7 +176,11 @@ const S03: Beat[] = [
   },
   {
     at: "President Trump made the same",
-    items: [SCENE("scene_chip_head"), H("President Trump, on CNBC", 1100, 270, { size: 52, at: "CNBC" }), T("\"CHIPS IN HIS BRAIN", 1100, 400, { size: 80, at: "chips in his brain" }), T("NO ONE HAS SEEN\"", 1100, 520, { size: 80, color: red, at: "no one has seen" })],
+    items: [SCENE("bg_tv_studio", { dim: 0.5 }), EXPERT("Donald Trump", "confident", 400, 400, 1, { role: "President, on CNBC" }), T("THE SAME POINT", 1100, 340, { size: 90 }), H("in his own way", 1100, 460, { size: 56, at: "his own way" })],
+  },
+  {
+    at: "saying Huang has chips",
+    items: [SCENE("scene_chip_head"), H("President Trump, on CNBC", 1100, 270, { size: 52 }), T("\"CHIPS IN HIS BRAIN", 1100, 400, { size: 80, at: "chips in his brain" }), T("NO ONE HAS SEEN\"", 1100, 520, { size: 80, color: red, at: "no one has seen" })],
   },
   {
     at: "So the board was buying",
@@ -222,6 +229,93 @@ const S04: Beat[] = [
   {
     at: "His advice to Huang:",
     items: [SCENE("bg_writer_study", { dim: 0.5 }), WITT("neutral"), T("HIS ADVICE:", 1100, 260, { size: 90 }), T("COURT MODERATE", 1100, 390, { size: 84, color: red, at: "moderate Democrats" }), T("DEMOCRATS", 1100, 500, { size: 84, color: red, at: "moderate Democrats" }), H("\"right now he has almost none\"", 1100, 620, { size: 48, at: "almost none" })],
+  },
+];
+
+// Part 4, continued: the White House side (Jonathan Swan, NYT, on Hard Fork). Voiced as S04b + S04c.
+const S04b: Beat[] = [
+  {
+    at: "And the most powerful friend",
+    items: [SCENE("scene_white_house_night"), T("THE MOST POWERFUL FRIEND", 800, 300, { size: 90 }), T("THE WHITE HOUSE", 800, 440, { size: 120, color: red, at: "White House" })],
+  },
+  {
+    at: "For that side of the story,",
+    items: [SCENE("bg_newsroom", { dim: 0.5 }), EXPERT("Jonathan Swan", "confident", 400, 400, 1, { role: "NYT White House reporter" }), H("on Hard Fork", 1100, 280, { size: 56, at: "Hard Fork" }), T("BROKE THE STORY", 1100, 400, { size: 96, color: red, at: "broke much" }), H("with Maggie Haberman", 1100, 520, { size: 52, at: "Maggie Haberman" })],
+  },
+  {
+    at: "Swan says Trump sees Huang",
+    items: [SCENE("bg_oval_office", { dim: 0.5 }), EXPERT("Donald Trump", "confident", 400, 400, 1, { role: "President of the United States" }), T("MORE THAN", 1100, 320, { size: 110, at: "more than an ally" }), T("AN ALLY", 1100, 450, { size: 120, color: red, at: "more than an ally" })],
+  },
+  {
+    at: "He notes that under Huang,",
+    items: [SCENE("scene_ballroom"), N(25, 1100, 330, { prefix: "$", suffix: "M", size: 200, color: red, at: "$25 million" }), H("from Nvidia, toward the White House ballroom", 1100, 500, { size: 44, at: "ballroom" })],
+  },
+  {
+    at: "But above all, Trump ties",
+    items: [SCENE("bg_trading_wall", { dim: 0.62 }), FLOW("NVIDIA", [
+      { label: "The stock market", at: "stock market" },
+      { label: "The whole US economy", hi: true, at: "whole US economy" },
+    ], { amount: "in Trump's view" })],
+  },
+  {
+    at: "To Trump, in Swan's words,",
+    items: [SCENE("scene_golden_goose"), T("\"A GOLDEN", 1100, 330, { size: 120, at: "golden goose" }), T("GOOSE\"", 1100, 460, { size: 130, color: red, at: "golden goose" }), H("Trump's view, as Swan puts it", 1100, 590, { size: 46 })],
+  },
+  {
+    at: "According to Swan, Trump was",
+    items: [SCENE("bg_alaska_jet", { dim: 0.62 }), TIMELINE("Warned months earlier, per Swan", [
+      { label: "Rubio memo on the alleged contacts", text: "MAR 30", at: "March 30th" },
+      { label: "Rubio briefs the president", text: "BRIEFING", at: "briefed the president" },
+      { label: "Huang left off the China trip", text: "MAY", at: "helped keep" },
+      { label: "Trump sees the coverage, calls Huang", text: "THE CALL", at: "saw the coverage" },
+      { label: "Trump calls: meet us in Alaska", text: "ALASKA", hi: true, at: "Alaska" },
+    ])],
+  },
+  {
+    at: "Trump was told, Swan says,",
+    items: [SCENE("scene_memo_envelope"), QUOTE("He really didn't care.", "Jonathan Swan, on Hard Fork, about Trump", { at: "really didn't care" })],
+  },
+  {
+    at: "The cabinet was not united",
+    items: [
+      SCENE("bg_cabinet_table", { dim: 0.55 }),
+      T("A DIVIDED CABINET", 800, 130, { size: 80 }),
+      EXPERT("Marco Rubio", "worried", 330, 360, 0.62, { role: "Secretary of State", at: "Rubio" }),
+      H("concerned: a memo", 330, 610, { size: 42, at: "in writing" }),
+      EXPERT("Howard Lutnick", "neutral", 800, 360, 0.62, { role: "Commerce", at: "Howard Lutnick" }),
+      H("not pushing the probes", 800, 610, { size: 42, at: "not pursuing" }),
+      EXPERT("Scott Bessent", "neutral", 1270, 360, 0.62, { role: "Treasury", at: "Scott Bessent" }),
+      H("had called for an outside CEO", 1270, 610, { size: 38, at: "from outside Nvidia" }),
+      H("now: \"technically outside\"", 1270, 680, { size: 42, color: red, at: "technically outside" }),
+    ],
+  },
+];
+
+const S04c: Beat[] = [
+  {
+    at: "The official line moved too.",
+    items: [SCENE("bg_oval_office", { dim: 0.62 }), SHEET("the_official_line.xlsx", [
+      { label: "At first", text: "\"no issue\"", at: "denied" },
+      { label: "Now: problems at Nvidia?", text: "maybe", color: "amber", at: "problems at Nvidia" },
+      { label: "Even criminal ones?", text: "maybe", color: "red", at: "even criminal" },
+      { label: "Huang himself", text: "not involved", color: "lime", at: "nothing to do" },
+    ], { formula: "=WHITE_HOUSE_LINE()" })],
+  },
+  {
+    at: "Swan describes it as building",
+    items: [SCENE("scene_castle_moat"), T("A MOAT", 1100, 330, { size: 150, color: red, at: "a moat" }), H("around one man", 1100, 480, { size: 60, at: "one man" })],
+  },
+  {
+    at: "He also sees a win",
+    items: [SCENE("scene_tech_bridge"), T("A WIN FOR", 800, 250, { size: 100 }), T("THE TECH RIGHT", 800, 380, { size: 110, color: red, at: "tech right" }), H("named by Swan: investor David Sacks", 800, 500, { size: 48, at: "David Sacks" })],
+  },
+  {
+    at: "Their ties to Vice President",
+    items: [SCENE("bg_cabinet_table", { dim: 0.55 }), EXPERT("JD Vance", "neutral", 400, 400, 1, { role: "Vice President" }), T("SENT TO", 1100, 320, { size: 100 }), T("REASSURE THE BOARD", 1100, 440, { size: 84, color: red, at: "reassure the board" })],
+  },
+  {
+    at: "And Swan does not think",
+    items: [SCENE("scene_shipping_records"), T("WHAT COMES NEXT", 800, 190, { size: 90 }), H("investigations and subpoenas, Swan expects", 800, 310, { size: 48, at: "subpoenas" }), H("officials have shipping records, he says", 800, 400, { size: 48, at: "shipping records" }), T("HOW MUCH DID HUANG KNOW?", 800, 530, { size: 84, color: red, at: "how much Huang" }), H("none of it proven", 800, 640, { size: 52, at: "None of it" })],
   },
   {
     at: "But not everyone accepts the",
@@ -305,4 +399,4 @@ const S06: Beat[] = [
   },
 ];
 
-export const EP14_SCENES: Record<string, Beat[]> = { S00, S01, S02, S03, S04, S05, S06 };
+export const EP14_SCENES: Record<string, Beat[]> = { S00, S01, S02, S03, S04, S04b, S04c, S05, S06 };

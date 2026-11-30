@@ -9,9 +9,9 @@
  "case": 14,
  "date": "Nov 2026",
  "endscreen": 2,
- "targetDurationSeconds": 510,
+ "targetDurationSeconds": 640,
  "endVideos": [],
- "duration": 466.2,
+ "duration": 611.733,
  "nexts": [
   [
    75,
@@ -29,12 +29,22 @@
    "who sits on that board"
   ],
   [
-   330,
+   325,
+   "NEXT",
+   "the most powerful friend of all"
+  ],
+  [
+   410,
+   "COMING UP",
+   "what the White House says now"
+  ],
+  [
+   480,
    "NEXT",
    "the case against keeping him"
   ],
   [
-   408,
+   550,
    "STILL TO COME",
    "what it means for you"
   ]
