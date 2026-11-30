@@ -1,0 +1,74 @@
+# Google Flow prompts, Ep14 part 2: art for the shots that are still text-only
+
+Same style as the first batch. Aspect ratio 16:9, no ingredient needed. Save each with the file name shown.
+
+```
+===== 15. scene_eleven_days.png | 16:9 | S00 opening "11 DAYS" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A desk calendar with eleven pages being torn off and flying away in a swirl, the last page glowing yellow. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 16. scene_vote_hands.png | 16:9 | S00 "the board voted him back" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A row of faceless paper-cut hands in dark suit sleeves raised together in a unanimous vote above a long boardroom table. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 17. scene_question_capitol.png | 16:9 | S00 "too big to fire? national security?" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A giant glowing computer chip standing on a pedestal like a monument, casting a long shadow shaped like a question mark, a domed government building silhouette far in the background. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 18. scene_stock_slide.png | 16:9 | Part 1 "stock slides, interim CEO" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A paper stock chart line sliding steeply downward like a slide, an empty office chair turned away at the bottom. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 19. scene_shield_city.png | 16:9 | Part 1 "no national security risk" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A large paper shield standing in front of a night city skyline, softly glowing at its edges. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 20. scene_trillion_coins.png | 16:9 | Part 2 "+$1 trillion / too big to fire" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A towering stack of gold coins and banknotes rising like a skyscraper into the night sky, a small spotlight from below. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 21. scene_hand_forced.png | 16:9 | Part 2 "the board's hand was forced" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A giant paper hand pressing down from above on a long boardroom table, the chairs pushed back. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 22. scene_jacket_string.png | 16:9 | Part 2 "why does the stock answer to one man?" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A stock chart line tied with a thin string to a single black leather jacket hanging on a coat hanger, like a puppet string. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 23. scene_part_ethics.png | 16:9 | Part 2 title card "Not an ethics board" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A pair of old balance scales: on one pan a stack of coins, on the other a small rule book, the coins clearly heavier. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 24. scene_part_keyman.png | 16:9 | Part 3 title card "The key man" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: One large golden key standing upright on a dark stage under a single spotlight. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 25. scene_key_globe.png | 16:9 | Part 3 "key-man risk for the whole economy" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A giant golden key holding up a paper globe of the world economy, with tiny factories, ships and cities on it. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 26. scene_chip_head.png | 16:9 | Part 3 "chips in his brain no one has seen" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A side-view silhouette of a human head made of navy paper, with a glowing yellow computer chip where the brain is and circuit lines spreading out. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 27. scene_empty_nameplates.png | 16:9 | Part 3 "who sits on that board?" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A low angle view of a row of empty leather chairs with blank name cards on the table in front of each. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 28. scene_part_diner.png | 16:9 | Part 4 title card "Old friends" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A 1990s roadside diner booth at night, two coffee cups and a napkin with a sketch of a computer chip on the table, warm light from the window. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 29. scene_ovation.png | 16:9 | Part 4 "standing ovation at the all-hands" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A large auditorium full of faceless paper-cut silhouettes standing and clapping, a bright empty stage with a spotlight. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 30. scene_chess_king.png | 16:9 | Part 4 "is one man irreplaceable?" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A single chess king piece standing alone on a large chessboard, all other pieces knocked over around it. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 31. scene_part_other_side.png | 16:9 | Part 5 title card "The other side" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A pair of balance scales tipping the other way, the empty side rising, dramatic light from one side. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 32. scene_empty_pedestal.png | 16:9 | Part 5 Galloway quote "There is no God in business" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: An empty marble pedestal in a quiet museum hall where a statue used to stand, a small spotlight on the empty top. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 33. scene_magnifier_docs.png | 16:9 | Part 5 "still open, not proven" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A big magnifying glass hovering over scattered paper documents and a computer chip, several paper question marks floating above. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 34. scene_part_you.png | 16:9 | Part 6 title card "What it means for you" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A paper piggy bank standing on a desk next to a small potted plant, warm desk-lamp light. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 35. scene_index_fund.png | 16:9 | Part 6 "you own Nvidia through an index fund" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A glass jar full of many small coins, one coin in the middle much larger and glowing yellow. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 36. scene_watch_next.png | 16:9 | Part 6 "watch next: Senate hearing Dec 3" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: A pair of binoculars on a desk beside a wall calendar with one day circled in yellow, no numbers visible. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 37. scene_podcast_end.png | 16:9 | Ending "90 min to 8 min, which podcast next?" =====
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no recognisable real people. 16:9, high resolution. Scene: Studio headphones and a podcast microphone on a desk, a big paper play button glowing beside them, a few speech bubbles floating up. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+```
