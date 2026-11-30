@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:00,882
+Part one.
+
+2
+00:00:01,242 --> 00:00:02,287
+Eleven days.
+
+3
+00:00:02,717 --> 00:00:03,680
+Here's what happened,
+
+4
+00:00:03,715 --> 00:00:04,296
+in order.
+
+5
+00:00:05,074 --> 00:00:06,084
+On November 12th,
+
+6
+00:00:06,118 --> 00:00:09,369
+Jensen Huang stepped down as Nvidia's chief executive.
+
+7
+00:00:09,857 --> 00:00:11,459
+According to the New York Times,
+
+8
+00:00:11,726 --> 00:00:13,653
+he had been in a secret relationship with
+
+9
+00:00:13,688 --> 00:00:15,418
+a woman named Alice Huang,
+
+10
+00:00:15,650 --> 00:00:19,389
+who US intelligence reportedly believes was in contact
+
+11
+00:00:19,424 --> 00:00:22,233
+with an officer of China's top spy agency.
+
+12
+00:00:22,721 --> 00:00:24,544
+Her company, the Times reports,
+
+13
+00:00:24,706 --> 00:00:27,852
+is also under investigation over the possible smuggling
+
+14
+00:00:27,980 --> 00:00:29,652
+of Nvidia chips into China.
+
+15
+00:00:30,325 --> 00:00:31,997
+None of it has been proven in court.
+
+16
+00:00:32,671 --> 00:00:34,366
+Nvidia's finance chief,
+
+17
+00:00:34,470 --> 00:00:35,503
+Colette Kress,
+
+18
+00:00:35,991 --> 00:00:38,487
+took over as interim CEO,
+
+19
+00:00:38,568 --> 00:00:39,834
+and the stock slid.
+
+20
+00:00:40,612 --> 00:00:42,144
+On November 17th,
+
+21
+00:00:42,504 --> 00:00:44,118
+the board said it did not intend to
+
+22
+00:00:44,165 --> 00:00:44,966
+bring him back.
+
+23
+00:00:45,395 --> 00:00:46,545
+Then came the weekend.
+
+24
+00:00:47,218 --> 00:00:48,425
+On Sunday night,
+
+25
+00:00:48,588 --> 00:00:51,282
+President Trump publicly urged the board to rehire
+
+26
+00:00:51,328 --> 00:00:51,641
+him.
+
+27
+00:00:52,001 --> 00:00:54,660
+According to New York Times reporter Jonathan Swan,
+
+28
+00:00:54,857 --> 00:00:57,679
+Trump also asked Vice President JD Vance to
+
+29
+00:00:57,772 --> 00:01:00,593
+reassure the board that Huang posed no national
+
+30
+00:01:00,662 --> 00:01:01,568
+security risk.
+
+31
+00:01:02,346 --> 00:01:04,192
+On Monday, November 23rd,
+
+32
+00:01:04,355 --> 00:01:07,130
+the board voted unanimously to reinstate him,
+
+33
+00:01:07,443 --> 00:01:09,962
+saying senior levels of the US government had
+
+34
+00:01:09,997 --> 00:01:11,321
+assured it his return
+
+35
+00:01:11,681 --> 00:01:13,666
+posed no national security risk.
+
+36
+00:01:14,444 --> 00:01:17,068
+Nvidia's stock closed up 31%.
+
+37
+00:01:17,428 --> 00:01:18,229
+The next day,
+
+38
+00:01:18,264 --> 00:01:19,692
+it fell 7%.
+
+39
+00:01:20,365 --> 00:01:22,815
+If you want stories like this explained every
+
+40
+00:01:22,885 --> 00:01:24,394
+week, subscribe now.
+
+41
+00:01:24,963 --> 00:01:26,704
+So why would a board do this?
+
+42
+00:01:27,761 --> 00:01:30,536
+The man who wrote Jensen's biography says it
+
+43
+00:01:30,605 --> 00:01:32,649
+starts with what a board is for.

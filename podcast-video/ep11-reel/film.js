@@ -663,7 +663,7 @@ function dossierBg(ctx, t, i) {
 }
 
 // Body chrome (podcast-summary skill): chapter chip top-left + thin progress bar along the top.
-const PARTS_T = SHOTS.filter((s) => s.part).map((s) => [s.t0, (s.items[1] && s.items[1].text) || '']);
+const PARTS_T = SHOTS.filter((s) => s.part).map((s, j) => [s.t0, (s.items[1] && s.items[1].text) || '', +((/(\d+)/.exec((s.items[0] && s.items[0].text) || '') || [])[1] || j + 1)]);
 function chapterChrome(ctx, t, lk) {
   const k = PARTS_T.filter(([a]) => a <= t).length;
   ctx.save();
@@ -671,7 +671,7 @@ function chapterChrome(ctx, t, lk) {
   ctx.fillStyle = C.accent; ctx.fillRect(0, 0, W * clamp(t / DATA.duration), 6);
   for (const [a] of PARTS_T) { ctx.fillStyle = lk === 'paper' ? '#141414' : '#0D0D10'; ctx.fillRect(W * a / DATA.duration - 2, 0, 4, 6); }
   if (k) {
-    const tx = `PART ${k} · ${PARTS_T[k - 1][1]}`;
+    const tx = `PART ${PARTS_T[k - 1][2]} · ${PARTS_T[k - 1][1]}`;
     ctx.font = font(24, 800, 'Mono'); ctx.textAlign = 'left';
     const w = ctx.measureText(tx).width;
     rrect(ctx, 40, 26, w + 28, 40, 9); ctx.fillStyle = lk === 'paper' ? 'rgba(20,20,20,0.85)' : 'rgba(255,255,255,0.1)'; ctx.fill();

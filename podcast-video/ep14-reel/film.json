@@ -1,0 +1,46 @@
+{
+ "title": "Why Nvidia took Jensen back",
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 14,
+ "date": "Nov 2026",
+ "endscreen": 20,
+ "targetDurationSeconds": 510,
+ "endVideos": [
+  "Damodaran's $77 Anthropic",
+  "Anthropic IPO, Boom or Bust? Gary Marcus vs Aaron Levie"
+ ],
+ "endAsk": "Comment below: which podcast should we break down next?",
+ "duration": 486.3,
+ "nexts": [
+  [
+   75,
+   "COMING UP",
+   "the line that explains it all"
+  ],
+  [
+   165,
+   "NEXT",
+   "why one man is worth $1 trillion"
+  ],
+  [
+   243,
+   "COMING UP",
+   "who sits on that board"
+  ],
+  [
+   330,
+   "NEXT",
+   "the case against keeping him"
+  ],
+  [
+   408,
+   "STILL TO COME",
+   "what it means for you"
+  ]
+ ]
+}

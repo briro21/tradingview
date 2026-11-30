@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:00,882
+Part three.
+
+2
+00:00:01,312 --> 00:00:02,392
+The key man.
+
+3
+00:00:02,879 --> 00:00:05,550
+Every big company carries key-man risk:
+
+4
+00:00:05,909 --> 00:00:08,313
+the chance its stock falls if one person
+
+5
+00:00:08,394 --> 00:00:08,975
+leaves.
+
+6
+00:00:09,752 --> 00:00:12,399
+Witt says Huang carries key-man risk for the
+
+7
+00:00:12,469 --> 00:00:14,025
+entire global economy.
+
+8
+00:00:14,292 --> 00:00:16,428
+His reason isn't the daily job.
+
+9
+00:00:17,101 --> 00:00:19,447
+Someone else could run operations or deal with
+
+10
+00:00:19,470 --> 00:00:20,805
+suppliers, he says.
+
+11
+00:00:21,374 --> 00:00:23,336
+What you can't replace is the vision.
+
+12
+00:00:23,533 --> 00:00:25,286
+His example is robots.
+
+13
+00:00:25,960 --> 00:00:27,829
+Reporting on robots this year,
+
+14
+00:00:28,061 --> 00:00:30,836
+Witt found about 20 different manufacturers,
+
+15
+00:00:31,196 --> 00:00:33,367
+and every one of them ran on Nvidia's
+
+16
+00:00:33,414 --> 00:00:34,122
+platform.
+
+17
+00:00:34,609 --> 00:00:35,213
+Why?
+
+18
+00:00:35,573 --> 00:00:36,723
+Because, he says,
+
+19
+00:00:36,920 --> 00:00:39,776
+Huang started building the brains for robots 10
+
+20
+00:00:39,857 --> 00:00:41,750
+years before the robots existed.
+
+21
+00:00:42,237 --> 00:00:43,352
+In Witt's view,
+
+22
+00:00:43,549 --> 00:00:46,115
+Huang can predict not just which industries will
+
+23
+00:00:46,150 --> 00:00:49,342
+appear, but how they'll compete once they do,
+
+24
+00:00:49,702 --> 00:00:51,084
+better than anyone alive.
+
+25
+00:00:51,571 --> 00:00:53,754
+President Trump made the same point in his
+
+26
+00:00:53,824 --> 00:00:55,658
+own way on CNBC,
+
+27
+00:00:56,146 --> 00:00:58,758
+saying Huang has chips in his brain that
+
+28
+00:00:58,862 --> 00:01:00,047
+no one has seen yet.
+
+29
+00:01:00,720 --> 00:01:02,682
+So the board was buying something it believes
+
+30
+00:01:02,717 --> 00:01:03,576
+it cannot hire.
+
+31
+00:01:04,064 --> 00:01:05,991
+But who sits on that board?

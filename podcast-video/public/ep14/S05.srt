@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:01,033
+Part five.
+
+2
+00:00:01,521 --> 00:00:02,531
+The other side.
+
+3
+00:00:03,437 --> 00:00:06,687
+On Pivot, Scott Galloway rejects the whole idea.
+
+4
+00:00:07,001 --> 00:00:09,509
+"There is no God in business," he says.
+
+5
+00:00:09,938 --> 00:00:11,436
+When Steve Jobs died,
+
+6
+00:00:11,564 --> 00:00:13,235
+people thought Apple was finished.
+
+7
+00:00:13,665 --> 00:00:16,347
+Galloway says it has since risen about 14
+
+8
+00:00:16,393 --> 00:00:17,020
+times.
+
+9
+00:00:17,508 --> 00:00:20,387
+Microsoft and Netflix kept growing after their founders
+
+10
+00:00:20,410 --> 00:00:21,200
+stepped back.
+
+11
+00:00:21,978 --> 00:00:24,126
+Great founders, in his view,
+
+12
+00:00:24,323 --> 00:00:26,471
+build companies that outlive them.
+
+13
+00:00:27,249 --> 00:00:29,443
+Galloway also predicts a backlash:
+
+14
+00:00:29,675 --> 00:00:32,729
+congressional hearings, and the anger once aimed at
+
+15
+00:00:32,775 --> 00:00:34,760
+data centers turning toward Nvidia.
+
+16
+00:00:35,538 --> 00:00:37,303
+The hearings came fast.
+
+17
+00:00:37,663 --> 00:00:39,486
+This week, Huang is due to sit for
+
+18
+00:00:39,555 --> 00:00:41,831
+closed-door interviews with House committees,
+
+19
+00:00:42,063 --> 00:00:44,850
+then a public Senate hearing on December 3rd.
+
+20
+00:00:45,209 --> 00:00:47,821
+And the criticism is not only from Democrats.
+
+21
+00:00:48,390 --> 00:00:51,954
+Republican congressman Michael McCaul told ABC News that
+
+22
+00:00:51,989 --> 00:00:53,963
+Trump's intervention was not appropriate.
+
+23
+00:00:54,323 --> 00:00:56,122
+And the big questions are still open.
+
+24
+00:00:56,796 --> 00:00:59,315
+What did Huang know about chips reportedly reaching
+
+25
+00:00:59,362 --> 00:00:59,907
+China?
+
+26
+00:01:00,267 --> 00:01:02,090
+What will investigators find?
+
+27
+00:01:02,659 --> 00:01:04,064
+None of it has been proven,
+
+28
+00:01:04,087 --> 00:01:05,770
+and both men say the story is far
+
+29
+00:01:05,817 --> 00:01:06,421
+from over.
+
+30
+00:01:07,094 --> 00:01:10,693
+Even so, Galloway still calls Nvidia's stock cheap,
+
+31
+00:01:10,960 --> 00:01:14,350
+priced below Walmart and Coca-Cola on future earnings.

@@ -1,0 +1,131 @@
+1
+00:00:00,000 --> 00:00:00,998
+Part two.
+
+2
+00:00:01,358 --> 00:00:02,740
+Not an ethics board.
+
+3
+00:00:03,170 --> 00:00:05,457
+Why bring back a CEO under this kind
+
+4
+00:00:05,492 --> 00:00:06,142
+of cloud?
+
+5
+00:00:06,571 --> 00:00:08,951
+Stephen Witt, author of The Thinking Machine,
+
+6
+00:00:09,183 --> 00:00:10,948
+put it plainly on the New York Times
+
+7
+00:00:11,029 --> 00:00:12,504
+podcast Hard Fork:
+
+8
+00:00:12,864 --> 00:00:14,617
+"The board is not an ethics board.
+
+9
+00:00:14,977 --> 00:00:16,753
+Their job is to make the stock price
+
+10
+00:00:16,799 --> 00:00:17,415
+go up."
+
+11
+00:00:17,775 --> 00:00:18,959
+And the stock answered.
+
+12
+00:00:19,005 --> 00:00:20,213
+In Witt's telling,
+
+13
+00:00:20,375 --> 00:00:22,639
+the moment Huang was reinstated,
+
+14
+00:00:22,837 --> 00:00:25,960
+Nvidia gained about $1 trillion in value.
+
+15
+00:00:26,273 --> 00:00:28,305
+He calls him the trillion dollar man.
+
+16
+00:00:28,618 --> 00:00:30,023
+"He's too big to fire."
+
+17
+00:00:30,511 --> 00:00:32,880
+Witt says he was only moderately surprised.
+
+18
+00:00:33,239 --> 00:00:35,167
+He expected the board to wait for its
+
+19
+00:00:35,213 --> 00:00:36,339
+investigation,
+
+20
+00:00:36,699 --> 00:00:39,137
+then bring Huang back as an adviser,
+
+21
+00:00:39,404 --> 00:00:41,413
+or a kind of shadow CEO.
+
+22
+00:00:41,900 --> 00:00:43,270
+A total restoration,
+
+23
+00:00:43,305 --> 00:00:46,219
+he says, is close to unprecedented.
+
+24
+00:00:46,579 --> 00:00:48,402
+And once the president leaned in,
+
+25
+00:00:48,669 --> 00:00:51,432
+Witt argues, the board's hand was forced.
+
+26
+00:00:52,105 --> 00:00:54,334
+Fighting the president would have been terrible for
+
+27
+00:00:54,404 --> 00:00:55,228
+shareholders.
+
+28
+00:00:55,658 --> 00:00:57,632
+His verdict cuts both ways:
+
+29
+00:00:58,409 --> 00:00:59,733
+great for Nvidia,
+
+30
+00:00:59,930 --> 00:01:01,544
+terrible for the rule of law.
+
+31
+00:01:02,217 --> 00:01:04,261
+But if the board answers to the stock
+
+32
+00:01:04,331 --> 00:01:04,934
+price,
+
+33
+00:01:05,422 --> 00:01:08,081
+why does the stock answer to one man?
