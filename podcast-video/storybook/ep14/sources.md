@@ -31,3 +31,8 @@ Podcasts (transcribed with Whisper from the RSS audio; transcripts kept locally 
 - How much Huang knew is still open | Hard Fork 23:15 (Swan)
 - Nvidia cheaper than Walmart or Coca-Cola on forward P/E | Pivot 38:36 (Galloway)
 - Nvidia is in broad US index funds (S&P 500 constituent) | S&P Dow Jones Indices, S&P 500 constituents | https://www.spglobal.com/spdji/en/indices/equity/sp-500/
+
+## Updates added Nov 30 (after the podcasts)
+- Nov 17: board accepted the resignation and said it did not intend to reinstate Huang | CNN 2026-11-17 | https://www.cnn.com/2026/11/17/tech/nvidia-earnings-jensen-huang-exit
+- Closed-door transcribed interviews with House committees (Tue Dec 1), public Senate Banking hearing Thu Dec 3 | Washington Post 2026-11-29 | https://washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know ; Yahoo Finance | https://finance.yahoo.com/markets/stocks/articles/nvidia-investors-watch-during-jensen-165506619.html
+- Rep. Michael McCaul (R): Trump intervention not appropriate | ABC News | https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296
