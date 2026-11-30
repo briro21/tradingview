@@ -46,18 +46,18 @@ const S00: Beat[] = [
   },
   {
     at: "Stephen Witt wrote the biography",
-    items: [WITT("confident"), H("wrote the biography", 1100, 280, { size: 56 }), T("\"THE THINKING", 1100, 400, { size: 90 }), T("MACHINE\"", 1100, 520, { size: 90, color: red }), H("what happened · why · what it costs", 1100, 640, { size: 44, at: "what happened" })],
+    items: [SCENE("bg_writer_study", { dim: 0.5 }), WITT("confident"), H("wrote the biography", 1100, 280, { size: 56 }), T("\"THE THINKING", 1100, 400, { size: 90 }), T("MACHINE\"", 1100, 520, { size: 90, color: red }), H("what happened · why · what it costs", 1100, 640, { size: 44, at: "what happened" })],
   },
 ];
 
 const S01: Beat[] = [
   {
     at: "one. Eleven days.",
-    items: [EXPERT("Jensen Huang", "worried", 400, 400, 1, { role: "Nvidia CEO" }), H("PART 1 · ELEVEN DAYS", 1100, 200, { size: 50, color: blue }), T("NOV 12", 1100, 330, { size: 120, color: red, at: "November 12th" }), H("steps down as CEO", 1100, 460, { size: 64, at: "stepped down" })],
+    items: [SCENE("bg_keynote_stage", { dim: 0.5 }), EXPERT("Jensen Huang", "worried", 400, 400, 1, { role: "Nvidia CEO" }), H("PART 1 · ELEVEN DAYS", 1100, 200, { size: 50, color: blue }), T("NOV 12", 1100, 330, { size: 120, color: red, at: "November 12th" }), H("steps down as CEO", 1100, 460, { size: 64, at: "stepped down" })],
   },
   {
     at: "According to the New York",
-    items: [SHEET("what the reports say", [
+    items: [SCENE("bg_newspapers", { dim: 0.62 }), SHEET("what the reports say", [
       { label: "Source", text: "New York Times", at: "New York Times" },
       { label: "Alleged secret relationship", text: "Alice Huang", color: "amber", at: "Alice Huang" },
       { label: "US intelligence", text: "\"reportedly believes\"", at: "reportedly" },
@@ -72,7 +72,7 @@ const S01: Beat[] = [
   },
   {
     at: "Then came the weekend.",
-    items: [FLOW("THE WEEKEND", [
+    items: [SCENE("bg_sunday_night", { dim: 0.62 }), FLOW("THE WEEKEND", [
       { label: "Sunday: Trump urges rehire", at: "urged the board" },
       { label: "Per NYT's Jonathan Swan", at: "Jonathan Swan" },
       { label: "VP Vance reassures board", hi: true, at: "JD Vance" },
@@ -81,7 +81,7 @@ const S01: Beat[] = [
   },
   {
     at: "On Monday, November 23rd, the",
-    items: [TIMELINE("Eleven days", [
+    items: [SCENE("bg_milestones", { dim: 0.62 }), TIMELINE("Eleven days", [
       { label: "Steps down", text: "NOV 12" },
       { label: "Board: no return", text: "NOV 17", at: "November 23rd" },
       { label: "Unanimous reinstatement", text: "NOV 23", hi: true, at: "voted unanimously" },
@@ -93,14 +93,14 @@ const S01: Beat[] = [
   },
   {
     at: "Nvidia's stock closed up 31%.",
-    items: [LINE("NVDA, daily move", [
+    items: [SCENE("bg_trading_wall", { dim: 0.62 }), LINE("NVDA, daily move", [
       { label: "Nov 23", value: 131, text: "+31%", hi: true, at: "closed up 31%" },
       { label: "Nov 24", value: 93, text: "-7%", at: "fell 7%" },
     ])],
   },
   {
     at: "If you want stories like",
-    items: [I("bell", 800, 360, 2.2, { at: "subscribe now" }), O(800, 360, 170, 170, red, { at: "subscribe now" }), T("ONE STORY, EXPLAINED", 800, 640, { size: 90 }), H("every week", 800, 760, { size: 56, at: "every week" })],
+    items: [SCENE("bg_subscribe_bell", { dim: 0.25 }), T("SUBSCRIBE", 1270, 420, { size: 100, color: red, at: "subscribe now" }), H("one story", 1270, 530, { size: 54 }), H("every week", 1270, 610, { size: 54, at: "every week" })],
   },
   {
     at: "So why would a board",
@@ -112,7 +112,7 @@ const S02: Beat[] = [
   { at: "Part two. Not an ethics", items: titleArt("PART 2", "NOT AN ETHICS BOARD", "scene_part_ethics") },
   {
     at: "Why bring back a CEO",
-    items: [WITT("confident"), T("WHY TAKE HIM BACK?", 1100, 260, { size: 80, color: red }), H("author of The Thinking Machine", 1100, 400, { size: 50, at: "Thinking Machine" }), H("on Hard Fork (NYT)", 1100, 490, { size: 56, at: "Hard Fork" })],
+    items: [SCENE("bg_writer_study", { dim: 0.5 }), WITT("confident"), T("WHY TAKE HIM BACK?", 1100, 260, { size: 80, color: red }), H("author of The Thinking Machine", 1100, 400, { size: 50, at: "Thinking Machine" }), H("on Hard Fork (NYT)", 1100, 490, { size: 56, at: "Hard Fork" })],
   },
   {
     at: "The board is not an",
@@ -124,7 +124,7 @@ const S02: Beat[] = [
   },
   {
     at: "Witt says he was only",
-    items: [BARS("What Witt expected vs what happened", [
+    items: [SCENE("bg_writers_desk", { dim: 0.62 }), BARS("What Witt expected vs what happened", [
       { label: "wait for the probe", value: 15, text: "expected", at: "wait for its investigation" },
       { label: "adviser role", value: 30, text: "expected", at: "adviser" },
       { label: "shadow CEO", value: 55, text: "expected", at: "shadow CEO" },
@@ -137,7 +137,7 @@ const S02: Beat[] = [
   },
   {
     at: "His verdict cuts both ways:",
-    items: [WITT("worried"), T("GREAT FOR NVIDIA", 1100, 320, { size: 84, at: "great for Nvidia" }), T("TERRIBLE FOR", 1100, 450, { size: 84, color: red, at: "terrible for the rule" }), T("THE RULE OF LAW", 1100, 560, { size: 84, color: red, at: "rule of law" })],
+    items: [SCENE("bg_writer_study", { dim: 0.5 }), WITT("worried"), T("GREAT FOR NVIDIA", 1100, 320, { size: 84, at: "great for Nvidia" }), T("TERRIBLE FOR", 1100, 450, { size: 84, color: red, at: "terrible for the rule" }), T("THE RULE OF LAW", 1100, 560, { size: 84, color: red, at: "rule of law" })],
   },
   {
     at: "But if the board answers",
@@ -153,7 +153,7 @@ const S03: Beat[] = [
   },
   {
     at: "His reason isn't the daily",
-    items: [SHEET("can_you_replace_him.xlsx", [
+    items: [SCENE("bg_empty_office", { dim: 0.62 }), SHEET("can_you_replace_him.xlsx", [
       { label: "Run operations", text: "yes", color: "lime", at: "run operations" },
       { label: "Deal with suppliers", text: "yes", color: "lime", at: "suppliers" },
       { label: "The vision", text: "NO", color: "red", at: "the vision" },
@@ -165,7 +165,7 @@ const S03: Beat[] = [
   },
   {
     at: "Why? Because, he says, Huang",
-    items: [TIMELINE("Brains before bodies", [
+    items: [SCENE("bg_robot_blueprints", { dim: 0.62 }), TIMELINE("Brains before bodies", [
       { label: "Nvidia builds robot brains", text: "10 YEARS AGO", at: "building the brains" },
       { label: "The robots arrive", text: "NOW", at: "robots existed" },
       { label: "Predicts how industries compete", text: "WITT'S VIEW", hi: true, at: "which industries" },
@@ -185,7 +185,7 @@ const S04: Beat[] = [
   { at: "Part four. Old friends.", items: titleArt("PART 4", "OLD FRIENDS", "scene_part_diner") },
   {
     at: "Witt points to the people",
-    items: [SHEET("tench_coxe.xlsx", [
+    items: [SCENE("bg_1993_desk", { dim: 0.62 }), SHEET("tench_coxe.xlsx", [
       { label: "Many board members", text: "his oldest friends", color: "amber", at: "oldest friends" },
       { label: "On the board since", text: "1993", at: "first day in 1993" },
       { label: "Nvidia stock held", text: "$4-5 billion", color: "amber", at: "$4 billion" },
@@ -195,7 +195,7 @@ const S04: Beat[] = [
   },
   {
     at: "Inside the company, the picture",
-    items: [TIMELINE("Inside Nvidia, per Witt", [
+    items: [SCENE("bg_night_office", { dim: 0.62 }), TIMELINE("Inside Nvidia, per Witt", [
       { label: "Top executives: harsh, all have a bad story", text: "AT THE TOP", at: "harsh" },
       { label: "Further down: mostly good things", text: "BELOW", at: "Further down" },
       { label: "Stock awards: stay long enough, get rich", text: "STAY", at: "stock awards" },
@@ -208,11 +208,11 @@ const S04: Beat[] = [
   },
   {
     at: "Witt is just as blunt",
-    items: [WITT("worried"), T("LITTLE", 1100, 300, { size: 110, at: "little accountability" }), T("ACCOUNTABILITY", 1100, 420, { size: 100, color: red, at: "little accountability" }), H("bad for women in business, and the rule of law", 1100, 560, { size: 40, at: "women in business" })],
+    items: [SCENE("bg_writer_study", { dim: 0.5 }), WITT("worried"), T("LITTLE", 1100, 300, { size: 110, at: "little accountability" }), T("ACCOUNTABILITY", 1100, 420, { size: 100, color: red, at: "little accountability" }), H("bad for women in business, and the rule of law", 1100, 560, { size: 40, at: "women in business" })],
   },
   {
     at: "And he sees a political",
-    items: [FLOW("THE POLITICAL BILL", [
+    items: [SCENE("bg_capitol_bill", { dim: 0.62 }), FLOW("THE POLITICAL BILL", [
       { label: "Voters dislike AI", at: "dislike AI" },
       { label: "Tied to one president", at: "tied himself" },
       { label: "Whose power won't last", at: "won't last" },
@@ -221,7 +221,7 @@ const S04: Beat[] = [
   },
   {
     at: "His advice to Huang:",
-    items: [WITT("neutral"), T("HIS ADVICE:", 1100, 260, { size: 90 }), T("COURT MODERATE", 1100, 390, { size: 84, color: red, at: "moderate Democrats" }), T("DEMOCRATS", 1100, 500, { size: 84, color: red, at: "moderate Democrats" }), H("\"right now he has almost none\"", 1100, 620, { size: 48, at: "almost none" })],
+    items: [SCENE("bg_writer_study", { dim: 0.5 }), WITT("neutral"), T("HIS ADVICE:", 1100, 260, { size: 90 }), T("COURT MODERATE", 1100, 390, { size: 84, color: red, at: "moderate Democrats" }), T("DEMOCRATS", 1100, 500, { size: 84, color: red, at: "moderate Democrats" }), H("\"right now he has almost none\"", 1100, 620, { size: 48, at: "almost none" })],
   },
   {
     at: "But not everyone accepts the",
@@ -237,18 +237,18 @@ const S05: Beat[] = [
   },
   {
     at: "When Steve Jobs died, people",
-    items: [BARS("Apple after Steve Jobs (Galloway)", [
+    items: [SCENE("bg_growing_tree", { dim: 0.62 }), BARS("Apple after Steve Jobs (Galloway)", [
       { label: "when Jobs died", value: 1, text: "1x", at: "Steve Jobs died" },
       { label: "since", value: 14, text: "~14x", hi: true, at: "14 times" },
     ], { note: "Microsoft, Netflix kept growing too", noteAt: "Microsoft and Netflix" })],
   },
   {
     at: "Great founders, in his view,",
-    items: [GALLOWAY("confident"), T("GREAT FOUNDERS", 1100, 320, { size: 90 }), T("ARE REPLACEABLE", 1100, 440, { size: 90, color: red, at: "outlive them" })],
+    items: [SCENE("bg_podcast_studio", { dim: 0.5 }), GALLOWAY("confident"), T("GREAT FOUNDERS", 1100, 320, { size: 90 }), T("ARE REPLACEABLE", 1100, 440, { size: 90, color: red, at: "outlive them" })],
   },
   {
     at: "Galloway also predicts a backlash:",
-    items: [TIMELINE("The backlash arrives", [
+    items: [SCENE("bg_capitol_steps", { dim: 0.62 }), TIMELINE("The backlash arrives", [
       { label: "Galloway predicts hearings", text: "NOV 24", at: "congressional hearings" },
       { label: "Data-center anger turns to Nvidia", text: "HIS CALL", at: "data centers" },
       { label: "The hearings came fast", text: "NOW", at: "came fast" },
@@ -266,7 +266,7 @@ const S05: Beat[] = [
   },
   {
     at: "Even so, Galloway still calls",
-    items: [SHEET("galloway_nvda.xlsx", [
+    items: [SCENE("bg_store_shelf", { dim: 0.62 }), SHEET("galloway_nvda.xlsx", [
       { label: "Nvidia stock, per Galloway", text: "CHEAP", color: "lime", at: "calls Nvidia's stock cheap" },
       { label: "Priced below", text: "Walmart", at: "Walmart" },
       { label: "And below", text: "Coca-Cola", at: "Coca-Cola" },
