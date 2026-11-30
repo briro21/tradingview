@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition, Still } from "remotion";
 import { DEFAULT_SPEC, ThumbFromSpec } from "./thumbnail/Layouts";
+import { DEFAULT_OVERLAY, ThumbOverlay } from "./thumbnail/Overlay";
 import { MainVideo } from "./MainVideo";
 import { FPS } from "./theme";
 import { TOTAL_FRAMES } from "./timeline";
@@ -390,6 +391,7 @@ export const Root: React.FC = () => (
     <Still id="Ep12ThumbC" component={V3Ep12C} width={1280} height={720} />
     {/* hybrid-format thumbnails: rendered by scripts/make_thumbnails.py with --props from thumbnails/<ep>/spec.json */}
     <Still id="ThumbSpec" component={ThumbFromSpec} defaultProps={DEFAULT_SPEC} width={1280} height={720} />
+    <Still id="ThumbOverlay" component={ThumbOverlay} defaultProps={DEFAULT_OVERLAY} width={1280} height={720} />
     <Still id="Ep13ThumbA" component={V3Ep13A} width={1280} height={720} />
     <Still id="Ep13ThumbB" component={V3Ep13B} width={1280} height={720} />
     <Still id="Ep13ThumbC" component={V3Ep13C} width={1280} height={720} />

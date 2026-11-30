@@ -68,9 +68,10 @@ Round slot (bottom centre): Subscribe
 
 ## Thumbnail
 ```
-Main: thumbnails/ep14/A.png  ("TOO BIG / TO FIRE?")
+Main: thumbnails/ep14/flow_A.png  ("TOO BIG / TO FIRE?", art made in Google Flow)
 Test & Compare: A + B
-  B = thumbnails/ep14/B.png  ("+31% / IN A DAY")
+  B = thumbnails/ep14/flow_B.png  ("+31% / IN A DAY", art made in Google Flow)
+  (older engine versions: thumbnails/ep14/A.png, B.png)
 ```
 
 ## Checks
