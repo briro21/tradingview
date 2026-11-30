@@ -81,3 +81,5 @@ Test & Compare: A + B + C
 - [x] source credit + link
 - [x] not financial advice
 - [x] independent-summary wording
+- [x] no accusation stated as fact in titles
+- [x] titles <= 100 characters

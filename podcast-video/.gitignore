@@ -14,3 +14,4 @@ out-ep10*.log
 
 # podcast transcripts (copyright of the original shows; used locally to verify quotes)
 transcripts/
+public/characters/

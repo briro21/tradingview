@@ -34,6 +34,16 @@ def main():
         "not financial advice": "not financial advice" in desc.lower(),
         "independent-summary wording": "independent animated summary" in desc,
     }
+    # hybrid-format title rules (=== GUEST === section names the expert, e.g. "Scott Galloway")
+    guest = section(up, "GUEST").splitlines()[0].strip() if section(up, "GUEST") else ""
+    accuse = re.compile(r"\b(spy|spies|spying|smuggl\w*|fraud\w*|brib\w*|blackmail\w*|crime|criminal|illegal\w*|corrupt\w*|launder\w*)\b", re.I)
+    hedge = re.compile(r"(\?|alleg|reported|accus|according to)", re.I)
+    if guest:
+        last = guest.split()[-1].lower()
+        checks["guest name in every title"] = all(last in t.lower() for t in titles[:3])
+        checks["event/question leads (guest not first)"] = all(not t.lower().startswith(guest.split()[0].lower()) for t in titles[:3])
+    checks["no accusation stated as fact in titles"] = all(not accuse.search(t) or hedge.search(t) for t in titles[:3])
+    checks["titles <= 100 characters"] = all(len(t) <= 100 for t in titles[:3])
     out = [f"# {ep} metadata", "", "## Title options", *[f"{i + 1}. {t}" for i, t in enumerate(titles[:3])], "",
            "## Description (with chapters)", "```", desc, "```", ""]
     for name in ["TAGS", "PINNED COMMENT", "END SCREEN", "CARDS", "THUMBNAIL"]:
