@@ -24,3 +24,10 @@ Ep14 (Nvidia/Jensen, politics-heavy, News & Politics): 3 impressions in the firs
 - Ep15: Ed Zitron on the worst November since 2008 - "is this the pop?" Main: Zitron (Tokenpocalypse / Home Stretch / Tech Report). Counter: Yardeni/LPL + the Polymarket swing. Money angle, no politics. Category: Science & Technology.
 - Ep16: Steve Eisman, "the whole AI trade rests on two customers".
 - Rhythm: Zitron about every other episode; the in-between episodes use other bubble skeptics (Eisman, Gensler, Burry) so the AI-bubble audience still finds them.
+
+## Update Dec 2: Warren Buffett died (Dec 1, 2026, age 96)
+- Berkshire release (BusinessWire, Dec 1); CNBC, CBC, Fox Business, Fortune tributes (Abel, Gates, Cook, Dimon).
+- Angle that fits the channel: "Buffett's last lesson for the AI bubble". He likened AI to nuclear weapons / a genie (2024 annual meeting, Axios/Fortune), said he doesn't understand it and avoids what he doesn't understand, let a record cash pile build instead of overpaying, cut the Apple stake. Contrast with the worst November since 2008 for the AI trade.
+- Source plan: wait 1-3 days for a podcast episode with a Buffett expert (e.g. Prof G Markets, Acquired, The Investor's Podcast / We Study Billionaires, Pivot), plus his own on-record words (cited, paraphrased).
+- Cautions: huge breaking-news competition for the first 48 h (big outlets get priority, like Ep14); respectful tone, no "RIP"/funeral imagery or shock titles; verify current Berkshire cash figure before using any number.
+- Order: Ep15 Buffett (time-sensitive, publish within ~a week), Ep16 Zitron on the worst November since 2008.
