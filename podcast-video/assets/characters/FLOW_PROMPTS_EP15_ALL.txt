@@ -58,6 +58,7 @@ Flat cut-paper collage illustration, shapes cut from coloured paper with thin wh
 Save the generated image with the exact file name: bg_library.png
 Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A quiet library with tall bookshelves along the top and bottom edges, a reading lamp. This is a BACKGROUND behind a character and some text: calm and low contrast everywhere, soft depth, details only along the top and bottom edges, nothing bright in the middle.
 ===== 15. scene_newspapers_fade.png | 16:9 | warning #5: newspapers =====
+Save the generated image with the exact file name: scene_newspapers_fade.png
 Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A tall stack of old folded newspapers tied with string, the top sheets breaking apart into small glowing square pixels that drift away. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
 
 ===== 16. scene_bet_scale.png | 16:9 | warning #4: the $1 million bet =====
