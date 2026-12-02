@@ -1,0 +1,239 @@
+1
+00:00:00,000 --> 00:00:00,882
+Part four.
+
+2
+00:00:01,242 --> 00:00:02,438
+The AI bill.
+
+3
+00:00:02,868 --> 00:00:04,841
+Bloomstran's answer is two letters:
+
+4
+00:00:05,898 --> 00:00:06,653
+AI.
+
+5
+00:00:07,082 --> 00:00:09,311
+The giant tech companies used to be cash
+
+6
+00:00:09,358 --> 00:00:10,019
+machines.
+
+7
+00:00:10,379 --> 00:00:12,516
+They needed little capital and bought back their
+
+8
+00:00:12,562 --> 00:00:13,351
+own shares.
+
+9
+00:00:14,025 --> 00:00:15,964
+Now, in the AI arms race,
+
+10
+00:00:16,393 --> 00:00:18,112
+more and more of their cash goes into
+
+11
+00:00:18,193 --> 00:00:19,459
+chips and data centers.
+
+12
+00:00:19,888 --> 00:00:21,548
+At his investor roundtable,
+
+13
+00:00:21,746 --> 00:00:23,998
+he joked that these businesses were turning into
+
+14
+00:00:24,126 --> 00:00:25,623
+EBITDA stories,
+
+15
+00:00:26,111 --> 00:00:29,025
+companies that look profitable only before the cost
+
+16
+00:00:29,072 --> 00:00:29,954
+of their equipment.
+
+17
+00:00:30,384 --> 00:00:31,823
+His math is stark.
+
+18
+00:00:32,311 --> 00:00:35,121
+The big cloud companies spent close to $400
+
+19
+00:00:35,190 --> 00:00:35,852
+billion
+
+20
+00:00:36,212 --> 00:00:37,977
+on capital spending last year.
+
+21
+00:00:38,882 --> 00:00:40,647
+Written off over ten years,
+
+22
+00:00:40,694 --> 00:00:43,410
+that is about $40 billion a year of
+
+23
+00:00:43,457 --> 00:00:44,420
+depreciation.
+
+24
+00:00:44,989 --> 00:00:46,452
+As far as he can tell,
+
+25
+00:00:46,615 --> 00:00:49,215
+the new revenue supported by that spending is
+
+26
+00:00:49,284 --> 00:00:50,504
+about $30 billion.
+
+27
+00:00:51,281 --> 00:00:54,486
+If the industry spends $3 trillion or more
+
+28
+00:00:54,567 --> 00:00:55,995
+over five or six years,
+
+29
+00:00:56,076 --> 00:01:00,326
+Bloomstran says, a 15% return would require about
+
+30
+00:01:00,395 --> 00:01:03,356
+$450 billion a year in profit.
+
+31
+00:01:03,925 --> 00:01:06,595
+The four biggest cloud companies together make just
+
+32
+00:01:06,641 --> 00:01:09,230
+over $100 billion a year in operating cash
+
+33
+00:01:09,265 --> 00:01:09,683
+flow.
+
+34
+00:01:10,043 --> 00:01:12,922
+He sees OpenAI as the clearest test.
+
+35
+00:01:13,410 --> 00:01:14,396
+By his count,
+
+36
+00:01:14,524 --> 00:01:17,566
+it had raised about $73 billion and already
+
+37
+00:01:17,636 --> 00:01:19,284
+burned through about $50 billion.
+
+38
+00:01:19,714 --> 00:01:21,212
+He doesn't cheer against anyone,
+
+39
+00:01:21,235 --> 00:01:23,916
+he says, but he doesn't see enough revenue
+
+40
+00:01:23,951 --> 00:01:25,751
+in the AI race to earn a return
+
+41
+00:01:25,797 --> 00:01:26,923
+on all that capital.
+
+42
+00:01:27,283 --> 00:01:28,328
+His bottom line:
+
+43
+00:01:28,758 --> 00:01:31,056
+the profit margins of these companies are more
+
+44
+00:01:31,103 --> 00:01:32,775
+likely than not to come down.
+
+45
+00:01:33,135 --> 00:01:34,841
+How fast, he doesn't know.
+
+46
+00:01:35,271 --> 00:01:36,455
+But when margins fall,
+
+47
+00:01:36,478 --> 00:01:39,741
+he says, Wall Street punishes the multiple too.
+
+48
+00:01:40,646 --> 00:01:42,759
+Buffett saw something else in AI.
+
+49
+00:01:43,073 --> 00:01:45,557
+At the 2024 annual meeting,
+
+50
+00:01:45,755 --> 00:01:47,531
+he compared it to nuclear weapons.
+
+51
+00:01:47,891 --> 00:01:49,098
+The genie was out of the bottle,
+
+52
+00:01:49,122 --> 00:01:49,714
+he said,
+
+53
+00:01:50,074 --> 00:01:51,804
+and it scared the hell out of him.
+
+54
+00:01:52,709 --> 00:01:55,136
+He warned that AI scams could become the
+
+55
+00:01:55,182 --> 00:01:57,051
+growth industry of all time.
+
+56
+00:01:57,481 --> 00:01:58,433
+And this November,
+
+57
+00:01:58,514 --> 00:02:00,941
+the S&P 500 and the Nasdaq had their
+
+58
+00:02:01,022 --> 00:02:03,193
+worst November since 2008.
+
+59
+00:02:03,866 --> 00:02:05,608
+Nvidia fell about a quarter in a single
+
+60
+00:02:05,643 --> 00:02:06,270
+month.

@@ -1,151 +1,207 @@
 1
-00:00:00,000 --> 00:00:01,033
+00:00:00,000 --> 00:00:00,987
 Part one.
 
 2
-00:00:01,521 --> 00:00:02,844
+00:00:01,347 --> 00:00:02,566
 The man who waited.
 
 3
-00:00:03,750 --> 00:00:06,583
+00:00:03,622 --> 00:00:06,281
 Berkshire Hathaway announced on December 1st that Warren
 
 4
-00:00:06,653 --> 00:00:08,382
+00:00:06,327 --> 00:00:08,162
 Buffett had passed away peacefully,
 
 5
-00:00:08,406 --> 00:00:09,520
+00:00:08,208 --> 00:00:09,300
 at 96.
 
 6
-00:00:10,089 --> 00:00:12,098
+00:00:09,729 --> 00:00:12,051
 He had handed the chief executive job to
 
 7
-00:00:12,167 --> 00:00:13,839
+00:00:12,121 --> 00:00:13,804
 Greg Abel at the start of this year.
 
 8
-00:00:14,327 --> 00:00:17,740
+00:00:14,292 --> 00:00:17,590
 He left behind a company holding about $377
 
 9
-00:00:17,868 --> 00:00:21,363
-billion in cash and short-term Treasury bills at
+00:00:17,682 --> 00:00:19,215
+billion in cash
 
 10
-00:00:21,397 --> 00:00:22,384
-the end of September.
+00:00:19,645 --> 00:00:21,607
+and short-term Treasury bills at the end of
 
 11
-00:00:22,872 --> 00:00:24,637
-While the world raced into AI,
+00:00:21,653 --> 00:00:22,338
+September.
 
 12
-00:00:24,729 --> 00:00:26,471
-Berkshire was selling a large part of its
+00:00:22,907 --> 00:00:24,811
+While the world raced into AI,
 
 13
-00:00:26,506 --> 00:00:27,249
-Apple stake.
+00:00:24,892 --> 00:00:26,645
+Berkshire was selling a large part of its
 
 14
-00:00:27,678 --> 00:00:28,921
-Warning number five:
+00:00:26,692 --> 00:00:27,481
+Apple stake.
 
 15
-00:00:29,118 --> 00:00:30,105
-newspapers.
+00:00:27,911 --> 00:00:29,153
+Warning number five:
 
 16
-00:00:30,883 --> 00:00:33,762
-Buffett loved newspapers and owned dozens of them.
+00:00:29,385 --> 00:00:30,291
+newspapers.
 
 17
-00:00:34,192 --> 00:00:36,479
-But for years he warned that the internet
+00:00:30,720 --> 00:00:33,890
+Buffett loved newspapers and owned dozens of them.
 
 18
-00:00:36,525 --> 00:00:37,861
-would take their money away.
+00:00:34,250 --> 00:00:36,514
+But for years he warned that the internet
 
 19
-00:00:38,534 --> 00:00:42,226
-In 2020, Berkshire sold its newspaper business for
+00:00:36,561 --> 00:00:37,710
+would take their money away.
 
 20
-00:00:42,272 --> 00:00:43,422
-$140 million.
+00:00:38,279 --> 00:00:41,332
+In 2020, Berkshire sold its newspaper business for
 
 21
-00:00:44,327 --> 00:00:45,163
-He was right,
+00:00:41,414 --> 00:00:42,946
+$140 million.
 
 22
-00:00:45,326 --> 00:00:47,172
-even about something he loved.
+00:00:43,306 --> 00:00:44,188
+He was right,
 
 23
-00:00:47,741 --> 00:00:48,867
-Warning number four:
+00:00:44,386 --> 00:00:46,197
+even about something he loved.
 
 24
-00:00:48,995 --> 00:00:49,587
-the bet.
+00:00:47,102 --> 00:00:48,263
+Warning number four:
 
 25
-00:00:50,016 --> 00:00:53,673
-In 2007, Buffett bet $1 million that a
+00:00:48,298 --> 00:00:51,526
+the bet. At the 2006 annual meeting,
 
 26
-00:00:53,755 --> 00:00:56,495
-simple S&P 500 index fund would beat a
+00:00:51,758 --> 00:00:53,848
+Buffett said hedge funds were not worth their
 
 27
-00:00:56,541 --> 00:00:58,399
-group of hedge funds over ten years.
+00:00:53,917 --> 00:00:55,937
+fees, and offered to prove it.
 
 28
-00:00:58,968 --> 00:01:00,883
-People thought the professionals would win.
+00:00:56,611 --> 00:00:59,316
+Hedge fund manager Ted Seides took the bet,
 
 29
-00:01:01,371 --> 00:01:01,893
-By the end,
+00:00:59,629 --> 00:01:01,835
+hoping, in his words on Planet Money,
 
 30
-00:01:01,917 --> 00:01:04,935
-the index fund had returned about 7.1% a
+00:01:01,998 --> 00:01:04,087
+to catch Buffett being the patsy at the
 
 31
-00:01:05,017 --> 00:01:05,411
-year.
+00:01:04,122 --> 00:01:04,877
+poker table.
 
 32
-00:01:05,771 --> 00:01:06,456
-The hedge funds,
+00:01:05,365 --> 00:01:07,489
+Ten years, a million dollars,
 
 33
-00:01:06,480 --> 00:01:08,047
-about 2.2%.
+00:01:07,594 --> 00:01:09,149
+starting in 2008.
 
 34
-00:01:08,476 --> 00:01:10,415
-If you want stories like this explained,
+00:01:09,637 --> 00:01:12,609
+Buffett picked the most boring investment there is:
 
 35
-00:01:10,578 --> 00:01:11,785
-subscribe now.
+00:01:12,969 --> 00:01:15,419
+an S&P 500 index fund.
 
 36
-00:01:12,354 --> 00:01:14,386
-But the next two warnings were about something
+00:01:15,767 --> 00:01:16,464
+And at first,
 
 37
-00:01:14,479 --> 00:01:15,187
-much bigger:
+00:01:16,487 --> 00:01:17,764
+he was losing badly.
 
 38
-00:01:15,547 --> 00:01:16,580
+00:01:18,240 --> 00:01:20,179
+By early 2009,
+
+39
+00:01:20,225 --> 00:01:24,230
+Seides recalls, the market was down about 45%,
+
+40
+00:01:24,625 --> 00:01:27,493
+and his hedge funds only about 25%.
+
+41
+00:01:27,887 --> 00:01:29,211
+Then the index kept winning.
+
+42
+00:01:29,617 --> 00:01:31,080
+By the end of 2017,
+
+43
+00:01:31,115 --> 00:01:34,122
+it had returned about 7.1% a year.
+
+44
+00:01:34,412 --> 00:01:35,283
+The hedge funds,
+
+45
+00:01:35,329 --> 00:01:38,255
+about 2.2% after fees.
+
+46
+00:01:39,103 --> 00:01:40,833
+Buffett gave the winnings to Girls Inc.
+
+47
+00:01:40,949 --> 00:01:41,680
+of Omaha.
+
+48
+00:01:42,121 --> 00:01:44,176
+If you want stories like this explained,
+
+49
+00:01:44,339 --> 00:01:45,581
+subscribe now.
+
+50
+00:01:46,359 --> 00:01:48,542
+But the next two warnings were about something
+
+51
+00:01:48,646 --> 00:01:49,494
+much bigger:
+
+52
+00:01:50,167 --> 00:01:51,177
 crashes.
