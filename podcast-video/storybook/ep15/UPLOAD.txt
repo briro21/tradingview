@@ -15,7 +15,7 @@ Test & Compare: A + B
 
 === DESCRIPTION (copy everything between the lines) ===
 --------------------------------------------------------------------------------
-Warren Buffett died on December 1st, at 96. For sixty years, people laughed at some of his warnings. Then, one after another, they came true. Here are five of them, counting down, from newspapers and his $1 million bet against hedge funds, to derivatives, the 2008 crisis and the dot-com bubble. The last one is about artificial intelligence. Investor Chris Bloomstran of Semper Augustus, one of the most respected analysts of Berkshire Hathaway, argues on We Study Billionaires that Buffett's 1999 warning is back, only bigger.
+Warren Buffett's warnings, and the one about the AI bubble. Warren Buffett died on December 1st, at 96. For sixty years, people laughed at some of his warnings. Then, one after another, they came true. Here are five of them, counting down, from newspapers and his $1 million bet against hedge funds, to derivatives, the 2008 crisis and the dot-com bubble. The last one is about artificial intelligence. Investor Chris Bloomstran of Semper Augustus, one of the most respected analysts of Berkshire Hathaway, argues on We Study Billionaires that Buffett's 1999 warning is back, only bigger.
 
 The story, explained by the people who know it best:
 - #5 Newspapers, and the internet
@@ -58,7 +58,7 @@ We listen to the long podcasts so you don't have to. Subscribe.
 --------------------------------------------------------------------------------
 
 === TAGS ===
-Warren Buffett, Warren Buffett dies, Buffett warnings, Warren Buffett AI, AI bubble, Chris Bloomstran, Semper Augustus, We Study Billionaires, Berkshire Hathaway, Greg Abel, dot com bubble, Buffett 1999, Buffett bet hedge funds, index fund, derivatives weapons of mass destruction, Buy American I Am, Nvidia stock, Magnificent Seven, stock market crash, value investing
+Warren Buffett, Warren Buffett AI bubble, Warren Buffett warning 2026, Warren Buffett 1999, Warren Buffett legacy, Warren Buffett dies, Buffett warnings, Warren Buffett AI, AI bubble, Chris Bloomstran, Semper Augustus, We Study Billionaires, Berkshire Hathaway, Greg Abel, dot com bubble, Buffett 1999, Buffett bet hedge funds, index fund, derivatives weapons of mass destruction, Buy American I Am, Nvidia stock, Magnificent Seven, stock market crash, value investing
 
 === PINNED COMMENT ===
 Which Buffett warning do you think matters most right now, and is Bloomstran right that AI is the next one? Tell us below.

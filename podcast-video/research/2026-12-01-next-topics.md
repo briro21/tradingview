@@ -31,3 +31,9 @@ Ep14 (Nvidia/Jensen, politics-heavy, News & Politics): 3 impressions in the firs
 - Source plan: wait 1-3 days for a podcast episode with a Buffett expert (e.g. Prof G Markets, Acquired, The Investor's Podcast / We Study Billionaires, Pivot), plus his own on-record words (cited, paraphrased).
 - Cautions: huge breaking-news competition for the first 48 h (big outlets get priority, like Ep14); respectful tone, no "RIP"/funeral imagery or shock titles; verify current Berkshire cash figure before using any number.
 - Order: Ep15 Buffett (time-sensitive, publish within ~a week), Ep16 Zitron on the worst November since 2008.
+
+## YouTube search check for Buffett (Dec 2, 2026)
+- "warren buffett" / "dies": dominated by news (CNBC 711k/577k, WSJ 482k, CNN 450k, ABC7 447k). Not winnable for us.
+- Autocomplete: "warren buffett ai bubble" (#1 for "warren buffett ai"), "warren buffett warning 2026", "warren buffett 1999", "warren buffett 1999 sun valley", "warren buffett legacy", "warren buffett last interview", "warren buffett podcast".
+- Demand for "Buffett warning" videos is large (Infographics Show 240k-786k, Finance Bureau 192k-343k), but much of it is misleading ("Buffett just issued..."). Our sourced countdown fits the demand honestly.
+- Ep15 tags/description lead with: Warren Buffett AI bubble, warning 2026, 1999, legacy.
