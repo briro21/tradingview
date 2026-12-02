@@ -9,8 +9,9 @@ What Warren Buffett Warned Us About, From Derivatives to AI, Explained by Chris 
 Chris Bloomstran
 
 === THUMBNAIL ===
-Main: thumbnails/ep15/flow_A.png  (pending Buffett art from Flow)
+Main: thumbnails/ep15/B.png  ("5 WARNINGS CAME TRUE")
 Test & Compare: A + B
+  A = thumbnails/ep15/A.png  ("WARNING #1: AI?")
 
 === DESCRIPTION (copy everything between the lines) ===
 --------------------------------------------------------------------------------
