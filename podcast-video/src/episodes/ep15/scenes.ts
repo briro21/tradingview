@@ -69,7 +69,7 @@ const S01: Beat[] = [
   },
   {
     at: "And at first, he was",
-    items: [SCENE("bg_stock_ticker", { dim: 0.62 }), BARS("The bet (Planet Money)", [
+    items: [SCENE("bg_bet_racetrack", { dim: 0.62 }), BARS("The bet (Planet Money)", [
       { label: "early 2009: index", value: 45, text: "-45%", at: "down about 45%" },
       { label: "early 2009: hedge funds", value: 25, text: "-25%", at: "only about 25%" },
       { label: "then the index kept winning", value: 60, text: "2009-2017", at: "kept winning" },
@@ -129,7 +129,7 @@ const S02: Beat[] = [
   },
   {
     at: "Profit margins were high. Prices",
-    items: [SCENE("bg_stock_ticker", { dim: 0.62 }), FLOW("MARGINS", [
+    items: [SCENE("bg_margin_tide", { dim: 0.62 }), FLOW("MARGINS", [
       { label: "Margins high, prices high", at: "Prices were high" },
       { label: "Margins drift back to normal", at: "drift back" },
       { label: "Prices for profits fall too", hi: true, at: "fall too" },
@@ -167,7 +167,7 @@ const S03: Beat[] = [
   },
   {
     at: "And a handful of companies",
-    items: [SCENE("bg_stock_ticker", { dim: 0.62 }), BARS("Magnificent Seven, share of the S&P 500", [
+    items: [SCENE("bg_mag7_towers", { dim: 0.62 }), BARS("Magnificent Seven, share of the S&P 500", [
       { label: "~15 years ago", value: 8, text: "8%", at: "8%" },
       { label: "now", value: 37, text: "37%", hi: true, at: "37%" },
     ], { note: "at 30+ times earnings", noteAt: "30 times" })],
@@ -202,7 +202,7 @@ const S04: Beat[] = [
   },
   {
     at: "His math is stark.",
-    items: [SCENE("bg_stock_ticker", { dim: 0.62 }), BARS("Per year, per Bloomstran", [
+    items: [SCENE("bg_datacenter_bill", { dim: 0.62 }), BARS("Per year, per Bloomstran", [
       { label: "cloud CapEx last year", value: 400, text: "~$400B", at: "$400 billion" },
       { label: "written off over 10 years", value: 40, text: "per year", at: "ten years" },
       { label: "depreciation (10 years)", value: 40, text: "~$40B", at: "$40 billion" },
@@ -291,7 +291,7 @@ const S05: Beat[] = [
   },
   {
     at: "The market has also already",
-    items: [SCENE("bg_stock_ticker", { dim: 0.62 }), SHEET("the_other_side.xlsx", [
+    items: [SCENE("bg_market_dawn", { dim: 0.62 }), SHEET("the_other_side.xlsx", [
       { label: "After the worst November since 2008", text: "already fell", at: "worst November" },
       { label: "Nasdaq price vs expected earnings", text: "cheaper", at: "Nasdaq's price" },
       { label: "Nasdaq valuation", text: "cheapest since Mar 2020", color: "lime", at: "March 2020" },
@@ -301,7 +301,7 @@ const S05: Beat[] = [
   },
   {
     at: "And Buffett never tried to",
-    items: [SCENE("scene_genie_lamp", { dim: 0.6 }), BUFFETT("neutral"), T("NEVER TRIED TO", 1100, 300, { size: 90 }), T("TIME THE MARKET", 1100, 410, { size: 96, color: red, at: "time the market" }), H("a decade's warning, not next week's", 1100, 540, { size: 46, at: "next week" })],
+    items: [SCENE("scene_circle_competence", { dim: 0.55 }), BUFFETT("neutral"), T("NEVER TRIED TO", 1100, 300, { size: 90 }), T("TIME THE MARKET", 1100, 410, { size: 96, color: red, at: "time the market" }), H("a decade's warning, not next week's", 1100, 540, { size: 46, at: "next week" })],
   },
 ];
 

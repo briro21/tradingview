@@ -84,3 +84,23 @@ Flat cut-paper collage illustration, shapes cut from coloured paper with thin wh
 ===== 21. scene_apple_ibm.png | 16:9 | when Buffett was wrong: Apple vs IBM =====
 Save the generated image with the exact file name: scene_apple_ibm.png
 Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A simple red-and-yellow paper apple on one side of a table and an old beige mainframe computer on the other, a spotlight on the apple. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 22. bg_bet_racetrack.png | 16:9 | behind the $1M bet chart (1:48) =====
+Save the generated image with the exact file name: bg_bet_racetrack.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A running track seen from the side at night, two empty lanes with a finish line ribbon at the far right edge, stadium lights along the top edge. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 23. bg_margin_tide.png | 16:9 | behind the 'margins drift back to normal' chart (3:24) =====
+Save the generated image with the exact file name: bg_margin_tide.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A calm sea at night with a tide line on a sandy beach along the bottom edge, waves gently pulling back, a small lighthouse at the far right edge. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 24. bg_mag7_towers.png | 16:9 | behind the Magnificent Seven chart (4:40) =====
+Save the generated image with the exact file name: bg_mag7_towers.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A city skyline along the bottom edge where seven very tall glowing towers rise far above many small low buildings. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 25. bg_datacenter_bill.png | 16:9 | behind the $400 billion AI spending chart (5:55) =====
+Save the generated image with the exact file name: bg_datacenter_bill.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Rows of data-center server racks with small glowing lights along the bottom edge, and a very long blank paper receipt unrolling down the far left edge. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 26. bg_market_dawn.png | 16:9 | behind 'the other side' chart (9:20) =====
+Save the generated image with the exact file name: bg_market_dawn.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A city skyline at dawn along the bottom edge, the first warm light rising behind the buildings after a stormy night, a few clouds clearing. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
