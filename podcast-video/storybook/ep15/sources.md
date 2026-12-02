@@ -56,3 +56,14 @@ Podcast (transcribed with Whisper from the RSS audio; transcript kept locally in
 - Alex Morris, author of "Buffett and Munger Unscripted" (Berkshire annual meetings) | Masters in Business, Aug 21 2026 | Bloomberg Masters in Business feed
 - Early 2010s: never the confidence in Apple or Google that they had in IBM; Munger: Apple too hard; Apple later one of the greatest investments, IBM not a good one | MIB 37:01-37:42 (Morris)
 - AI scams could be "the growth industry of all time" (2024 meeting) | Fortune/The Standard coverage | https://www.thestandard.com.hk/finance/article/62499/Buffett-warns-of-AI-scams
+
+## New podcasts after his death (Dec 2 2026)
+- Planet Money (NPR), "Remembering Warren Buffett's big bet", Dec 2 2026 (2016 episode with update) | feed: https://feeds.npr.org/510289/podcast.xml ; transcript local
+- 2006 annual meeting: hedge funds not worth the fees; offered a bet | Planet Money 01:49-02:24
+- Ted Seides: "catch somebody like Warren potentially being the patsy at the poker table" | Planet Money 11:53-12:02
+- 10 years, $1 million, starting January 1 2008 | Planet Money 02:45-02:53
+- Index (Vanguard S&P 500) vs hedge funds; early 2009 market down ~45%, hedge funds ~25% | Planet Money 15:29-15:38
+- End of 2017: S&P 500 ~7.1% a year, hedge funds ~2.2% a year after fees | Planet Money 19:39-19:50
+- Winnings to Girls Incorporated of Omaha | Planet Money 19:51-20:01
+- Bloomberg Talks "Instant Reaction: Warren Buffett Dies at Age 96" (John Tucker, Noah Buhayar), Dec 2 2026 | transcript local
+- Berkshire's announcement (Greg Abel letter): Buffett wanted to be remembered as a teacher | Bloomberg Talks 03:32-03:52 (Noah Buhayar)
