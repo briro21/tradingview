@@ -2,14 +2,16 @@ Part four. The AI bill.
 
 Bloomstran's answer is two letters: AI.
 
-The giant tech companies used to be cash machines. They needed little capital, carried net cash, and bought back their own shares. Now, in the AI arms race, more and more of their cash goes into chips and data centers. At his investor roundtable, he joked that these businesses were turning into EBITDA stories, a phrase for companies that look profitable only before the cost of their equipment.
+The giant tech companies used to be cash machines. They needed little capital and bought back their own shares. Now, in the AI arms race, more and more of their cash goes into chips and data centers. At his investor roundtable, he joked that these businesses were turning into EBITDA stories, companies that look profitable only before the cost of their equipment.
 
 His math is stark. The big cloud companies spent close to $400 billion on capital spending last year. Written off over ten years, that is about $40 billion a year of depreciation. As far as he can tell, the new revenue supported by that spending is about $30 billion.
 
-And the plans are far bigger. If the industry spends $3 trillion or more over five or six years, Bloomstran says, a 15% return would require about $450 billion a year in profit. The four biggest cloud companies together make just over $100 billion a year in operating cash flow.
+If the industry spends $3 trillion or more over five or six years, Bloomstran says, a 15% return would require about $450 billion a year in profit. The four biggest cloud companies together make just over $100 billion a year in operating cash flow.
 
-He sees OpenAI as the clearest test. By his count, it had raised about $73 billion and already burned through about $50 billion, with each funding round at a higher valuation. He doesn't cheer against anyone, he says, but he doesn't see enough revenue in the whole AI race to earn a return on all that capital.
-
-And there is a second effect. Spending this year of $650 to $750 billion, he says, will consume more than all the operating cash flow of Microsoft, Meta, Google and Amazon. That leaves less money for share buybacks, one of the big supports under stock prices.
+He sees OpenAI as the clearest test. By his count, it had raised about $73 billion and already burned through about $50 billion. He doesn't cheer against anyone, he says, but he doesn't see enough revenue in the AI race to earn a return on all that capital.
 
 His bottom line: the profit margins of these companies are more likely than not to come down. How fast, he doesn't know. But when margins fall, he says, Wall Street punishes the multiple too.
+
+Buffett saw something else in AI. At the 2024 annual meeting, he compared it to nuclear weapons. The genie was out of the bottle, he said, and it scared the hell out of him. He warned that AI scams could become the growth industry of all time.
+
+And this November, the S&P 500 and the Nasdaq had their worst November since 2008. Nvidia fell about a quarter in a single month.

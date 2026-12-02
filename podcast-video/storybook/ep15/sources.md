@@ -43,3 +43,16 @@ Podcast (transcribed with Whisper from the RSS audio; transcript kept locally in
 - 2013 letter: wife's trust, 90% low-cost S&P 500 index fund, 10% short-term government bonds | Berkshire 2013 shareholder letter | https://www.berkshirehathaway.com/letters/2013ltr.pdf
 - Returns from secular peaks vs troughs differ widely | TIP810 88:41-89:08
 - Episode length ~90+ minutes ("90-minute conversation") | TIP810 RSS duration 5929 s (~99 min)
+
+## Countdown additions (warnings that came true)
+- Newspapers: Buffett lamented the decline as the internet took revenue; Berkshire sold its newspaper business to Lee Enterprises for $140 million (Jan 29 2020) | CNBC | https://www.cnbc.com/2020/01/29/warren-buffetts-berkshire-hathaway-to-sell-newspaper-business-for-140-million.html ; Axios https://www.axios.com/2020/01/29/warren-buffett-newspapers-berkshire-hathaway-lee-enterprises ; Morris on MIB 39:40 ("greatest businesses are newspapers ... greatly changed or gone")
+- "dozens of them": 31 dailies and 49 weeklies in the sale | Reuters via Yahoo | https://finance.yahoo.com/news/warren-buffett-gives-newspapers-berkshire-170611827.html
+- The bet: 2007, $1 million, S&P 500 index fund vs hedge funds (Protégé) over 10 years; index ~7.1% a year vs ~2.2% | Fortune Dec 30 2017 | https://fortune.com/2017/12/30/warren-buffett-million-dollar-bet/ ; CNN Money https://money.cnn.com/2018/02/24/investing/warren-buffett-annual-letter-hedge-fund-bet/index.html
+- 2002 letter: derivatives are "financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal" | CNN Money Mar 2003 | https://money.cnn.com/2003/03/10/pf/investing/buffett/index.htm ; NPR https://www.npr.org/2003/03/07/1185867/warren-buffetts-letter-to-shareholders
+- Six years later (2008): derivatives at the center of the financial crisis | St. Louis Fed, Ask an Economist, April 2009 | https://www.stlouisfed.org/publications/regional-economist/april-2009/ask-an-economist
+- "Buy American. I Am." NYT op-ed, Oct 16-17 2008; "be fearful when others are greedy, and be greedy when others are fearful" | NBC News/AP | https://www.nbcnews.com/news/amp/wbna27235731
+- Market fell roughly another 30% after it | Morris/Ritholtz, Masters in Business 50:04-50:50 ("down another 30%")
+- Stocks bought then multiplied many times over (S&P 500 roughly 11.6-fold with dividends) | Motley Fool via Webull | https://www.webull.com/news/15749931633026048
+- Alex Morris, author of "Buffett and Munger Unscripted" (Berkshire annual meetings) | Masters in Business, Aug 21 2026 | Bloomberg Masters in Business feed
+- Early 2010s: never the confidence in Apple or Google that they had in IBM; Munger: Apple too hard; Apple later one of the greatest investments, IBM not a good one | MIB 37:01-37:42 (Morris)
+- AI scams could be "the growth industry of all time" (2024 meeting) | Fortune/The Standard coverage | https://www.thestandard.com.hk/finance/article/62499/Buffett-warns-of-AI-scams
