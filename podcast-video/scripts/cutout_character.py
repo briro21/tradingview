@@ -14,10 +14,13 @@ from scipy import ndimage
 
 def cut(src, dst):
     im = np.asarray(Image.open(src).convert("RGB")).astype(int)
-    mx, mn = im.max(2), im.min(2)
     corner = np.median(np.concatenate([im[:20, :20].reshape(-1, 3), im[-20:, -20:].reshape(-1, 3)]), 0)
-    bgv = corner.max()
-    bgish = (mx - mn < 16) & (mx > bgv - 45) & (mx < bgv + 9)   # the grey and its shadow, not the white outline
+    # background = the corner colour (grey or a pale tint) and its drop shadow: same hue, at most ~45
+    # levels darker; the white outline is brighter than the background, so it is kept
+    lum, blum = im.sum(2) / 3, corner.sum() / 3
+    scale = np.clip(lum / max(blum, 1), 0.0, 2.0)[..., None]
+    hue_dist = np.abs(im - corner[None, None, :] * scale).max(2)
+    bgish = (hue_dist < 14) & (lum > blum - 45) & (lum < blum + 9)
     lab, _ = ndimage.label(bgish)
     h, w = bgish.shape
     ids = {lab[0, 0], lab[0, w - 1], lab[h - 1, 0], lab[h - 1, w - 1]} - {0}
