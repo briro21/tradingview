@@ -309,7 +309,7 @@ const S06: Beat[] = [
   { at: "Part six. What it means", items: titleArt("PART 6", "WHAT IT MEANS FOR YOU", "scene_part_you") },
   {
     at: "Buffett's advice to most people",
-    items: [SCENE("scene_index_fund"), BUFFETT("confident"), H("his 2013 letter", 1100, 260, { size: 52, at: "2013" }), H("his own wife's trust", 1100, 600, { size: 46, at: "wife's trust" }), T("A LOW-COST", 1100, 370, { size: 96 }), T("S&P 500 FUND", 1100, 480, { size: 96, color: red, at: "index fund" })],
+    items: [SCENE("scene_index_fund", { dim: 0.6 }), BUFFETT("confident"), H("his 2013 letter", 1100, 260, { size: 52, at: "2013" }), H("his own wife's trust", 1100, 600, { size: 46, at: "wife's trust" }), T("A LOW-COST", 1100, 370, { size: 96 }), T("S&P 500 FUND", 1100, 480, { size: 96, color: red, at: "index fund" })],
   },
   {
     at: "But Bloomstran's numbers are a",
