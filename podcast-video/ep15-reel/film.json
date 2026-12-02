@@ -1,0 +1,54 @@
+{
+ "title": "Buffett's warnings",
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 15,
+ "date": "Dec 2026",
+ "endscreen": 2,
+ "targetDurationSeconds": 700,
+ "endVideos": [],
+ "duration": 653.033,
+ "nexts": [
+  [
+   45,
+   "COMING UP",
+   "the $1 million bet against Wall Street"
+  ],
+  [
+   125,
+   "NEXT",
+   "the crashes he saw coming"
+  ],
+  [
+   215,
+   "COMING UP",
+   "warning #1: the AI bubble"
+  ],
+  [
+   310,
+   "NEXT",
+   "the AI bill, by the numbers"
+  ],
+  [
+   400,
+   "COMING UP",
+   "why he sat on $377 billion"
+  ],
+  [
+   500,
+   "NEXT",
+   "when Buffett was wrong"
+  ],
+  [
+   570,
+   "STILL TO COME",
+   "what it means for you"
+  ]
+ ],
+ "ctaAt": 112,
+ "cta": "One story at a time"
+}
