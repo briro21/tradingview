@@ -1,0 +1,13 @@
+Part two. The promises.
+
+According to Zitron's reading of Anthropic's IPO filing, the company has about $518 billion in compute commitments. About $413 billion of that is non-cancellable. That includes about $252 billion with Microsoft, Google and Amazon, and about $161 billion in chip lease obligations tied to Broadcom.
+
+One of the Broadcom deals, he says, is a $35 billion loan package from private credit giants like Apollo and Blackstone, where Anthropic is only responsible for about $5 billion if it fails. The rest, in his reading, lands on Broadcom. That's how the risk escapes into the rest of the market.
+
+Compare that with revenue of about $11.5 billion in its latest quarter. Even in a world where Anthropic becomes profitable, Zitron asks, how does it pay bills of a hundred billion dollars or more a year? Not from revenue, he argues, but from debt.
+
+And here is the part he says isn't discussed with enough alarm. Those payments are not just Anthropic's problem. They are part of what analysts expect Google, Amazon and Microsoft to earn in the future. That's what he calls counterparty risk. If the customer can't pay, the supplier's future revenue shrinks too.
+
+Zitron also points to something Anthropic's own chief executive said. In February, Dario Amodei told the podcaster Dwarkesh Patel that if he misjudged how much compute to buy, the company could go bankrupt. Zitron admits he is paraphrasing, but says it's close.
+
+So if the startups are this exposed, why do the tech giants still look so profitable?

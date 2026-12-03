@@ -1,0 +1,13 @@
+Part one. The run rate.
+
+When an AI company says its revenue just jumped, it usually quotes a number called annualized run rate. Zitron explained it on the podcast Monetary Matters. You take one period of sales, a month or even a day, and multiply it to a full year.
+
+That isn't useless, he says, but it's dangerous. These companies never define it. And a lot of AI sales come from usage, people calling the model through an API, which can rise and fall from month to month. Annualizing that, he argues, makes a volatile business look like a contract.
+
+His example is Anthropic. In the second quarter of this year, its annualized run rate was about $48 billion. Its actual revenue for those three months was about $11.5 billion. Zitron calls the gap between those two numbers directly deceptive. He also cites a report, passed on by investors, that Anthropic's July run rate of $65 billion came from taking a single day, July 31st, and multiplying it by 365.
+
+To be fair, the real revenue is growing fast. Anthropic's quarterly revenue more than doubled, from $4.8 billion in the first quarter to $11.5 billion in the second. All Zitron says he wants is transparency.
+
+If you want stories like this explained, subscribe now.
+
+But revenue is only half of it. The bigger number is what these companies have promised to spend.

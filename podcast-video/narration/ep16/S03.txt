@@ -1,0 +1,13 @@
+Part three. The depreciation question.
+
+The answer starts with a basic accounting rule. When a company spends billions on chips and data centers, the cost doesn't hit profits all at once. It is spread out over the years the equipment is expected to earn money. That's depreciation.
+
+Analyst Gil Luria of D.A. Davidson explained the problem on Alex Kantrowitz's Big Technology podcast, in November 2025. A few years ago, he says, accountants agreed with companies like Microsoft and Amazon that their chips could earn revenue for about five or six years. So the cost is spread over five or six years, which makes each year look more profitable.
+
+But Nvidia now releases a much better chip every year. If you asked the accountants today, Luria says, they would probably answer three years, not five or six. And his point is that a working chip is not the same as an earning chip. A five-year-old chip that still runs, but earns 1% of what it used to, is, in his words, by all intents and purposes worthless.
+
+He puts numbers on the risk. A data center might rent out a GPU for $4 an hour today. In three years, the same GPU might only fetch 40 cents an hour, and then the data center may not cover its own operating costs.
+
+On the same show, Kantrowitz read a post from investor Michael Burry, of The Big Short. Burry estimated that the big cloud companies will understate depreciation by $176 billion from 2026 to 2028, and that by 2028, Oracle's earnings would be overstated by about 27% and Meta's by about 21%. Those are Burry's estimates, not audited figures. Luria said Burry is "spot on."
+
+So who gets hurt if the accountants change their minds?

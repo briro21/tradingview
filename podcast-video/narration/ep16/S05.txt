@@ -1,0 +1,9 @@
+Part five. The other side.
+
+There are serious counterarguments. On the same Big Technology episode, Kantrowitz read a rebuttal from Jordan Nanos of SemiAnalysis. He argues there is basically no precedent for these chips wearing out in two or three years. Hardware contracts commonly run three to five years, and extended warranties reach six to seven.
+
+Scilipoti himself is careful. "No one's doing anything bad," he says. "No one's cheating." His point is that these are the same symptoms he saw 25 years ago, and that nothing means anything, until it means something.
+
+And the demand is real. Anthropic's actual revenue more than doubled in a single quarter. Even Luria, the skeptic, says the biggest tech companies can absorb faster depreciation.
+
+The disagreement is not about whether AI is useful. It's about how long the equipment will pay for itself, and who is holding the debt if it doesn't.

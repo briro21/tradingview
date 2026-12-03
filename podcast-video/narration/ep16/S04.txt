@@ -1,0 +1,11 @@
+Part four. Who gets hurt.
+
+Luria draws a clear line. Microsoft, Amazon and Google, he says, can handle a shorter chip life. The companies he worries about are the ones building data centers with borrowed money, like Oracle and CoreWeave. If their chips only earn for three years, he says, their profits would fall dramatically, and they might not be able to raise money again.
+
+His finance lesson is simple. Debt is meant for predictable cash, like a mortgage backed by a house and a salary. Speculation is meant for equity. When you mix them up, he says, you get in trouble.
+
+And he points to the promises behind the borrowing. In late 2025, OpenAI had commitments that he added up to about $1.4 trillion, including $300 billion with Oracle, $200 billion with Microsoft, $38 billion with Amazon and $25 billion with CoreWeave, from a company he expected to make perhaps $15 billion of revenue that year.
+
+Forensic accountant Anthony Scilipoti, on The Knowledge Project, says he has seen this pattern before. In 2000, his firm wrote a sell report on Nortel when people thought they were crazy. Back then, telecom suppliers like Nortel and Lucent lent money to their own customers so those customers could buy their equipment. When the money stopped, the customers failed, and so did the suppliers.
+
+Today, he notes, Nvidia invests in OpenAI and sells it chips. Microsoft invests in OpenAI and sells it cloud services. Nvidia also invested in CoreWeave, which buys its chips. In his words, "it's all circular." And he adds a warning about how these deals show up in the numbers. Each one can be too small to matter on Nvidia's balance sheet, so it barely gets disclosed. The risk, he says, comes when hundreds of them add up.
