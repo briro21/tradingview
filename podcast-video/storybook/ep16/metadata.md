@@ -3,7 +3,7 @@
 ## Title options
 1. Anthropic's $80 Billion Loss, Explained: Ed Zitron on Where AI's Real Costs Hide
 2. Anthropic Lost $80 Billion in Six Months. Ed Zitron Says Look at the Fine Print
-3. Ed Zitron on Anthropic's $80B Loss, AI Run Rates and the Chip Depreciation Problem
+3. AI Run Rates, Chip Depreciation and Anthropic's $80B Loss: Ed Zitron Explains
 
 ## Description (with chapters)
 ```
@@ -70,6 +70,6 @@ Test & Compare: A + B
 - [x] not financial advice
 - [x] independent-summary wording
 - [x] guest name in every title
-- [ ] event/question leads (guest not first)
+- [x] event/question leads (guest not first)
 - [x] no accusation stated as fact in titles
 - [x] titles <= 100 characters
