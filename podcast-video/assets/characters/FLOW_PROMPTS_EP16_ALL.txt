@@ -1,0 +1,94 @@
+EP16 Google Flow prompts. Each prompt starts with the exact file name to save. Background colours: Ed Zitron = YELLOW, Gil Luria = BLUE, Anthony Scilipoti = GREEN.
+Characters 1:1 (make *_neutral first with a public photo as ingredient; the other expressions use the neutral image). Scenes 16:9, no ingredient. Send everything in one message or a zip.
+
+===== 1. ed_zitron_neutral.png | 1:1 | ingredient: a public photo of Ed Zitron =====
+Save the generated image with the exact file name: ed_zitron_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Ed Zitron, tech writer and podcast host), keeping his face, hair, beard if any, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 2. ed_zitron_smug.png | 1:1 | ingredient: ed_zitron_neutral.png =====
+Save the generated image with the exact file name: ed_zitron_smug.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face and shoulders. Expression: a knowing, skeptical half-smile, one eyebrow raised, like he has found something in the fine print. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 3. ed_zitron_worried.png | 1:1 | ingredient: ed_zitron_neutral.png =====
+Save the generated image with the exact file name: ed_zitron_worried.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face and shoulders. Expression: serious and concerned, eyebrows drawn together, mouth in a flat line. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 4. gil_luria_neutral.png | 1:1 | ingredient: a public photo of Gil Luria (D.A. Davidson) =====
+Save the generated image with the exact file name: gil_luria_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Gil Luria, Wall Street technology analyst), keeping his face, hair, beard if any, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale sky-blue (#D6E4F0) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 5. gil_luria_confident.png | 1:1 | ingredient: gil_luria_neutral.png =====
+Save the generated image with the exact file name: gil_luria_confident.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face and shoulders. Expression: confident and matter-of-fact, a slight closed-mouth smile. Respectful, not a caricature. Plain flat pale sky-blue (#D6E4F0) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 6. anthony_scilipoti_neutral.png | 1:1 | ingredient: a public photo of Anthony Scilipoti (Veritas Investment Research) =====
+Save the generated image with the exact file name: anthony_scilipoti_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Anthony Scilipoti, forensic accountant), keeping his face, hair, beard if any, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale mint-green (#D9EAD3) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and thoughtful, mouth closed.
+
+===== 7. anthony_scilipoti_confident.png | 1:1 | ingredient: anthony_scilipoti_neutral.png =====
+Save the generated image with the exact file name: anthony_scilipoti_confident.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face and shoulders. Expression: confident and warm, a slight knowing smile. Respectful, not a caricature. Plain flat pale mint-green (#D9EAD3) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 8. scene_fine_print.png | 16:9 | opening: the fine print =====
+Save the generated image with the exact file name: scene_fine_print.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A large financial report lying open on a dark desk, a magnifying glass over a tiny footnote at the bottom of the page glowing yellow. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 9. scene_iceberg_loss.png | 16:9 | $80.7B loss, $72B non-cash =====
+Save the generated image with the exact file name: scene_iceberg_loss.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: An iceberg in a dark sea, a small tip above the water and a huge pale shape below the surface made of paper ledger sheets. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 10. bg_meter_x12.png | 16:9 | Part 1 run rate chart =====
+Save the generated image with the exact file name: bg_meter_x12.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A single calendar page on the far left multiplied into a long row of faint paper copies stretching to the right along the bottom edge. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 11. scene_one_day_x365.png | 16:9 | 'one day x 365' =====
+Save the generated image with the exact file name: scene_one_day_x365.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: One small glowing day on a wall calendar, with hundreds of faint copies of it fanning out across the wall like a deck of cards. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 12. scene_promise_chain.png | 16:9 | Part 2 the promises =====
+Save the generated image with the exact file name: scene_promise_chain.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A long heavy paper chain stretching from a small glowing chip on the left to three huge dark cloud-shaped buildings on the right. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 13. bg_contracts_stack.png | 16:9 | $518B commitments chart =====
+Save the generated image with the exact file name: bg_contracts_stack.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Tall stacks of sealed contracts along the left and right edges, a few marked with wax seals, dark floor at the bottom. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 14. scene_domino_suppliers.png | 16:9 | counterparty risk =====
+Save the generated image with the exact file name: scene_domino_suppliers.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A row of dominoes from small to giant, the small first one starting to tip toward three huge dominoes shaped like data centers. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 15. scene_gpu_aging.png | 16:9 | Part 3 depreciation =====
+Save the generated image with the exact file name: scene_gpu_aging.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A row of graphics cards on a shelf from new and glowing on the left to dusty and dim on the right, an hourglass beside them. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 16. bg_server_hall.png | 16:9 | depreciation charts =====
+Save the generated image with the exact file name: bg_server_hall.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A data center hall in perspective with rows of server racks along the left and right edges, small yellow status lights. This is a BACKGROUND behind an animated chart: keep the whole centre of the frame plain, dark and empty; put the details only along the bottom edge and the far left and right edges, low contrast and calm.
+
+===== 17. scene_price_drop_tag.png | 16:9 | $4 an hour to 40 cents =====
+Save the generated image with the exact file name: scene_price_drop_tag.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A glowing graphics card with a large paper price tag hanging from it, the tag torn and fluttering down. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 18. scene_big_short_burry.png | 16:9 | Michael Burry's estimate =====
+Save the generated image with the exact file name: scene_big_short_burry.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A lone dark office at night with a single desk lamp, a wall covered in pinned charts and red string, an empty chair. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 19. scene_debt_bridge.png | 16:9 | Part 4 debt vs equity =====
+Save the generated image with the exact file name: scene_debt_bridge.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A paper house on solid ground on the left and a paper data center on a thin crumbling bridge of banknotes on the right, over a dark gap. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 20. scene_circular_money.png | 16:9 | 'it's all circular' =====
+Save the generated image with the exact file name: scene_circular_money.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Three paper buildings in a triangle with glowing arrows of money and chips flowing in a circle between them. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 21. scene_telecom_2000.png | 16:9 | Nortel and Lucent, 2000 =====
+Save the generated image with the exact file name: scene_telecom_2000.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Old telecom towers and coils of fiber-optic cable lying abandoned in a field at dusk, a few broken cables glowing faintly. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 22. scene_warranty_shield.png | 16:9 | Part 5 the other side =====
+Save the generated image with the exact file name: scene_warranty_shield.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A graphics card resting safely under a paper shield with a ribbon seal, steady warm light. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 23. scene_two_paths.png | 16:9 | what it means for you =====
+Save the generated image with the exact file name: scene_two_paths.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A road splitting into two paths at night, one lit by street lamps toward a city, one dark toward a cliff edge, a signpost in the middle with blank boards. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
