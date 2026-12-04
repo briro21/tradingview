@@ -34,3 +34,9 @@ Podcasts (transcribed with Whisper from the RSS audio; transcripts kept locally 
 - Immaterial to Nvidia's balance sheet so little disclosure; risk over hundreds of transactions | KP 34:15-35:08
 - Jordan Nanos (SemiAnalysis): no precedent for chips wearing out in 2-3 years; contracts 3-5 years; warranties 6-7 years | BT 25:40-26:02
 - "No one's doing anything bad. No one's cheating." Same symptoms as 25 years ago; "Nothing means anything until it means something" | KP 32:16-32:28
+
+## Anthropic H1 2026 (press reporting on the amended S-1; verify against EDGAR before upload)
+- Net loss H1 2026 $80.7 billion (WSJ, Oct 20 2026, via Ground News) | https://ground.news/daily-briefing/anthropic-logged-net-loss-of-over-80-billion-in-first-half-of-2026-wsj-reports_906140
+- About $72 billion ($72.4B) non-cash fair-value charge on convertible notes and SAFEs | https://leverageshares.com/us/insights/anthropic-net-loss/ ; https://www.sentisight.ai/anthropic-80-7-billion-net-loss-explained/
+- Operating loss about $693 million; revenue about $16.3 billion ($16,286 million) | https://appauxin.com/anthropic-ipo-draft-s1-loss/ ; https://www.vlsi.kr/en/anthropic-s1-semiconductor-demand-deep-dive-en/
+- 2025: spent $2.75 to make $1 | MM Oct 00:54 (Zitron)
