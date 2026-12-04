@@ -9,9 +9,10 @@ AI Run Rates, Chip Depreciation and Anthropic's $80B Loss: Ed Zitron Explains
 Ed Zitron
 
 === THUMBNAIL ===
-Main: thumbnails/ep16/A.png  ("$80B LOSS?" with Ed Zitron)
-Test & Compare: A + B
-  B = thumbnails/ep16/B.png  ("$72B NEVER LEFT THE BANK")
+Main: thumbnails/ep16/flow_A.png  ("$80.7B LOSS?" Zitron + iceberg)
+Test & Compare: flow_A + flow_B
+  B = thumbnails/ep16/flow_B.png  ("$72B NEVER LEFT THE BANK", vault)
+  (old busy versions: A.png, B.png)
 
 === DESCRIPTION (copy everything between the lines) ===
 --------------------------------------------------------------------------------
