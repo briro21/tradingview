@@ -1,0 +1,1099 @@
+1
+00:00:00,000 --> 00:00:04,226
+Anthropic's IPO filing showed an $80.7 billion loss
+
+2
+00:00:04,296 --> 00:00:05,538
+in just six months.
+
+3
+00:00:06,316 --> 00:00:08,440
+But according to reporting on the filing,
+
+4
+00:00:08,638 --> 00:00:11,633
+about $72 billion of that never left the
+
+5
+00:00:11,680 --> 00:00:13,804
+bank. It was an accounting charge.
+
+6
+00:00:14,478 --> 00:00:16,602
+So which numbers in the AI boom are
+
+7
+00:00:16,637 --> 00:00:17,113
+real?
+
+8
+00:00:18,018 --> 00:00:20,422
+Ed Zitron, one of the loudest critics of
+
+9
+00:00:20,468 --> 00:00:21,420
+the AI bubble,
+
+10
+00:00:21,733 --> 00:00:23,916
+says the answer is in the fine print.
+
+11
+00:00:24,346 --> 00:00:25,344
+By his math,
+
+12
+00:00:25,379 --> 00:00:28,839
+Anthropic spent $2.75 to make every dollar in
+
+13
+00:00:28,908 --> 00:00:30,116
+2025.
+
+14
+00:00:30,603 --> 00:00:33,204
+A forensic accountant and a Wall Street analyst
+
+15
+00:00:33,274 --> 00:00:34,841
+point to the same fine print.
+
+16
+00:00:35,410 --> 00:00:37,290
+Here are the numbers they say you're not
+
+17
+00:00:37,325 --> 00:00:38,916
+supposed to look at.
+
+18
+00:00:38,967 --> 00:00:39,861
+Part one.
+
+19
+00:00:40,291 --> 00:00:41,324
+The run rate.
+
+20
+00:00:41,997 --> 00:00:44,575
+When an AI company says its revenue just
+
+21
+00:00:44,667 --> 00:00:47,942
+jumped, it usually quotes a number called annualized
+
+22
+00:00:47,988 --> 00:00:48,615
+run rate.
+
+23
+00:00:49,103 --> 00:00:52,353
+Zitron explained it on the podcast Monetary Matters.
+
+24
+00:00:52,922 --> 00:00:54,513
+You take one period of sales,
+
+25
+00:00:54,536 --> 00:00:56,138
+a month or even a day,
+
+26
+00:00:56,371 --> 00:00:58,425
+and multiply it to a full year.
+
+27
+00:00:59,192 --> 00:01:00,237
+That isn't useless,
+
+28
+00:01:00,271 --> 00:01:00,922
+he says,
+
+29
+00:01:01,351 --> 00:01:02,791
+but it's dangerous.
+
+30
+00:01:03,453 --> 00:01:05,450
+These companies never define it.
+
+31
+00:01:06,227 --> 00:01:08,178
+And a lot of AI sales come from
+
+32
+00:01:08,306 --> 00:01:08,967
+usage,
+
+33
+00:01:09,455 --> 00:01:12,230
+people calling the model through an API,
+
+34
+00:01:12,532 --> 00:01:14,726
+which can rise and fall from month to
+
+35
+00:01:14,818 --> 00:01:15,294
+month.
+
+36
+00:01:15,968 --> 00:01:17,721
+Annualizing that, he argues,
+
+37
+00:01:17,756 --> 00:01:20,333
+makes a volatile business look like a contract.
+
+38
+00:01:20,763 --> 00:01:22,377
+His example is Anthropic.
+
+39
+00:01:22,864 --> 00:01:24,629
+In the second quarter of this year,
+
+40
+00:01:24,861 --> 00:01:28,356
+its annualized run rate was about $48 billion.
+
+41
+00:01:28,716 --> 00:01:31,409
+Its actual revenue for those three months was
+
+42
+00:01:31,455 --> 00:01:33,104
+about $11.5 billion.
+
+43
+00:01:33,592 --> 00:01:35,856
+Zitron calls the gap between those two numbers
+
+44
+00:01:36,053 --> 00:01:37,179
+directly deceptive.
+
+45
+00:01:37,667 --> 00:01:39,350
+He also cites a report,
+
+46
+00:01:39,478 --> 00:01:40,929
+passed on by investors,
+
+47
+00:01:41,196 --> 00:01:44,551
+that Anthropic's July run rate of $65 billion
+
+48
+00:01:44,865 --> 00:01:46,479
+came from taking a single day,
+
+49
+00:01:46,514 --> 00:01:50,136
+July 31st, and multiplying it by 365.
+
+50
+00:01:50,810 --> 00:01:51,436
+To be fair,
+
+51
+00:01:51,460 --> 00:01:53,445
+the real revenue is growing fast.
+
+52
+00:01:53,875 --> 00:01:57,067
+Anthropic's quarterly revenue more than doubled,
+
+53
+00:01:57,265 --> 00:02:00,632
+from $4.8 billion in the first quarter to
+
+54
+00:02:00,713 --> 00:02:03,163
+$11.5 billion in the second.
+
+55
+00:02:03,836 --> 00:02:06,669
+All Zitron says he wants is transparency.
+
+56
+00:02:07,099 --> 00:02:09,049
+If you want stories like this explained,
+
+57
+00:02:09,212 --> 00:02:12,161
+subscribe now. But revenue is only half of
+
+58
+00:02:12,230 --> 00:02:12,463
+it.
+
+59
+00:02:12,822 --> 00:02:14,831
+The bigger number is what these companies have
+
+60
+00:02:14,877 --> 00:02:16,213
+promised to spend.
+
+61
+00:02:16,267 --> 00:02:18,217
+Part two. The promises.
+
+62
+00:02:18,891 --> 00:02:22,467
+According to Zitron's reading of Anthropic's IPO filing,
+
+63
+00:02:22,734 --> 00:02:27,285
+the company has about $518 billion in compute
+
+64
+00:02:27,320 --> 00:02:27,993
+commitments.
+
+65
+00:02:28,666 --> 00:02:33,217
+About $413 billion of that is non-cancellable.
+
+66
+00:02:33,705 --> 00:02:38,152
+That includes about $252 billion with Microsoft,
+
+67
+00:02:38,245 --> 00:02:39,580
+Google and Amazon,
+
+68
+00:02:39,893 --> 00:02:43,887
+and about $161 billion in chip lease obligations
+
+69
+00:02:43,957 --> 00:02:45,036
+tied to Broadcom.
+
+70
+00:02:45,605 --> 00:02:47,080
+One of the Broadcom deals,
+
+71
+00:02:47,103 --> 00:02:50,412
+he says, is a $35 billion loan package
+
+72
+00:02:50,447 --> 00:02:53,268
+from private credit giants like Apollo and Blackstone,
+
+73
+00:02:53,756 --> 00:02:56,438
+where Anthropic is only responsible for about $5
+
+74
+00:02:56,531 --> 00:02:57,738
+billion if it fails.
+
+75
+00:02:58,307 --> 00:02:59,595
+The rest, in his reading,
+
+76
+00:02:59,909 --> 00:03:01,232
+lands on Broadcom.
+
+77
+00:03:01,720 --> 00:03:03,647
+That's how the risk escapes into the rest
+
+78
+00:03:03,682 --> 00:03:04,356
+of the market.
+
+79
+00:03:04,623 --> 00:03:08,222
+Compare that with revenue of about $11.5 billion
+
+80
+00:03:08,326 --> 00:03:09,545
+in its latest quarter.
+
+81
+00:03:10,114 --> 00:03:13,110
+Even in a world where Anthropic becomes profitable,
+
+82
+00:03:13,156 --> 00:03:14,143
+Zitron asks,
+
+83
+00:03:14,503 --> 00:03:16,593
+how does it pay bills of a hundred
+
+84
+00:03:16,627 --> 00:03:18,253
+billion dollars or more a year?
+
+85
+00:03:18,926 --> 00:03:20,041
+Not from revenue,
+
+86
+00:03:20,064 --> 00:03:21,840
+he argues, but from debt.
+
+87
+00:03:22,514 --> 00:03:24,476
+And here is the part he says isn't
+
+88
+00:03:24,510 --> 00:03:25,068
+discussed
+
+89
+00:03:25,555 --> 00:03:26,647
+with enough alarm.
+
+90
+00:03:27,320 --> 00:03:30,095
+Those payments are not just Anthropic's problem.
+
+91
+00:03:30,408 --> 00:03:33,357
+They are part of what analysts expect Google,
+
+92
+00:03:33,589 --> 00:03:36,399
+Amazon and Microsoft to earn in the future.
+
+93
+00:03:36,759 --> 00:03:39,116
+That's what he calls counterparty risk.
+
+94
+00:03:39,429 --> 00:03:41,159
+If the customer can't pay,
+
+95
+00:03:41,264 --> 00:03:43,737
+the supplier's future revenue shrinks too.
+
+96
+00:03:44,642 --> 00:03:47,800
+Zitron also points to something Anthropic's own chief
+
+97
+00:03:47,869 --> 00:03:48,868
+executive said.
+
+98
+00:03:49,437 --> 00:03:53,140
+In February, Dario Amodei told the podcaster Dwarkesh
+
+99
+00:03:53,187 --> 00:03:53,698
+Patel
+
+100
+00:03:54,058 --> 00:03:56,217
+that if he misjudged how much compute to
+
+101
+00:03:56,298 --> 00:03:58,806
+buy, the company could go bankrupt.
+
+102
+00:03:59,479 --> 00:04:01,859
+Zitron admits he is paraphrasing,
+
+103
+00:04:02,057 --> 00:04:03,218
+but says it's close.
+
+104
+00:04:03,705 --> 00:04:05,737
+So if the startups are this exposed,
+
+105
+00:04:05,830 --> 00:04:08,024
+why do the tech giants still look so
+
+106
+00:04:08,105 --> 00:04:08,976
+profitable?
+
+107
+00:04:09,033 --> 00:04:09,834
+Part three.
+
+108
+00:04:10,264 --> 00:04:11,924
+The depreciation question.
+
+109
+00:04:13,166 --> 00:04:15,627
+The answer starts with a basic accounting rule.
+
+110
+00:04:16,057 --> 00:04:18,553
+When a company spends billions on chips and
+
+111
+00:04:18,600 --> 00:04:21,328
+data centers, the cost doesn't hit profits all
+
+112
+00:04:21,374 --> 00:04:21,990
+at once.
+
+113
+00:04:22,419 --> 00:04:24,137
+It is spread out over the years the
+
+114
+00:04:24,184 --> 00:04:26,134
+equipment is expected to earn money.
+
+115
+00:04:26,366 --> 00:04:27,690
+That's depreciation.
+
+116
+00:04:28,259 --> 00:04:30,105
+Analyst Gil Luria of D.A.
+
+117
+00:04:30,151 --> 00:04:33,077
+Davidson explained the problem on Alex Kantrowitz's
+
+118
+00:04:33,437 --> 00:04:35,202
+Big Technology podcast,
+
+119
+00:04:35,689 --> 00:04:37,442
+in November 2025.
+
+120
+00:04:37,930 --> 00:04:38,894
+A few years ago,
+
+121
+00:04:38,928 --> 00:04:42,772
+he says, accountants agreed with companies like Microsoft
+
+122
+00:04:42,806 --> 00:04:43,457
+and Amazon
+
+123
+00:04:43,944 --> 00:04:46,069
+that their chips could earn revenue for about
+
+124
+00:04:46,150 --> 00:04:47,566
+five or six years.
+
+125
+00:04:47,833 --> 00:04:49,923
+So the cost is spread over five or
+
+126
+00:04:49,970 --> 00:04:52,640
+six years, which makes each year look more
+
+127
+00:04:52,675 --> 00:04:53,418
+profitable.
+
+128
+00:04:53,778 --> 00:04:56,518
+But Nvidia now releases a much better chip
+
+129
+00:04:56,599 --> 00:04:57,273
+every year.
+
+130
+00:04:57,760 --> 00:04:59,327
+If you asked the accountants today,
+
+131
+00:04:59,374 --> 00:05:02,265
+Luria says, they would probably answer three years,
+
+132
+00:05:02,369 --> 00:05:03,612
+not five or six.
+
+133
+00:05:04,041 --> 00:05:06,212
+And his point is that a working chip
+
+134
+00:05:06,282 --> 00:05:07,965
+is not the same as an earning chip.
+
+135
+00:05:08,453 --> 00:05:11,042
+A five-year-old chip that still runs,
+
+136
+00:05:11,181 --> 00:05:13,794
+but earns 1% of what it used to,
+
+137
+00:05:14,154 --> 00:05:15,767
+is, in his words,
+
+138
+00:05:15,999 --> 00:05:18,519
+by all intents and purposes worthless.
+
+139
+00:05:18,879 --> 00:05:20,597
+He puts numbers on the risk.
+
+140
+00:05:21,027 --> 00:05:23,244
+A data center might rent out a GPU
+
+141
+00:05:23,314 --> 00:05:23,929
+for $4
+
+142
+00:05:24,359 --> 00:05:25,287
+an hour today.
+
+143
+00:05:25,717 --> 00:05:26,797
+In three years,
+
+144
+00:05:26,820 --> 00:05:29,420
+the same GPU might only fetch 40 cents
+
+145
+00:05:29,455 --> 00:05:31,684
+an hour, and then the data center may
+
+146
+00:05:31,765 --> 00:05:33,925
+not cover its own operating costs.
+
+147
+00:05:34,354 --> 00:05:35,539
+On the same show,
+
+148
+00:05:35,632 --> 00:05:38,604
+Kantrowitz read a post from investor Michael Burry,
+
+149
+00:05:38,801 --> 00:05:39,939
+of The Big Short.
+
+150
+00:05:40,612 --> 00:05:43,376
+Burry estimated that the big cloud companies will
+
+151
+00:05:43,469 --> 00:05:45,001
+understate depreciation
+
+152
+00:05:45,431 --> 00:05:50,075
+by $176 billion from 2026 to 2028,
+
+153
+00:05:50,504 --> 00:05:51,979
+and that by 2028,
+
+154
+00:05:52,025 --> 00:05:55,055
+Oracle's earnings would be overstated by about 27%
+
+155
+00:05:55,415 --> 00:05:57,644
+and Meta's by about 21%.
+
+156
+00:05:58,132 --> 00:05:59,653
+Those are Burry's estimates,
+
+157
+00:05:59,757 --> 00:06:01,127
+not audited figures.
+
+158
+00:06:01,487 --> 00:06:03,670
+Luria said Burry is "spot on."
+
+159
+00:06:04,030 --> 00:06:05,934
+So who gets hurt if the accountants change
+
+160
+00:06:05,969 --> 00:06:06,712
+their minds?
+
+161
+00:06:06,767 --> 00:06:08,822
+Part four. Who gets hurt.
+
+162
+00:06:09,600 --> 00:06:11,051
+Luria draws a clear line.
+
+163
+00:06:11,481 --> 00:06:13,431
+Microsoft, Amazon and Google,
+
+164
+00:06:13,466 --> 00:06:16,322
+he says, can handle a shorter chip life.
+
+165
+00:06:16,752 --> 00:06:18,725
+The companies he worries about are the ones
+
+166
+00:06:18,807 --> 00:06:20,873
+building data centers with borrowed money,
+
+167
+00:06:21,140 --> 00:06:22,847
+like Oracle and CoreWeave.
+
+168
+00:06:23,334 --> 00:06:25,726
+If their chips only earn for three years,
+
+169
+00:06:25,761 --> 00:06:28,791
+he says, their profits would fall dramatically,
+
+170
+00:06:29,151 --> 00:06:30,834
+and they might not be able to raise
+
+171
+00:06:30,881 --> 00:06:31,647
+money again.
+
+172
+00:06:32,425 --> 00:06:34,306
+His finance lesson is simple.
+
+173
+00:06:34,793 --> 00:06:37,336
+Debt is meant for predictable cash,
+
+174
+00:06:37,766 --> 00:06:39,507
+like a mortgage backed by a house and
+
+175
+00:06:39,542 --> 00:06:40,250
+a salary.
+
+176
+00:06:40,738 --> 00:06:42,793
+Speculation is meant for equity.
+
+177
+00:06:43,153 --> 00:06:44,116
+When you mix them up,
+
+178
+00:06:44,151 --> 00:06:45,985
+he says, you get in trouble.
+
+179
+00:06:46,345 --> 00:06:48,458
+And he points to the promises behind the
+
+180
+00:06:48,493 --> 00:06:49,027
+borrowing.
+
+181
+00:06:49,701 --> 00:06:51,349
+In late 2025,
+
+182
+00:06:51,419 --> 00:06:53,938
+OpenAI had commitments that he added up to
+
+183
+00:06:54,008 --> 00:06:55,598
+about $1.4 trillion,
+
+184
+00:06:56,086 --> 00:06:58,954
+including $300 billion with Oracle,
+
+185
+00:06:59,313 --> 00:07:01,612
+$200 billion with Microsoft,
+
+186
+00:07:02,042 --> 00:07:05,699
+$38 billion with Amazon and $25 billion with
+
+187
+00:07:05,745 --> 00:07:06,500
+CoreWeave,
+
+188
+00:07:06,860 --> 00:07:09,124
+from a company he expected to make perhaps
+
+189
+00:07:09,228 --> 00:07:10,459
+$15 billion
+
+190
+00:07:10,819 --> 00:07:11,853
+of revenue that year.
+
+191
+00:07:12,631 --> 00:07:14,895
+Forensic accountant Anthony Scilipoti,
+
+192
+00:07:15,022 --> 00:07:16,265
+on The Knowledge Project,
+
+193
+00:07:16,497 --> 00:07:18,621
+says he has seen this pattern before.
+
+194
+00:07:19,295 --> 00:07:21,547
+In 2000, his firm wrote a sell report
+
+195
+00:07:21,582 --> 00:07:23,730
+on Nortel when people thought they were crazy.
+
+196
+00:07:24,217 --> 00:07:28,235
+Back then, telecom suppliers like Nortel and Lucent
+
+197
+00:07:28,548 --> 00:07:30,116
+lent money to their own customers
+
+198
+00:07:30,476 --> 00:07:32,763
+so those customers could buy their equipment.
+
+199
+00:07:33,436 --> 00:07:34,527
+When the money stopped,
+
+200
+00:07:34,562 --> 00:07:35,851
+the customers failed,
+
+201
+00:07:36,048 --> 00:07:37,534
+and so did the suppliers.
+
+202
+00:07:38,103 --> 00:07:39,079
+Today, he notes,
+
+203
+00:07:39,125 --> 00:07:42,155
+Nvidia invests in OpenAI and sells it chips.
+
+204
+00:07:42,933 --> 00:07:45,847
+Microsoft invests in OpenAI and sells it cloud
+
+205
+00:07:45,917 --> 00:07:46,695
+services.
+
+206
+00:07:47,368 --> 00:07:49,887
+Nvidia also invested in CoreWeave,
+
+207
+00:07:50,201 --> 00:07:51,606
+which buys its chips.
+
+208
+00:07:52,174 --> 00:07:53,103
+In his words,
+
+209
+00:07:53,173 --> 00:07:54,647
+"it's all circular."
+
+210
+00:07:55,216 --> 00:07:57,167
+And he adds a warning about how these
+
+211
+00:07:57,202 --> 00:07:58,653
+deals show up in the numbers.
+
+212
+00:07:59,326 --> 00:08:01,218
+Each one can be too small to matter
+
+213
+00:08:01,265 --> 00:08:02,786
+on Nvidia's balance sheet,
+
+214
+00:08:03,145 --> 00:08:04,875
+so it barely gets disclosed.
+
+215
+00:08:05,363 --> 00:08:06,501
+The risk, he says,
+
+216
+00:08:06,547 --> 00:08:08,997
+comes when hundreds of them add up.
+
+217
+00:08:09,067 --> 00:08:11,273
+Part five. The other side.
+
+218
+00:08:11,761 --> 00:08:13,804
+There are serious counterarguments.
+
+219
+00:08:13,839 --> 00:08:16,300
+On the same Big Technology episode,
+
+220
+00:08:16,567 --> 00:08:19,504
+Kantrowitz read a rebuttal from Jordan Nanos of
+
+221
+00:08:19,574 --> 00:08:20,642
+SemiAnalysis.
+
+222
+00:08:21,072 --> 00:08:23,591
+He argues there is basically no precedent for
+
+223
+00:08:23,638 --> 00:08:25,541
+these chips wearing out in two or three
+
+224
+00:08:25,576 --> 00:08:26,087
+years.
+
+225
+00:08:26,516 --> 00:08:30,092
+Hardware contracts commonly run three to five years,
+
+226
+00:08:30,406 --> 00:08:33,157
+and extended warranties reach six to seven.
+
+227
+00:08:33,831 --> 00:08:35,862
+Scilipoti himself is careful.
+
+228
+00:08:36,025 --> 00:08:38,498
+"No one's doing anything bad," he says.
+
+229
+00:08:38,637 --> 00:08:40,054
+"No one's cheating."
+
+230
+00:08:40,831 --> 00:08:42,468
+His point is that these are the same
+
+231
+00:08:42,538 --> 00:08:45,208
+symptoms he saw 25 years ago,
+
+232
+00:08:45,638 --> 00:08:47,461
+and that nothing means anything,
+
+233
+00:08:47,542 --> 00:08:48,807
+until it means something.
+
+234
+00:08:49,585 --> 00:08:51,710
+And the headline losses can mislead in the
+
+235
+00:08:51,756 --> 00:08:52,859
+other direction too.
+
+236
+00:08:53,533 --> 00:08:57,863
+Of Anthropic's $80.7 billion first-half loss,
+
+237
+00:08:58,293 --> 00:09:00,998
+reporting on the filing puts the operating loss
+
+238
+00:09:01,091 --> 00:09:04,458
+at only about $693 million,
+
+239
+00:09:05,027 --> 00:09:08,382
+on about $16.3 billion of revenue.
+
+240
+00:09:08,812 --> 00:09:11,853
+The rest was mostly that non-cash accounting charge.
+
+241
+00:09:12,213 --> 00:09:13,664
+And the demand is real.
+
+242
+00:09:13,862 --> 00:09:16,741
+Anthropic's actual revenue more than doubled in a
+
+243
+00:09:16,823 --> 00:09:17,670
+single quarter.
+
+244
+00:09:18,344 --> 00:09:20,224
+Even Luria, the skeptic,
+
+245
+00:09:20,457 --> 00:09:23,417
+says the biggest tech companies can absorb faster
+
+246
+00:09:23,487 --> 00:09:24,625
+depreciation.
+
+247
+00:09:25,298 --> 00:09:27,783
+The disagreement is not about whether AI is
+
+248
+00:09:27,864 --> 00:09:28,433
+useful.
+
+249
+00:09:28,793 --> 00:09:31,033
+It's about how long the equipment will pay
+
+250
+00:09:31,103 --> 00:09:33,413
+for itself, and who is holding the debt
+
+251
+00:09:33,437 --> 00:09:34,423
+if it doesn't.
+
+252
+00:09:34,467 --> 00:09:35,431
+Part six.
+
+253
+00:09:35,791 --> 00:09:36,975
+What it means for you.
+
+254
+00:09:37,880 --> 00:09:39,668
+If you own an index fund,
+
+255
+00:09:39,935 --> 00:09:41,712
+a large share of it is now the
+
+256
+00:09:41,781 --> 00:09:43,000
+biggest tech companies,
+
+257
+00:09:43,024 --> 00:09:44,475
+and their AI spending.
+
+258
+00:09:44,962 --> 00:09:46,553
+You don't have to pick a side to
+
+259
+00:09:46,623 --> 00:09:47,760
+watch the right numbers.
+
+260
+00:09:48,248 --> 00:09:50,837
+Watch three things in the next earnings reports:
+
+261
+00:09:51,511 --> 00:09:54,030
+free cash flow after capital spending,
+
+262
+00:09:54,297 --> 00:09:57,188
+how fast depreciation is rising each quarter,
+
+263
+00:09:57,757 --> 00:10:00,416
+and whether any company shortens the useful life
+
+264
+00:10:00,450 --> 00:10:01,890
+it assigns to its servers.
+
+265
+00:10:02,563 --> 00:10:04,421
+Those numbers show what the business costs to
+
+266
+00:10:04,491 --> 00:10:05,257
+run today,
+
+267
+00:10:05,686 --> 00:10:08,252
+not what the accounting assumes about the future.
+
+268
+00:10:08,926 --> 00:10:10,597
+This is their analysis,
+
+269
+00:10:10,795 --> 00:10:12,327
+not financial advice.
+
+270
+00:10:13,001 --> 00:10:15,648
+The full podcast episodes are linked below.
+
+271
+00:10:16,321 --> 00:10:18,922
+Which long podcast should we break down next?
+
+272
+00:10:19,351 --> 00:10:20,733
+Tell us in the comments.
+
+273
+00:10:21,406 --> 00:10:23,333
+We listen to the long podcasts so you
+
+274
+00:10:23,368 --> 00:10:24,169
+don't have to.
+
+275
+00:10:24,738 --> 00:10:25,876
+Subscribe.

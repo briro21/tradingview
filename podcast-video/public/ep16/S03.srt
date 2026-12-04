@@ -1,0 +1,215 @@
+1
+00:00:00,000 --> 00:00:00,801
+Part three.
+
+2
+00:00:01,231 --> 00:00:02,891
+The depreciation question.
+
+3
+00:00:04,133 --> 00:00:06,594
+The answer starts with a basic accounting rule.
+
+4
+00:00:07,024 --> 00:00:09,520
+When a company spends billions on chips and
+
+5
+00:00:09,567 --> 00:00:12,295
+data centers, the cost doesn't hit profits all
+
+6
+00:00:12,341 --> 00:00:12,957
+at once.
+
+7
+00:00:13,386 --> 00:00:15,104
+It is spread out over the years the
+
+8
+00:00:15,151 --> 00:00:17,101
+equipment is expected to earn money.
+
+9
+00:00:17,333 --> 00:00:18,657
+That's depreciation.
+
+10
+00:00:19,226 --> 00:00:21,072
+Analyst Gil Luria of D.A.
+
+11
+00:00:21,118 --> 00:00:24,044
+Davidson explained the problem on Alex Kantrowitz's
+
+12
+00:00:24,404 --> 00:00:26,169
+Big Technology podcast,
+
+13
+00:00:26,656 --> 00:00:28,409
+in November 2025.
+
+14
+00:00:28,897 --> 00:00:29,861
+A few years ago,
+
+15
+00:00:29,895 --> 00:00:33,739
+he says, accountants agreed with companies like Microsoft
+
+16
+00:00:33,773 --> 00:00:34,424
+and Amazon
+
+17
+00:00:34,911 --> 00:00:37,036
+that their chips could earn revenue for about
+
+18
+00:00:37,117 --> 00:00:38,533
+five or six years.
+
+19
+00:00:38,800 --> 00:00:40,890
+So the cost is spread over five or
+
+20
+00:00:40,937 --> 00:00:43,607
+six years, which makes each year look more
+
+21
+00:00:43,642 --> 00:00:44,385
+profitable.
+
+22
+00:00:44,745 --> 00:00:47,485
+But Nvidia now releases a much better chip
+
+23
+00:00:47,566 --> 00:00:48,240
+every year.
+
+24
+00:00:48,727 --> 00:00:50,294
+If you asked the accountants today,
+
+25
+00:00:50,341 --> 00:00:53,232
+Luria says, they would probably answer three years,
+
+26
+00:00:53,336 --> 00:00:54,579
+not five or six.
+
+27
+00:00:55,008 --> 00:00:57,179
+And his point is that a working chip
+
+28
+00:00:57,249 --> 00:00:58,932
+is not the same as an earning chip.
+
+29
+00:00:59,420 --> 00:01:02,009
+A five-year-old chip that still runs,
+
+30
+00:01:02,148 --> 00:01:04,761
+but earns 1% of what it used to,
+
+31
+00:01:05,121 --> 00:01:06,734
+is, in his words,
+
+32
+00:01:06,966 --> 00:01:09,486
+by all intents and purposes worthless.
+
+33
+00:01:09,846 --> 00:01:11,564
+He puts numbers on the risk.
+
+34
+00:01:11,994 --> 00:01:14,211
+A data center might rent out a GPU
+
+35
+00:01:14,281 --> 00:01:14,896
+for $4
+
+36
+00:01:15,326 --> 00:01:16,254
+an hour today.
+
+37
+00:01:16,684 --> 00:01:17,764
+In three years,
+
+38
+00:01:17,787 --> 00:01:20,387
+the same GPU might only fetch 40 cents
+
+39
+00:01:20,422 --> 00:01:22,651
+an hour, and then the data center may
+
+40
+00:01:22,732 --> 00:01:24,892
+not cover its own operating costs.
+
+41
+00:01:25,321 --> 00:01:26,506
+On the same show,
+
+42
+00:01:26,599 --> 00:01:29,571
+Kantrowitz read a post from investor Michael Burry,
+
+43
+00:01:29,768 --> 00:01:30,906
+of The Big Short.
+
+44
+00:01:31,579 --> 00:01:34,343
+Burry estimated that the big cloud companies will
+
+45
+00:01:34,436 --> 00:01:35,968
+understate depreciation
+
+46
+00:01:36,398 --> 00:01:41,042
+by $176 billion from 2026 to 2028,
+
+47
+00:01:41,471 --> 00:01:42,946
+and that by 2028,
+
+48
+00:01:42,992 --> 00:01:46,022
+Oracle's earnings would be overstated by about 27%
+
+49
+00:01:46,382 --> 00:01:48,611
+and Meta's by about 21%.
+
+50
+00:01:49,099 --> 00:01:50,620
+Those are Burry's estimates,
+
+51
+00:01:50,724 --> 00:01:52,094
+not audited figures.
+
+52
+00:01:52,454 --> 00:01:54,637
+Luria said Burry is "spot on."
+
+53
+00:01:54,997 --> 00:01:56,901
+So who gets hurt if the accountants change
+
+54
+00:01:56,936 --> 00:01:57,679
+their minds?

@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,206
+Part five. The other side.
+
+2
+00:00:02,694 --> 00:00:04,737
+There are serious counterarguments.
+
+3
+00:00:04,772 --> 00:00:07,233
+On the same Big Technology episode,
+
+4
+00:00:07,500 --> 00:00:10,437
+Kantrowitz read a rebuttal from Jordan Nanos of
+
+5
+00:00:10,507 --> 00:00:11,575
+SemiAnalysis.
+
+6
+00:00:12,005 --> 00:00:14,524
+He argues there is basically no precedent for
+
+7
+00:00:14,571 --> 00:00:16,474
+these chips wearing out in two or three
+
+8
+00:00:16,509 --> 00:00:17,020
+years.
+
+9
+00:00:17,449 --> 00:00:21,025
+Hardware contracts commonly run three to five years,
+
+10
+00:00:21,339 --> 00:00:24,090
+and extended warranties reach six to seven.
+
+11
+00:00:24,764 --> 00:00:26,795
+Scilipoti himself is careful.
+
+12
+00:00:26,958 --> 00:00:29,431
+"No one's doing anything bad," he says.
+
+13
+00:00:29,570 --> 00:00:30,987
+"No one's cheating."
+
+14
+00:00:31,764 --> 00:00:33,401
+His point is that these are the same
+
+15
+00:00:33,471 --> 00:00:36,141
+symptoms he saw 25 years ago,
+
+16
+00:00:36,571 --> 00:00:38,394
+and that nothing means anything,
+
+17
+00:00:38,475 --> 00:00:39,740
+until it means something.
+
+18
+00:00:40,518 --> 00:00:42,643
+And the headline losses can mislead in the
+
+19
+00:00:42,689 --> 00:00:43,792
+other direction too.
+
+20
+00:00:44,466 --> 00:00:48,796
+Of Anthropic's $80.7 billion first-half loss,
+
+21
+00:00:49,226 --> 00:00:51,931
+reporting on the filing puts the operating loss
+
+22
+00:00:52,024 --> 00:00:55,391
+at only about $693 million,
+
+23
+00:00:55,960 --> 00:00:59,315
+on about $16.3 billion of revenue.
+
+24
+00:00:59,745 --> 00:01:02,786
+The rest was mostly that non-cash accounting charge.
+
+25
+00:01:03,146 --> 00:01:04,597
+And the demand is real.
+
+26
+00:01:04,795 --> 00:01:07,674
+Anthropic's actual revenue more than doubled in a
+
+27
+00:01:07,756 --> 00:01:08,603
+single quarter.
+
+28
+00:01:09,277 --> 00:01:11,157
+Even Luria, the skeptic,
+
+29
+00:01:11,390 --> 00:01:14,350
+says the biggest tech companies can absorb faster
+
+30
+00:01:14,420 --> 00:01:15,558
+depreciation.
+
+31
+00:01:16,231 --> 00:01:18,716
+The disagreement is not about whether AI is
+
+32
+00:01:18,797 --> 00:01:19,366
+useful.
+
+33
+00:01:19,726 --> 00:01:21,966
+It's about how long the equipment will pay
+
+34
+00:01:22,036 --> 00:01:24,346
+for itself, and who is holding the debt
+
+35
+00:01:24,370 --> 00:01:25,356
+if it doesn't.
