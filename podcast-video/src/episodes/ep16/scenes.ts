@@ -25,7 +25,7 @@ const S00: Beat[] = [
   },
   {
     at: "But according to reporting on",
-    items: [SCENE("scene_iceberg_loss", { dim: 0.6 }), N(72, 1100, 300, { prefix: "~$", suffix: "B", size: 160, color: red, at: "$72 billion" }), H("never left the bank", 1100, 450, { size: 56, at: "never left the bank" }), T("AN ACCOUNTING CHARGE", 1100, 560, { size: 76, at: "accounting charge" })],
+    items: [SCENE("scene_iceberg_loss", { dim: 0.6 }), N(72, 1100, 300, { prefix: "~$", suffix: "B", size: 160, color: red, at: "$72 billion" }), H("never left the bank", 1100, 450, { size: 56, at: "never left the bank" }), T("AN ACCOUNTING CHARGE", 1100, 560, { size: 76, at: "accounting charge" }), H("Ed Zitron: where AI's real costs hide", 1100, 660, { size: 44, color: red, at: "accounting charge" })],
   },
   {
     at: "So which numbers in the",
