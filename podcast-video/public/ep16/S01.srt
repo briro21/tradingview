@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:00,894
+Part one.
+
+2
+00:00:01,324 --> 00:00:02,357
+The run rate.
+
+3
+00:00:03,030 --> 00:00:05,608
+When an AI company says its revenue just
+
+4
+00:00:05,700 --> 00:00:08,975
+jumped, it usually quotes a number called annualized
+
+5
+00:00:09,021 --> 00:00:09,648
+run rate.
+
+6
+00:00:10,136 --> 00:00:13,386
+Zitron explained it on the podcast Monetary Matters.
+
+7
+00:00:13,955 --> 00:00:15,546
+You take one period of sales,
+
+8
+00:00:15,569 --> 00:00:17,171
+a month or even a day,
+
+9
+00:00:17,404 --> 00:00:19,458
+and multiply it to a full year.
+
+10
+00:00:20,225 --> 00:00:21,270
+That isn't useless,
+
+11
+00:00:21,304 --> 00:00:21,955
+he says,
+
+12
+00:00:22,384 --> 00:00:23,824
+but it's dangerous.
+
+13
+00:00:24,486 --> 00:00:26,483
+These companies never define it.
+
+14
+00:00:27,260 --> 00:00:29,211
+And a lot of AI sales come from
+
+15
+00:00:29,339 --> 00:00:30,000
+usage,
+
+16
+00:00:30,488 --> 00:00:33,263
+people calling the model through an API,
+
+17
+00:00:33,565 --> 00:00:35,759
+which can rise and fall from month to
+
+18
+00:00:35,851 --> 00:00:36,327
+month.
+
+19
+00:00:37,001 --> 00:00:38,754
+Annualizing that, he argues,
+
+20
+00:00:38,789 --> 00:00:41,366
+makes a volatile business look like a contract.
+
+21
+00:00:41,796 --> 00:00:43,410
+His example is Anthropic.
+
+22
+00:00:43,897 --> 00:00:45,662
+In the second quarter of this year,
+
+23
+00:00:45,894 --> 00:00:49,389
+its annualized run rate was about $48 billion.
+
+24
+00:00:49,749 --> 00:00:52,442
+Its actual revenue for those three months was
+
+25
+00:00:52,488 --> 00:00:54,137
+about $11.5 billion.
+
+26
+00:00:54,625 --> 00:00:56,889
+Zitron calls the gap between those two numbers
+
+27
+00:00:57,086 --> 00:00:58,212
+directly deceptive.
+
+28
+00:00:58,700 --> 00:01:00,383
+He also cites a report,
+
+29
+00:01:00,511 --> 00:01:01,962
+passed on by investors,
+
+30
+00:01:02,229 --> 00:01:05,584
+that Anthropic's July run rate of $65 billion
+
+31
+00:01:05,898 --> 00:01:07,512
+came from taking a single day,
+
+32
+00:01:07,547 --> 00:01:11,169
+July 31st, and multiplying it by 365.
+
+33
+00:01:11,843 --> 00:01:12,469
+To be fair,
+
+34
+00:01:12,493 --> 00:01:14,478
+the real revenue is growing fast.
+
+35
+00:01:14,908 --> 00:01:18,100
+Anthropic's quarterly revenue more than doubled,
+
+36
+00:01:18,298 --> 00:01:21,665
+from $4.8 billion in the first quarter to
+
+37
+00:01:21,746 --> 00:01:24,196
+$11.5 billion in the second.
+
+38
+00:01:24,869 --> 00:01:27,702
+All Zitron says he wants is transparency.
+
+39
+00:01:28,132 --> 00:01:30,082
+If you want stories like this explained,
+
+40
+00:01:30,245 --> 00:01:33,194
+subscribe now. But revenue is only half of
+
+41
+00:01:33,263 --> 00:01:33,496
+it.
+
+42
+00:01:33,855 --> 00:01:35,864
+The bigger number is what these companies have
+
+43
+00:01:35,910 --> 00:01:37,246
+promised to spend.

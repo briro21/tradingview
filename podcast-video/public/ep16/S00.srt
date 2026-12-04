@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:04,226
+Anthropic's IPO filing showed an $80.7 billion loss
+
+2
+00:00:04,296 --> 00:00:05,538
+in just six months.
+
+3
+00:00:06,316 --> 00:00:08,440
+But according to reporting on the filing,
+
+4
+00:00:08,638 --> 00:00:11,633
+about $72 billion of that never left the
+
+5
+00:00:11,680 --> 00:00:13,804
+bank. It was an accounting charge.
+
+6
+00:00:14,478 --> 00:00:16,602
+So which numbers in the AI boom are
+
+7
+00:00:16,637 --> 00:00:17,113
+real?
+
+8
+00:00:18,018 --> 00:00:20,422
+Ed Zitron, one of the loudest critics of
+
+9
+00:00:20,468 --> 00:00:21,420
+the AI bubble,
+
+10
+00:00:21,733 --> 00:00:23,916
+says the answer is in the fine print.
+
+11
+00:00:24,346 --> 00:00:25,344
+By his math,
+
+12
+00:00:25,379 --> 00:00:28,839
+Anthropic spent $2.75 to make every dollar in
+
+13
+00:00:28,908 --> 00:00:30,116
+2025.
+
+14
+00:00:30,603 --> 00:00:33,204
+A forensic accountant and a Wall Street analyst
+
+15
+00:00:33,274 --> 00:00:34,841
+point to the same fine print.
+
+16
+00:00:35,410 --> 00:00:37,290
+Here are the numbers they say you're not
+
+17
+00:00:37,325 --> 00:00:38,916
+supposed to look at.
