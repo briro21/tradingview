@@ -1,0 +1,9 @@
+EP16 THUMBNAIL ART (Google Flow, 16:9). Text is added later by Claude, so the images must contain NO text.
+
+=== 1. thumb16_A.png  (ingredient: assets/characters/ed_zitron/worried.png) ===
+Save the generated image with the exact file name: thumb16_A.png
+YouTube thumbnail background, flat cut-paper collage style, thin white outlines, soft drop shadows, subtle paper grain. On the LEFT third: the same cut-paper character as the reference image (same man, same glasses, beard and grey jacket), large, from the chest up, looking sideways toward the right with a worried, sceptical expression. On the RIGHT two thirds: a calm dark navy sea (#101A2E) with a small iceberg tip above the water and a HUGE glowing red-orange underwater part below it, much bigger than the tip. Keep the upper-right area dark and empty (plain night sky) for big headline text. High contrast, bold simple shapes, readable at small size. No text, no numbers, no logos, no other people. 16:9, high resolution.
+
+=== 2. thumb16_B.png  (no ingredient) ===
+Save the generated image with the exact file name: thumb16_B.png
+YouTube thumbnail background, flat cut-paper collage style, thin white outlines, soft drop shadows, subtle paper grain. A heavy round bank-vault door, closed and locked, on the LEFT half, with a stack of paper banknotes safely inside visible through a small window. On the RIGHT half, a long paper receipt / ledger strip curling out of the vault and falling away, with a big red paper minus sign shape on it (no digits, no letters). Deep navy background (#101A2E) with warm yellow (#FFC83D) light on the vault. Keep the right third dark and empty for big headline text. High contrast, bold simple shapes. No text, no numbers, no logos, no people. 16:9, high resolution.
