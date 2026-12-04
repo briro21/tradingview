@@ -22,6 +22,9 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 SUBS = {"≈": "~", "≠": "isn't", "tokens isn't revenue": "tokens aren't revenue"}
 
 
+EMPTY_MAX = 0.8   # seconds the background may show alone after a cut
+
+
 def fix(s):
     for a, b in SUBS.items():
         s = s.replace(a, b)
@@ -79,6 +82,8 @@ for sid in order:
             elif it.get("at"):
                 j = find(words, it["at"], w0)
                 assert w0 <= j < w1, (sid, b["at"], it["at"])
+                if cursor - 0.15 - (off + words[j][1]) > 1.0:   # listed after a later-spoken item
+                    print(f"WARN order: {sid}.{bi} '{it['at']}' is spoken {cursor - off - words[j][1]:.1f}s before the item listed above it")
                 t = max(cursor - 0.15, off + words[j][1] - 0.06)
             else:
                 t = cursor
@@ -107,6 +112,15 @@ for sid in order:
         # the cut must open on the new image: the first unbound item is already formed as the whip lands
         if not b.get("drawn") and not part and items and not items[0].get("at") and not items[0].get("rows"):
             items[0]["t"] = round(t0 - 0.7, 3)
+        # never leave the art alone on screen: the earliest foreground element lands with the cut
+        # (rows of a chart still land on their own words; only the frame/title or first word comes early)
+        fg = [x for x in items if x["k"] != "scene" and x["t"] >= 0]
+        if fg and not b.get("drawn"):
+            # prefer the shot's hero (headline, number, chart, portrait) over a small hand-lettered line
+            hero = [x for x in fg if not (x["k"] == "text" and x.get("font") == "hand")]
+            e = min(hero or fg, key=lambda x: x["t"])
+            if e["t"] > t0 + EMPTY_MAX:
+                e["t"] = round(t0 + (0.45 if part else 0.3), 3)
         shots.append({"id": f"{sid}.{bi}", "t0": round(t0, 3), "part": part, "drawn": bool(b.get("drawn")), "items": items})
     off += tm["frames"] / 30
 

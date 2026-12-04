@@ -57,7 +57,7 @@ const S01: Beat[] = [
   },
   {
     at: "And a lot of AI",
-    items: [SCENE("bg_server_hall", { dim: 0.6 }), T("USAGE, NOT CONTRACTS", 800, 260, { size: 84, at: "usage" }), H("API calls rise and fall month to month", 800, 380, { size: 50, at: "rise and fall" }), H("annualizing it, he argues,", 800, 440, { size: 44, at: "he argues" }), T("VOLATILE ≠ RECURRING", 800, 540, { size: 90, color: red, at: "look like a contract" })],
+    items: [SCENE("bg_server_hall", { dim: 0.6 }), T("USAGE, NOT CONTRACTS", 800, 220, { size: 84, at: "usage" }), H("people calling the model through an API", 800, 310, { size: 46, at: "through an API" }), H("it can rise and fall month to month", 800, 380, { size: 46, at: "rise and fall" }), H("annualizing it, he argues,", 800, 450, { size: 44, at: "he argues" }), T("VOLATILE ≠ RECURRING", 800, 550, { size: 90, color: red, at: "look like a contract" })],
   },
   {
     at: "His example is Anthropic.",
@@ -68,10 +68,10 @@ const S01: Beat[] = [
   },
   {
     at: "He also cites a report,",
-    items: [SCENE("scene_one_day_x365"), T("ONE DAY", 800, 240, { size: 110, at: "single day" }), T("× 365", 800, 380, { size: 150, color: red, at: "365" }), H("July 31 → a \"$65 billion\" run rate, per a report he cites", 800, 520, { size: 44, at: "$65 billion" })],
+    items: [SCENE("scene_one_day_x365"), H("a report passed on by investors:", 800, 150, { size: 44, at: "passed on by investors" }), H("July run rate: \"$65 billion\"", 800, 220, { size: 52, at: "$65 billion" }), T("ONE DAY", 800, 330, { size: 110, at: "single day" }), H("July 31st", 800, 420, { size: 44, at: "July 31st" }), T("× 365", 800, 520, { size: 150, color: red, at: "365" }), H("to be fair: real revenue is growing fast", 800, 650, { size: 46, at: "growing fast" })],
   },
   {
-    at: "To be fair, the real",
+    at: "Anthropic's quarterly revenue more",
     items: [SCENE("bg_meter_x12", { dim: 0.62 }), LINE("Anthropic revenue, per quarter", [
       { label: "Q1 2026", value: 4.8, text: "$4.8B", at: "$4.8 billion" },
       { label: "Q2 2026", value: 11.5, text: "$11.5B", hi: true, at: "second" },
@@ -100,7 +100,7 @@ const S02: Beat[] = [
   },
   {
     at: "One of the Broadcom deals,",
-    items: [SCENE("scene_debt_bridge", { dim: 0.6 }), N(35, 1100, 280, { prefix: "$", suffix: "B LOANS", size: 110, at: "$35 billion" }), H("private credit: Apollo, Blackstone", 1100, 400, { size: 44, at: "Apollo" }), H("Anthropic on the hook for ~$5B", 1100, 470, { size: 46, color: red, at: "$5 billion" }), H("the rest lands on Broadcom, he says", 1100, 550, { size: 44, at: "lands on Broadcom" })],
+    items: [SCENE("scene_debt_bridge", { dim: 0.6 }), N(35, 1100, 280, { prefix: "$", suffix: "B LOANS", size: 110, at: "$35 billion" }), H("from private credit giants", 1100, 380, { size: 44, at: "private credit" }), H("like Apollo and Blackstone", 1100, 440, { size: 44, at: "Apollo" }), H("Anthropic on the hook for ~$5B", 1100, 520, { size: 46, color: red, at: "$5 billion" }), H("the rest lands on Broadcom, he says", 1100, 600, { size: 44, at: "lands on Broadcom" })],
   },
   {
     at: "Compare that with revenue of",
@@ -112,7 +112,7 @@ const S02: Beat[] = [
   },
   {
     at: "And here is the part",
-    items: [SCENE("scene_domino_suppliers"), T("COUNTERPARTY RISK", 800, 230, { size: 100, at: "counterparty risk" }), H("their payments = Google, Amazon, Microsoft's future revenue", 800, 350, { size: 42, at: "expect Google" }), H("if the customer can't pay, the supplier's revenue shrinks", 800, 440, { size: 44, color: red, at: "can't pay" })],
+    items: [SCENE("scene_domino_suppliers"), H("the part he says is", 800, 240, { size: 40, at: "part he says" }), H("\"not discussed with enough alarm\"", 800, 300, { size: 46, at: "enough alarm" }), H("not just Anthropic's problem", 800, 370, { size: 46, at: "Anthropic's problem" }), H("their payments = Google, Amazon, Microsoft's future revenue", 800, 440, { size: 40, at: "expect Google" }), H("that's what he calls counterparty risk", 800, 520, { size: 44, at: "what he calls" }), T("COUNTERPARTY RISK", 800, 130, { size: 96, color: red, at: "counterparty risk" }), H("if the customer can't pay, the supplier's revenue shrinks", 800, 600, { size: 42, at: "can't pay" })],
   },
   {
     at: "Zitron also points to something",
@@ -228,11 +228,11 @@ const S05: Beat[] = [
   { at: "Part five. The other side.", items: titleArt("PART 5", "THE OTHER SIDE", "scene_warranty_shield") },
   {
     at: "There are serious counterarguments. On",
-    items: [SCENE("scene_warranty_shield"), H("Jordan Nanos, SemiAnalysis", 1100, 240, { size: 48, at: "Jordan Nanos" }), T("NO PRECEDENT", 1100, 350, { size: 96, at: "no precedent" }), H("for chips wearing out in 2-3 years", 1100, 460, { size: 44, at: "wearing out" }), H("hardware contracts: 3-5 years", 1100, 540, { size: 44, at: "Hardware contracts" }), H("extended warranties: 6-7 years", 1100, 610, { size: 44, color: red, at: "six to seven" })],
+    items: [SCENE("scene_warranty_shield"), T("THE COUNTERARGUMENT", 1100, 150, { size: 64, at: "serious counterarguments" }), H("read on the same Big Technology episode", 1100, 220, { size: 40, at: "same Big Technology" }), H("Jordan Nanos, SemiAnalysis", 1100, 285, { size: 48, at: "Jordan Nanos" }), T("NO PRECEDENT", 1100, 380, { size: 96, at: "no precedent" }), H("for chips wearing out in 2-3 years", 1100, 470, { size: 44, at: "wearing out" }), H("hardware contracts: 3-5 years", 1100, 540, { size: 44, at: "Hardware contracts" }), H("extended warranties: 6-7 years", 1100, 610, { size: 44, color: red, at: "six to seven" })],
   },
   {
     at: "Scilipoti himself is careful.",
-    items: [SCENE("scene_telecom_2000", { dim: 0.55 }), QUOTE("No one's doing anything bad. No one's cheating.", "Anthony Scilipoti, The Knowledge Project", { at: "cheating" })],
+    items: [SCENE("scene_telecom_2000", { dim: 0.55 }), ANT("neutral"), H("Scilipoti himself is careful:", 1100, 220, { size: 46, at: "careful" }), T("\"NO ONE'S DOING", 1100, 330, { size: 80, at: "doing anything bad" }), T("ANYTHING BAD.\"", 1100, 430, { size: 80, at: "anything bad" }), T("\"NO ONE'S CHEATING.\"", 1100, 560, { size: 80, color: red, at: "cheating" })],
   },
   {
     at: "His point is that these",

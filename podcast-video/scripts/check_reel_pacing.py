@@ -76,7 +76,9 @@ def main():
                 ev.append(it["nt"])
         first = min(it["t"] for it in fg) if fg else t1
         ev = sorted(e for e in ev if s["t0"] <= e < t1)
-        ev = [max(e, first) for e in ev] + [t1]       # kinetic words fill the empty stage before `first`
+        if not s.get("drawn") and first - s["t0"] > 1.2:   # captions alone do not fill the stage
+            flags.append(f"EMPTY {mmss(s['t0'])} ({first - s['t0']:.1f}s of bare background) in {s['id']}")
+        ev = ev + [t1]
         for x, y in zip(ev, ev[1:]):
             if y - x > a.max_static:
                 flags.append(f"STATIC {mmss(x)}-{mmss(y)} ({y - x:.1f}s) in {s['id']} [{kind(s)}]")
