@@ -1,0 +1,54 @@
+{
+ "title": "Anthropic's $80B loss",
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 16,
+ "date": "Dec 2026",
+ "endscreen": 2,
+ "targetDurationSeconds": 700,
+ "endVideos": [],
+ "nexts": [
+  [
+   60,
+   "COMING UP",
+   "the $518 billion in promises"
+  ],
+  [
+   150,
+   "NEXT",
+   "why big tech still looks so profitable"
+  ],
+  [
+   235,
+   "COMING UP",
+   "the chip math nobody checks"
+  ],
+  [
+   320,
+   "NEXT",
+   "who gets hurt first"
+  ],
+  [
+   405,
+   "COMING UP",
+   "the other side of the argument"
+  ],
+  [
+   495,
+   "NEXT",
+   "what it means for your money"
+  ],
+  [
+   560,
+   "COMING UP",
+   "three numbers to watch"
+  ]
+ ],
+ "duration": 627.933,
+ "ctaAt": 110,
+ "cta": "AI money, explained"
+}
