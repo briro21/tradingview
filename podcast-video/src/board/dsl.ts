@@ -63,4 +63,12 @@ export const A = (x1: number, y1: number, x2: number, y2: number, color: string 
 };
 
 /** Gambar (mis. potret kartun narasumber di public/), muncul dari atas ke bawah. */
+/** Animated cut-paper prop: assets/props/<name>.png. enter: how it arrives; idle: how it lives on
+ *  screen; shakeAt: a spoken phrase that jolts it; glow: a pulsing halo colour. (x, y) = centre. */
+export const PROP = (
+  name: string, x: number, y: number, h: number,
+  o: Opt & { enter?: "drop" | "rise" | "pop" | "slideL" | "slideR" | "fade"; idle?: "float" | "bob" | "sway" | "pulse" | "spin" | "none";
+    shakeAt?: string; glow?: string; flip?: boolean } = {}
+): Item => ({ k: "prop", name, x, y, h, ...o });
+
 export const P = (src: string, x: number, y: number, w: number, h: number, o: Opt = {}): Item => ({ k: "image", src, x, y, w, h, ...o });

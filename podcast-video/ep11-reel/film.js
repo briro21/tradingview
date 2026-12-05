@@ -185,6 +185,7 @@ function drawItem(ctx, it, age, P, shotAge) {
   if (it.k === 'scene') return;   // drawn by cutoutBg
   if (it.k === 'expert') { drawExpert(ctx, it, age); return; }
   if (it.k === 'quote') { drawQuote(ctx, it, age); return; }
+  if (it.k === 'prop') { drawProp(ctx, it, age, shotAge); return; }
   if (it.k === 'text') {
     const col = colorOf(it.color, P);
     if (it.font === 'hand') {
@@ -566,6 +567,35 @@ function drawQuote(ctx, it, age) {
   lines.forEach((ln, j) => { const s2 = ln.slice(0, Math.max(0, left)); left -= ln.length + 1; ctx.fillText(s2, -w / 2 + pad + 40, -h / 2 + pad + 50 + j * 74); });
   ctx.font = `italic 600 40px ${UI}`; ctx.fillStyle = '#5A6275';
   if (n >= it.text.length) ctx.fillText('— ' + (it.source || ''), -w / 2 + pad + 40, h / 2 - pad + 10);
+  ctx.restore();
+}
+
+// Animated cut-paper props (PROP in the DSL): an entrance, an idle life, an optional jolt on a word.
+function drawProp(ctx, it, age, t) {
+  const img = it.img && IMGS[it.img]; if (!img) return;
+  const h = it.h * SC, w = h * img.width / img.height;
+  let dx = 0, dy = 0, rot = 0, sc = 1, alpha = 1;
+  const en = it.enter || 'pop';
+  if (en === 'drop') { const e = M.spring(age, SPRING.bouncy); dy = lerp(-(PY(it.y) + h), 0, e); rot = lerp(-0.12, 0, clamp(e)); }
+  else if (en === 'rise') { const e = E.outExpo(clamp(age / 1.0)); dy = lerp(H * 0.3, 0, e); alpha = clamp(age / 0.3); }
+  else if (en === 'slideL' || en === 'slideR') { const e = M.spring(age, SPRING.snappy); dx = lerp(en === 'slideL' ? -W * 0.7 : W * 0.7, 0, e); rot = lerp(en === 'slideL' ? -0.25 : 0.25, 0, clamp(e)); }
+  else if (en === 'fade') { alpha = clamp(age / 0.6); }
+  else { const e = M.spring(age, SPRING.bouncy); sc = lerp(0.2, 1, e); }
+  const id = it.idle || 'bob';
+  if (id === 'float') dy += 12 * SC * Math.sin(t * 1.4);
+  else if (id === 'bob') { dy += 7 * SC * Math.sin(t * 2.0); rot += 0.022 * Math.sin(t * 2.0 + 1.1); }
+  else if (id === 'sway') rot += 0.05 * Math.sin(t * 1.2);
+  else if (id === 'pulse') sc *= 1 + 0.035 * Math.sin(t * 3.2);
+  else if (id === 'spin') rot += t * 0.5;
+  if (it.st != null && NOW >= it.st) {   // jolt on its word, dying away
+    const k = NOW - it.st, d = Math.exp(-k * 3.2);
+    dx += 16 * SC * Math.sin(k * 52) * d; rot += 0.05 * Math.sin(k * 41) * d; sc *= 1 + 0.06 * d;
+  }
+  ctx.save(); ctx.globalAlpha *= alpha;
+  ctx.translate(PX(it.x) + dx, PY(it.y) + dy); ctx.rotate(rot); ctx.scale(sc * (it.flip ? -1 : 1), sc);
+  if (it.glow) { ctx.shadowColor = it.glow; ctx.shadowBlur = (46 + 22 * Math.sin(t * 2.6)) * SC; }
+  else { ctx.shadowColor = 'rgba(0,0,0,0.35)'; ctx.shadowBlur = 24 * SC; ctx.shadowOffsetY = 10 * SC; }
+  ctx.drawImage(img, -w / 2, -h / 2, w, h);
   ctx.restore();
 }
 

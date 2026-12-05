@@ -1,5 +1,5 @@
 import { Beat } from "../../board/Board";
-import { H, I, N, O, T } from "../../board/dsl";
+import { H, I, N, O, PROP, T } from "../../board/dsl";
 import { BARS, EXPERT, FLOW, LINE, QUOTE, SCENE, SHEET, TIMELINE } from "../../board/charts";
 import { theme } from "../../theme";
 
@@ -20,12 +20,26 @@ const ANT = (mood: "neutral" | "confident") => EXPERT("Anthony Scilipoti", mood,
 const S00: Beat[] = [
   {
     at: "Anthropic's IPO filing showed an",
-    drawn: true,
-    items: [SCENE("scene_iceberg_loss"), T("$80.7B LOSS?", 1100, 300, { size: 120, color: red }), H("Anthropic, six months, per its IPO filing", 1100, 440, { size: 44, at: "six months" })],
+    items: [
+      SCENE("bg_night_sea"),
+      PROP("ice_base", 1150, 600, 430, { enter: "rise", idle: "bob", glow: "rgba(255,80,40,0.9)", shakeAt: "loss" }),
+      PROP("ice_tip", 1150, 318, 150, { enter: "pop", idle: "bob" }),
+      T("$80.7B LOSS?", 480, 300, { size: 120, color: red }),
+      H("Anthropic, six months, per its IPO filing", 480, 430, { size: 44, at: "six months" }),
+    ],
   },
   {
     at: "But according to reporting on",
-    items: [SCENE("scene_iceberg_loss", { dim: 0.6 }), N(72, 1100, 300, { prefix: "~$", suffix: "B", size: 160, color: red, at: "$72 billion" }), H("never left the bank", 1100, 450, { size: 56, at: "never left the bank" }), T("AN ACCOUNTING CHARGE", 1100, 560, { size: 76, at: "accounting charge" }), H("Ed Zitron: where AI's real costs hide", 1100, 660, { size: 44, color: red, at: "accounting charge" })],
+    items: [
+      SCENE("scene_fine_print", { dim: 0.75 }),
+      PROP("vault", 400, 470, 540, { enter: "drop", idle: "none", shakeAt: "never left the bank", glow: "rgba(255,200,61,0.55)" }),
+      PROP("receipt", 1300, 620, 320, { enter: "slideR", idle: "sway", at: "the filing", shakeAt: "accounting charge" }),
+      N(72, 1120, 200, { prefix: "~$", suffix: "B", size: 150, color: red, at: "$72 billion" }),
+      H("never left the bank", 1120, 320, { size: 56, at: "never left the bank" }),
+      T("AN ACCOUNTING CHARGE", 1120, 430, { size: 72, at: "accounting charge" }),
+      
+      H("Ed Zitron: where AI's real costs hide", 1120, 520, { size: 42, color: red, at: "accounting charge" }),
+    ],
   },
   {
     at: "So which numbers in the",

@@ -102,6 +102,10 @@ for sid in order:
             if it.get("rows"):   # a rich scene opens with its frame and title right away (at most
                 # ~1 s of kinetic words), then every row lands on its own word
                 it["t"] = min(min(r["rt"] for r in it["rows"]), round(t + 0.9, 3))
+            if it.get("shakeAt"):
+                j = find(words, it["shakeAt"], w0)
+                assert w0 <= j < w1, (sid, b["at"], "shake", it["shakeAt"])
+                it["st"] = round(off + words[j][1] - 0.04, 3)
             if it.get("noteAt"):
                 j = find(words, it["noteAt"], w0)
                 assert w0 <= j < w1, (sid, b["at"], "note", it["noteAt"])
@@ -193,6 +197,13 @@ for sh in shots:
             f = _assets / f"{it['src']}.jpg"
             if not f.exists():   # art not delivered yet: plain backdrop for now, rebuild when it lands
                 print(f"  waiting for art: {sh['id']} assets/scenes/{it['src']}.jpg")
+                continue
+            it["img"] = f.name
+            images[f.name] = "assets/" + f.name
+        if it["k"] == "prop":
+            f = _assets / f"prop_{it['name']}.png"
+            if not f.exists():
+                print(f"  waiting for prop: {sh['id']} assets/props/{it['name']}.png")
                 continue
             it["img"] = f.name
             images[f.name] = "assets/" + f.name

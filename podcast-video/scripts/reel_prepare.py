@@ -28,6 +28,8 @@ for p in (ROOT / "public/thumbs").glob("photo_*.png"):
 # illustrated experts (hybrid format): assets/characters/<slug>/<mood>.png -> <reel>/assets/char_<slug>_<mood>.png
 for p in (ROOT / "assets/scenes").glob("*.jpg"):   # cut-paper scene illustrations, SCENE(name)
     shutil.copy(p, reel / "assets" / p.name)
+for p in (ROOT / "assets/props").glob("*.png"):   # animated cut-paper props, PROP(name)
+    shutil.copy(p, reel / "assets" / f"prop_{p.stem}.png")
 for p in (ROOT / "assets/characters").glob("*/*.png"):
     shutil.copy(p, reel / "assets" / f"char_{p.parent.name}_{p.stem}.png")
 
