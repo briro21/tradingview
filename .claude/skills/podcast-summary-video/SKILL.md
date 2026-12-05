@@ -269,3 +269,22 @@ one podcast guest as the main expert, our channel owns the story. Identity line:
    After 10 Days? (Scott Galloway Explains)"). UPLOAD.txt gets a `=== GUEST ===` section;
    make_metadata.py checks guest in every title, guest not first, no accusation as fact.
    Check every number in a title against sources.md (the checker can't catch a wrong number).
+
+### Art pack per episode: scenes + animated props (from Dec 5)
+The user: no shot may show the background alone waiting for text, and the screen should move,
+not just carry words. So every Flow prompt pack has three parts, each prompt opening with
+"Save the generated image with the exact file name: X.png":
+1. Characters (1:1, grey/tinted flat background, colour per person so files can be told apart).
+2. Scenes (16:9 backgrounds, assets/scenes/<name>.jpg) — leave room for text.
+3. **Props (8-12 per episode)**: one object per image, things code draws badly (GPU chip, vault,
+   coin sack, domino row, iceberg, receipt, scales, chain, gavel, server rack, paper chart, rocket),
+   same cut-paper style, thin white outline, centred, nothing else, plain light-grey #E6E6E6
+   background, no text/digits/logos, 1:1. Cut with `python3 scripts/cutout_character.py in.jpg
+   assets/props/<name>.png` (or rembg for dark backgrounds) and place with
+   `PROP(name, x, y, h, {enter, idle, shakeAt, glow, at})`:
+   enter drop | rise | pop | slideL | slideR | fade; idle float | bob | sway | pulse | spin | none;
+   shakeAt = a spoken phrase that jolts it; glow = a pulsing halo colour. Plan at least one prop
+   per part and on every number-heavy shot (props are listed in spoken order like any item).
+   Demo: Ep16 opening (iceberg, vault, receipt), out/ep16-props-demo.mp4.
+- build_data pulls each shot's hero (headline, number, chart, portrait, prop) to the cut when
+  nothing would show for >0.8 s; check_reel_pacing flags EMPTY (>1.2 s of bare background).
