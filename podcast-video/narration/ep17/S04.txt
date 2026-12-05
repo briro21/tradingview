@@ -1,0 +1,13 @@
+Part four. Burry's pattern.
+
+In late 2025, headlines said Burry had put on big bets against Palantir and Nvidia. He told Michael Lewis the reported size was wrong, but the view was real. "Palantir and NVIDIA are the two luckiest companies on the planet," he said. Neither, in his view, built a product for AI. Nvidia made graphics chips that crypto mining needed, then AI came along. "It's the same deal."
+
+His main argument is about timing. "This bubble looks an awful lot like the dotcom bubble," he said, which was really a build-out of fiber and routers. The market peaked on March 10th, 2000. But Cisco's revenue still grew 55% that year, and 17% in 2001. The spending kept going after the stocks had already turned.
+
+So Burry looks at net investment, capital spending minus depreciation, compared with the size of the economy. Every past investment mania makes a mound. And in every one, he says, the stock market peaked before the spending was even halfway done. In most cases, the spending hadn't even peaked yet.
+
+Right now, he says, the market pays companies for spending. Announce a dollar of AI capital spending, and your market value goes up about three dollars. He pointed to Oracle, up about 40% after it announced hundreds of billions of dollars in bookings it would have to build out. Larry Ellison, he noted, was briefly the richest man in the world.
+
+Where are we on that mound? Measured that way, Burry says we're "at levels of prior peaks," near the dot-com level when the Nasdaq peaked. His bet was that two years would be enough.
+
+But the people building AI see something Burry doesn't.

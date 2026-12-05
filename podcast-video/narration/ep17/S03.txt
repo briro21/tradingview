@@ -1,0 +1,13 @@
+Part three. The business bet.
+
+Kamath laid out the bull case himself, and it's about jobs, not apps. In the United States, he said, about 1% of GDP is spent on software, 13% on services, and around half is knowledge work. The big bet isn't software. It's that AI can attack human labor directly.
+
+Then he ran the numbers out loud. World GDP is about a hundred trillion dollars, roughly half of it services. If AI disrupts even 10% of that, people argue, the seven hundred billion is worth it. His verdict: "a very severe way of extrapolating stuff." It's a bet that GDP will grow faster, and he sees "no signs of it right now."
+
+Then Vijay Krishnan of Turing, a company that trains AI models with human experts, added a harder test. "Point me one Fortune 500 company," he said, "like a Pepsi or a Coke," that has meaningfully grown revenue or cut costs with AI. "If you have done neither, have you really created value at all?"
+
+There is one clear win: software. Coding teams, one guest says, can now work at about half to 60% of their old size. And Akshay Kothari of Notion says agents went from about 1% of Notion's users at the start of the year to 30% today.
+
+Businesses are also getting careful. Kothari says the mood this year went from "token maxing," everybody use AI as much as you can, to asking, within about six months, "where is all the money going?"
+
+And even the optimists, one guest noted, talk about GDP growth going up by something like a quarter of a percent, not a boom. So who's right? Burry thinks history already answered that.

@@ -1,0 +1,13 @@
+Part five. The builders' answer.
+
+Azalia Mirhoseini, co-founder of Ricursive Intelligence, says demand for AI inference is growing ten to a hundred times. Even being conservative, she says, in five years we need "10 to the power of five" more compute than we have today.
+
+And costs are collapsing. Kothari says a model he uses costs about one-twentieth of the top models, and that cheaper AI only creates more demand. "You can literally experience Jevons paradox every day," he says.
+
+On Nvidia, one of the chip designers at the table said its software moat has weakened, but that its whole ecosystem, its racks and its scale, still make it hard to beat. Asked about buying the stock: "I think Nvidia is going to do well."
+
+One guest admits the spread is uneven, citing a study where the top 1% spend ten times more on AI than the top 10%. New technology, they said, has always taken a decade or two to be absorbed.
+
+And Kothari gave the gut answer. Unlike crypto, he says, "I feel it." He can see how much the tools already do.
+
+So both sides agree the technology is real. They disagree about price, and about time. Which brings us to the signs.
