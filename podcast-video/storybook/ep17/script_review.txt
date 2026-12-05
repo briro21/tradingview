@@ -1,0 +1,88 @@
+Seven hundred billion dollars. That's how much Nikhil Kamath says is being spent on AI this year. Enterprise AI revenue? About a hundred billion. "Inherently, that math sounds off," he says.
+
+So who is paying for the AI boom, and can it last? Kamath, the co-founder of Zerodha, flew to San Francisco and put that question to four people building AI. Almost a year earlier, Michael Burry, the investor from The Big Short, told Michael Lewis why he was betting against it.
+
+Here is who they say is paying the bill, and the three signs that tell you when it stops.
+
+Part one. The gap.
+
+On his podcast, WTF is, Kamath laid out the numbers: about seven hundred billion dollars of committed spending on AI this year, against roughly a hundred billion of enterprise AI revenue.
+
+His first question was simple. Whose money is it? All this money, he said, is coming from allocation that could have gone to a whole host of industries, and is going into one bucket.
+
+Then he described what he saw in San Francisco. Twenty-year-olds whose six-month-old startups are worth a billion dollars. Investors trading shares of those startups, in his words, "like they're selling potato chips." He calls it the greater fool theory: it works as long as someone will pay more, "but it can't go on forever."
+
+If you want stories like this explained, subscribe now.
+
+Even a founder at the table agreed that raising money is now so easy it's "definitely funny money, like funny paper money."
+
+Kamath also asked the question everyone asks. "It does seem a bit circular, no?" One AI company selling to another, booking revenue from the money the other one raised.
+
+One of the founders answered: "There's definitely some of that, for sure." But, they added, "there is more than that."
+
+So if some of the money is circular, who pays for the rest? The obvious answer is you.
+
+Part two. Does the user pay?
+
+Kamath says he uses Claude and ChatGPT quite a bit, and he might pay because he can afford it. But he asked the table: would a person pay five hundred dollars a month? A thousand? Two thousand? He said he didn't know.
+
+One of the guests answered: "I'm not too bullish on assuming that the personal use cases are an infinite source of money." The real question, they said, is what a company like Zerodha would pay if AI could do most of its employees' work.
+
+Michael Burry goes further. Talking to Michael Lewis, he said most people "are getting what they want out of them right now on the free level." Only a very small percentage want to pay for a chatbot, and in his view, they won't have to, because "this is going to be commoditized."
+
+He also points at cost. Burry says he regularly runs AI queries that cost tens of dollars each. Google, he explains, made search so cheap that it could answer the roughly 85% of searches that earn nothing. AI answers are expensive, and that, he argues, is a threat to Google's golden goose.
+
+So if consumers mostly won't pay, the bill has to land on businesses. And that's exactly the bet.
+
+Part three. The business bet.
+
+Kamath laid out the bull case himself, and it's about jobs, not apps. In the United States, he said, about 1% of GDP is spent on software, 13% on services, and around half is knowledge work. The big bet isn't software. It's that AI can attack human labor directly.
+
+Then he ran the numbers out loud. World GDP is about a hundred trillion dollars, roughly half of it services. If AI disrupts even 10% of that, people argue, the seven hundred billion is worth it. His verdict: "a very severe way of extrapolating stuff." It's a bet that GDP will grow faster, and he sees "no signs of it right now."
+
+Then Vijay Krishnan of Turing, a company that trains AI models with human experts, added a harder test. "Point me one Fortune 500 company," he said, "like a Pepsi or a Coke," that has meaningfully grown revenue or cut costs with AI. "If you have done neither, have you really created value at all?"
+
+There is one clear win: software. Coding teams, one guest says, can now work at about half to 60% of their old size. And Akshay Kothari of Notion says agents went from about 1% of Notion's users at the start of the year to 30% today.
+
+Businesses are also getting careful. Kothari says the mood this year went from "token maxing," everybody use AI as much as you can, to asking, within about six months, "where is all the money going?"
+
+And even the optimists, one guest noted, talk about GDP growth going up by something like a quarter of a percent, not a boom. So who's right? Burry thinks history already answered that.
+
+Part four. Burry's pattern.
+
+In late 2025, headlines said Burry had put on big bets against Palantir and Nvidia. He told Michael Lewis the reported size was wrong, but the view was real. "Palantir and NVIDIA are the two luckiest companies on the planet," he said. Neither, in his view, built a product for AI. Nvidia made graphics chips that crypto mining needed, then AI came along. "It's the same deal."
+
+His main argument is about timing. "This bubble looks an awful lot like the dotcom bubble," he said, which was really a build-out of fiber and routers. The market peaked on March 10th, 2000. But Cisco's revenue still grew 55% that year, and 17% in 2001. The spending kept going after the stocks had already turned.
+
+So Burry looks at net investment, capital spending minus depreciation, compared with the size of the economy. Every past investment mania makes a mound. And in every one, he says, the stock market peaked before the spending was even halfway done. In most cases, the spending hadn't even peaked yet.
+
+Right now, he says, the market pays companies for spending. Announce a dollar of AI capital spending, and your market value goes up about three dollars. He pointed to Oracle, up about 40% after it announced hundreds of billions of dollars in bookings it would have to build out. Larry Ellison, he noted, was briefly the richest man in the world.
+
+Where are we on that mound? Measured that way, Burry says we're "at levels of prior peaks," near the dot-com level when the Nasdaq peaked. His bet was that two years would be enough.
+
+But the people building AI see something Burry doesn't.
+
+Part five. The builders' answer.
+
+Azalia Mirhoseini, co-founder of Ricursive Intelligence, says demand for AI inference is growing ten to a hundred times. Even being conservative, she says, in five years we need "10 to the power of five" more compute than we have today.
+
+And costs are collapsing. Kothari says a model he uses costs about one-twentieth of the top models, and that cheaper AI only creates more demand. "You can literally experience Jevons paradox every day," he says.
+
+On Nvidia, one of the chip designers at the table said its software moat has weakened, but that its whole ecosystem, its racks and its scale, still make it hard to beat. Asked about buying the stock: "I think Nvidia is going to do well."
+
+One guest admits the spread is uneven, citing a study where the top 1% spend ten times more on AI than the top 10%. New technology, they said, has always taken a decade or two to be absorbed.
+
+And Kothari gave the gut answer. Unlike crypto, he says, "I feel it." He can see how much the tools already do.
+
+So both sides agree the technology is real. They disagree about price, and about time. Which brings us to the signs.
+
+Part six. Three signs to watch.
+
+First, watch whether the market still rewards spending. Burry says a dollar of announced spending is worth three dollars of market value today. The day a company announces more spending and its stock falls, the mood has turned.
+
+Second, watch whether the spending is still climbing when stocks stop. In Burry's history, prices peaked first, and the spending kept going for another year. Rising orders at chip makers are not proof that the top is far away.
+
+Third, run Krishnan's test. Look for a normal company, a Pepsi or a Coke, that reports real revenue growth or real cost cuts from AI. Until that shows up, most of the bill is still being paid by the companies selling AI to each other.
+
+This is their analysis, not financial advice. The full podcast episodes are linked below. Which long podcast should we break down next? Tell us in the comments. We listen to the long podcasts so you don't have to. Subscribe.
+
