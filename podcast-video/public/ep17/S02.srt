@@ -1,0 +1,167 @@
+1
+00:00:00,000 --> 00:00:00,952
+Part two.
+
+2
+00:00:01,440 --> 00:00:02,752
+Does the user pay?
+
+3
+00:00:03,425 --> 00:00:06,757
+Kamath says he uses Claude and ChatGPT quite
+
+4
+00:00:06,792 --> 00:00:08,766
+a bit, and he might pay because he
+
+5
+00:00:08,812 --> 00:00:09,613
+can afford it.
+
+6
+00:00:10,043 --> 00:00:11,447
+But he asked the table:
+
+7
+00:00:12,121 --> 00:00:14,327
+would a person pay five hundred dollars a
+
+8
+00:00:14,373 --> 00:00:14,849
+month?
+
+9
+00:00:15,337 --> 00:00:16,289
+A thousand?
+
+10
+00:00:16,718 --> 00:00:17,670
+Two thousand?
+
+11
+00:00:18,344 --> 00:00:19,505
+He said he didn't know.
+
+12
+00:00:20,410 --> 00:00:21,780
+One of the guests answered:
+
+13
+00:00:21,873 --> 00:00:24,021
+"I'm not too bullish on assuming that the
+
+14
+00:00:24,091 --> 00:00:26,691
+personal use cases are an infinite source of
+
+15
+00:00:26,773 --> 00:00:27,191
+money."
+
+16
+00:00:27,759 --> 00:00:28,723
+The real question,
+
+17
+00:00:28,746 --> 00:00:29,454
+they said,
+
+18
+00:00:29,814 --> 00:00:32,229
+is what a company like Zerodha would pay
+
+19
+00:00:32,299 --> 00:00:34,436
+if AI could do most of its employees'
+
+20
+00:00:34,470 --> 00:00:34,912
+work.
+
+21
+00:00:35,817 --> 00:00:37,292
+Michael Burry goes further.
+
+22
+00:00:37,779 --> 00:00:39,184
+Talking to Michael Lewis,
+
+23
+00:00:39,230 --> 00:00:41,390
+he said most people "are getting what they
+
+24
+00:00:41,471 --> 00:00:43,062
+want out of them right now on the
+
+25
+00:00:43,108 --> 00:00:43,782
+free level."
+
+26
+00:00:44,559 --> 00:00:46,835
+Only a very small percentage want to pay
+
+27
+00:00:46,881 --> 00:00:47,787
+for a chatbot,
+
+28
+00:00:48,101 --> 00:00:49,215
+and in his view,
+
+29
+00:00:49,354 --> 00:00:50,457
+they won't have to,
+
+30
+00:00:50,887 --> 00:00:53,975
+because "this is going to be commoditized."
+
+31
+00:00:54,335 --> 00:00:55,949
+He also points at cost.
+
+32
+00:00:56,378 --> 00:00:59,176
+Burry says he regularly runs AI queries that
+
+33
+00:00:59,246 --> 00:01:00,825
+cost tens of dollars each.
+
+34
+00:01:01,394 --> 00:01:02,880
+Google, he explains,
+
+35
+00:01:03,112 --> 00:01:05,295
+made search so cheap that it could answer
+
+36
+00:01:05,365 --> 00:01:08,848
+the roughly 85% of searches that earn nothing.
+
+37
+00:01:09,521 --> 00:01:11,344
+AI answers are expensive,
+
+38
+00:01:11,576 --> 00:01:12,807
+and that, he argues,
+
+39
+00:01:12,877 --> 00:01:15,059
+is a threat to Google's golden goose.
+
+40
+00:01:15,733 --> 00:01:17,892
+So if consumers mostly won't pay,
+
+41
+00:01:18,252 --> 00:01:20,423
+the bill has to land on businesses.
+
+42
+00:01:20,621 --> 00:01:22,339
+And that's exactly the bet.

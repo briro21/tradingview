@@ -1,0 +1,199 @@
+1
+00:00:00,000 --> 00:00:02,276
+Part four. Burry's pattern.
+
+2
+00:00:03,053 --> 00:00:04,748
+In late 2025,
+
+3
+00:00:04,783 --> 00:00:07,256
+headlines said Burry had put on big bets
+
+4
+00:00:07,303 --> 00:00:09,137
+against Palantir and Nvidia.
+
+5
+00:00:09,706 --> 00:00:11,981
+He told Michael Lewis the reported size was
+
+6
+00:00:12,028 --> 00:00:12,620
+wrong,
+
+7
+00:00:12,980 --> 00:00:14,245
+but the view was real.
+
+8
+00:00:14,559 --> 00:00:17,589
+"Palantir and NVIDIA are the two luckiest companies
+
+9
+00:00:17,624 --> 00:00:19,238
+on the planet," he said.
+
+10
+00:00:19,725 --> 00:00:21,142
+Neither, in his view,
+
+11
+00:00:21,188 --> 00:00:23,243
+built a product for AI.
+
+12
+00:00:23,812 --> 00:00:27,249
+Nvidia made graphics chips that crypto mining needed,
+
+13
+00:00:27,516 --> 00:00:28,874
+then AI came along.
+
+14
+00:00:29,547 --> 00:00:31,068
+"It's the same deal."
+
+15
+00:00:31,556 --> 00:00:33,797
+His main argument is about timing.
+
+16
+00:00:34,156 --> 00:00:36,455
+"This bubble looks an awful lot like the
+
+17
+00:00:36,502 --> 00:00:38,139
+dotcom bubble," he said,
+
+18
+00:00:38,498 --> 00:00:40,658
+which was really a build-out of fiber and
+
+19
+00:00:40,704 --> 00:00:43,479
+routers. The market peaked on March 10th,
+
+20
+00:00:43,560 --> 00:00:44,536
+2000.
+
+21
+00:00:44,965 --> 00:00:48,762
+But Cisco's revenue still grew 55% that year,
+
+22
+00:00:48,959 --> 00:00:51,444
+and 17% in 2001.
+
+23
+00:00:51,931 --> 00:00:53,987
+The spending kept going after the stocks had
+
+24
+00:00:54,033 --> 00:00:56,982
+already turned. So Burry looks at net investment,
+
+25
+00:00:57,179 --> 00:00:59,908
+capital spending minus depreciation,
+
+26
+00:01:00,221 --> 00:01:02,357
+compared with the size of the economy.
+
+27
+00:01:02,926 --> 00:01:05,794
+Every past investment mania makes a mound.
+
+28
+00:01:06,224 --> 00:01:07,268
+And in every one,
+
+29
+00:01:07,292 --> 00:01:10,264
+he says, the stock market peaked before the
+
+30
+00:01:10,299 --> 00:01:12,400
+spending was even halfway done.
+
+31
+00:01:12,760 --> 00:01:13,712
+In most cases,
+
+32
+00:01:13,735 --> 00:01:15,651
+the spending hadn't even peaked yet.
+
+33
+00:01:16,324 --> 00:01:17,451
+Right now, he says,
+
+34
+00:01:17,648 --> 00:01:19,877
+the market pays companies for spending.
+
+35
+00:01:20,307 --> 00:01:22,907
+Announce a dollar of AI capital spending,
+
+36
+00:01:23,139 --> 00:01:25,462
+and your market value goes up about three
+
+37
+00:01:25,497 --> 00:01:26,100
+dollars.
+
+38
+00:01:26,588 --> 00:01:27,970
+He pointed to Oracle,
+
+39
+00:01:28,132 --> 00:01:31,279
+up about 40% after it announced hundreds of
+
+40
+00:01:31,360 --> 00:01:33,299
+billions of dollars in bookings it would have
+
+41
+00:01:33,333 --> 00:01:34,100
+to build out.
+
+42
+00:01:34,529 --> 00:01:36,108
+Larry Ellison, he noted,
+
+43
+00:01:36,248 --> 00:01:38,779
+was briefly the richest man in the world.
+
+44
+00:01:39,452 --> 00:01:40,880
+Where are we on that mound?
+
+45
+00:01:41,658 --> 00:01:42,715
+Measured that way,
+
+46
+00:01:43,074 --> 00:01:46,244
+Burry says we're "at levels of prior peaks,"
+
+47
+00:01:46,917 --> 00:01:49,785
+near the dot-com level when the Nasdaq peaked.
+
+48
+00:01:50,354 --> 00:01:52,037
+His bet was that two years would be
+
+49
+00:01:52,107 --> 00:01:55,242
+enough. But the people building AI see something
+
+50
+00:01:55,288 --> 00:01:56,101
+Burry doesn't.

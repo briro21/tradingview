@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:01,509
+Part one. The gap.
+
+2
+00:00:02,183 --> 00:00:03,262
+On his podcast,
+
+3
+00:00:03,297 --> 00:00:06,200
+WTF is, Kamath laid out the numbers:
+
+4
+00:00:06,769 --> 00:00:09,659
+about seven hundred billion dollars of committed spending
+
+5
+00:00:09,752 --> 00:00:10,948
+on AI this year,
+
+6
+00:00:11,378 --> 00:00:14,083
+against roughly a hundred billion of enterprise AI
+
+7
+00:00:14,153 --> 00:00:14,710
+revenue.
+
+8
+00:00:15,488 --> 00:00:17,206
+His first question was simple.
+
+9
+00:00:17,775 --> 00:00:18,901
+Whose money is it?
+
+10
+00:00:19,388 --> 00:00:20,236
+All this money,
+
+11
+00:00:20,271 --> 00:00:23,510
+he said, is coming from allocation that could
+
+12
+00:00:23,545 --> 00:00:25,704
+have gone to a whole host of industries,
+
+13
+00:00:25,936 --> 00:00:27,771
+and is going into one bucket.
+
+14
+00:00:28,549 --> 00:00:30,302
+Then he described what he saw in San
+
+15
+00:00:30,348 --> 00:00:31,149
+Francisco.
+
+16
+00:00:31,637 --> 00:00:35,097
+Twenty-year-olds whose six-month-old startups are worth a billion
+
+17
+00:00:35,143 --> 00:00:35,758
+dollars.
+
+18
+00:00:36,327 --> 00:00:39,276
+Investors trading shares of those startups,
+
+19
+00:00:39,636 --> 00:00:40,728
+in his words,
+
+20
+00:00:40,855 --> 00:00:42,933
+"like they're selling potato chips."
+
+21
+00:00:43,293 --> 00:00:45,743
+He calls it the greater fool theory:
+
+22
+00:00:46,103 --> 00:00:48,088
+it works as long as someone will pay
+
+23
+00:00:48,170 --> 00:00:50,875
+more, "but it can't go on forever."
+
+24
+00:00:51,780 --> 00:00:54,021
+If you want stories like this explained,
+
+25
+00:00:54,149 --> 00:00:55,472
+subscribe now.
+
+26
+00:00:55,960 --> 00:00:57,992
+Even a founder at the table agreed that
+
+27
+00:00:58,085 --> 00:01:00,070
+raising money is now so easy
+
+28
+00:01:00,558 --> 00:01:02,624
+it's "definitely funny money,
+
+29
+00:01:02,856 --> 00:01:04,168
+like funny paper money."
+
+30
+00:01:04,656 --> 00:01:07,663
+Kamath also asked the question everyone asks.
+
+31
+00:01:07,930 --> 00:01:09,474
+"It does seem a bit circular,
+
+32
+00:01:09,509 --> 00:01:10,089
+no?"
+
+33
+00:01:10,577 --> 00:01:12,980
+One AI company selling to another,
+
+34
+00:01:13,294 --> 00:01:15,430
+booking revenue from the money the other one
+
+35
+00:01:15,476 --> 00:01:16,057
+raised.
+
+36
+00:01:16,544 --> 00:01:17,926
+One of the founders answered:
+
+37
+00:01:18,193 --> 00:01:19,911
+"There's definitely some of that,
+
+38
+00:01:19,993 --> 00:01:20,758
+for sure."
+
+39
+00:01:21,188 --> 00:01:22,256
+But, they added,
+
+40
+00:01:22,279 --> 00:01:23,603
+"there is more than that."
+
+41
+00:01:24,032 --> 00:01:25,832
+So if some of the money is circular,
+
+42
+00:01:26,320 --> 00:01:27,666
+who pays for the rest?
+
+43
+00:01:28,154 --> 00:01:29,605
+The obvious answer is
+
+44
+00:01:29,965 --> 00:01:30,511
+you.
