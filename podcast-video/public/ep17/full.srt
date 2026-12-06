@@ -1,0 +1,1095 @@
+1
+00:00:00,000 --> 00:00:01,730
+Seven hundred billion dollars.
+
+2
+00:00:02,218 --> 00:00:04,725
+That's how much Nikhil Kamath says is being
+
+3
+00:00:04,795 --> 00:00:06,409
+spent on AI this year.
+
+4
+00:00:06,838 --> 00:00:08,870
+Enterprise AI revenue?
+
+5
+00:00:09,300 --> 00:00:10,635
+About a hundred billion.
+
+6
+00:00:11,204 --> 00:00:14,280
+"Inherently, that math sounds off," he says.
+
+7
+00:00:15,058 --> 00:00:17,427
+So who is paying for the AI boom,
+
+8
+00:00:17,659 --> 00:00:18,784
+and can it last?
+
+9
+00:00:19,458 --> 00:00:22,070
+Kamath, the co-founder of Zerodha,
+
+10
+00:00:22,337 --> 00:00:25,054
+flew to San Francisco and put that question
+
+11
+00:00:25,124 --> 00:00:26,900
+to four people building AI.
+
+12
+00:00:27,678 --> 00:00:29,268
+Almost a year earlier,
+
+13
+00:00:29,431 --> 00:00:32,403
+Michael Burry, the investor from The Big Short,
+
+14
+00:00:32,600 --> 00:00:35,248
+told Michael Lewis why he was betting against
+
+15
+00:00:35,294 --> 00:00:35,561
+it.
+
+16
+00:00:36,130 --> 00:00:38,104
+Here is who they say is paying the
+
+17
+00:00:38,138 --> 00:00:40,310
+bill, and the three signs that tell you
+
+18
+00:00:40,344 --> 00:00:41,331
+when it stops.
+
+19
+00:00:41,400 --> 00:00:42,909
+Part one. The gap.
+
+20
+00:00:43,583 --> 00:00:44,662
+On his podcast,
+
+21
+00:00:44,697 --> 00:00:47,600
+WTF is, Kamath laid out the numbers:
+
+22
+00:00:48,169 --> 00:00:51,059
+about seven hundred billion dollars of committed spending
+
+23
+00:00:51,152 --> 00:00:52,348
+on AI this year,
+
+24
+00:00:52,778 --> 00:00:55,483
+against roughly a hundred billion of enterprise AI
+
+25
+00:00:55,553 --> 00:00:56,110
+revenue.
+
+26
+00:00:56,888 --> 00:00:58,606
+His first question was simple.
+
+27
+00:00:59,175 --> 00:01:00,301
+Whose money is it?
+
+28
+00:01:00,788 --> 00:01:01,636
+All this money,
+
+29
+00:01:01,671 --> 00:01:04,910
+he said, is coming from allocation that could
+
+30
+00:01:04,945 --> 00:01:07,104
+have gone to a whole host of industries,
+
+31
+00:01:07,336 --> 00:01:09,171
+and is going into one bucket.
+
+32
+00:01:09,949 --> 00:01:11,702
+Then he described what he saw in San
+
+33
+00:01:11,748 --> 00:01:12,549
+Francisco.
+
+34
+00:01:13,037 --> 00:01:16,497
+Twenty-year-olds whose six-month-old startups are worth a billion
+
+35
+00:01:16,543 --> 00:01:17,158
+dollars.
+
+36
+00:01:17,727 --> 00:01:20,676
+Investors trading shares of those startups,
+
+37
+00:01:21,036 --> 00:01:22,128
+in his words,
+
+38
+00:01:22,255 --> 00:01:24,333
+"like they're selling potato chips."
+
+39
+00:01:24,693 --> 00:01:27,143
+He calls it the greater fool theory:
+
+40
+00:01:27,503 --> 00:01:29,488
+it works as long as someone will pay
+
+41
+00:01:29,570 --> 00:01:32,275
+more, "but it can't go on forever."
+
+42
+00:01:33,180 --> 00:01:35,421
+If you want stories like this explained,
+
+43
+00:01:35,549 --> 00:01:36,872
+subscribe now.
+
+44
+00:01:37,360 --> 00:01:39,392
+Even a founder at the table agreed that
+
+45
+00:01:39,485 --> 00:01:41,470
+raising money is now so easy
+
+46
+00:01:41,958 --> 00:01:44,024
+it's "definitely funny money,
+
+47
+00:01:44,256 --> 00:01:45,568
+like funny paper money."
+
+48
+00:01:46,056 --> 00:01:49,063
+Kamath also asked the question everyone asks.
+
+49
+00:01:49,330 --> 00:01:50,874
+"It does seem a bit circular,
+
+50
+00:01:50,909 --> 00:01:51,489
+no?"
+
+51
+00:01:51,977 --> 00:01:54,380
+One AI company selling to another,
+
+52
+00:01:54,694 --> 00:01:56,830
+booking revenue from the money the other one
+
+53
+00:01:56,876 --> 00:01:57,457
+raised.
+
+54
+00:01:57,944 --> 00:01:59,326
+One of the founders answered:
+
+55
+00:01:59,593 --> 00:02:01,311
+"There's definitely some of that,
+
+56
+00:02:01,393 --> 00:02:02,158
+for sure."
+
+57
+00:02:02,588 --> 00:02:03,656
+But, they added,
+
+58
+00:02:03,679 --> 00:02:05,003
+"there is more than that."
+
+59
+00:02:05,432 --> 00:02:07,232
+So if some of the money is circular,
+
+60
+00:02:07,720 --> 00:02:09,066
+who pays for the rest?
+
+61
+00:02:09,554 --> 00:02:11,005
+The obvious answer is
+
+62
+00:02:11,365 --> 00:02:11,911
+you.
+
+63
+00:02:11,967 --> 00:02:12,919
+Part two.
+
+64
+00:02:13,407 --> 00:02:14,719
+Does the user pay?
+
+65
+00:02:15,392 --> 00:02:18,724
+Kamath says he uses Claude and ChatGPT quite
+
+66
+00:02:18,759 --> 00:02:20,733
+a bit, and he might pay because he
+
+67
+00:02:20,779 --> 00:02:21,580
+can afford it.
+
+68
+00:02:22,010 --> 00:02:23,414
+But he asked the table:
+
+69
+00:02:24,088 --> 00:02:26,294
+would a person pay five hundred dollars a
+
+70
+00:02:26,340 --> 00:02:26,816
+month?
+
+71
+00:02:27,304 --> 00:02:28,256
+A thousand?
+
+72
+00:02:28,685 --> 00:02:29,637
+Two thousand?
+
+73
+00:02:30,311 --> 00:02:31,472
+He said he didn't know.
+
+74
+00:02:32,377 --> 00:02:33,747
+One of the guests answered:
+
+75
+00:02:33,840 --> 00:02:35,988
+"I'm not too bullish on assuming that the
+
+76
+00:02:36,058 --> 00:02:38,658
+personal use cases are an infinite source of
+
+77
+00:02:38,740 --> 00:02:39,158
+money."
+
+78
+00:02:39,726 --> 00:02:40,690
+The real question,
+
+79
+00:02:40,713 --> 00:02:41,421
+they said,
+
+80
+00:02:41,781 --> 00:02:44,196
+is what a company like Zerodha would pay
+
+81
+00:02:44,266 --> 00:02:46,403
+if AI could do most of its employees'
+
+82
+00:02:46,437 --> 00:02:46,879
+work.
+
+83
+00:02:47,784 --> 00:02:49,259
+Michael Burry goes further.
+
+84
+00:02:49,746 --> 00:02:51,151
+Talking to Michael Lewis,
+
+85
+00:02:51,197 --> 00:02:53,357
+he said most people "are getting what they
+
+86
+00:02:53,438 --> 00:02:55,029
+want out of them right now on the
+
+87
+00:02:55,075 --> 00:02:55,749
+free level."
+
+88
+00:02:56,526 --> 00:02:58,802
+Only a very small percentage want to pay
+
+89
+00:02:58,848 --> 00:02:59,754
+for a chatbot,
+
+90
+00:03:00,068 --> 00:03:01,182
+and in his view,
+
+91
+00:03:01,321 --> 00:03:02,424
+they won't have to,
+
+92
+00:03:02,854 --> 00:03:05,942
+because "this is going to be commoditized."
+
+93
+00:03:06,302 --> 00:03:07,916
+He also points at cost.
+
+94
+00:03:08,345 --> 00:03:11,143
+Burry says he regularly runs AI queries that
+
+95
+00:03:11,213 --> 00:03:12,792
+cost tens of dollars each.
+
+96
+00:03:13,361 --> 00:03:14,847
+Google, he explains,
+
+97
+00:03:15,079 --> 00:03:17,262
+made search so cheap that it could answer
+
+98
+00:03:17,332 --> 00:03:20,815
+the roughly 85% of searches that earn nothing.
+
+99
+00:03:21,488 --> 00:03:23,311
+AI answers are expensive,
+
+100
+00:03:23,543 --> 00:03:24,774
+and that, he argues,
+
+101
+00:03:24,844 --> 00:03:27,026
+is a threat to Google's golden goose.
+
+102
+00:03:27,700 --> 00:03:29,859
+So if consumers mostly won't pay,
+
+103
+00:03:30,219 --> 00:03:32,390
+the bill has to land on businesses.
+
+104
+00:03:32,588 --> 00:03:34,306
+And that's exactly the bet.
+
+105
+00:03:34,333 --> 00:03:35,250
+Part three.
+
+106
+00:03:35,819 --> 00:03:36,934
+The business bet.
+
+107
+00:03:37,503 --> 00:03:39,790
+Kamath laid out the bull case himself,
+
+108
+00:03:39,952 --> 00:03:41,194
+and it's about jobs,
+
+109
+00:03:41,229 --> 00:03:42,007
+not apps.
+
+110
+00:03:42,367 --> 00:03:43,424
+In the United States,
+
+111
+00:03:43,447 --> 00:03:47,058
+he said, about 1% of GDP is spent
+
+112
+00:03:47,104 --> 00:03:50,041
+on software, 13% on services,
+
+113
+00:03:50,065 --> 00:03:51,760
+and around half is knowledge work.
+
+114
+00:03:52,189 --> 00:03:54,023
+The big bet isn't software.
+
+115
+00:03:54,383 --> 00:03:57,448
+It's that AI can attack human labor directly.
+
+116
+00:03:57,936 --> 00:03:59,712
+Then he ran the numbers out loud.
+
+117
+00:04:00,200 --> 00:04:03,555
+World GDP is about a hundred trillion dollars,
+
+118
+00:04:03,787 --> 00:04:05,552
+roughly half of it services.
+
+119
+00:04:06,225 --> 00:04:09,244
+If AI disrupts even 10% of that,
+
+120
+00:04:09,604 --> 00:04:12,843
+people argue, the seven hundred billion is worth
+
+121
+00:04:12,913 --> 00:04:13,180
+it.
+
+122
+00:04:13,749 --> 00:04:17,789
+His verdict: "a very severe way of extrapolating
+
+123
+00:04:17,859 --> 00:04:18,393
+stuff."
+
+124
+00:04:18,822 --> 00:04:21,527
+It's a bet that GDP will grow faster,
+
+125
+00:04:21,760 --> 00:04:23,814
+and he sees "no signs of it right
+
+126
+00:04:23,861 --> 00:04:24,233
+now."
+
+127
+00:04:24,720 --> 00:04:27,112
+Then Vijay Krishnan of Turing,
+
+128
+00:04:27,217 --> 00:04:29,922
+a company that trains AI models with human
+
+129
+00:04:30,003 --> 00:04:32,522
+experts, added a harder test.
+
+130
+00:04:32,685 --> 00:04:35,912
+"Point me one Fortune 500 company," he said,
+
+131
+00:04:36,342 --> 00:04:38,165
+"like a Pepsi or a Coke,"
+
+132
+00:04:38,525 --> 00:04:41,206
+that has meaningfully grown revenue or cut costs
+
+133
+00:04:41,241 --> 00:04:42,123
+with AI.
+
+134
+00:04:42,611 --> 00:04:43,807
+"If you have done neither,
+
+135
+00:04:43,969 --> 00:04:46,036
+have you really created value at all?"
+
+136
+00:04:46,709 --> 00:04:48,184
+There is one clear win:
+
+137
+00:04:48,451 --> 00:04:49,287
+software.
+
+138
+00:04:50,065 --> 00:04:51,887
+Coding teams, one guest says,
+
+139
+00:04:52,120 --> 00:04:54,442
+can now work at about half to 60%
+
+140
+00:04:54,535 --> 00:04:55,580
+of their old size.
+
+141
+00:04:56,067 --> 00:04:58,796
+And Akshay Kothari of Notion says agents went
+
+142
+00:04:58,842 --> 00:05:02,314
+from about 1% of Notion's users at the
+
+143
+00:05:02,360 --> 00:05:04,740
+start of the year to 30% today.
+
+144
+00:05:05,309 --> 00:05:07,364
+Businesses are also getting careful.
+
+145
+00:05:07,933 --> 00:05:10,127
+Kothari says the mood this year went from
+
+146
+00:05:10,267 --> 00:05:11,753
+"token maxing,"
+
+147
+00:05:12,182 --> 00:05:14,934
+everybody use AI as much as you can,
+
+148
+00:05:15,294 --> 00:05:17,476
+to asking, within about six months,
+
+149
+00:05:17,616 --> 00:05:19,090
+"where is all the money going?"
+
+150
+00:05:19,578 --> 00:05:21,110
+And even the optimists,
+
+151
+00:05:21,192 --> 00:05:22,225
+one guest noted,
+
+152
+00:05:22,457 --> 00:05:25,279
+talk about GDP growth going up by something
+
+153
+00:05:25,325 --> 00:05:26,683
+like a quarter of a percent,
+
+154
+00:05:26,823 --> 00:05:27,461
+not a boom.
+
+155
+00:05:27,949 --> 00:05:28,843
+So who's right?
+
+156
+00:05:29,203 --> 00:05:31,594
+Burry thinks history already answered that.
+
+157
+00:05:31,633 --> 00:05:33,909
+Part four. Burry's pattern.
+
+158
+00:05:34,686 --> 00:05:36,381
+In late 2025,
+
+159
+00:05:36,416 --> 00:05:38,889
+headlines said Burry had put on big bets
+
+160
+00:05:38,936 --> 00:05:40,770
+against Palantir and Nvidia.
+
+161
+00:05:41,339 --> 00:05:43,614
+He told Michael Lewis the reported size was
+
+162
+00:05:43,661 --> 00:05:44,253
+wrong,
+
+163
+00:05:44,613 --> 00:05:45,878
+but the view was real.
+
+164
+00:05:46,192 --> 00:05:49,222
+"Palantir and NVIDIA are the two luckiest companies
+
+165
+00:05:49,257 --> 00:05:50,871
+on the planet," he said.
+
+166
+00:05:51,358 --> 00:05:52,775
+Neither, in his view,
+
+167
+00:05:52,821 --> 00:05:54,876
+built a product for AI.
+
+168
+00:05:55,445 --> 00:05:58,882
+Nvidia made graphics chips that crypto mining needed,
+
+169
+00:05:59,149 --> 00:06:00,507
+then AI came along.
+
+170
+00:06:01,180 --> 00:06:02,701
+"It's the same deal."
+
+171
+00:06:03,189 --> 00:06:05,430
+His main argument is about timing.
+
+172
+00:06:05,789 --> 00:06:08,088
+"This bubble looks an awful lot like the
+
+173
+00:06:08,135 --> 00:06:09,772
+dotcom bubble," he said,
+
+174
+00:06:10,131 --> 00:06:12,291
+which was really a build-out of fiber and
+
+175
+00:06:12,337 --> 00:06:15,112
+routers. The market peaked on March 10th,
+
+176
+00:06:15,193 --> 00:06:16,169
+2000.
+
+177
+00:06:16,598 --> 00:06:20,395
+But Cisco's revenue still grew 55% that year,
+
+178
+00:06:20,592 --> 00:06:23,077
+and 17% in 2001.
+
+179
+00:06:23,564 --> 00:06:25,620
+The spending kept going after the stocks had
+
+180
+00:06:25,666 --> 00:06:28,615
+already turned. So Burry looks at net investment,
+
+181
+00:06:28,812 --> 00:06:31,541
+capital spending minus depreciation,
+
+182
+00:06:31,854 --> 00:06:33,990
+compared with the size of the economy.
+
+183
+00:06:34,559 --> 00:06:37,427
+Every past investment mania makes a mound.
+
+184
+00:06:37,857 --> 00:06:38,901
+And in every one,
+
+185
+00:06:38,925 --> 00:06:41,897
+he says, the stock market peaked before the
+
+186
+00:06:41,932 --> 00:06:44,033
+spending was even halfway done.
+
+187
+00:06:44,393 --> 00:06:45,345
+In most cases,
+
+188
+00:06:45,368 --> 00:06:47,284
+the spending hadn't even peaked yet.
+
+189
+00:06:47,957 --> 00:06:49,084
+Right now, he says,
+
+190
+00:06:49,281 --> 00:06:51,510
+the market pays companies for spending.
+
+191
+00:06:51,940 --> 00:06:54,540
+Announce a dollar of AI capital spending,
+
+192
+00:06:54,772 --> 00:06:57,095
+and your market value goes up about three
+
+193
+00:06:57,130 --> 00:06:57,733
+dollars.
+
+194
+00:06:58,221 --> 00:06:59,603
+He pointed to Oracle,
+
+195
+00:06:59,765 --> 00:07:02,912
+up about 40% after it announced hundreds of
+
+196
+00:07:02,993 --> 00:07:04,932
+billions of dollars in bookings it would have
+
+197
+00:07:04,966 --> 00:07:05,733
+to build out.
+
+198
+00:07:06,162 --> 00:07:07,741
+Larry Ellison, he noted,
+
+199
+00:07:07,881 --> 00:07:10,412
+was briefly the richest man in the world.
+
+200
+00:07:11,085 --> 00:07:12,513
+Where are we on that mound?
+
+201
+00:07:13,291 --> 00:07:14,348
+Measured that way,
+
+202
+00:07:14,707 --> 00:07:17,877
+Burry says we're "at levels of prior peaks,"
+
+203
+00:07:18,550 --> 00:07:21,418
+near the dot-com level when the Nasdaq peaked.
+
+204
+00:07:21,987 --> 00:07:23,670
+His bet was that two years would be
+
+205
+00:07:23,740 --> 00:07:26,875
+enough. But the people building AI see something
+
+206
+00:07:26,921 --> 00:07:27,734
+Burry doesn't.
+
+207
+00:07:27,800 --> 00:07:28,694
+Part five.
+
+208
+00:07:29,182 --> 00:07:30,412
+The builders' answer.
+
+209
+00:07:30,900 --> 00:07:34,661
+Azalia Mirhoseini, co-founder of Ricursive Intelligence,
+
+210
+00:07:34,789 --> 00:07:37,773
+says demand for AI inference is growing ten
+
+211
+00:07:37,901 --> 00:07:39,120
+to a hundred times.
+
+212
+00:07:39,607 --> 00:07:40,861
+Even being conservative,
+
+213
+00:07:40,884 --> 00:07:43,543
+she says, in five years we need "10
+
+214
+00:07:43,624 --> 00:07:46,086
+to the power of five" more compute than
+
+215
+00:07:46,109 --> 00:07:46,957
+we have today.
+
+216
+00:07:47,154 --> 00:07:48,942
+And costs are collapsing.
+
+217
+00:07:49,430 --> 00:07:51,728
+Kothari says a model he uses costs about
+
+218
+00:07:51,798 --> 00:07:53,702
+one-twentieth of the top models,
+
+219
+00:07:53,969 --> 00:07:56,814
+and that cheaper AI only creates more demand.
+
+220
+00:07:57,383 --> 00:08:00,936
+"You can literally experience Jevons paradox every day,"
+
+221
+00:08:00,959 --> 00:08:01,586
+he says.
+
+222
+00:08:02,259 --> 00:08:04,709
+On Nvidia, one of the chip designers at
+
+223
+00:08:04,732 --> 00:08:07,472
+the table said its software moat has weakened,
+
+224
+00:08:07,832 --> 00:08:09,690
+but that its whole ecosystem,
+
+225
+00:08:09,794 --> 00:08:11,477
+its racks and its scale,
+
+226
+00:08:11,745 --> 00:08:13,428
+still make it hard to beat.
+
+227
+00:08:14,101 --> 00:08:15,820
+Asked about buying the stock:
+
+228
+00:08:16,308 --> 00:08:18,664
+"I think Nvidia is going to do well."
+
+229
+00:08:19,570 --> 00:08:21,741
+One guest admits the spread is uneven,
+
+230
+00:08:22,171 --> 00:08:24,725
+citing a study where the top 1% spend
+
+231
+00:08:24,771 --> 00:08:26,919
+ten times more on AI than the top
+
+232
+00:08:27,000 --> 00:08:27,848
+10%.
+
+233
+00:08:28,626 --> 00:08:30,100
+New technology, they said,
+
+234
+00:08:30,298 --> 00:08:32,329
+has always taken a decade or two to
+
+235
+00:08:32,411 --> 00:08:33,223
+be absorbed.
+
+236
+00:08:33,652 --> 00:08:35,777
+And Kothari gave the gut answer.
+
+237
+00:08:36,555 --> 00:08:38,250
+Unlike crypto, he says,
+
+238
+00:08:38,563 --> 00:08:39,655
+"I feel it."
+
+239
+00:08:40,142 --> 00:08:41,919
+He can see how much the tools already
+
+240
+00:08:41,988 --> 00:08:42,395
+do.
+
+241
+00:08:42,882 --> 00:08:45,495
+So both sides agree the technology is real.
+
+242
+00:08:45,762 --> 00:08:47,248
+They disagree about price,
+
+243
+00:08:47,271 --> 00:08:48,269
+and about time.
+
+244
+00:08:48,583 --> 00:08:50,324
+Which brings us to the signs.
+
+245
+00:08:50,400 --> 00:08:52,989
+Part six. Three signs to watch.
+
+246
+00:08:53,419 --> 00:08:56,495
+First, watch whether the market still rewards spending.
+
+247
+00:08:56,809 --> 00:08:59,386
+Burry says a dollar of announced spending is
+
+248
+00:08:59,456 --> 00:09:01,708
+worth three dollars of market value today.
+
+249
+00:09:02,068 --> 00:09:04,669
+The day a company announces more spending and
+
+250
+00:09:04,738 --> 00:09:05,934
+its stock falls,
+
+251
+00:09:06,097 --> 00:09:07,165
+the mood has turned.
+
+252
+00:09:07,397 --> 00:09:09,940
+Second, watch whether the spending is still climbing
+
+253
+00:09:10,137 --> 00:09:11,345
+when stocks stop.
+
+254
+00:09:11,658 --> 00:09:12,854
+In Burry's history,
+
+255
+00:09:13,051 --> 00:09:14,584
+prices peaked first,
+
+256
+00:09:14,816 --> 00:09:17,196
+and the spending kept going for another year.
+
+257
+00:09:17,974 --> 00:09:20,470
+Rising orders at chip makers are not proof
+
+258
+00:09:20,539 --> 00:09:22,083
+that the top is far away.
+
+259
+00:09:22,443 --> 00:09:24,905
+Third, run Krishnan's test.
+
+260
+00:09:25,961 --> 00:09:27,296
+Look for a normal company,
+
+261
+00:09:27,319 --> 00:09:28,550
+a Pepsi or a Coke,
+
+262
+00:09:28,782 --> 00:09:31,859
+that reports real revenue growth or real cost
+
+263
+00:09:31,929 --> 00:09:32,974
+cuts from AI.
+
+264
+00:09:33,751 --> 00:09:35,087
+Until that shows up,
+
+265
+00:09:35,191 --> 00:09:36,816
+most of the bill is still being paid
+
+266
+00:09:36,863 --> 00:09:38,999
+by the companies selling AI to each other.
+
+267
+00:09:39,359 --> 00:09:40,741
+This is their analysis,
+
+268
+00:09:40,973 --> 00:09:42,355
+not financial advice.
+
+269
+00:09:42,842 --> 00:09:45,420
+The full podcast episodes are linked below.
+
+270
+00:09:45,907 --> 00:09:48,531
+Which long podcast should we break down next?
+
+271
+00:09:48,891 --> 00:09:50,168
+Tell us in the comments.
+
+272
+00:09:50,308 --> 00:09:52,246
+We listen to the long podcasts so you
+
+273
+00:09:52,281 --> 00:09:53,059
+don't have to.
+
+274
+00:09:53,222 --> 00:09:54,162
+Subscribe.

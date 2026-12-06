@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:00,894
+Part five.
+
+2
+00:00:01,382 --> 00:00:02,612
+The builders' answer.
+
+3
+00:00:03,100 --> 00:00:06,861
+Azalia Mirhoseini, co-founder of Ricursive Intelligence,
+
+4
+00:00:06,989 --> 00:00:09,973
+says demand for AI inference is growing ten
+
+5
+00:00:10,101 --> 00:00:11,320
+to a hundred times.
+
+6
+00:00:11,807 --> 00:00:13,061
+Even being conservative,
+
+7
+00:00:13,084 --> 00:00:15,743
+she says, in five years we need "10
+
+8
+00:00:15,824 --> 00:00:18,286
+to the power of five" more compute than
+
+9
+00:00:18,309 --> 00:00:19,157
+we have today.
+
+10
+00:00:19,354 --> 00:00:21,142
+And costs are collapsing.
+
+11
+00:00:21,630 --> 00:00:23,928
+Kothari says a model he uses costs about
+
+12
+00:00:23,998 --> 00:00:25,902
+one-twentieth of the top models,
+
+13
+00:00:26,169 --> 00:00:29,014
+and that cheaper AI only creates more demand.
+
+14
+00:00:29,583 --> 00:00:33,136
+"You can literally experience Jevons paradox every day,"
+
+15
+00:00:33,159 --> 00:00:33,786
+he says.
+
+16
+00:00:34,459 --> 00:00:36,909
+On Nvidia, one of the chip designers at
+
+17
+00:00:36,932 --> 00:00:39,672
+the table said its software moat has weakened,
+
+18
+00:00:40,032 --> 00:00:41,890
+but that its whole ecosystem,
+
+19
+00:00:41,994 --> 00:00:43,677
+its racks and its scale,
+
+20
+00:00:43,945 --> 00:00:45,628
+still make it hard to beat.
+
+21
+00:00:46,301 --> 00:00:48,020
+Asked about buying the stock:
+
+22
+00:00:48,508 --> 00:00:50,864
+"I think Nvidia is going to do well."
+
+23
+00:00:51,770 --> 00:00:53,941
+One guest admits the spread is uneven,
+
+24
+00:00:54,371 --> 00:00:56,925
+citing a study where the top 1% spend
+
+25
+00:00:56,971 --> 00:00:59,119
+ten times more on AI than the top
+
+26
+00:00:59,200 --> 00:01:00,048
+10%.
+
+27
+00:01:00,826 --> 00:01:02,300
+New technology, they said,
+
+28
+00:01:02,498 --> 00:01:04,529
+has always taken a decade or two to
+
+29
+00:01:04,611 --> 00:01:05,423
+be absorbed.
+
+30
+00:01:05,852 --> 00:01:07,977
+And Kothari gave the gut answer.
+
+31
+00:01:08,755 --> 00:01:10,450
+Unlike crypto, he says,
+
+32
+00:01:10,763 --> 00:01:11,855
+"I feel it."
+
+33
+00:01:12,342 --> 00:01:14,119
+He can see how much the tools already
+
+34
+00:01:14,188 --> 00:01:14,595
+do.
+
+35
+00:01:15,082 --> 00:01:17,695
+So both sides agree the technology is real.
+
+36
+00:01:17,962 --> 00:01:19,448
+They disagree about price,
+
+37
+00:01:19,471 --> 00:01:20,469
+and about time.
+
+38
+00:01:20,783 --> 00:01:22,524
+Which brings us to the signs.
