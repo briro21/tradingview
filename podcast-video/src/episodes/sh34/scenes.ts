@@ -13,7 +13,7 @@ const S00: Beat[] = [
       SCENE("scene_fiber_2000", { dim: 0.55 }),
       T("AI BOOM =", 450, 230, { size: 110 }),
       T("DOTCOM 2.0?", 450, 360, { size: 130, color: red }),
-      EXPERT("Michael Burry", "warning", 450, 640, 1, { role: "Investor, The Big Short" }),
+      EXPERT("Michael Burry", "warning", 450, 700, 0.9, { role: "Investor, The Big Short" }),
     ],
   },
   {

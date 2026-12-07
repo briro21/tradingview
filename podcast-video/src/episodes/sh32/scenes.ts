@@ -13,7 +13,7 @@ const S00: Beat[] = [
       SCENE("scene_genie_lamp", { dim: 0.55 }),
       T("BUFFETT:", 450, 250, { size: 110 }),
       T("AI = NUKES?", 450, 380, { size: 130, color: red }),
-      EXPERT("Warren Buffett", "neutral", 450, 640, 1, { role: "Berkshire Hathaway" }),
+      EXPERT("Warren Buffett", "neutral", 450, 700, 0.9, { role: "Berkshire Hathaway" }),
     ],
   },
   {
