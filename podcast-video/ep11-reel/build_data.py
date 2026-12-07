@@ -22,6 +22,9 @@ norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 SUBS = {"≈": "~", "≠": "isn't", "tokens isn't revenue": "tokens aren't revenue"}
 
 
+import pathlib as _plf
+_fj = _plf.Path(__file__).with_name("film.json")
+OPEN_FORMED = _fj.exists() and bool(json.loads(_fj.read_text()).get("openFormed"))
 EMPTY_MAX = 0.8   # seconds the background may show alone after a cut
 
 
@@ -125,6 +128,11 @@ for sid in order:
             e = min(hero or fg, key=lambda x: x["t"])
             if e["t"] > t0 + EMPTY_MAX:
                 e["t"] = round(t0 + (0.45 if part else 0.3), 3)
+        # Shorts (film.json "openFormed"): the first frame already shows the whole claim, no build-up
+        if t0 == 0.0 and OPEN_FORMED:
+            for x in items:
+                if not x.get("at"):
+                    x["t"] = -1.0
         shots.append({"id": f"{sid}.{bi}", "t0": round(t0, 3), "part": part, "drawn": bool(b.get("drawn")), "items": items})
     off += tm["frames"] / 30
 

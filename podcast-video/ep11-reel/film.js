@@ -15,8 +15,10 @@ const SHOTS = DATA.shots;
 const WHIP = 0.42;                       // seconds a whip takes (both shots on screen)
 
 // panel (1600x900, the episode's layout space) -> frame
-const PX = (x) => 960 + (x - 800) * 1.1;
-const PY = (y) => 500 + (y - 450) * 1.12;
+// portrait renders (9x16 Shorts) use a 900x1600 logical stage centred on the frame; landscape is unchanged
+const VERT = H > W, CX = W / 2, CY = VERT ? H * 0.46 : 500;
+const PX = (x) => CX + (x - (VERT ? 450 : 800)) * 1.1;
+const PY = (y) => CY + (y - (VERT ? 800 : 450)) * 1.12;
 const SC = 1.1;
 
 // ------------------------------------------------------------ per-shot look
@@ -380,7 +382,7 @@ function drawSheet(ctx, it) {
   note(ctx, it, X + cw0 + 24, gy + 44 + rows.length * rh + 70, '#B3261E');
 }
 function drawFlow(ctx, it) {
-  const rows = it.rows, n = rows.length, loop = it.dir === 'loop', cx = 960, cy = loop ? 590 : 520, R = loop ? 300 : 360;
+  const rows = it.rows, n = rows.length, loop = it.dir === 'loop', cx = CX, cy = loop ? 590 : 520, R = loop ? 300 : 360;
   const pos = rows.map((_, i) => { const a = -Math.PI / 2 + (i / n) * M.TAU; return [cx + Math.cos(a) * R * 1.35, cy + Math.sin(a) * R * (loop ? 0.95 : 1.05)]; });
   const arrow = (a, b, k, col) => {
     const ang = Math.atan2(b[1] - a[1], b[0] - a[0]), sx = a[0] + Math.cos(ang) * 110, sy = a[1] + Math.sin(ang) * 70;
@@ -551,7 +553,7 @@ function drawExpert(ctx, it, age) {
 }
 function drawQuote(ctx, it, age) {
   const k = M.spring(age, SPRING.snappy); if (k <= 0) return;
-  const x = PX(it.x ?? 800), y = PY(it.y ?? 430), w = 1300, pad = 70;
+  const x = PX(it.x ?? (VERT ? 450 : 800)), y = PY(it.y ?? 430), w = VERT ? 960 : 1300, pad = VERT ? 50 : 70;
   ctx.save(); ctx.translate(x, y); ctx.rotate(-0.02); ctx.scale(Math.min(k, 1.04), Math.min(k, 1.04));
   ctx.font = font(58, 600, UI);
   const words = it.text.split(' '), lines = []; let cur = '';
@@ -606,8 +608,8 @@ for (const s of SHOTS) { const ic = s.items.filter((x) => x.k === 'icon'); if (i
 for (const s of SHOTS) for (const it of s.items) {
   if (it.k !== 'text' && it.k !== 'count') continue;
   // the camera can scale a shot up to ~1.24x about the centre: keep lines inside the frame after that
-  const half = 890 / 1.24;
-  let room = 2 * Math.min(PX(it.x) - (960 - half), (960 + half) - PX(it.x));
+  const half = (VERT ? W / 2 - 50 : 890) / 1.24;
+  let room = 2 * Math.min(PX(it.x) - (CX - half), (CX + half) - PX(it.x));
   for (const o of s.items) {
     if (o === it || o.k === 'path' || o.k === 'scene' || o.x == null) continue;
     const oh = o.k === 'icon' ? 110 * (o.s ?? 1) : o.k === 'image' ? o.h * 0.5 : o.k === 'face' ? o.r : (o.size ?? 64) * 0.7;
@@ -757,7 +759,7 @@ function bgOf(ctx, P, t, i, lk) {
 
 function focusOf(s, t) {
   // camera leans toward whatever was revealed last (springs between targets)
-  let fx = 960, fy = 500, last = s.t0;
+  let fx = CX, fy = CY, last = s.t0;
   const seen = s.items.filter((it) => it.t <= t).slice(-2);
   if (seen.length) {
     const xs = seen.map((it) => PX(it.x ?? 800)), ys = seen.map((it) => PY(it.y ?? 450));
@@ -777,8 +779,8 @@ const FRAMING = SHOTS.map((s) => {
     y0 = Math.min(y0, PY(it.y) - h); y1 = Math.max(y1, PY(it.y) + h);
   }
   if (y0 > y1 || s.drawn || s.part || richOf(s)) return { dy: 0, sc: 1 };
-  const sc = clamp(760 / (y1 - y0), 1, 1.18);
-  return { dy: 470 - (y0 + y1) / 2, sc };
+  const sc = clamp((VERT ? 1050 : 760) / (y1 - y0), 1, 1.18);
+  return { dy: (VERT ? H * 0.38 : CY - 30) - (y0 + y1) / 2, sc };
 });
 
 function drawShot(ctx, i, t) {
@@ -796,7 +798,7 @@ function drawShot(ctx, i, t) {
   const fx = lerp(f0.fx, f1.fx, k), fy = lerp(f0.fy, f1.fy, k);
   const lean = 0.07;
   const fr = FRAMING[i];
-  ctx.translate(W / 2 + (960 - fx) * lean, H / 2 + (500 - fy) * lean + fr.dy * fr.sc);
+  ctx.translate(W / 2 + (CX - fx) * lean, H / 2 + (CY - fy) * lean + fr.dy * fr.sc);
   ctx.scale(z * fr.sc, z * fr.sc);
   ctx.translate(-W / 2, -H / 2);
   // shake after each slam
@@ -846,7 +848,7 @@ function drawBigCaption(ctx, t) {
   const widths = ws.map((w) => layout(ctx, w[0], f, 1).width);
   // wrap into lines of <= 1500 px
   const lines = [[]]; let lw = 0;
-  ws.forEach((w, i) => { if (lw + widths[i] > 1500 && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(i); lw += widths[i] + gap; });
+  ws.forEach((w, i) => { if (lw + widths[i] > Math.min(1500, W - 120) && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push(i); lw += widths[i] + gap; });
   const lh = size * 1.02, y0 = H / 2 - (lines.length - 1) * lh / 2 + size * 0.36;
   const s = SHOTS[shotIndex(t)], lk = look(shotIndex(t)), P = pal(lk);
   const who = WHO(c.ws);
@@ -875,12 +877,13 @@ function drawCaption(ctx, t) {
   if (stageEmpty(t)) { drawBigCaption(ctx, t); return; }
   const c = captionAt(t);
   if (!c || !c.ws.length) return;
-  const size = 50, f = font(size, 700, UI);
+  let size = VERT ? 56 : 50, f = font(size, 700, UI);
   ctx.font = f;
-  const gap = size * 0.3;
-  const widths = c.ws.map((w) => ctx.measureText(w[0]).width);
-  const total = widths.reduce((a, b) => a + b, 0) + gap * (c.ws.length - 1);
-  const base = 1024;
+  let gap = size * 0.3;
+  let widths = c.ws.map((w) => ctx.measureText(w[0]).width);
+  let total = widths.reduce((a, b) => a + b, 0) + gap * (c.ws.length - 1);
+  if (total > W - 100) { const k = (W - 100) / total; size *= k; f = font(size, 700, UI); ctx.font = f; gap *= k; widths = widths.map((v) => v * k); total *= k; }
+  const base = VERT ? H * 0.78 : 1024;
   const pin = springU(U(t), U(c.a), SPRING.snappy);
   const y = base + (1 - clamp(pin)) * 26;
   // photo sticker rises from the bottom-left whenever the narration names the person;

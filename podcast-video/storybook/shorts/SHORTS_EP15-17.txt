@@ -1,0 +1,40 @@
+SHORTS EP15-17 (vertical, cut-paper art from the long videos). English only. Upload 19:00-22:00 WIB (US morning).
+Related video = the long video each Short comes from. Paste the description as is.
+
+=== SH32 (from Ep15, Warren Buffett) | file: out/sh32-final.mp4 ===
+TITLE:
+Warren Buffett Compared AI to Nuclear Weapons #shorts
+DESCRIPTION:
+At Berkshire's 2024 annual meeting, Buffett said the AI genie was out of the bottle. Investor Chris Bloomstran adds the money side: OpenAI raised about $73B and burned through about $50B, by his count.
+Full breakdown: Ep15 on the channel (Related video).
+Sources: Berkshire 2024 annual meeting coverage (Axios, Fortune); We Study Billionaires with Chris Bloomstran. Not financial advice. AI narration (ElevenLabs).
+#WarrenBuffett #AI #Investing
+
+=== SH33 (from Ep16, Ed Zitron) | file: out/sh33-final.mp4 ===
+TITLE:
+Anthropic Lost $80.7 Billion... Or Did It? #shorts
+DESCRIPTION:
+Per reporting on Anthropic's IPO filing, about $72B of its $80.7B six-month loss was a non-cash accounting charge. Ed Zitron's point: by his math it still spent $2.75 to make every $1 in 2025.
+Full breakdown: Ep16 on the channel (Related video).
+Sources: press reporting on Anthropic's S-1; Monetary Matters with Ed Zitron. Not financial advice. AI narration (ElevenLabs).
+#Anthropic #AIBubble #EdZitron
+
+=== SH34 (from Ep17, Michael Burry) | file: out/sh34-final.mp4 ===
+TITLE:
+Is AI the Next Dotcom Bubble? 3 Signs to Watch (Michael Burry) #shorts
+DESCRIPTION:
+Michael Burry says this AI boom looks an awful lot like the dotcom bubble. Three signs to watch: the market stops paying for spending, spending keeps climbing after stocks stop, and Vijay Krishnan's "Pepsi or Coke" test.
+Full breakdown: Ep17 on the channel (Related video).
+Sources: Against the Rules with Michael Lewis ("Michael Burry Speaks"); WTF is AI? with Nikhil Kamath. Not financial advice. AI narration (ElevenLabs).
+#MichaelBurry #AIBubble #Investing
+
+=== OLDER SHORTS NOT YET UPLOADED ===
+Upload:
+- SH30 "Nvidia Took Jensen Huang Back After 11 Days" (out/ep14-short-SH30-too-big-to-fire.mp4). Story + twist (+31%), no photos. Related video = Ep14.
+Maybe (old style with real CC photos, credit in description; better remade in the new style):
+- SH25 "OpenAI Asked for $30B. It Got $11B." (Ep10, Zitron)
+- SH27 "Marcus vs Levie: Will Anthropic Ever Profit?" (Ep12)
+- SH29 "Damodaran Said $77" (Ep13; dated, only if the Anthropic stock is still in the news)
+Skip:
+- SH23 (says Jensen "has stepped down": outdated, he returned after 11 days)
+- SH24 (abstract rule, no number), SH26 (superseded by Ep16's filing numbers), SH28 (one-sided bull case), SH31 (weaker follow-up to SH30), SH02 (old topic)

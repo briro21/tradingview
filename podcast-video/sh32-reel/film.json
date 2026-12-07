@@ -1,0 +1,17 @@
+{
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "endscreen": 1,
+ "nexts": [],
+ "endVideos": [],
+ "targetDurationSeconds": 60,
+ "title": "Short sh32",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 32,
+ "date": "Dec 2026",
+ "duration": 32.167,
+ "openFormed": true
+}
