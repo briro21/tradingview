@@ -1,0 +1,64 @@
+{
+ "title": "Who's paying for the AI boom",
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 17,
+ "date": "Dec 2026",
+ "endscreen": 6,
+ "targetDurationSeconds": 700,
+ "endVideos": [],
+ "nexts": [
+  [
+   72,
+   "COMING UP",
+   "who pays for the rest"
+  ],
+  [
+   125,
+   "NEXT",
+   "does the user pay?"
+  ],
+  [
+   178,
+   "NEXT",
+   "the $5 trillion bet"
+  ],
+  [
+   230,
+   "COMING UP",
+   "the Pepsi test"
+  ],
+  [
+   280,
+   "COMING UP",
+   "Burry's dotcom pattern"
+  ],
+  [
+   340,
+   "NEXT",
+   "why Oracle jumped 40%"
+  ],
+  [
+   395,
+   "NEXT",
+   "the builders' answer"
+  ],
+  [
+   485,
+   "COMING UP",
+   "three signs to watch"
+  ],
+  [
+   535,
+   "NEXT",
+   "the last sign"
+  ]
+ ],
+ "ctaAt": 96,
+ "cta": "AI money, explained",
+ "duration": 600.2
+}
