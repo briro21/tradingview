@@ -39,7 +39,7 @@ const S00: Beat[] = [
       PROP("balance_scale", 800, 600, 380, { enter: "pop", idle: "sway" }),
       T("$700B", 400, 230, { size: 120, color: red }),
       T("$100B", 1200, 230, { size: 120, color: blue, at: "hundred billion" }),
-      H("enterprise AI revenue", 1200, 340, { size: 42, at: "hundred billion" }),
+      H("earned: enterprise AI revenue", 1200, 340, { size: 42, at: "hundred billion" }),
       T("\"THE MATH SOUNDS OFF\"", 800, 440, { size: 80, at: "math sounds off" }),
     ],
   },
@@ -51,6 +51,7 @@ const S00: Beat[] = [
       T("FOR THE AI BOOM?", 800, 360, { size: 110, color: red, at: "AI boom" }),
       PROP("money_mountain", 1350, 640, 220, { enter: "rise", idle: "bob", at: "AI boom" }),
       H("and can it last?", 800, 480, { size: 56, at: "can it last" }),
+      H("Nikhil Kamath's AI builders vs Michael Burry", 800, 570, { size: 44, at: "can it last" }),
     ],
   },
   {
