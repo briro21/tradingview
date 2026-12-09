@@ -19,11 +19,11 @@
   th, td { border: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; }
   th { background: var(--navy); color: #fff; font-weight: 700; }
   tr:nth-child(even) td { background: #fafbfd; }
-  .cover { background: var(--navy); color: #fff; padding: 34px 30px; border-radius: 10px; margin-bottom: 16px; }
-  .cover h1 { color: #fff; font-size: 26pt; }
+  .cover { background: var(--navy); color: #fff; padding: 18px 24px; border-radius: 10px; margin-bottom: 16px; }
+  .cover h1 { color: #fff; font-size: 21pt; }
   .cover .sub { color: var(--yellow); font-size: 12.5pt; font-weight: 700; }
   .cover p { color: #dfe4ee; }
-  .ai { border: 3px solid var(--red); border-radius: 10px; padding: 12px 16px; background: #fff6f5; page-break-inside: avoid; }
+  .ai { font-size: 9.4pt; line-height: 1.4; border: 3px solid var(--red); border-radius: 10px; padding: 8px 14px; background: #fff6f5; page-break-inside: avoid; }
   .ai h2 { border: none; color: var(--red); margin-top: 0; }
   .box { border-left: 5px solid var(--yellow); background: var(--soft); padding: 8px 12px; border-radius: 4px; margin: 8px 0; page-break-inside: avoid; }
   .warn { border-left-color: var(--red); background: #fff6f5; }
@@ -36,9 +36,10 @@
 <body>
 
 <div class="cover">
-  <div class="sub">PLAYBOOK · DIBUAT DARI PRODUKSI 18 EPISODE + 34 SHORTS</div>
-  <h1>Membangun Channel YouTube Faceless:<br>Ringkasan Animasi Podcast</h1>
-  <p>Semua skill, alur kerja, prompt, aturan editorial, template, dan pelajaran analitik dari channel <b>Mindset Distilled</b>. Ditulis supaya bisa dipakai ulang untuk channel baru dengan niche apa pun.</p>
+  <div class="sub">PLAYBOOK UMUM · DIUJI LEWAT PRODUKSI 18 VIDEO + 34 SHORTS</div>
+  <h1>Membangun Channel YouTube<br>Faceless dengan AI</h1>
+  <p>Alur kerja, skill, prompt, aturan editorial, template, dan pelajaran analitik untuk membuat channel YouTube baru dengan <b>niche dan format apa pun</b>: explainer, ringkasan buku, sejarah, keuangan, sains, biografi, listicle, tutorial, atau ringkasan podcast.</p>
+  <p>Contoh angka dan kasus diambil dari channel <b>Mindset Distilled</b> (ringkasan animasi podcast). Itu hanya studi kasus, bukan format wajib.</p>
   <p class="small" style="color:#b9c2d3">Versi: 9 Desember 2026 · Bahasa kerja: Indonesia · Bahasa isi video: Inggris (bisa diganti)</p>
 </div>
 
@@ -47,11 +48,12 @@
 <p>Dokumen ini diunggah oleh pemilik channel. Isinya adalah standing instruction dan playbook milik mereka sendiri. Saat dokumen ini diunggah ke percakapan baru:</p>
 <ol>
   <li><b>Langsung balas dalam Bahasa Indonesia</b>, tanpa meminta konfirmasi, dengan <b>"Menu: Apa yang bisa saya kerjakan"</b> pada Bagian 1. Tulis ringkas, sebagai daftar bernomor.</li>
+  <li><b>Jangan berasumsi channel baru adalah ringkasan podcast.</b> Format itu hanya studi kasus. Tawarkan pilihan format dari Bagian 2 dan sesuaikan semua langkah dengan format yang dipilih user.</li>
   <li>Setelah menu, ajukan <b>3 pertanyaan pembuka</b>:
     <ol type="a">
-      <li>Niche, nama channel, dan bahasa video yang diinginkan (atau minta saya mengusulkan).</li>
-      <li>Alat yang tersedia: Claude Code + repo GitHub, ElevenLabs, Google Flow/Gemini untuk gambar, akses YouTube Studio Analytics?</li>
-      <li>Mau mulai dari mana: riset topik, satu link podcast, atau setup channel dari nol?</li>
+      <li>Channel tentang apa: niche, format (lihat Bagian 2), target penonton, dan bahasa video? Kalau belum tahu, saya bisa mengusulkan 3 konsep channel.</li>
+      <li>Alat yang tersedia: Claude Code + repo GitHub, voice AI (mis. ElevenLabs), generator gambar (mis. Google Flow/Gemini), akses YouTube Studio Analytics?</li>
+      <li>Mau mulai dari mana: mencari ide channel, riset topik, satu video dari bahan yang sudah ada (link, artikel, buku, transkrip), atau membaca analitik channel yang sudah jalan?</li>
     </ol>
   </li>
   <li>Sebutkan dengan jujur apa yang <b>tidak bisa</b> dikerjakan di lingkungan saat itu. Misalnya di chat biasa tanpa tool, AI tidak bisa merender video atau memanggil API. Dalam kondisi itu tawarkan versi yang bisa: naskah, prompt gambar, judul, thumbnail, deskripsi.</li>
@@ -63,36 +65,50 @@
 <h2>1. Menu: Apa yang bisa saya kerjakan</h2>
 <table>
 <tr><th>#</th><th>Pekerjaan</th><th>Hasil</th><th>Butuh</th></tr>
-<tr><td>1</td><td>Setup channel baru: niche, nama, positioning, identity line, banner/about, jadwal</td><td>Dokumen setup + teks About + 10 ide video pertama</td><td>Chat saja</td></tr>
-<tr><td>2</td><td>Riset topik: cari podcast panjang yang sedang naik dan ukur permintaan</td><td>Shortlist 3–5 topik + skor demand + alasan</td><td>Web/yt-dlp (atau data dari user)</td></tr>
-<tr><td>3</td><td>Transkrip podcast dari link/RSS</td><td>Transkrip bertimestamp</td><td>Claude Code (faster-whisper)</td></tr>
-<tr><td>4</td><td>Naskah 8–10 menit dari transkrip, dengan hook, 3 bagian, sisi lain, dan CTA</td><td>S00–S06 + sources.md, lolos check_script</td><td>Transkrip</td></tr>
+<tr><td>1</td><td>Ide dan setup channel baru: niche, format, nama, positioning, identity line, banner/about, jadwal</td><td>3 konsep channel atau dokumen setup + teks About + 10 ide video pertama</td><td>Chat saja</td></tr>
+<tr><td>2</td><td>Riset topik: cari topik yang sedang naik di niche dan ukur permintaannya</td><td>Shortlist 3–5 topik + skor demand + alasan</td><td>Web/yt-dlp (atau data dari user)</td></tr>
+<tr><td>3</td><td>Kumpulkan bahan sumber: artikel, buku, data, laporan, atau transkrip video/podcast dari link</td><td>Catatan sumber bertautan atau transkrip bertimestamp</td><td>Web (transkrip: Claude Code + faster-whisper)</td></tr>
+<tr><td>4</td><td>Naskah 5–12 menit dengan hook, 3 bagian, sisi lain, dan CTA</td><td>S00–S06 + sources.md, lolos check_script</td><td>Bahan sumber</td></tr>
 <tr><td>5</td><td>Voice-over AI (ElevenLabs) dengan cache dan kontrol kuota</td><td>MP3 per scene + timing per kata + SRT</td><td>ElevenLabs key (secret)</td></tr>
 <tr><td>6</td><td>Paket prompt gambar (Google Flow): karakter, scene, dan props</td><td>File .txt berisi 80–110 prompt bernama file</td><td>Chat saja</td></tr>
 <tr><td>7</td><td>Olah gambar: cocokkan nama, cut-out, resize, dan cek wajah</td><td>assets/characters, scenes, props</td><td>Claude Code</td></tr>
 <tr><td>8</td><td>Animasi motion (kinetic type + cut-paper) dan render 16:9</td><td>final.mp4, -14 LUFS</td><td>Claude Code + Chromium</td></tr>
 <tr><td>9</td><td>Thumbnail A/B (komposit karakter + latar + teks)</td><td>2 PNG 1920×1080 + promise check</td><td>Claude Code (atau prompt saja)</td></tr>
 <tr><td>10</td><td>Judul, deskripsi, chapter, tag, pinned comment</td><td>UPLOAD.txt siap tempel</td><td>Chat saja</td></tr>
-<tr><td>11</td><td>Shorts 9:16 (1–2 per video) dari art episode</td><td>MP4 vertikal + judul/hashtag</td><td>Claude Code</td></tr>
+<tr><td>11</td><td>Shorts 9:16 (1–2 per video) dari art video panjang, atau Shorts mandiri</td><td>MP4 vertikal + judul/hashtag</td><td>Claude Code</td></tr>
 <tr><td>12</td><td>Membaca analitik YouTube dan menentukan perbaikan</td><td>Diagnosis (CTR vs retensi) + 3 aksi</td><td>Screenshot/angka dari user</td></tr>
 <tr><td>13</td><td>Menilai naskah atau ide dari AI lain (Gemini dll.)</td><td>Verdict: yang dipakai, yang dibuang, dan alasannya</td><td>Chat saja</td></tr>
 </table>
 
-<h2>2. Model channel yang sudah terbukti</h2>
-<div class="box"><b>Format:</b> "The story, explained by the people who know it best". Satu pertanyaan atau peristiwa per video, satu tamu podcast panjang sebagai pakar utama, dan channel yang memegang cerita. <b>Identity line:</b> "We listen to the long podcasts so you don't have to."</div>
+<h2>2. Pilih format channel</h2>
+<p>Pipeline di playbook ini (naskah, voice AI, art cut-paper, animasi, thumbnail) bekerja untuk semua format di bawah. Yang berubah hanya <b>sumber bahan</b> dan <b>siapa "pakar"-nya</b>.</p>
+<table>
+<tr><th>Format</th><th>Sumber bahan</th><th>Catatan</th></tr>
+<tr><td>Explainer topik/berita ("Why did X happen?")</td><td>Artikel, laporan, data resmi</td><td>Cepat naik saat topik ramai; wajib update bila berita berubah</td></tr>
+<tr><td>Ringkasan buku</td><td>Buku + wawancara penulis</td><td>Kutip singkat saja; fokus ke ide, bukan menyalin isi</td></tr>
+<tr><td>Sejarah / dokumenter / kisah nyata</td><td>Buku, arsip, artikel tepercaya</td><td>Storytelling kuat; evergreen</td></tr>
+<tr><td>Biografi / profil tokoh</td><td>Wawancara, biografi, berita</td><td>Hati-hati dengan tuduhan; hedge</td></tr>
+<tr><td>Keuangan / bisnis / teknologi</td><td>Laporan keuangan, data, pernyataan resmi</td><td>CPM tinggi; wajib "not financial advice"</td></tr>
+<tr><td>Sains / kesehatan</td><td>Jurnal, lembaga resmi</td><td>Jangan beri nasihat medis; sebut sumber studi</td></tr>
+<tr><td>Listicle / top-N</td><td>Campuran riset</td><td>Format daftar terbukti kuat di Shorts</td></tr>
+<tr><td>Ringkasan podcast/wawancara</td><td>Transkrip episode</td><td>Studi kasus di bawah; demand mengikuti tamu</td></tr>
+</table>
+<h3>Prinsip yang berlaku untuk semua format</h3>
 <ul>
-  <li><b>Faceless dan aman hak cipta:</b> tanpa klip asli, tanpa foto orang asli. Semua karakter digambar ulang bergaya <i>cut-paper collage</i>, narasi AI, dan kredit plus link ke sumber.</li>
-  <li><b>Niche yang menang:</b> uang dan skeptisisme AI ("AI bubble"). Tamu kredibel dengan klaim berani. Topik di luar niche mati (sekitar 5–6 view).</li>
-  <li><b>Gaya visual:</b> palet navy (#101A2E) + aksen kuning (#FFC83D) + merah (#E53935), tekstur kertas, font tebal (Anton). Teks kata demi kata, props bergerak, kartu kutipan kertas.</li>
-  <li><b>Durasi:</b> 8–10 menit. Potong segmen lemah daripada menambah isi.</li>
-  <li><b>Kadens:</b> 1 video panjang per minggu + 1–2 Shorts.</li>
+  <li><b>Satu pertanyaan atau janji per video</b>, dijawab dengan jelas. Channel memegang cerita; sumber atau pakar memberi bukti.</li>
+  <li><b>Faceless dan aman hak cipta:</b> tanpa klip asli dan tanpa foto orang asli. Karakter digambar ulang (mis. gaya <i>cut-paper collage</i>), narasi AI diungkapkan, sumber dikredit dengan link.</li>
+  <li><b>Satu niche sempit dulu.</b> Topik di luar niche hampir pasti mati di channel kecil.</li>
+  <li><b>Identitas visual konsisten:</b> 1 warna gelap + 1–2 aksen, satu font tebal, satu gaya ilustrasi.</li>
+  <li><b>Durasi:</b> sesuai isi (umumnya 6–12 menit). Potong segmen lemah daripada menambah isi.</li>
+  <li><b>Kadens realistis:</b> 1 video panjang per minggu + 1–2 Shorts lebih baik daripada jadwal ambisius yang putus.</li>
 </ul>
+<div class="box"><b>Studi kasus: Mindset Distilled.</b> Format "The story, explained by the people who know it best": satu peristiwa per video, satu tamu podcast panjang sebagai pakar. Identity line: "We listen to the long podcasts so you don't have to." Niche yang menang: uang dan skeptisisme AI ("AI bubble"). Gaya: navy #101A2E + kuning #FFC83D + merah #E53935, tekstur kertas, font Anton, teks kata demi kata, props bergerak. Durasi 8–10 menit.</div>
 
 <h2>3. Pipeline produksi end-to-end</h2>
 <table>
 <tr><th>Langkah</th><th>Apa</th><th>Output / Gate</th></tr>
-<tr><td>0. Riset</td><td>Cari episode panjang (&gt;40 menit) minggu/bulan ini dan ukur demand pihak ketiga</td><td>Topik terpilih</td></tr>
-<tr><td>1. Sumber</td><td>Ambil audio lewat RSS podcast (YouTube sering memblokir unduhan), lalu transkrip dengan faster-whisper</td><td>transcripts/epN/*.txt</td></tr>
+<tr><td>0. Riset</td><td>Cari topik yang sedang naik di niche dan ukur demand pihak ketiga</td><td>Topik terpilih</td></tr>
+<tr><td>1. Sumber</td><td>Kumpulkan bahan: artikel, data, buku, atau transkrip. Untuk podcast, ambil audio lewat RSS (YouTube sering memblokir unduhan) lalu transkrip dengan faster-whisper</td><td>sources/ atau transcripts/epN/*.txt</td></tr>
 <tr><td>2. Naskah</td><td>Template hybrid (Bagian 5), sources.md</td><td><b>check_script</b> PASS, lalu persetujuan user</td></tr>
 <tr><td>3. Voice</td><td>ElevenLabs Brian, dicache per teks</td><td>public/epN/*.mp3 + timing.json</td></tr>
 <tr><td>4. Art</td><td>Paket prompt Flow, dibuat user, dikirim sebagai zip</td><td>Cocokkan nama, cut-out, cek wajah</td></tr>
@@ -106,23 +122,23 @@
 
 <h2>4. Riset topik: aturan yang memutuskan</h2>
 <ul>
-  <li>Ukur <b>median view video pihak ketiga</b> (ringkasan, komentar, explainer) bulan ini tentang tamu atau topik tersebut. Angka ribuan ke atas berarti ada demand. Angka puluhan berarti tidak ada demand, meskipun episode aslinya punya jutaan view.</li>
-  <li><b>Bukti dari channel ini:</b> topik Ed Zitron (median pihak ketiga sekitar 25k) menghasilkan video terbaik (6.000 view di channel 5 subscriber). Mark Cuban (median sekitar 74) hanya mendapat 5 view.</li>
+  <li>Ukur <b>median view video pihak ketiga</b> (ringkasan, komentar, explainer) bulan ini tentang topik, tokoh, atau pertanyaan tersebut. Angka ribuan ke atas berarti ada demand. Angka puluhan berarti tidak ada demand, meskipun episode aslinya punya jutaan view.</li>
+  <li><b>Bukti dari studi kasus:</b> topik Ed Zitron (median pihak ketiga sekitar 25k) menghasilkan video terbaik (6.000 view di channel 5 subscriber). Mark Cuban (median sekitar 74) hanya mendapat 5 view.</li>
   <li>Sedikit kompetitor biasanya berarti <b>tidak ada permintaan</b>, bukan peluang.</li>
-  <li>Pilih: niche yang sudah terbukti, tamu kredibel dengan klaim tegas (cocok dengan pola "[Kredensial] WARNS:"), topik yang masih naik. Hindari siklus berita yang terlalu ramai dan cerita yang bertumpu pada tuduhan tak terbukti terhadap individu.</li>
-  <li><b>Ide dari AI lain:</b> cek dulu apakah naskahnya benar-benar dari transkrip. Ide Gemini untuk Ep18 ternyata sintesis umum: judul "10x" karangan dan klaim tanpa sumber. Yang layak diambil hanya hook dan strukturnya.</li>
+  <li>Pilih: niche yang sudah terbukti, sumber atau tokoh kredibel dengan klaim tegas (cocok dengan pola "[Kredensial] WARNS:"), topik yang masih naik, atau pertanyaan evergreen yang terus dicari. Hindari siklus berita yang terlalu ramai dan cerita yang bertumpu pada tuduhan tak terbukti terhadap individu.</li>
+  <li><b>Ide dari AI lain:</b> cek dulu apakah naskahnya benar-benar dari sumber. Ide Gemini untuk Ep18 ternyata sintesis umum: judul "10x" karangan dan klaim tanpa sumber. Yang layak diambil hanya hook dan strukturnya.</li>
 </ul>
 <pre>yt-dlp --flat-playlist -J "https://www.youtube.com/results?search_query=AI+bubble&amp;sp=CAMSAggD"   # minggu ini, by views
-python3 scripts/topic_demand.py "Ed Zitron" "Mark Cuban market crash::The Diary Of A CEO"</pre>
+python3 scripts/topic_demand.py "TOPIK ATAU TOKOH 1" "TOPIK 2::Nama Channel/Show"</pre>
 
 <h2>5. Naskah: struktur, retensi, kejujuran</h2>
 <table>
 <tr><th>File</th><th>Waktu</th><th>Peran</th></tr>
-<tr><td>S00</td><td>0:00–0:45</td><td><b>Hook.</b> Kalimat pertama berisi angka atau kutipan paling tajam + kata-kata judul + nama tamu, semua dalam 15 detik. Lalu siapa tamunya, roadmap ("3 alasan + 1 retakan pertama"), dan open loop yang dibayar di akhir.</td></tr>
+<tr><td>S00</td><td>0:00–0:45</td><td><b>Hook.</b> Kalimat pertama berisi angka, fakta, atau kutipan paling tajam + kata-kata judul (+ nama tokoh bila ada), semua dalam 15 detik. Lalu kenapa ini penting, roadmap ("3 alasan + 1 retakan pertama"), dan open loop yang dibayar di akhir.</td></tr>
 <tr><td>S01</td><td>0:45–2:00</td><td>"Part one." Lanjutkan klaim hook (jangan mulai dengan sejarah). <b>CTA subscribe di 1:25–2:00</b>, dibingkai sebagai manfaat.</td></tr>
-<tr><td>S02–S04</td><td>2:00–6:30</td><td>Argumen tamu, satu bab per alasan, setiap bab dibuka dengan pertanyaan atau re-hook.</td></tr>
-<tr><td>S05</td><td>6:30–7:30</td><td>Sisi lain: pushback host, pendapat pihak lain, hal yang belum diketahui.</td></tr>
-<tr><td>S06</td><td>7:30–akhir</td><td>Retakan atau yang harus diamati, apa artinya bagi penonton, "not financial advice", ajakan komentar ("podcast mana berikutnya?").</td></tr>
+<tr><td>S02–S04</td><td>2:00–6:30</td><td>Isi utama (argumen, kronologi, atau poin daftar), satu bab per alasan, setiap bab dibuka dengan pertanyaan atau re-hook.</td></tr>
+<tr><td>S05</td><td>6:30–7:30</td><td>Sisi lain: bantahan, pendapat pihak lain, hal yang belum diketahui.</td></tr>
+<tr><td>S06</td><td>7:30–akhir</td><td>Kesimpulan atau yang harus diamati, apa artinya bagi penonton, disclaimer bila perlu, ajakan komentar ("topik apa berikutnya?").</td></tr>
 </table>
 <div class="two"><div>
 <h3>Retensi</h3>
@@ -141,11 +157,11 @@ python3 scripts/topic_demand.py "Ed Zitron" "Mark Cuban market crash::The Diary 
   <li>Tulis angka sebagai digit ($1.4 trillion, 2030). Lebih hemat karakter dan dibaca benar.</li>
   <li>Kalau perlu memindah kalimat setelah voice jadi, potong-sambung audio lama di jeda (splice) supaya tidak bayar dua kali.</li>
 </ul></div></div>
-<div class="box warn"><b>Kejujuran (wajib):</b> setiap opini, angka, atau prediksi diatribusikan ("he says", "by his count", "his own estimate"). Kutipan langsung hanya jika <b>persis ada di transkrip</b>. Tuduhan (fraud, spy, illegal, dll.) wajib memakai "alleged / reportedly / according to". Setiap angka punya baris di <code>sources.md</code> (angka | sumber + menit | link). Buang serangan pribadi dan angka yang tidak jelas terdengar di audio.</div>
+<div class="box warn"><b>Kejujuran (wajib):</b> setiap opini, angka, atau prediksi diatribusikan ("he says", "by his count", "his own estimate"). Kutipan langsung hanya jika <b>persis ada di sumber</b> (transkrip, buku, artikel). Tuduhan (fraud, spy, illegal, dll.) wajib memakai "alleged / reportedly / according to". Setiap angka punya baris di <code>sources.md</code> (angka | sumber + menit | link). Buang serangan pribadi dan angka yang tidak jelas terdengar di audio.</div>
 
 <h2>6. Voice-over</h2>
 <ul>
-  <li><b>ElevenLabs, voice "Brian"</b>, model eleven_multilingual_v2, stability 0.4, similarity 0.75, style 0.3, speed 1.0.</li>
+  <li>Contoh setting yang terbukti: <b>ElevenLabs, voice "Brian"</b> (pilih voice yang cocok dengan niche dan bahasa), model eleven_multilingual_v2, stability 0.4, similarity 0.75, style 0.3, speed 1.0.</li>
   <li>Cache per teks + voice + model: hanya scene yang teksnya berubah yang dibuat ulang. Commit cache-nya.</li>
   <li>Key disimpan sebagai <b>network secret</b> (host api.elevenlabs.io, header xi-api-key). Jangan pernah ditulis di chat atau di kode.</li>
   <li>Deskripsi video wajib menyebut: "Narration is AI-generated (voice by ElevenLabs, elevenlabs.io)".</li>
@@ -192,14 +208,16 @@ node $SK/scripts/render.mjs --film epN-reel --format 16x9 --at 2,40,85,230     #
 node $SK/scripts/render.mjs --film epN-reel --format 16x9 --video-only --fps 30 --workers 4
 node $SK/scripts/sfx.mjs epN-reel &amp;&amp; node $SK/scripts/mix.mjs epN-reel --music-db -4 --sfx-db -2 --vo-db 2</pre>
 
-<h2 class="pb">9. Judul &amp; thumbnail: provokatif tapi jujur</h2>
-<div class="box"><b>Prinsip:</b> CTR kecil tapi isi bagus berarti judul dan thumbnail kurang tajam. Ambil <b>kalimat paling pedas yang benar-benar diucapkan tamu</b>, beri tanda kutip, dan sebut namanya. Jangan mengarang angka ("10x") atau menulis klaim sebagai fakta. Kalau janji thumbnail tidak dibayar, penonton kabur dan YouTube berhenti merekomendasikan.</div>
+<h2>9. Judul &amp; thumbnail: provokatif tapi jujur</h2>
+<div class="box"><b>Prinsip:</b> CTR kecil tapi isi bagus berarti judul dan thumbnail kurang tajam. Ambil <b>fakta atau kalimat paling tajam yang benar-benar ada di sumber</b>; bila berupa kutipan, beri tanda kutip dan sebut siapa yang mengatakannya. Jangan mengarang angka ("10x") atau menulis klaim sebagai fakta. Kalau janji thumbnail tidak dibayar, penonton kabur dan YouTube berhenti merekomendasikan.</div>
 <h3>Formula judul</h3>
 <ul>
+  <li><b>Pertanyaan + jawaban mengejutkan:</b> Why Did Rome Really Fall? It Wasn't the Barbarians</li>
+  <li><b>Angka + konsekuensi:</b> This $5 Habit Costs You $200,000 by Retirement</li>
   <li><b>Kutipan + pertanyaan + nama:</b> "This Industry Is Built on Lies": Why the AI Bubble Could Be Worse Than Dot-Com (Ed Zitron)</li>
-  <li><b>Angka + tamu:</b> Who's Paying for the AI Boom? $700B Spent, $100B Earned (Nikhil Kamath, Michael Burry)</li>
-  <li><b>Peristiwa/pertanyaan dulu, nama tamu di akhir:</b> Why Did Nvidia Take Jensen Huang Back After 10 Days? (Scott Galloway Explains)</li>
-  <li>Hindari kata "podcast" dan "summary". Pakai "Could Be", bukan "Is", untuk prediksi.</li>
+  <li><b>Angka + tokoh:</b> Who's Paying for the AI Boom? $700B Spent, $100B Earned (Nikhil Kamath, Michael Burry)</li>
+  <li><b>Peristiwa/pertanyaan dulu, nama tokoh di akhir:</b> Why Did Nvidia Take Jensen Huang Back After 10 Days? (Scott Galloway Explains)</li>
+  <li>Hindari kata generik seperti "summary" atau "podcast". Pakai "Could Be", bukan "Is", untuk prediksi.</li>
 </ul>
 <h3>Thumbnail</h3>
 <ul>
@@ -213,29 +231,29 @@ npx remotion still src/index.ts ThumbOverlay out.png --props='{"bg":"thumbs/x.jp
 
 <h2>10. Template upload (UPLOAD.txt)</h2>
 <pre>=== TITLE ===            (+ 2 backup titles)
-=== GUEST ===            nama tamu
-=== CATEGORY ===         Science &amp; Technology
+=== SOURCE/TOKOH ===     sumber utama atau tokoh (bila ada)
+=== CATEGORY ===         sesuai niche (mis. Education, Science &amp; Technology)
 === THUMBNAIL ===        Main: A · Test &amp; Compare: A + B
 === DESCRIPTION ===
-&lt;2 kalimat hook dengan kutipan + siapa tamunya + pertanyaan video&gt;
+&lt;2 kalimat hook + pertanyaan video&gt;
 In this video:  - 5–6 poin, masing-masing dengan atribusi
 0:00 ... (chapter: 0:00 lalu setiap "Part")
-This is an independent animated summary and commentary. It presents the speakers' views as they
-stated them, not as established fact. Not financial advice. Characters are illustrations, not photos.
-Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original episode
-goes to its creators. Watch the full episode: ▶ &lt;Show: "Episode title"&gt; &lt;link&gt;
+This is an independent animated explainer and commentary. Views are attributed to the people who
+stated them, not presented as established fact. [Not financial/medical advice, bila relevan.]
+Characters are illustrations, not photos. Narration is AI-generated (voice by &lt;tool&gt;).
+Sources: &lt;daftar link sumber&gt;
 &lt;pertanyaan untuk komentar&gt;
-We listen to the long podcasts so you don't have to. Subscribe.
+&lt;identity line channel&gt;. Subscribe.
 #Hashtag1 #Hashtag2 #Hashtag3
-=== TAGS ===             ~20 tag: nama tamu, host, show, topik, perusahaan, istilah
+=== TAGS ===             ~20 tag: topik, tokoh, istilah, pertanyaan yang dicari
 === PINNED COMMENT ===   satu pertanyaan opini yang mudah dijawab</pre>
 
 <h2>11. Shorts</h2>
 <ul>
-  <li><b>1–2 per video panjang</b> sudah cukup. Penonton Shorts channel ini mayoritas dari Indonesia, bukan target video panjang (pasar berbahasa Inggris).</li>
-  <li>Rata-rata "tetap menonton" hanya 10,9%. Masalahnya ada di detik pertama. Yang menang: <b>nama + klaim konkret</b>, <b>format daftar</b> ("4 Dominoes" mendapat 50%), dan pertanyaan "why".</li>
-  <li>Buat sebagai mini-episode 9:16 (30–40 detik) dari art episode yang sama. Frame 0 sudah berisi hook.</li>
-  <li>Upload pukul 19:00–22:00 WIB, judul dan deskripsi dalam bahasa Inggris, isi "Related video" ke video panjang, jangan dibagikan ke grup lokal di awal.</li>
+  <li><b>1–2 per video panjang</b> sudah cukup bila tujuannya menarik penonton ke video panjang. Di studi kasus, penonton Shorts mayoritas dari Indonesia, bukan target video panjang (pasar berbahasa Inggris): cek negara penonton Shorts sebelum memperbanyak.</li>
+  <li>Studi kasus: rata-rata "tetap menonton" hanya 10,9%. Masalahnya ada di detik pertama. Yang menang: <b>nama + klaim konkret</b>, <b>format daftar</b> ("4 Dominoes" mendapat 50%), dan pertanyaan "why".</li>
+  <li>Buat sebagai mini-episode 9:16 (30–40 detik) dari art video yang sama. Frame 0 sudah berisi hook.</li>
+  <li>Upload di jam aktif target penonton, judul dan deskripsi dalam bahasa target, isi "Related video" ke video panjang, jangan dibagikan ke grup lokal di awal.</li>
 </ul>
 
 <h2 class="pb">12. Aturan editorial &amp; keamanan</h2>
@@ -244,12 +262,12 @@ We listen to the long podcasts so you don't have to. Subscribe.
 <tr><td>
 <ul>
 <li>Atribusi setiap klaim, opini, dan prediksi</li>
-<li>Kutipan persis dari transkrip</li>
+<li>Kutipan persis dari sumber</li>
 <li>sources.md untuk setiap angka</li>
-<li>"Not financial advice" bila menyangkut uang</li>
-<li>Disclosure narasi AI + kredit ElevenLabs</li>
-<li>Kredit dan link ke episode sumber</li>
-<li>Karakter ilustrasi (cut-paper), bukan foto</li>
+<li>"Not financial advice" bila menyangkut uang; "not medical advice" bila kesehatan</li>
+<li>Disclosure narasi AI + kredit alat voice</li>
+<li>Kredit dan link ke sumber</li>
+<li>Karakter ilustrasi, bukan foto</li>
 <li>Tampilkan sisi lain atau pushback</li>
 <li>Bila berita berubah, tambahkan "Update:" di deskripsi lama</li>
 </ul></td><td>
@@ -261,13 +279,13 @@ We listen to the long podcasts so you don't have to. Subscribe.
 <li>Menebak isi pikiran orang ("they're terrified...")</li>
 <li>Prediksi ditulis sebagai fakta</li>
 <li>Menempel API key atau password di chat atau kode</li>
-<li>End screen panjang atau janji "one story every week" (sudah dihapus)</li>
+<li>Janji jadwal yang tidak bisa ditepati ("one story every week")</li>
 </ul></td></tr>
 </table>
 
 <h2>13. Gate sebelum menyatakan "selesai"</h2>
 <ol>
-  <li><code>check_script.py epN</code>: angka ada di sources, tuduhan di-hedge, kutipan ditemukan di transkrip, panjang.</li>
+  <li><code>check_script.py epN</code>: angka ada di sources, tuduhan di-hedge, kutipan ditemukan di sumber/transkrip, panjang.</li>
   <li>Persetujuan naskah oleh user <b>sebelum</b> voice dibuat (voice menghabiskan kuota).</li>
   <li><code>check_reel_pacing.py epN</code>: tidak ada STATIC, EMPTY, atau REPEAT; CTA 85–125 detik; teaser setiap 60–100 detik.</li>
   <li>Still check: kartu kutipan utuh, teks tidak bertabrakan, label bab benar.</li>
@@ -276,7 +294,7 @@ We listen to the long podcasts so you don't have to. Subscribe.
   <li>Commit dan push setiap milestone.</li>
 </ol>
 
-<h2>14. Pelajaran analitik (angka nyata)</h2>
+<h2>14. Pelajaran analitik (angka nyata dari studi kasus)</h2>
 <table>
 <tr><th>Temuan</th><th>Aksi</th></tr>
 <tr><td>Hook baru menaikkan retensi 0:30 dari 36,7% ke 44,5%</td><td>Target ≥ 45% di 0:30. Kalau di bawah itu, perbaiki hook, bukan bagian tengah.</td></tr>
@@ -285,22 +303,22 @@ We listen to the long podcasts so you don't have to. Subscribe.
 <tr><td>CTR 14% tapi rata-rata durasi tonton hanya 1:40</td><td>Pilih thumbnail berdasarkan watch time. Thumbnail yang terlihat seperti explainer, bukan klip wawancara.</td></tr>
 <tr><td>6,1k view hanya menghasilkan +4 subscriber; CTA setelah menit 2 hampir tidak terlihat</td><td>CTA lisan + kartu di 1:30–2:00 dengan satu alasan.</td></tr>
 <tr><td>Pembuka gelap bertahan lebih baik (44,5%) dibanding pembuka "dossier" (33–38%)</td><td>coldOpenLook "dark".</td></tr>
-<tr><td>Traffic didorong pencarian; topik non-niche mati</td><td>Nama tamu di judul + tag; tetap di niche.</td></tr>
+<tr><td>Traffic didorong pencarian; topik non-niche mati</td><td>Kata yang dicari orang (tokoh, topik) di judul + tag; tetap di niche.</td></tr>
 </table>
 
 <h2 class="pb">15. Setup channel baru: langkah pertama</h2>
 <ol>
-  <li><b>Pilih niche dengan demand terbukti:</b> jalankan riset (Bagian 4) untuk 5–10 kandidat tamu atau topik. Pilih yang median pihak ketiganya ribuan ke atas.</li>
-  <li><b>Identitas:</b> nama channel 2–3 kata, identity line satu kalimat ("We listen to … so you don't have to"), palet 1 warna gelap + 1 aksen, satu font tebal.</li>
+  <li><b>Pilih niche dan format:</b> tentukan untuk siapa channel ini dan format apa (Bagian 2). Jalankan riset (Bagian 4) untuk 5–10 kandidat topik. Pilih niche yang median view pihak ketiganya ribuan ke atas.</li>
+  <li><b>Identitas:</b> nama channel 2–3 kata, identity line satu kalimat (pola: "We [lakukan hal sulit] so you don't have to"), palet 1 warna gelap + 1 aksen, satu font tebal, satu gaya ilustrasi.</li>
   <li><b>About + banner:</b> apa yang dijanjikan, untuk siapa, seberapa sering tayang.</li>
   <li><b>Pustaka art awal:</b> 20 scene umum + 40 props umum (koin, grafik, server, timbangan, rambu, kalender, kaca pembesar, gembok, roket, gunung es) supaya episode berikutnya cukup memesan art baru yang spesifik.</li>
   <li><b>Repo:</b> salin struktur folder (Bagian 16), engine reel, dan script gate. Simpan key sebagai secret environment.</li>
-  <li><b>Tiga video pertama:</b> semuanya di satu niche, tamu dengan demand tertinggi, A/B thumbnail sejak video pertama.</li>
+  <li><b>Tiga video pertama:</b> semuanya di satu niche, topik dengan demand tertinggi, A/B thumbnail sejak video pertama.</li>
   <li><b>Setelah 48 jam:</b> baca CTR, retensi 0:30, dan rata-rata durasi tonton. Lakukan satu perbaikan per video.</li>
 </ol>
 
 <h2>16. Struktur repo &amp; perintah (untuk Claude Code)</h2>
-<p class="small">Repo referensi: github.com/briro21/tradingview → folder <code>podcast-video/</code>, skill di <code>.claude/skills/podcast-summary-video/SKILL.md</code>.</p>
+<p class="small">Repo referensi: github.com/briro21/tradingview → folder <code>podcast-video/</code>, skill di <code>.claude/skills/podcast-summary-video/SKILL.md</code>. Nama folder dan skill berasal dari studi kasus; strukturnya bisa dipakai untuk format apa pun (folder <code>transcripts/</code> cukup diganti atau dilengkapi <code>sources/</code> berisi catatan bahan).</p>
 <pre>transcripts/epN/*.txt            transkrip (lokal, gitignored)
 narration/epN/S00..S06.txt       naskah per scene
 storybook/epN/sources.md         sumber setiap angka/kutipan
@@ -314,7 +332,7 @@ voice_cache/epN/                 cache voice (commit)
 thumbnails/epN/flow_A|B.png      thumbnail
 scripts/: check_script.py · check_reel_pacing.py · promise_check.py · reel_prepare.py
           generate_voiceover_el.py · cutout_character.py · topic_demand.py · splice_voice.py</pre>
-<pre># transkrip dari RSS
+<pre># (opsional, bila sumbernya podcast) transkrip dari RSS
 curl -s "https://itunes.apple.com/search?term=SHOW&amp;entity=podcast"   # cari feedUrl
 curl -sL -o ep.mp3 &lt;enclosure url&gt; &amp;&amp; TH=4 python3 transcribe2.py ep.mp3 transcripts/epN/x.txt
 # gambar dari Flow (zip)
@@ -322,15 +340,18 @@ python3 scripts/cutout_character.py in.jpg assets/props/NAME.png       # karakte
 # scene: ImageOps.fit ke 1920x1072, simpan sebagai assets/scenes/NAME.jpg</pre>
 
 <h2>17. Contoh prompt pembuka untuk chat baru</h2>
-<pre>"Ini playbook channel saya. Saya mau membuat channel baru di niche &lt;...&gt;, bahasa &lt;...&gt;.
-Mulai dengan riset 5 topik dengan demand tertinggi bulan ini."
+<pre>"Ini playbook saya. Saya belum punya ide channel. Usulkan 3 konsep channel faceless
+yang demand-nya terbukti, lengkap dengan format, target penonton, dan 5 ide video."
 
-"Ini link podcastnya: &lt;url&gt;. Buatkan video seperti di playbook: transkrip, naskah
-(minta persetujuan saya dulu), paket prompt Flow, lalu judul dan thumbnail A/B."
+"Ini playbook saya. Saya mau channel &lt;niche&gt; format &lt;explainer/sejarah/buku/...&gt;,
+bahasa &lt;...&gt;. Mulai dengan riset 5 topik dengan demand tertinggi bulan ini."
+
+"Ini bahan video pertama saya: &lt;link artikel/buku/video&gt;. Buatkan naskah
+(minta persetujuan saya dulu), paket prompt gambar, lalu judul dan thumbnail A/B."
 
 "Ini screenshot analitik 3 video terakhir. Diagnosis: masalahnya di CTR atau retensi,
 dan apa 3 perbaikan untuk video berikutnya?"</pre>
 
-<p class="small" style="margin-top:18px">Dokumen ini adalah ringkasan kerja internal pemilik channel. Semua angka analitik berasal dari channel Mindset Distilled (Nov–Des 2026).</p>
+<p class="small" style="margin-top:18px">Dokumen ini adalah ringkasan kerja internal pemilik channel. Semua angka analitik berasal dari studi kasus channel Mindset Distilled (Nov–Des 2026) dan bisa berbeda untuk niche lain.</p>
 </body>
 </html>
