@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:02,543
+Part three. Everyone is leaning on the same
+
+2
+00:00:02,577 --> 00:00:06,490
+two customers. Zitron's sharpest point is about concentration.
+
+3
+00:00:07,094 --> 00:00:08,951
+At Google, Microsoft,
+
+4
+00:00:09,067 --> 00:00:10,577
+Amazon and Oracle,
+
+5
+00:00:10,728 --> 00:00:11,378
+he says,
+
+6
+00:00:11,889 --> 00:00:13,816
+the only part of the business that's really
+
+7
+00:00:13,862 --> 00:00:15,406
+accelerating is cloud.
+
+8
+00:00:15,847 --> 00:00:17,809
+Inside cloud, it's AI.
+
+9
+00:00:18,134 --> 00:00:20,979
+And the biggest AI customers are Anthropic and
+
+10
+00:00:21,060 --> 00:00:23,835
+OpenAI, "who can only afford to pay them
+
+11
+00:00:23,905 --> 00:00:25,449
+as long as they get money,
+
+12
+00:00:25,774 --> 00:00:27,306
+much of which has come from the very
+
+13
+00:00:27,376 --> 00:00:28,792
+companies they're renting from."
+
+14
+00:00:29,744 --> 00:00:30,929
+Take OpenAI.
+
+15
+00:00:31,532 --> 00:00:32,671
+By Zitron's count,
+
+16
+00:00:32,787 --> 00:00:35,643
+it raised about forty billion dollars in 2025,
+
+17
+00:00:35,852 --> 00:00:38,011
+then a hundred and twenty-two billion in March
+
+18
+00:00:38,081 --> 00:00:39,242
+2026,
+
+19
+00:00:39,625 --> 00:00:42,818
+at an eight hundred sixty-five billion dollar valuation.
+
+20
+00:00:43,421 --> 00:00:45,383
+Now, according to reports he cites,
+
+21
+00:00:45,441 --> 00:00:47,462
+it's struggling to raise money at around one
+
+22
+00:00:47,508 --> 00:00:48,495
+point two trillion.
+
+23
+00:00:49,006 --> 00:00:49,888
+Its plan, he says,
+
+24
+00:00:49,912 --> 00:00:52,373
+involves roughly seven hundred fifty billion dollars of
+
+25
+00:00:52,419 --> 00:00:54,521
+commitments by the end of 2030.
+
+26
+00:00:54,904 --> 00:00:56,715
+Oracle has the most riding on it.
+
+27
+00:00:57,098 --> 00:00:59,525
+Zitron describes a three hundred billion dollar,
+
+28
+00:00:59,560 --> 00:01:01,499
+five-year contract with OpenAI.
+
+29
+00:01:01,940 --> 00:01:03,414
+One flagship campus,
+
+30
+00:01:03,565 --> 00:01:05,295
+Stargate Abilene in Texas,
+
+31
+00:01:05,574 --> 00:01:07,269
+will by his math bring in about ten
+
+32
+00:01:07,339 --> 00:01:08,987
+to eleven billion dollars a year,
+
+33
+00:01:09,312 --> 00:01:11,414
+against roughly seventy billion in costs.
+
+34
+00:01:11,855 --> 00:01:13,457
+Oracle's stock, Nathan noted,
+
+35
+00:01:13,701 --> 00:01:15,036
+is around a hundred dollars,
+
+36
+00:01:15,060 --> 00:01:16,662
+down from about three hundred fifty.
+
+37
+00:01:17,358 --> 00:01:19,506
+Zitron's conclusion: OpenAI,
+
+38
+00:01:19,564 --> 00:01:20,354
+as it stands,
+
+39
+00:01:20,389 --> 00:01:22,769
+is "not tenable." That's his opinion.
+
+40
+00:01:23,152 --> 00:01:25,625
+OpenAI, and the investors still backing it,
+
+41
+00:01:25,950 --> 00:01:27,355
+clearly see it differently.

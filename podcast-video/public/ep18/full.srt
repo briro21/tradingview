@@ -1,0 +1,1019 @@
+1
+00:00:00,000 --> 00:00:02,380
+"This industry is built on lies."
+
+2
+00:00:02,763 --> 00:00:03,820
+That's Ed Zitron,
+
+3
+00:00:03,889 --> 00:00:05,317
+talking about AI.
+
+4
+00:00:05,700 --> 00:00:07,523
+He thinks the AI bubble is worse than
+
+5
+00:00:07,570 --> 00:00:08,278
+dot-com.
+
+6
+00:00:08,789 --> 00:00:10,728
+When the dot-com bubble burst,
+
+7
+00:00:10,797 --> 00:00:12,144
+it left something behind:
+
+8
+00:00:12,469 --> 00:00:15,662
+fiber-optic cable, the pipes the internet still runs
+
+9
+00:00:15,732 --> 00:00:16,138
+on.
+
+10
+00:00:16,521 --> 00:00:18,541
+So what does AI leave behind?
+
+11
+00:00:19,238 --> 00:00:22,500
+Zitron sees a scenario with "bordering on nothing
+
+12
+00:00:22,582 --> 00:00:23,139
+left."
+
+13
+00:00:23,650 --> 00:00:26,239
+Zitron writes the newsletter Where's Your Ed At
+
+14
+00:00:26,366 --> 00:00:28,642
+and hosts the podcast Better Offline.
+
+15
+00:00:28,967 --> 00:00:31,429
+Sitting down with Dan Nathan on the RiskReversal
+
+16
+00:00:31,487 --> 00:00:33,321
+podcast, he put it bluntly:
+
+17
+00:00:33,832 --> 00:00:35,992
+"I don't think people even realize how much
+
+18
+00:00:36,061 --> 00:00:38,197
+worse this one is than dotcom bubble."
+
+19
+00:00:39,149 --> 00:00:40,218
+These are his views,
+
+20
+00:00:40,241 --> 00:00:42,261
+and he's one of the best-known AI bears.
+
+21
+00:00:42,644 --> 00:00:43,968
+Here are his three reasons,
+
+22
+00:00:44,014 --> 00:00:46,069
+and the first crack he's watching for.
+
+23
+00:00:46,133 --> 00:00:48,002
+Part one. What gets left behind.
+
+24
+00:00:48,211 --> 00:00:50,196
+Zitron starts with what all this money is
+
+25
+00:00:50,266 --> 00:00:50,777
+buying.
+
+26
+00:00:51,160 --> 00:00:51,938
+In his words,
+
+27
+00:00:51,973 --> 00:00:54,295
+we've built, or are trying to build,
+
+28
+00:00:54,539 --> 00:00:56,756
+hundreds of billions of dollars of data centers
+
+29
+00:00:56,965 --> 00:00:59,101
+"for a business model that doesn't work in
+
+30
+00:00:59,125 --> 00:01:01,157
+a customer base that doesn't exist."
+
+31
+00:01:01,760 --> 00:01:03,456
+He uses a housing analogy.
+
+32
+00:01:04,059 --> 00:01:06,776
+Before 2008, houses were overpriced,
+
+33
+00:01:06,811 --> 00:01:08,123
+but people still lived in them.
+
+34
+00:01:08,367 --> 00:01:09,226
+This, he says,
+
+35
+00:01:09,261 --> 00:01:11,327
+"is like if the housing crisis was about
+
+36
+00:01:11,374 --> 00:01:14,090
+closets that people believed they could sleep in."
+
+37
+00:01:14,694 --> 00:01:17,121
+If you want long podcasts like this explained
+
+38
+00:01:17,144 --> 00:01:17,806
+in ten minutes,
+
+39
+00:01:17,957 --> 00:01:18,862
+subscribe now.
+
+40
+00:01:19,245 --> 00:01:21,022
+The companies paying for it used to be,
+
+41
+00:01:21,103 --> 00:01:21,927
+as he puts it,
+
+42
+00:01:22,171 --> 00:01:24,644
+"the most cash rich" businesses in the world,
+
+43
+00:01:24,922 --> 00:01:26,374
+light on physical assets.
+
+44
+00:01:27,326 --> 00:01:28,266
+Now, he argues,
+
+45
+00:01:28,359 --> 00:01:30,948
+they're burdened with "hundreds of billions of dollars
+
+46
+00:01:31,064 --> 00:01:33,560
+of commoditized chips for a service that people
+
+47
+00:01:33,595 --> 00:01:35,023
+have proven to not pay for."
+
+48
+00:01:35,975 --> 00:01:37,903
+That's the contrast with dot-com.
+
+49
+00:01:38,344 --> 00:01:40,770
+Fiber kept carrying traffic for years after the
+
+50
+00:01:40,793 --> 00:01:41,351
+crash.
+
+51
+00:01:41,862 --> 00:01:42,744
+Chips are different:
+
+52
+00:01:43,069 --> 00:01:45,589
+a new generation arrives every year or two,
+
+53
+00:01:45,832 --> 00:01:47,887
+and how long the old ones stay useful
+
+54
+00:01:47,957 --> 00:01:49,060
+is hotly debated,
+
+55
+00:01:49,339 --> 00:01:51,173
+as we covered in a recent episode.
+
+56
+00:01:51,614 --> 00:01:52,311
+To be fair,
+
+57
+00:01:52,357 --> 00:01:55,515
+Zitron admits the technology has "got further than
+
+58
+00:01:55,562 --> 00:01:56,328
+I expected."
+
+59
+00:01:56,932 --> 00:01:59,625
+His complaint isn't that AI is useless.
+
+60
+00:02:00,067 --> 00:02:02,458
+It's the gap between "the promises and the
+
+61
+00:02:02,516 --> 00:02:05,314
+outcomes," and the price being paid for it.
+
+62
+00:02:05,367 --> 00:02:07,921
+Part two. Where the risk is hiding.
+
+63
+00:02:09,036 --> 00:02:11,126
+Dan Nathan, who started at a hedge fund
+
+64
+00:02:11,172 --> 00:02:12,124
+in the late nineties,
+
+65
+00:02:12,275 --> 00:02:13,622
+pointed out a big difference.
+
+66
+00:02:14,005 --> 00:02:16,141
+Back then, venture capital was small,
+
+67
+00:02:16,420 --> 00:02:18,475
+and the companies that blew up were public.
+
+68
+00:02:18,985 --> 00:02:20,088
+Yahoo, he said,
+
+69
+00:02:20,134 --> 00:02:22,422
+"was public a year after it was formed."
+
+70
+00:02:22,863 --> 00:02:24,186
+When those stocks crashed,
+
+71
+00:02:24,244 --> 00:02:25,196
+everyone could see it.
+
+72
+00:02:25,580 --> 00:02:26,799
+Zitron picked that up.
+
+73
+00:02:27,240 --> 00:02:28,912
+He blames a 2012 law,
+
+74
+00:02:28,935 --> 00:02:29,794
+the JOBS Act,
+
+75
+00:02:30,119 --> 00:02:32,627
+which let companies stay private for much longer
+
+76
+00:02:32,952 --> 00:02:34,647
+without reporting like public ones.
+
+77
+00:02:35,088 --> 00:02:37,793
+His view: valuations now get pumped in private,
+
+78
+00:02:38,037 --> 00:02:41,021
+and going public becomes "an exit liquidity dump."
+
+79
+00:02:41,973 --> 00:02:43,552
+How big is that private pile?
+
+80
+00:02:44,155 --> 00:02:46,930
+Zitron estimates six hundred to seven hundred billion
+
+81
+00:02:46,977 --> 00:02:49,043
+dollars of venture money has gone into AI
+
+82
+00:02:49,125 --> 00:02:52,422
+startups he describes as wrappers for OpenAI and
+
+83
+00:02:52,468 --> 00:02:53,269
+Anthropic,
+
+84
+00:02:53,711 --> 00:02:56,172
+products built on top of someone else's model.
+
+85
+00:02:56,613 --> 00:02:57,925
+Here's why that matters.
+
+86
+00:02:58,250 --> 00:03:00,653
+He cites data suggesting a large share of
+
+87
+00:03:00,700 --> 00:03:02,766
+the big labs' revenue comes from a small
+
+88
+00:03:02,824 --> 00:03:03,904
+slice of customers,
+
+89
+00:03:04,229 --> 00:03:06,830
+and many of those customers are venture-backed startups.
+
+90
+00:03:07,340 --> 00:03:08,757
+Those startups, he says,
+
+91
+00:03:08,966 --> 00:03:10,951
+often lose money on their own users.
+
+92
+00:03:11,392 --> 00:03:13,424
+Someone paying two hundred dollars a month wants
+
+93
+00:03:13,459 --> 00:03:15,421
+a thousand dollars' worth of AI credits.
+
+94
+00:03:15,804 --> 00:03:17,256
+So when a startup dies,
+
+95
+00:03:17,302 --> 00:03:19,775
+an AI lab loses a paying customer too.
+
+96
+00:03:20,286 --> 00:03:23,304
+Dot-com losses sat in public stocks everyone could
+
+97
+00:03:23,351 --> 00:03:23,804
+watch.
+
+98
+00:03:24,245 --> 00:03:26,323
+Nathan's point is that this time there are
+
+99
+00:03:26,358 --> 00:03:28,738
+"pockets of risk" in private markets and private
+
+100
+00:03:28,773 --> 00:03:31,141
+credit, where it's much harder to see.
+
+101
+00:03:31,200 --> 00:03:33,743
+Part three. Everyone is leaning on the same
+
+102
+00:03:33,777 --> 00:03:37,690
+two customers. Zitron's sharpest point is about concentration.
+
+103
+00:03:38,294 --> 00:03:40,151
+At Google, Microsoft,
+
+104
+00:03:40,267 --> 00:03:41,777
+Amazon and Oracle,
+
+105
+00:03:41,928 --> 00:03:42,578
+he says,
+
+106
+00:03:43,089 --> 00:03:45,016
+the only part of the business that's really
+
+107
+00:03:45,062 --> 00:03:46,606
+accelerating is cloud.
+
+108
+00:03:47,047 --> 00:03:49,009
+Inside cloud, it's AI.
+
+109
+00:03:49,334 --> 00:03:52,179
+And the biggest AI customers are Anthropic and
+
+110
+00:03:52,260 --> 00:03:55,035
+OpenAI, "who can only afford to pay them
+
+111
+00:03:55,105 --> 00:03:56,649
+as long as they get money,
+
+112
+00:03:56,974 --> 00:03:58,506
+much of which has come from the very
+
+113
+00:03:58,576 --> 00:03:59,992
+companies they're renting from."
+
+114
+00:04:00,944 --> 00:04:02,129
+Take OpenAI.
+
+115
+00:04:02,732 --> 00:04:03,871
+By Zitron's count,
+
+116
+00:04:03,987 --> 00:04:06,843
+it raised about forty billion dollars in 2025,
+
+117
+00:04:07,052 --> 00:04:09,211
+then a hundred and twenty-two billion in March
+
+118
+00:04:09,281 --> 00:04:10,442
+2026,
+
+119
+00:04:10,825 --> 00:04:14,018
+at an eight hundred sixty-five billion dollar valuation.
+
+120
+00:04:14,621 --> 00:04:16,583
+Now, according to reports he cites,
+
+121
+00:04:16,641 --> 00:04:18,662
+it's struggling to raise money at around one
+
+122
+00:04:18,708 --> 00:04:19,695
+point two trillion.
+
+123
+00:04:20,206 --> 00:04:21,088
+Its plan, he says,
+
+124
+00:04:21,112 --> 00:04:23,573
+involves roughly seven hundred fifty billion dollars of
+
+125
+00:04:23,619 --> 00:04:25,721
+commitments by the end of 2030.
+
+126
+00:04:26,104 --> 00:04:27,915
+Oracle has the most riding on it.
+
+127
+00:04:28,298 --> 00:04:30,725
+Zitron describes a three hundred billion dollar,
+
+128
+00:04:30,760 --> 00:04:32,699
+five-year contract with OpenAI.
+
+129
+00:04:33,140 --> 00:04:34,614
+One flagship campus,
+
+130
+00:04:34,765 --> 00:04:36,495
+Stargate Abilene in Texas,
+
+131
+00:04:36,774 --> 00:04:38,469
+will by his math bring in about ten
+
+132
+00:04:38,539 --> 00:04:40,187
+to eleven billion dollars a year,
+
+133
+00:04:40,512 --> 00:04:42,614
+against roughly seventy billion in costs.
+
+134
+00:04:43,055 --> 00:04:44,657
+Oracle's stock, Nathan noted,
+
+135
+00:04:44,901 --> 00:04:46,236
+is around a hundred dollars,
+
+136
+00:04:46,260 --> 00:04:47,862
+down from about three hundred fifty.
+
+137
+00:04:48,558 --> 00:04:50,706
+Zitron's conclusion: OpenAI,
+
+138
+00:04:50,764 --> 00:04:51,554
+as it stands,
+
+139
+00:04:51,589 --> 00:04:53,969
+is "not tenable." That's his opinion.
+
+140
+00:04:54,352 --> 00:04:56,825
+OpenAI, and the investors still backing it,
+
+141
+00:04:57,150 --> 00:04:58,555
+clearly see it differently.
+
+142
+00:04:58,600 --> 00:05:00,794
+Then there's the bill that hasn't arrived yet.
+
+143
+00:05:01,177 --> 00:05:02,791
+When a company buys chips,
+
+144
+00:05:03,000 --> 00:05:05,125
+the cost hits profits slowly,
+
+145
+00:05:05,299 --> 00:05:08,387
+as depreciation, once the chips are actually in
+
+146
+00:05:08,468 --> 00:05:08,898
+use.
+
+147
+00:05:09,339 --> 00:05:11,777
+Zitron says he worked out that by 2030
+
+148
+00:05:11,928 --> 00:05:14,145
+there will be about six hundred billion dollars
+
+149
+00:05:14,180 --> 00:05:17,106
+of depreciation charges across the big hyperscalers,
+
+150
+00:05:17,350 --> 00:05:19,196
+plus Oracle and SpaceX.
+
+151
+00:05:19,439 --> 00:05:20,647
+That's his own estimate,
+
+152
+00:05:20,891 --> 00:05:22,772
+based on their current spending plans.
+
+153
+00:05:23,155 --> 00:05:24,374
+The catch, he says:
+
+154
+00:05:24,583 --> 00:05:27,161
+"most of these things haven't started depreciating."
+
+155
+00:05:27,544 --> 00:05:30,586
+From the construction-in-progress lines on their balance sheets,
+
+156
+00:05:30,864 --> 00:05:33,198
+he thinks there's around two hundred billion dollars
+
+157
+00:05:33,244 --> 00:05:35,717
+of GPUs "sitting in warehouses,
+
+158
+00:05:35,845 --> 00:05:39,792
+uninstalled, unpowered." He calls it "a giant anvil"
+
+159
+00:05:39,827 --> 00:05:40,732
+over their heads,
+
+160
+00:05:40,907 --> 00:05:42,973
+and he sees three ways it plays out.
+
+161
+00:05:43,414 --> 00:05:44,900
+One, everything works,
+
+162
+00:05:45,075 --> 00:05:46,003
+and they print money.
+
+163
+00:05:46,445 --> 00:05:48,395
+Two, a slow bleed,
+
+164
+00:05:48,604 --> 00:05:50,868
+as charges pile up quarter after quarter.
+
+165
+00:05:51,309 --> 00:05:53,445
+Three, they rip off the band-aid and write
+
+166
+00:05:53,469 --> 00:05:55,140
+down tens of billions at once.
+
+167
+00:05:55,651 --> 00:05:57,764
+And who will use all that computing power?
+
+168
+00:05:58,461 --> 00:06:00,411
+Zitron says he spent a year looking for
+
+169
+00:06:00,469 --> 00:06:03,430
+big buyers beyond OpenAI and Anthropic.
+
+170
+00:06:03,813 --> 00:06:05,311
+Apart from a handful,
+
+171
+00:06:05,520 --> 00:06:07,981
+like Meta, Cognition and Perplexity,
+
+172
+00:06:08,260 --> 00:06:08,434
+he
+
+173
+00:06:09,037 --> 00:06:11,952
+"literally cannot find anyone who's spending more than
+
+174
+00:06:12,021 --> 00:06:15,203
+30 million across five years." His comparison:
+
+175
+00:06:15,644 --> 00:06:17,803
+it's like a housing crisis where you can
+
+176
+00:06:17,884 --> 00:06:19,289
+see the houses were sold,
+
+177
+00:06:19,672 --> 00:06:21,588
+but "you can't find who bought them."
+
+178
+00:06:21,633 --> 00:06:23,421
+So could Washington step in?
+
+179
+00:06:24,118 --> 00:06:25,290
+On the day they recorded,
+
+180
+00:06:25,325 --> 00:06:28,053
+Nathan said President Trump had posted about considering
+
+181
+00:06:28,100 --> 00:06:29,156
+a stake in NVIDIA.
+
+182
+00:06:29,597 --> 00:06:30,979
+Zitron isn't impressed.
+
+183
+00:06:31,304 --> 00:06:33,707
+He thinks the government might protect Oracle's database
+
+184
+00:06:33,742 --> 00:06:35,866
+business, which he calls essential.
+
+185
+00:06:36,308 --> 00:06:38,409
+But a stake in one chipmaker doesn't fix
+
+186
+00:06:38,467 --> 00:06:39,047
+the rest.
+
+187
+00:06:39,558 --> 00:06:41,799
+"Is Trump going to pay off CoreWeave?" he
+
+188
+00:06:41,869 --> 00:06:42,414
+asks.
+
+189
+00:06:42,856 --> 00:06:43,645
+By his count,
+
+190
+00:06:43,691 --> 00:06:47,163
+Anthropic and OpenAI have "over 1.4 trillion in
+
+191
+00:06:47,232 --> 00:06:47,941
+commitments."
+
+192
+00:06:48,544 --> 00:06:51,308
+That's why he calls it "a psychological bubble."
+
+193
+00:06:51,819 --> 00:06:53,641
+A bailout can hand out money.
+
+194
+00:06:53,769 --> 00:06:55,395
+It can't create the customers.
+
+195
+00:06:55,476 --> 00:06:56,335
+In his words,
+
+196
+00:06:56,405 --> 00:06:58,146
+it's "a band-aid on the side of a
+
+197
+00:06:58,204 --> 00:07:00,271
+small glass wall against the ocean."
+
+198
+00:07:00,654 --> 00:07:01,548
+Or, more simply:
+
+199
+00:07:01,722 --> 00:07:03,940
+"you can't bail out the psychology."
+
+200
+00:07:04,000 --> 00:07:05,289
+So what breaks first?
+
+201
+00:07:05,567 --> 00:07:07,773
+Zitron doesn't think it needs to be dramatic.
+
+202
+00:07:08,284 --> 00:07:09,201
+"At some point,
+
+203
+00:07:09,224 --> 00:07:11,163
+a check is going to bounce," he says,
+
+204
+00:07:11,256 --> 00:07:13,056
+"and that will be what scares people."
+
+205
+00:07:13,659 --> 00:07:16,516
+His guess is OpenAI struggling to pay Oracle.
+
+206
+00:07:16,957 --> 00:07:18,803
+He's also watching the neoclouds,
+
+207
+00:07:18,838 --> 00:07:21,543
+companies like CoreWeave that rent out AI chips.
+
+208
+00:07:22,054 --> 00:07:24,294
+Some of their debt already trades like junk,
+
+209
+00:07:24,735 --> 00:07:26,976
+and he argues they're the barometer for every
+
+210
+00:07:27,034 --> 00:07:28,021
+data center loan.
+
+211
+00:07:28,462 --> 00:07:30,413
+Lenders already want a big tech company to
+
+212
+00:07:30,471 --> 00:07:32,595
+co-sign, "like a student loan."
+
+213
+00:07:32,978 --> 00:07:33,907
+If one fails,
+
+214
+00:07:33,930 --> 00:07:36,287
+he thinks lending for data centers dries up.
+
+215
+00:07:36,612 --> 00:07:38,748
+The third trigger is a big private AI
+
+216
+00:07:38,818 --> 00:07:39,921
+startup collapsing.
+
+217
+00:07:40,362 --> 00:07:41,755
+Venture capitalists, he says,
+
+218
+00:07:41,779 --> 00:07:42,870
+are herd animals.
+
+219
+00:07:43,311 --> 00:07:44,553
+When one startup dies,
+
+220
+00:07:44,577 --> 00:07:45,610
+the rest pull back,
+
+221
+00:07:45,784 --> 00:07:47,816
+and the AI labs lose customers.
+
+222
+00:07:48,199 --> 00:07:48,989
+His timing?
+
+223
+00:07:49,430 --> 00:07:51,647
+"I think the first half of next year,"
+
+224
+00:07:51,775 --> 00:07:54,817
+meaning 2027, though he expects the fallout to
+
+225
+00:07:54,863 --> 00:07:55,653
+take years.
+
+226
+00:07:56,036 --> 00:07:57,522
+And he's honest about his record:
+
+227
+00:07:58,126 --> 00:08:00,192
+"I was completely wrong on the timing."
+
+228
+00:08:00,633 --> 00:08:01,562
+His biggest mistake,
+
+229
+00:08:01,585 --> 00:08:04,407
+he says, "was believing anyone was rational."
+
+230
+00:08:04,790 --> 00:08:06,566
+Not everyone sees it his way.
+
+231
+00:08:06,949 --> 00:08:09,178
+Even Nathan, who shares many of his worries,
+
+232
+00:08:09,202 --> 00:08:09,515
+says
+
+233
+00:08:09,898 --> 00:08:12,569
+"I use it 25 times a day" and
+
+234
+00:08:12,638 --> 00:08:13,265
+loves it.
+
+235
+00:08:13,776 --> 00:08:16,017
+And the biggest tech companies keep spending
+
+236
+00:08:16,528 --> 00:08:18,676
+because they believe the demand is real.
+
+237
+00:08:19,372 --> 00:08:21,183
+Zitron says he doesn't have money in the
+
+238
+00:08:21,218 --> 00:08:21,729
+markets.
+
+239
+00:08:22,112 --> 00:08:22,867
+He does this,
+
+240
+00:08:22,913 --> 00:08:25,165
+he says, because he thinks "this industry is
+
+241
+00:08:25,235 --> 00:08:28,184
+built on lies," and because "the financial systems
+
+242
+00:08:28,219 --> 00:08:30,332
+are not impossible to understand for the regular
+
+243
+00:08:30,378 --> 00:08:30,947
+person."
+
+244
+00:08:31,551 --> 00:08:34,001
+So, is AI worse than dot-com?
+
+245
+00:08:34,442 --> 00:08:35,731
+If Zitron is right,
+
+246
+00:08:36,114 --> 00:08:38,354
+dot-com left us the internet's pipes,
+
+247
+00:08:38,529 --> 00:08:41,083
+and this one leaves warehouses of chips nobody
+
+248
+00:08:41,141 --> 00:08:41,663
+needs.
+
+249
+00:08:42,105 --> 00:08:42,894
+If he's wrong,
+
+250
+00:08:43,138 --> 00:08:45,088
+those chips become the next fiber.
+
+251
+00:08:45,529 --> 00:08:47,793
+Either way, you now know what to watch:
+
+252
+00:08:48,176 --> 00:08:49,883
+the checks, the neoclouds,
+
+253
+00:08:49,929 --> 00:08:50,846
+and the startups.
+
+254
+00:08:51,125 --> 00:08:52,623
+This isn't financial advice.
+
+255
+00:08:52,948 --> 00:08:54,248
+Thanks for watching.

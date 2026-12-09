@@ -1,0 +1,223 @@
+1
+00:00:00,000 --> 00:00:01,289
+So what breaks first?
+
+2
+00:00:01,567 --> 00:00:03,773
+Zitron doesn't think it needs to be dramatic.
+
+3
+00:00:04,284 --> 00:00:05,201
+"At some point,
+
+4
+00:00:05,224 --> 00:00:07,163
+a check is going to bounce," he says,
+
+5
+00:00:07,256 --> 00:00:09,056
+"and that will be what scares people."
+
+6
+00:00:09,659 --> 00:00:12,516
+His guess is OpenAI struggling to pay Oracle.
+
+7
+00:00:12,957 --> 00:00:14,803
+He's also watching the neoclouds,
+
+8
+00:00:14,838 --> 00:00:17,543
+companies like CoreWeave that rent out AI chips.
+
+9
+00:00:18,054 --> 00:00:20,294
+Some of their debt already trades like junk,
+
+10
+00:00:20,735 --> 00:00:22,976
+and he argues they're the barometer for every
+
+11
+00:00:23,034 --> 00:00:24,021
+data center loan.
+
+12
+00:00:24,462 --> 00:00:26,413
+Lenders already want a big tech company to
+
+13
+00:00:26,471 --> 00:00:28,595
+co-sign, "like a student loan."
+
+14
+00:00:28,978 --> 00:00:29,907
+If one fails,
+
+15
+00:00:29,930 --> 00:00:32,287
+he thinks lending for data centers dries up.
+
+16
+00:00:32,612 --> 00:00:34,748
+The third trigger is a big private AI
+
+17
+00:00:34,818 --> 00:00:35,921
+startup collapsing.
+
+18
+00:00:36,362 --> 00:00:37,755
+Venture capitalists, he says,
+
+19
+00:00:37,779 --> 00:00:38,870
+are herd animals.
+
+20
+00:00:39,311 --> 00:00:40,553
+When one startup dies,
+
+21
+00:00:40,577 --> 00:00:41,610
+the rest pull back,
+
+22
+00:00:41,784 --> 00:00:43,816
+and the AI labs lose customers.
+
+23
+00:00:44,199 --> 00:00:44,989
+His timing?
+
+24
+00:00:45,430 --> 00:00:47,647
+"I think the first half of next year,"
+
+25
+00:00:47,775 --> 00:00:50,817
+meaning 2027, though he expects the fallout to
+
+26
+00:00:50,863 --> 00:00:51,653
+take years.
+
+27
+00:00:52,036 --> 00:00:53,522
+And he's honest about his record:
+
+28
+00:00:54,126 --> 00:00:56,192
+"I was completely wrong on the timing."
+
+29
+00:00:56,633 --> 00:00:57,562
+His biggest mistake,
+
+30
+00:00:57,585 --> 00:01:00,407
+he says, "was believing anyone was rational."
+
+31
+00:01:00,790 --> 00:01:02,566
+Not everyone sees it his way.
+
+32
+00:01:02,949 --> 00:01:05,178
+Even Nathan, who shares many of his worries,
+
+33
+00:01:05,202 --> 00:01:05,515
+says
+
+34
+00:01:05,898 --> 00:01:08,569
+"I use it 25 times a day" and
+
+35
+00:01:08,638 --> 00:01:09,265
+loves it.
+
+36
+00:01:09,776 --> 00:01:12,017
+And the biggest tech companies keep spending
+
+37
+00:01:12,528 --> 00:01:14,676
+because they believe the demand is real.
+
+38
+00:01:15,372 --> 00:01:17,183
+Zitron says he doesn't have money in the
+
+39
+00:01:17,218 --> 00:01:17,729
+markets.
+
+40
+00:01:18,112 --> 00:01:18,867
+He does this,
+
+41
+00:01:18,913 --> 00:01:21,165
+he says, because he thinks "this industry is
+
+42
+00:01:21,235 --> 00:01:24,184
+built on lies," and because "the financial systems
+
+43
+00:01:24,219 --> 00:01:26,332
+are not impossible to understand for the regular
+
+44
+00:01:26,378 --> 00:01:26,947
+person."
+
+45
+00:01:27,551 --> 00:01:30,001
+So, is AI worse than dot-com?
+
+46
+00:01:30,442 --> 00:01:31,731
+If Zitron is right,
+
+47
+00:01:32,114 --> 00:01:34,354
+dot-com left us the internet's pipes,
+
+48
+00:01:34,529 --> 00:01:37,083
+and this one leaves warehouses of chips nobody
+
+49
+00:01:37,141 --> 00:01:37,663
+needs.
+
+50
+00:01:38,105 --> 00:01:38,894
+If he's wrong,
+
+51
+00:01:39,138 --> 00:01:41,088
+those chips become the next fiber.
+
+52
+00:01:41,529 --> 00:01:43,793
+Either way, you now know what to watch:
+
+53
+00:01:44,176 --> 00:01:45,883
+the checks, the neoclouds,
+
+54
+00:01:45,929 --> 00:01:46,846
+and the startups.
+
+55
+00:01:47,125 --> 00:01:48,623
+This isn't financial advice.
+
+56
+00:01:48,948 --> 00:01:50,248
+Thanks for watching.

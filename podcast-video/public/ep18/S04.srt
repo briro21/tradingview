@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:02,194
+Then there's the bill that hasn't arrived yet.
+
+2
+00:00:02,577 --> 00:00:04,191
+When a company buys chips,
+
+3
+00:00:04,400 --> 00:00:06,525
+the cost hits profits slowly,
+
+4
+00:00:06,699 --> 00:00:09,787
+as depreciation, once the chips are actually in
+
+5
+00:00:09,868 --> 00:00:10,298
+use.
+
+6
+00:00:10,739 --> 00:00:13,177
+Zitron says he worked out that by 2030
+
+7
+00:00:13,328 --> 00:00:15,545
+there will be about six hundred billion dollars
+
+8
+00:00:15,580 --> 00:00:18,506
+of depreciation charges across the big hyperscalers,
+
+9
+00:00:18,750 --> 00:00:20,596
+plus Oracle and SpaceX.
+
+10
+00:00:20,839 --> 00:00:22,047
+That's his own estimate,
+
+11
+00:00:22,291 --> 00:00:24,172
+based on their current spending plans.
+
+12
+00:00:24,555 --> 00:00:25,774
+The catch, he says:
+
+13
+00:00:25,983 --> 00:00:28,561
+"most of these things haven't started depreciating."
+
+14
+00:00:28,944 --> 00:00:31,986
+From the construction-in-progress lines on their balance sheets,
+
+15
+00:00:32,264 --> 00:00:34,598
+he thinks there's around two hundred billion dollars
+
+16
+00:00:34,644 --> 00:00:37,117
+of GPUs "sitting in warehouses,
+
+17
+00:00:37,245 --> 00:00:41,192
+uninstalled, unpowered." He calls it "a giant anvil"
+
+18
+00:00:41,227 --> 00:00:42,132
+over their heads,
+
+19
+00:00:42,307 --> 00:00:44,373
+and he sees three ways it plays out.
+
+20
+00:00:44,814 --> 00:00:46,300
+One, everything works,
+
+21
+00:00:46,475 --> 00:00:47,403
+and they print money.
+
+22
+00:00:47,845 --> 00:00:49,795
+Two, a slow bleed,
+
+23
+00:00:50,004 --> 00:00:52,268
+as charges pile up quarter after quarter.
+
+24
+00:00:52,709 --> 00:00:54,845
+Three, they rip off the band-aid and write
+
+25
+00:00:54,869 --> 00:00:56,540
+down tens of billions at once.
+
+26
+00:00:57,051 --> 00:00:59,164
+And who will use all that computing power?
+
+27
+00:00:59,861 --> 00:01:01,811
+Zitron says he spent a year looking for
+
+28
+00:01:01,869 --> 00:01:04,830
+big buyers beyond OpenAI and Anthropic.
+
+29
+00:01:05,213 --> 00:01:06,711
+Apart from a handful,
+
+30
+00:01:06,920 --> 00:01:09,381
+like Meta, Cognition and Perplexity,
+
+31
+00:01:09,660 --> 00:01:09,834
+he
+
+32
+00:01:10,437 --> 00:01:13,352
+"literally cannot find anyone who's spending more than
+
+33
+00:01:13,421 --> 00:01:16,603
+30 million across five years." His comparison:
+
+34
+00:01:17,044 --> 00:01:19,203
+it's like a housing crisis where you can
+
+35
+00:01:19,284 --> 00:01:20,689
+see the houses were sold,
+
+36
+00:01:21,072 --> 00:01:22,988
+but "you can't find who bought them."

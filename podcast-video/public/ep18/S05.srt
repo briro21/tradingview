@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:01,788
+So could Washington step in?
+
+2
+00:00:02,485 --> 00:00:03,657
+On the day they recorded,
+
+3
+00:00:03,692 --> 00:00:06,420
+Nathan said President Trump had posted about considering
+
+4
+00:00:06,467 --> 00:00:07,523
+a stake in NVIDIA.
+
+5
+00:00:07,964 --> 00:00:09,346
+Zitron isn't impressed.
+
+6
+00:00:09,671 --> 00:00:12,074
+He thinks the government might protect Oracle's database
+
+7
+00:00:12,109 --> 00:00:14,233
+business, which he calls essential.
+
+8
+00:00:14,675 --> 00:00:16,776
+But a stake in one chipmaker doesn't fix
+
+9
+00:00:16,834 --> 00:00:17,414
+the rest.
+
+10
+00:00:17,925 --> 00:00:20,166
+"Is Trump going to pay off CoreWeave?" he
+
+11
+00:00:20,236 --> 00:00:20,781
+asks.
+
+12
+00:00:21,223 --> 00:00:22,012
+By his count,
+
+13
+00:00:22,058 --> 00:00:25,530
+Anthropic and OpenAI have "over 1.4 trillion in
+
+14
+00:00:25,599 --> 00:00:26,308
+commitments."
+
+15
+00:00:26,911 --> 00:00:29,675
+That's why he calls it "a psychological bubble."
+
+16
+00:00:30,186 --> 00:00:32,008
+A bailout can hand out money.
+
+17
+00:00:32,136 --> 00:00:33,762
+It can't create the customers.
+
+18
+00:00:33,843 --> 00:00:34,702
+In his words,
+
+19
+00:00:34,772 --> 00:00:36,513
+it's "a band-aid on the side of a
+
+20
+00:00:36,571 --> 00:00:38,638
+small glass wall against the ocean."
+
+21
+00:00:39,021 --> 00:00:39,915
+Or, more simply:
+
+22
+00:00:40,089 --> 00:00:42,307
+"you can't bail out the psychology."

@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:02,380
+"This industry is built on lies."
+
+2
+00:00:02,763 --> 00:00:03,820
+That's Ed Zitron,
+
+3
+00:00:03,889 --> 00:00:05,317
+talking about AI.
+
+4
+00:00:05,700 --> 00:00:07,523
+He thinks the AI bubble is worse than
+
+5
+00:00:07,570 --> 00:00:08,278
+dot-com.
+
+6
+00:00:08,789 --> 00:00:10,728
+When the dot-com bubble burst,
+
+7
+00:00:10,797 --> 00:00:12,144
+it left something behind:
+
+8
+00:00:12,469 --> 00:00:15,662
+fiber-optic cable, the pipes the internet still runs
+
+9
+00:00:15,732 --> 00:00:16,138
+on.
+
+10
+00:00:16,521 --> 00:00:18,541
+So what does AI leave behind?
+
+11
+00:00:19,238 --> 00:00:22,500
+Zitron sees a scenario with "bordering on nothing
+
+12
+00:00:22,582 --> 00:00:23,139
+left."
+
+13
+00:00:23,650 --> 00:00:26,239
+Zitron writes the newsletter Where's Your Ed At
+
+14
+00:00:26,366 --> 00:00:28,642
+and hosts the podcast Better Offline.
+
+15
+00:00:28,967 --> 00:00:31,429
+Sitting down with Dan Nathan on the RiskReversal
+
+16
+00:00:31,487 --> 00:00:33,321
+podcast, he put it bluntly:
+
+17
+00:00:33,832 --> 00:00:35,992
+"I don't think people even realize how much
+
+18
+00:00:36,061 --> 00:00:38,197
+worse this one is than dotcom bubble."
+
+19
+00:00:39,149 --> 00:00:40,218
+These are his views,
+
+20
+00:00:40,241 --> 00:00:42,261
+and he's one of the best-known AI bears.
+
+21
+00:00:42,644 --> 00:00:43,968
+Here are his three reasons,
+
+22
+00:00:44,014 --> 00:00:46,069
+and the first crack he's watching for.

@@ -1,0 +1,16 @@
+EP18 titles and thumbnails (provocative, but every line is Zitron's own words or numbers from the podcast)
+
+TITLES
+1. "This Industry Is Built on Lies": Why the AI Bubble Could Be Worse Than Dot-Com (Ed Zitron)   <- recommended
+2. $200 Billion of AI Chips Are Sitting in Warehouses. Ed Zitron Says That's the Problem.
+3. "You Can't Bail Out the Psychology": Ed Zitron on Why AI Is Worse Than Dot-Com
+4. They Built AI Data Centers for Customers That Don't Exist? (Ed Zitron)
+
+THUMBNAILS (A/B test A vs B)
+A  BUILT ON LIES                 Zitron furious, pointing at viewer | burning cardboard AI city (thumb_bg_cardboard)
+   small line: WORSE THAN DOT-COM?
+B  $200B OF CHIPS / NOBODY'S USING   Zitron shocked, hands on head | dusty chip warehouse (thumb_bg_warehouse)
+   (spoken claim: GPUs "sitting in warehouses, uninstalled, unpowered")
+C  WORSE THAN 2000                Zitron warning finger | red arrow smashing through glass (thumb_bg_crash)
+
+Promise check: "built on lies" is the first line of the narration (0:00). For B, the opening shot shows "$200B of chips in warehouses" on screen.

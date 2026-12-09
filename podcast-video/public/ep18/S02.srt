@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:02,554
+Part two. Where the risk is hiding.
+
+2
+00:00:03,669 --> 00:00:05,759
+Dan Nathan, who started at a hedge fund
+
+3
+00:00:05,805 --> 00:00:06,757
+in the late nineties,
+
+4
+00:00:06,908 --> 00:00:08,255
+pointed out a big difference.
+
+5
+00:00:08,638 --> 00:00:10,774
+Back then, venture capital was small,
+
+6
+00:00:11,053 --> 00:00:13,108
+and the companies that blew up were public.
+
+7
+00:00:13,618 --> 00:00:14,721
+Yahoo, he said,
+
+8
+00:00:14,767 --> 00:00:17,055
+"was public a year after it was formed."
+
+9
+00:00:17,496 --> 00:00:18,819
+When those stocks crashed,
+
+10
+00:00:18,877 --> 00:00:19,829
+everyone could see it.
+
+11
+00:00:20,213 --> 00:00:21,432
+Zitron picked that up.
+
+12
+00:00:21,873 --> 00:00:23,545
+He blames a 2012 law,
+
+13
+00:00:23,568 --> 00:00:24,427
+the JOBS Act,
+
+14
+00:00:24,752 --> 00:00:27,260
+which let companies stay private for much longer
+
+15
+00:00:27,585 --> 00:00:29,280
+without reporting like public ones.
+
+16
+00:00:29,721 --> 00:00:32,426
+His view: valuations now get pumped in private,
+
+17
+00:00:32,670 --> 00:00:35,654
+and going public becomes "an exit liquidity dump."
+
+18
+00:00:36,606 --> 00:00:38,185
+How big is that private pile?
+
+19
+00:00:38,788 --> 00:00:41,563
+Zitron estimates six hundred to seven hundred billion
+
+20
+00:00:41,610 --> 00:00:43,676
+dollars of venture money has gone into AI
+
+21
+00:00:43,758 --> 00:00:47,055
+startups he describes as wrappers for OpenAI and
+
+22
+00:00:47,101 --> 00:00:47,902
+Anthropic,
+
+23
+00:00:48,344 --> 00:00:50,805
+products built on top of someone else's model.
+
+24
+00:00:51,246 --> 00:00:52,558
+Here's why that matters.
+
+25
+00:00:52,883 --> 00:00:55,286
+He cites data suggesting a large share of
+
+26
+00:00:55,333 --> 00:00:57,399
+the big labs' revenue comes from a small
+
+27
+00:00:57,457 --> 00:00:58,537
+slice of customers,
+
+28
+00:00:58,862 --> 00:01:01,463
+and many of those customers are venture-backed startups.
+
+29
+00:01:01,973 --> 00:01:03,390
+Those startups, he says,
+
+30
+00:01:03,599 --> 00:01:05,584
+often lose money on their own users.
+
+31
+00:01:06,025 --> 00:01:08,057
+Someone paying two hundred dollars a month wants
+
+32
+00:01:08,092 --> 00:01:10,054
+a thousand dollars' worth of AI credits.
+
+33
+00:01:10,437 --> 00:01:11,889
+So when a startup dies,
+
+34
+00:01:11,935 --> 00:01:14,408
+an AI lab loses a paying customer too.
+
+35
+00:01:14,919 --> 00:01:17,937
+Dot-com losses sat in public stocks everyone could
+
+36
+00:01:17,984 --> 00:01:18,437
+watch.
+
+37
+00:01:18,878 --> 00:01:20,956
+Nathan's point is that this time there are
+
+38
+00:01:20,991 --> 00:01:23,371
+"pockets of risk" in private markets and private
+
+39
+00:01:23,406 --> 00:01:25,774
+credit, where it's much harder to see.

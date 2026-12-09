@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:01,869
+Part one. What gets left behind.
+
+2
+00:00:02,078 --> 00:00:04,063
+Zitron starts with what all this money is
+
+3
+00:00:04,133 --> 00:00:04,644
+buying.
+
+4
+00:00:05,027 --> 00:00:05,805
+In his words,
+
+5
+00:00:05,840 --> 00:00:08,162
+we've built, or are trying to build,
+
+6
+00:00:08,406 --> 00:00:10,623
+hundreds of billions of dollars of data centers
+
+7
+00:00:10,832 --> 00:00:12,968
+"for a business model that doesn't work in
+
+8
+00:00:12,992 --> 00:00:15,024
+a customer base that doesn't exist."
+
+9
+00:00:15,627 --> 00:00:17,323
+He uses a housing analogy.
+
+10
+00:00:17,926 --> 00:00:20,643
+Before 2008, houses were overpriced,
+
+11
+00:00:20,678 --> 00:00:21,990
+but people still lived in them.
+
+12
+00:00:22,234 --> 00:00:23,093
+This, he says,
+
+13
+00:00:23,128 --> 00:00:25,194
+"is like if the housing crisis was about
+
+14
+00:00:25,241 --> 00:00:27,957
+closets that people believed they could sleep in."
+
+15
+00:00:28,561 --> 00:00:30,988
+If you want long podcasts like this explained
+
+16
+00:00:31,011 --> 00:00:31,673
+in ten minutes,
+
+17
+00:00:31,824 --> 00:00:32,729
+subscribe now.
+
+18
+00:00:33,112 --> 00:00:34,889
+The companies paying for it used to be,
+
+19
+00:00:34,970 --> 00:00:35,794
+as he puts it,
+
+20
+00:00:36,038 --> 00:00:38,511
+"the most cash rich" businesses in the world,
+
+21
+00:00:38,789 --> 00:00:40,241
+light on physical assets.
+
+22
+00:00:41,193 --> 00:00:42,133
+Now, he argues,
+
+23
+00:00:42,226 --> 00:00:44,815
+they're burdened with "hundreds of billions of dollars
+
+24
+00:00:44,931 --> 00:00:47,427
+of commoditized chips for a service that people
+
+25
+00:00:47,462 --> 00:00:48,890
+have proven to not pay for."
+
+26
+00:00:49,842 --> 00:00:51,770
+That's the contrast with dot-com.
+
+27
+00:00:52,211 --> 00:00:54,637
+Fiber kept carrying traffic for years after the
+
+28
+00:00:54,660 --> 00:00:55,218
+crash.
+
+29
+00:00:55,729 --> 00:00:56,611
+Chips are different:
+
+30
+00:00:56,936 --> 00:00:59,456
+a new generation arrives every year or two,
+
+31
+00:00:59,699 --> 00:01:01,754
+and how long the old ones stay useful
+
+32
+00:01:01,824 --> 00:01:02,927
+is hotly debated,
+
+33
+00:01:03,206 --> 00:01:05,040
+as we covered in a recent episode.
+
+34
+00:01:05,481 --> 00:01:06,178
+To be fair,
+
+35
+00:01:06,224 --> 00:01:09,382
+Zitron admits the technology has "got further than
+
+36
+00:01:09,429 --> 00:01:10,195
+I expected."
+
+37
+00:01:10,799 --> 00:01:13,492
+His complaint isn't that AI is useless.
+
+38
+00:01:13,934 --> 00:01:16,325
+It's the gap between "the promises and the
+
+39
+00:01:16,383 --> 00:01:19,181
+outcomes," and the price being paid for it.
