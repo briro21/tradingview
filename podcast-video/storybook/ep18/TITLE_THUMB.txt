@@ -9,7 +9,7 @@ TITLES
 THUMBNAILS (A/B test A vs B)
 A  BUILT ON LIES                 Zitron furious, pointing at viewer | burning cardboard AI city (thumb_bg_cardboard)
    small line: WORSE THAN DOT-COM?
-B  $200B OF CHIPS / NOBODY'S USING   Zitron shocked, hands on head | dusty chip warehouse (thumb_bg_warehouse)
+B  $200B OF CHIPS / SITTING UNPLUGGED  Zitron shocked, hands on head | dusty chip warehouse (thumb_bg_warehouse)
    (spoken claim: GPUs "sitting in warehouses, uninstalled, unpowered")
 C  WORSE THAN 2000                Zitron warning finger | red arrow smashing through glass (thumb_bg_crash)
 

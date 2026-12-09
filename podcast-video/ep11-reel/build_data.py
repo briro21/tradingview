@@ -68,7 +68,7 @@ for sid in order:
         w0 = idx[bi]
         w1 = idx[bi + 1] if bi + 1 < len(beats) else len(words)
         t0 = 0.0 if (sid == order[0] and bi == 0) else off + max(0.0, words[w0][1] - 0.12)
-        part = b["at"].lower().startswith("part ")
+        part = b["at"].lower().startswith("part ") or bool(b.get("part"))
         cursor = t0 + (0.35 if part else 0.25)
         items = []
         for it in b["items"]:

@@ -1,0 +1,69 @@
+{
+ "title": "Is AI worse than dot-com",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 18,
+ "date": "Dec 2026",
+ "endscreen": 6,
+ "duration": 540.3,
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "targetDurationSeconds": 560,
+ "endVideos": [],
+ "ctaAt": 94,
+ "cta": "AI money, explained",
+ "nexts": [
+  [
+   70,
+   "COMING UP",
+   "why chips aren't fiber"
+  ],
+  [
+   118,
+   "NEXT",
+   "where the risk is hiding"
+  ],
+  [
+   168,
+   "COMING UP",
+   "$200 a month, $1,000 of credits"
+  ],
+  [
+   204,
+   "NEXT",
+   "the same two customers"
+  ],
+  [
+   255,
+   "COMING UP",
+   "Oracle's $300B bet"
+  ],
+  [
+   292,
+   "NEXT",
+   "the bill that hasn't arrived"
+  ],
+  [
+   322,
+   "COMING UP",
+   "$200B of GPUs, unpowered"
+  ],
+  [
+   376,
+   "NEXT",
+   "can a bailout fix it?"
+  ],
+  [
+   418,
+   "NEXT",
+   "the first crack"
+  ],
+  [
+   470,
+   "COMING UP",
+   "his timing"
+  ]
+ ]
+}
