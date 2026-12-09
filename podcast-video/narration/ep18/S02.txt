@@ -1,0 +1,11 @@
+Part two. Where the risk is hiding.
+
+Dan Nathan, who started at a hedge fund in the late nineties, pointed out a big difference. Back then, venture capital was small, and the companies that blew up were public. Yahoo, he said, "was public a year after it was formed." When those stocks crashed, everyone could see it.
+
+Zitron picked that up. He blames a 2012 law, the JOBS Act, which let companies stay private for much longer without reporting like public ones. His view: valuations now get pumped in private, and going public becomes "an exit liquidity dump."
+
+How big is that private pile? Zitron estimates six hundred to seven hundred billion dollars of venture money has gone into AI startups he describes as wrappers for OpenAI and Anthropic, products built on top of someone else's model.
+
+Here's why that matters. He cites data suggesting a large share of the big labs' revenue comes from a small slice of customers, and many of those customers are venture-backed startups. Those startups, he says, often lose money on their own users. Someone paying two hundred dollars a month wants a thousand dollars' worth of AI credits.
+
+So when a startup dies, an AI lab loses a paying customer too. Dot-com losses sat in public stocks everyone could watch. Nathan's point is that this time there are "pockets of risk" in private markets and private credit, where it's much harder to see.

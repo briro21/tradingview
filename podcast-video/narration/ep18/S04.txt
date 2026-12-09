@@ -1,0 +1,9 @@
+Then there's the bill that hasn't arrived yet.
+
+When a company buys chips, the cost hits profits slowly, as depreciation, once the chips are actually in use. Zitron says he worked out that by 2030 there will be about six hundred billion dollars of depreciation charges across the big hyperscalers, plus Oracle and SpaceX. That's his own estimate, based on their current spending plans.
+
+The catch, he says: "most of these things haven't started depreciating." From the construction-in-progress lines on their balance sheets, he thinks there's around two hundred billion dollars of GPUs "sitting in warehouses, uninstalled, unpowered."
+
+He calls it "a giant anvil" over their heads, and he sees three ways it plays out. One, everything works, and they print money. Two, a slow bleed, as charges pile up quarter after quarter. Three, they rip off the band-aid and write down tens of billions at once.
+
+And who will use all that computing power? Zitron says he spent a year looking for big buyers beyond OpenAI and Anthropic. Apart from a handful, like Meta, Cognition and Perplexity, he "literally cannot find anyone who's spending more than 30 million across five years." His comparison: it's like a housing crisis where you can see the houses were sold, but "you can't find who bought them."

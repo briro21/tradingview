@@ -1,0 +1,15 @@
+So what breaks first? Zitron doesn't think it needs to be dramatic. "At some point, a check is going to bounce," he says, "and that will be what scares people." His guess is OpenAI struggling to pay Oracle.
+
+He's also watching the neoclouds, companies like CoreWeave that rent out AI chips. Some of their debt already trades like junk, and he argues they're the barometer for every data center loan. Lenders already want a big tech company to co-sign, "like a student loan." If one fails, he thinks lending for data centers dries up.
+
+The third trigger is a big private AI startup collapsing. Venture capitalists, he says, are herd animals. When one startup dies, the rest pull back, and the AI labs lose customers.
+
+His timing? "I think the first half of next year," meaning 2027, though he expects the fallout to take years. And he's honest about his record: "I was completely wrong on the timing." His biggest mistake, he says, "was believing anyone was rational."
+
+Not everyone sees it his way. Even Nathan, who shares many of his worries, says "I use it 25 times a day" and loves it. And the biggest tech companies keep spending because they believe the demand is real.
+
+Zitron says he doesn't have money in the markets. He does this, he says, because he thinks "this industry is built on lies," and because "the financial systems are not impossible to understand for the regular person."
+
+So, is AI worse than dot-com? If Zitron is right, dot-com left us the internet's pipes, and this one leaves warehouses of chips nobody needs. If he's wrong, those chips become the next fiber. Either way, you now know what to watch: the checks, the neoclouds, and the startups.
+
+This isn't financial advice. Thanks for watching.
