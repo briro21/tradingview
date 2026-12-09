@@ -1,0 +1,83 @@
+=== S00 ===
+Ed Zitron thinks the AI bubble is worse than dot-com. When the dot-com bubble burst, it left something behind: fiber-optic cable, the pipes the internet still runs on. So what does AI leave behind? Zitron sees a scenario with "bordering on nothing left."
+
+Zitron writes the newsletter Where's Your Ed At and hosts the podcast Better Offline. Sitting down with Dan Nathan on the RiskReversal podcast, he put it bluntly: "I don't think people even realize how much worse this one is than dotcom bubble."
+
+These are his views, and he's one of the best-known AI bears. Here are his three reasons, and the first crack he's watching for.
+
+=== S01 ===
+Part one. What gets left behind.
+
+Zitron starts with what all this money is buying. In his words, we've built, or are trying to build, hundreds of billions of dollars of data centers "for a business model that doesn't work in a customer base that doesn't exist."
+
+He uses a housing analogy. Before 2008, houses were overpriced, but people still lived in them. This, he says, "is like if the housing crisis was about closets that people believed they could sleep in."
+
+If you want long podcasts like this explained in ten minutes, subscribe now.
+
+The companies paying for it used to be, as he puts it, "the most cash rich" businesses in the world, light on physical assets. Now, he argues, they're burdened with "hundreds of billions of dollars of commoditized chips for a service that people have proven to not pay for."
+
+That's the contrast with dot-com. Fiber kept carrying traffic for years after the crash. Chips are different: a new generation arrives every year or two, and how long the old ones stay useful is hotly debated, as we covered in a recent episode.
+
+To be fair, Zitron admits the technology has "got further than I expected." His complaint isn't that AI is useless. It's the gap between "the promises and the outcomes," and the price being paid for it.
+
+=== S02 ===
+Part two. Where the risk is hiding.
+
+Dan Nathan, who started at a hedge fund in the late nineties, pointed out a big difference. Back then, venture capital was small, and the companies that blew up were public. Yahoo, he said, "was public a year after it was formed." When those stocks crashed, everyone could see it.
+
+Zitron picked that up. He blames a 2012 law, the JOBS Act, which let companies stay private for much longer without reporting like public ones. His view: valuations now get pumped in private, and going public becomes "an exit liquidity dump."
+
+How big is that private pile? Zitron estimates six hundred to seven hundred billion dollars of venture money has gone into AI startups he describes as wrappers for OpenAI and Anthropic, products built on top of someone else's model.
+
+Here's why that matters. He cites data suggesting a large share of the big labs' revenue comes from a small slice of customers, and many of those customers are venture-backed startups. Those startups, he says, often lose money on their own users. Someone paying two hundred dollars a month wants a thousand dollars' worth of AI credits.
+
+So when a startup dies, an AI lab loses a paying customer too. Dot-com losses sat in public stocks everyone could watch. Nathan's point is that this time there are "pockets of risk" in private markets and private credit, where it's much harder to see.
+
+=== S03 ===
+Part three. Everyone is leaning on the same two customers.
+
+Zitron's sharpest point is about concentration. At Google, Microsoft, Amazon and Oracle, he says, the only part of the business that's really accelerating is cloud. Inside cloud, it's AI. And the biggest AI customers are Anthropic and OpenAI, "who can only afford to pay them as long as they get money, much of which has come from the very companies they're renting from."
+
+Take OpenAI. By Zitron's count, it raised about forty billion dollars in 2025, then a hundred and twenty-two billion in March 2026, at an eight hundred sixty-five billion dollar valuation. Now, according to reports he cites, it's struggling to raise money at around one point two trillion. Its plan, he says, involves roughly seven hundred fifty billion dollars of commitments by the end of 2030.
+
+Oracle has the most riding on it. Zitron describes a three hundred billion dollar, five-year contract with OpenAI. One flagship campus, Stargate Abilene in Texas, will by his math bring in about ten to eleven billion dollars a year, against roughly seventy billion in costs. Oracle's stock, Nathan noted, is around a hundred dollars, down from about three hundred fifty.
+
+Zitron's conclusion: OpenAI, as it stands, is "not tenable." That's his opinion. OpenAI, and the investors still backing it, clearly see it differently.
+
+=== S04 ===
+Then there's the bill that hasn't arrived yet.
+
+When a company buys chips, the cost hits profits slowly, as depreciation, once the chips are actually in use. Zitron says he worked out that by 2030 there will be about six hundred billion dollars of depreciation charges across the big hyperscalers, plus Oracle and SpaceX. That's his own estimate, based on their current spending plans.
+
+The catch, he says: "most of these things haven't started depreciating." From the construction-in-progress lines on their balance sheets, he thinks there's around two hundred billion dollars of GPUs "sitting in warehouses, uninstalled, unpowered."
+
+He calls it "a giant anvil" over their heads, and he sees three ways it plays out. One, everything works, and they print money. Two, a slow bleed, as charges pile up quarter after quarter. Three, they rip off the band-aid and write down tens of billions at once.
+
+And who will use all that computing power? Zitron says he spent a year looking for big buyers beyond OpenAI and Anthropic. Apart from a handful, like Meta, Cognition and Perplexity, he "literally cannot find anyone who's spending more than 30 million across five years." His comparison: it's like a housing crisis where you can see the houses were sold, but "you can't find who bought them."
+
+=== S05 ===
+So could Washington step in? On the day they recorded, Nathan said President Trump had posted about considering a stake in NVIDIA.
+
+Zitron isn't impressed. He thinks the government might protect Oracle's database business, which he calls essential. But a stake in one chipmaker doesn't fix the rest. "Is Trump going to pay off CoreWeave?" he asks. By his count, Anthropic and OpenAI have "over 1.4 trillion in commitments."
+
+That's why he calls it "a psychological bubble." A bailout can hand out money. It can't create the customers. In his words, it's "a band-aid on the side of a small glass wall against the ocean."
+
+Or, more simply: "you can't bail out the psychology."
+
+=== S06 ===
+So what breaks first? Zitron doesn't think it needs to be dramatic. "At some point, a check is going to bounce," he says, "and that will be what scares people." His guess is OpenAI struggling to pay Oracle.
+
+He's also watching the neoclouds, companies like CoreWeave that rent out AI chips. Some of their debt already trades like junk, and he argues they're the barometer for every data center loan. Lenders already want a big tech company to co-sign, "like a student loan." If one fails, he thinks lending for data centers dries up.
+
+The third trigger is a big private AI startup collapsing. Venture capitalists, he says, are herd animals. When one startup dies, the rest pull back, and the AI labs lose customers.
+
+His timing? "I think the first half of next year," meaning 2027, though he expects the fallout to take years. And he's honest about his record: "I was completely wrong on the timing." His biggest mistake, he says, "was believing anyone was rational."
+
+Not everyone sees it his way. Even Nathan, who shares many of his worries, says "I use it 25 times a day" and loves it. And the biggest tech companies keep spending because they believe the demand is real.
+
+Zitron says he doesn't have money in the markets. He does this, he says, because he thinks "this industry is built on lies," and because "the financial systems are not impossible to understand for the regular person."
+
+So, is AI worse than dot-com? If Zitron is right, dot-com left us the internet's pipes, and this one leaves warehouses of chips nobody needs. If he's wrong, those chips become the next fiber. Either way, you now know what to watch: the checks, the neoclouds, and the startups.
+
+This isn't financial advice. Thanks for watching.
+
