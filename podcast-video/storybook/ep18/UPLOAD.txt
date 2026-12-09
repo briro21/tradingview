@@ -1,0 +1,51 @@
+=== TITLE ===
+"This Industry Is Built on Lies": Why the AI Bubble Could Be Worse Than Dot-Com (Ed Zitron)
+
+(backup titles)
+$200 Billion of AI Chips Are Sitting in Warehouses. Ed Zitron Says That's the Problem.
+"You Can't Bail Out the Psychology": Ed Zitron on Why AI Is Worse Than Dot-Com
+
+=== GUEST ===
+Ed Zitron, Dan Nathan
+
+=== CATEGORY ===
+Science & Technology
+
+=== THUMBNAIL ===
+Main: thumbnails/ep18/flow_A.png  ("BUILT ON LIES / WORSE THAN DOT-COM?", Zitron + burning cardboard city)
+Test & Compare: flow_A + flow_B  (B = "$200B OF CHIPS SITTING UNPLUGGED", Zitron + dusty chip warehouse)
+
+=== DESCRIPTION (copy everything between the lines) ===
+--------------------------------------------------------------------------------
+"This industry is built on lies." That's Ed Zitron, author of the Where's Your Ed At newsletter and host of Better Offline, talking about AI. On the RiskReversal Pod with Dan Nathan, he lays out why he thinks the AI bubble could end up worse than dot-com: the dot-com crash left behind fiber, but this one, he argues, could leave warehouses of chips and data centers built for customers that don't exist.
+
+In this video:
+- What gets left behind: "closets that people believed they could sleep in"
+- Where the risk is hiding: the JOBS Act, private markets and $600-700B of AI venture money
+- The same two customers: OpenAI, Anthropic, and Oracle's $300B contract
+- The hidden bill: ~$600B of depreciation by 2030 and ~$200B of GPUs not yet installed (his estimates)
+- Why a bailout can't fix "a psychological bubble"
+- What breaks first: a bounced check, the neoclouds, or a startup collapse
+
+0:00 Built on lies?
+0:46 Part 1: What gets left behind
+2:05 Part 2: Where the risk is hiding
+3:31 Part 3: The same two customers
+4:58 Part 4: The hidden bill
+6:21 Part 5: Can a bailout fix it?
+7:04 Part 6: What breaks first?
+
+This is an independent animated summary and commentary. It presents Ed Zitron's and Dan Nathan's views as they stated them, not as established fact; the companies named may see it very differently. Not financial advice. Characters are illustrations, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original episode goes to its creators. Watch the full episode:
+▶ RiskReversal Pod: "Ed Zitron: You Can't Bail Out the AI Bubble" https://www.youtube.com/watch?v=4gBGRsR7d48
+
+Is AI worse than dot-com, or will these chips become the next fiber? Tell us in the comments.
+We listen to the long podcasts so you don't have to. Subscribe.
+
+#AIBubble #EdZitron #DotCom
+--------------------------------------------------------------------------------
+
+=== TAGS ===
+Ed Zitron, AI bubble, dot-com bubble, AI bubble vs dot-com, Dan Nathan, RiskReversal, Better Offline, Where's Your Ed At, OpenAI, Anthropic, Oracle, Stargate Abilene, CoreWeave, neoclouds, GPU depreciation, AI data centers, Nvidia, AI crash, JOBS Act, venture capital, AI stocks, is AI a bubble
+
+=== PINNED COMMENT ===
+Zitron says "a check is going to bounce" first. Neoclouds, a startup collapse, or OpenAI paying Oracle: which crack do you think shows up first?
