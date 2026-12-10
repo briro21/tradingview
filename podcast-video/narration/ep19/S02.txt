@@ -1,0 +1,9 @@
+Part two. Why can't they just keep growing?
+
+Bartlett pushed back: AI startups are making real money. One told him it hit $1 billion in annual recurring revenue, ARR, in a couple of years. Eisman isn't impressed. "I love when people say ARR. They're so full of it." His point: ARR can be one good day multiplied by 365.
+
+And the 2 leaders, he argues, got a sugar rush from something called token maxing. Tokens are what AI charges for, about three quarters of a word each. Last year, he says, bosses told engineers to use AI all day and all night, whatever it cost. Then the bills arrived. He cites a report that Uber ran through its entire AI budget in about 3 months. By this summer, in his telling, token maxing stopped.
+
+You can see it in Anthropic's own IPO filing, he says. In the second quarter, revenue grew 150% from the quarter before. In the third, 45%. Still fast, but slowing.
+
+Then there's the moat. A moat is the water around a castle: it keeps competitors out. Google search had the biggest moat in history. AI models, Eisman argues, have almost none. Chinese open-weight models are good enough, and he says they cost about one tenth as much. "You don't need to take a Mercedes Benz to the grocery store." You can take a bike. And users, he says, have no loyalty. They try whatever shows up next.

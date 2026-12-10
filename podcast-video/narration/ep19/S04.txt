@@ -1,0 +1,11 @@
+Part four. Who pays for all of this?
+
+Tech alone, Eisman says, is now 40% of the S&P 500. "In the history of the United States, no sector has ever been this big." The biggest before, he thinks, was about 25%. Add Google, Amazon, Meta, the utilities, the banks funding data centers and the power suppliers, and he puts the AI-exposed share at about 65% of the market. Only health care and consumer staples are left out. Drugs and toilet paper, as he puts it.
+
+The economy leans the same way. He expects US growth of roughly 2% this year, and says over half of it is AI spending: chips, equipment, construction. About $1 trillion. "If it was 100 billion, it wouldn't be a big deal."
+
+That spending has changed the giants. These companies, he says, "generate cash like lunatics." Yet in his telling, Google's and Amazon's cash flow has turned negative, Microsoft is borderline, and they're raising money. Google, he says, raised $85 billion in new shares.
+
+That puts them at the mercy of lenders, and lenders are fickle. He points to CoreWeave, a so-called neocloud that borrows to build data centers and rents them out. Its borrowing cost, he says, jumped from 9% to 15%. "At 15%, you can't build a data center."
+
+And money may not even be the tightest limit. A reader who builds data centers in Michigan wrote to him: "the binding constraint is not money, it's power." There aren't even enough poles to carry the electricity.

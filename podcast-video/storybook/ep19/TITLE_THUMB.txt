@@ -1,0 +1,9 @@
+TITLES (provocative but every word is in the episode)
+A. "Recession the Next Day": The Big Short Investor on the 2 Companies Holding Up AI (Steve Eisman)
+B. The Whole AI Trade Rests on 2 Companies, Says The Big Short's Steve Eisman
+C. "It's Utter Nonsense": The Big Short's Steve Eisman on AI Doom, OpenAI and Anthropic
+
+THUMBNAILS (A/B test)
+A. RECESSION / THE NEXT DAY   (crisis red; Eisman furious, two cracked pillars holding a market chart)
+B. 2 COMPANIES / HOLD IT ALL UP   (warning yellow; a giant market tower balanced on two small blocks)
+Both phrases are spoken in the first 15 s.

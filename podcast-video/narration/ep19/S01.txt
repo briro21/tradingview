@@ -1,0 +1,13 @@
+Part one. Two customers hold up everything.
+
+Start at the top of the chain: Nvidia. Eisman calls it the largest company on Earth, and in its latest quarter, he points out, revenue grew over 100%. For a company that size, he calls that unbelievable.
+
+But read Nvidia's own quarterly filing, he says, and 70% of its revenue comes from just 5 customers. Those customers are the cloud giants: Microsoft, Amazon, Google. And by his math, about 70% of the AI revenue those 3 generate comes from 2 tenants: Anthropic and OpenAI. That's roughly 25 to 30% of their cloud revenue, he estimates.
+
+Then there's Oracle. Eisman says half of its $600 billion backlog, its orders for future AI capacity, comes from OpenAI alone. When that backlog first jumped, the stock went from $230 to $330. Then people noticed where the orders came from. Today, he says, it's around $130.
+
+In business that's called concentration risk. Picture a software company with one customer. If that customer leaves, the company is gone.
+
+If you want the AI money story explained like this every week, subscribe. It's free, and it's how you'll catch the next chapter.
+
+Now the scary number. In its IPO filing, Eisman says, Anthropic lists $895 billion in commitments to these cloud companies. "This company didn't exist a few years ago." If either one failed, he says, "the entire chain would stop."

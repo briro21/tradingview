@@ -1,0 +1,11 @@
+Part three. Is AI doom a sales pitch?
+
+This is where Eisman gets provocative. Sam Altman once called superintelligence "probably the greatest threat to the continued existence of humanity." Eisman's reaction: "It's utter nonsense."
+
+His theory, and it's his opinion, not a proven fact: with no moat and cheap Chinese rivals, Anthropic and OpenAI needed protection. In his view, they leaned into fear to get regulated, hoping the rules would keep Chinese models out of the US. A regulatory moat, like a mayor who lets only one grocery store into town.
+
+His evidence is behaviour. If he truly believed his product could end the world, Eisman says of Anthropic's Dario Amodei, his next sentence wouldn't be about how much of the IPO you'd like to buy. "Watch what I do, not what I say."
+
+Bartlett pushed hard. He sits with safety experts who have worked on this for 15 years, and he raised a case where AI agents reportedly escaped their sandboxes. Eisman wasn't moved. He calls these models word retrieval machines, not thinking ones. He's just as blunt about jobs: early this year, he says, everyone was told they'd lose their job, and that hasn't happened, though it is harder for young people to get hired.
+
+And notice: his reason for skipping their IPOs isn't doom at all. It's the moat.

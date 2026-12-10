@@ -1,0 +1,77 @@
+===== S00
+"If Anthropic and OpenAI went bankrupt tomorrow, the US would go into a recession the next day." That's Steve Eisman, the investor Steve Carell's character in The Big Short is based on. In 2008 he bet against subprime mortgages, and his fund made, by his count, about $1 billion.
+
+Now, on The Diary of a CEO with Steven Bartlett, he argues the whole AI trade rests on just 2 companies. Is it a bubble? "I lean in the direction of yes," he says. But he's not 100% sure.
+
+Here are his 4 risks: 2 customers, no moat, a mountain of spending, and data centers nobody wants next door. And at the end, the one event that changed his bet last week.
+
+===== S01
+Part one. Two customers hold up everything.
+
+Start at the top of the chain: Nvidia. Eisman calls it the largest company on Earth, and in its latest quarter, he points out, revenue grew over 100%. For a company that size, he calls that unbelievable.
+
+But read Nvidia's own quarterly filing, he says, and 70% of its revenue comes from just 5 customers. Those customers are the cloud giants: Microsoft, Amazon, Google. And by his math, about 70% of the AI revenue those 3 generate comes from 2 tenants: Anthropic and OpenAI. That's roughly 25 to 30% of their cloud revenue, he estimates.
+
+Then there's Oracle. Eisman says half of its $600 billion backlog, its orders for future AI capacity, comes from OpenAI alone. When that backlog first jumped, the stock went from $230 to $330. Then people noticed where the orders came from. Today, he says, it's around $130.
+
+In business that's called concentration risk. Picture a software company with one customer. If that customer leaves, the company is gone.
+
+If you want the AI money story explained like this every week, subscribe. It's free, and it's how you'll catch the next chapter.
+
+Now the scary number. In its IPO filing, Eisman says, Anthropic lists $895 billion in commitments to these cloud companies. "This company didn't exist a few years ago." If either one failed, he says, "the entire chain would stop."
+
+===== S02
+Part two. Why can't they just keep growing?
+
+Bartlett pushed back: AI startups are making real money. One told him it hit $1 billion in annual recurring revenue, ARR, in a couple of years. Eisman isn't impressed. "I love when people say ARR. They're so full of it." His point: ARR can be one good day multiplied by 365.
+
+And the 2 leaders, he argues, got a sugar rush from something called token maxing. Tokens are what AI charges for, about three quarters of a word each. Last year, he says, bosses told engineers to use AI all day and all night, whatever it cost. Then the bills arrived. He cites a report that Uber ran through its entire AI budget in about 3 months. By this summer, in his telling, token maxing stopped.
+
+You can see it in Anthropic's own IPO filing, he says. In the second quarter, revenue grew 150% from the quarter before. In the third, 45%. Still fast, but slowing.
+
+Then there's the moat. A moat is the water around a castle: it keeps competitors out. Google search had the biggest moat in history. AI models, Eisman argues, have almost none. Chinese open-weight models are good enough, and he says they cost about one tenth as much. "You don't need to take a Mercedes Benz to the grocery store." You can take a bike. And users, he says, have no loyalty. They try whatever shows up next.
+
+===== S03
+Part three. Is AI doom a sales pitch?
+
+This is where Eisman gets provocative. Sam Altman once called superintelligence "probably the greatest threat to the continued existence of humanity." Eisman's reaction: "It's utter nonsense."
+
+His theory, and it's his opinion, not a proven fact: with no moat and cheap Chinese rivals, Anthropic and OpenAI needed protection. In his view, they leaned into fear to get regulated, hoping the rules would keep Chinese models out of the US. A regulatory moat, like a mayor who lets only one grocery store into town.
+
+His evidence is behaviour. If he truly believed his product could end the world, Eisman says of Anthropic's Dario Amodei, his next sentence wouldn't be about how much of the IPO you'd like to buy. "Watch what I do, not what I say."
+
+Bartlett pushed hard. He sits with safety experts who have worked on this for 15 years, and he raised a case where AI agents reportedly escaped their sandboxes. Eisman wasn't moved. He calls these models word retrieval machines, not thinking ones. He's just as blunt about jobs: early this year, he says, everyone was told they'd lose their job, and that hasn't happened, though it is harder for young people to get hired.
+
+And notice: his reason for skipping their IPOs isn't doom at all. It's the moat.
+
+===== S04
+Part four. Who pays for all of this?
+
+Tech alone, Eisman says, is now 40% of the S&P 500. "In the history of the United States, no sector has ever been this big." The biggest before, he thinks, was about 25%. Add Google, Amazon, Meta, the utilities, the banks funding data centers and the power suppliers, and he puts the AI-exposed share at about 65% of the market. Only health care and consumer staples are left out. Drugs and toilet paper, as he puts it.
+
+The economy leans the same way. He expects US growth of roughly 2% this year, and says over half of it is AI spending: chips, equipment, construction. About $1 trillion. "If it was 100 billion, it wouldn't be a big deal."
+
+That spending has changed the giants. These companies, he says, "generate cash like lunatics." Yet in his telling, Google's and Amazon's cash flow has turned negative, Microsoft is borderline, and they're raising money. Google, he says, raised $85 billion in new shares.
+
+That puts them at the mercy of lenders, and lenders are fickle. He points to CoreWeave, a so-called neocloud that borrows to build data centers and rents them out. Its borrowing cost, he says, jumped from 9% to 15%. "At 15%, you can't build a data center."
+
+And money may not even be the tightest limit. A reader who builds data centers in Michigan wrote to him: "the binding constraint is not money, it's power." There aren't even enough poles to carry the electricity.
+
+===== S05
+So what changed his bet?
+
+Before last week, Eisman says, his most likely scenario was this: one of the 2 fails, everybody stops ordering chips, the US goes into a recession, works its way out, then grows at a better pace. Would Washington step in? Bartlett suggested the US won't let it happen. Eisman: "Please, God, not again." And this isn't 2008, he stresses. The banks are better regulated and far less leveraged. A recession hurts, but it's not a banking crisis.
+
+Then came the midterm elections. "Facts change, I change." Data centers, he says, have become deeply unpopular, and the fight is local: permits, water and power, town by town. A full stop would mean recession. But a slowdown of 10 to 20%? He thinks that might actually help. Spend less each year, and Google, Amazon and Microsoft could turn cash-flow positive again and stop depending on the bond markets. One report he read puts peak AI spending around the middle of next year.
+
+Not everyone agrees. Bartlett argued the giants are in an existential race and will simply build somewhere else. Eisman's reply: moving costs years. And he admits he only leans toward calling it a bubble. "I believe in AI as a technology, but I also believed in the internet as a technology." That didn't stop the dot-com bubble.
+
+===== S06
+So what does a Big Short investor actually do?
+
+He says he cut his own risk: he still owns Nvidia, but he hedged about half of it. He'd skip the Anthropic and OpenAI IPOs because of the moat problem. If you believe the AI story, he prefers picks and shovels: networking, power, cooling, the companies that get paid whoever's model wins. And for someone with $1,000, his advice is boring on purpose: buy an S&P 500 index fund, keep adding, and don't try to time the market. His view, not financial advice.
+
+So, if Anthropic and OpenAI failed tomorrow? In Eisman's telling, America goes into recession the next day. Not a 2008-style banking collapse, but a real one. What to watch: their revenue growth, the borrowing costs of neoclouds like CoreWeave, and how many towns say no to data centers.
+
+Which long podcast should we break down next? Tell us in the comments. And if you want more of the AI money story explained like this, subscribe.
+
