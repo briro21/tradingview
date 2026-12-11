@@ -23,7 +23,7 @@ export const TIMELINE = (title: string, rows: Row[], o: Common = {}): Item => it
 
 /** An illustrated expert (cutout style): uses assets/characters/<slug>/<mood>.png if it exists,
  *  else a paper-cutout figure; always with a name tag. No photos of real people in cutout films. */
-export type Mood = "neutral" | "confident" | "smug" | "worried" | "panic" | "shocked" | "sweating" | "angry" | "curious" | "skeptical" | "serious" | "knowing" | "warning" | "excited" | "thoughtful";
+export type Mood = "neutral" | "confident" | "smug" | "worried" | "panic" | "shocked" | "sweating" | "angry" | "curious" | "skeptical" | "serious" | "knowing" | "warning" | "excited" | "thoughtful" | "explaining" | "dismissive" | "laughing" | "furious" | "pushing_back" | "surprised";
 export const EXPERT = (name: string, mood: Mood, x: number, y: number, s = 1, o: { at?: string; role?: string } = {}): Item =>
   ({ k: "expert", name, mood, x, y, s, ...o }) as unknown as Item;
 /** A direct quote on a paper card. Only words that are in the transcript (scripts/check_script.py). */
