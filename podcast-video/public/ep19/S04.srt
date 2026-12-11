@@ -1,0 +1,195 @@
+1
+00:00:00,000 --> 00:00:02,055
+Part four. Who pays for all of this?
+
+2
+00:00:02,438 --> 00:00:03,901
+Tech alone, Eisman says,
+
+3
+00:00:03,936 --> 00:00:06,803
+is now 40% of the S&P 500.
+
+4
+00:00:07,755 --> 00:00:09,659
+"In the history of the United States,
+
+5
+00:00:09,776 --> 00:00:11,923
+no sector has ever been this big."
+
+6
+00:00:12,620 --> 00:00:13,584
+The biggest before,
+
+7
+00:00:13,607 --> 00:00:15,801
+he thinks, was about 25%.
+
+8
+00:00:16,242 --> 00:00:17,915
+Add Google, Amazon,
+
+9
+00:00:18,031 --> 00:00:19,691
+Meta, the utilities,
+
+10
+00:00:19,935 --> 00:00:22,152
+the banks funding data centers and the power
+
+11
+00:00:22,199 --> 00:00:25,403
+suppliers, and he puts the AI-exposed share at
+
+12
+00:00:25,450 --> 00:00:27,586
+about 65% of the market.
+
+13
+00:00:28,027 --> 00:00:30,326
+Only health care and consumer staples are left
+
+14
+00:00:30,384 --> 00:00:30,697
+out.
+
+15
+00:00:31,208 --> 00:00:32,404
+Drugs and toilet paper,
+
+16
+00:00:32,427 --> 00:00:33,170
+as he puts it.
+
+17
+00:00:33,867 --> 00:00:35,724
+The economy leans the same way.
+
+18
+00:00:36,003 --> 00:00:38,627
+He expects US growth of roughly 2% this
+
+19
+00:00:38,673 --> 00:00:40,670
+year, and says over half of it is
+
+20
+00:00:40,740 --> 00:00:42,423
+AI spending: chips,
+
+21
+00:00:42,493 --> 00:00:43,956
+equipment, construction.
+
+22
+00:00:44,467 --> 00:00:46,057
+About $1 trillion.
+
+23
+00:00:46,870 --> 00:00:48,333
+"If it was 100 billion,
+
+24
+00:00:48,379 --> 00:00:49,505
+it wouldn't be a big deal."
+
+25
+00:00:50,202 --> 00:00:52,036
+That spending has changed the giants.
+
+26
+00:00:52,732 --> 00:00:54,091
+These companies, he says,
+
+27
+00:00:54,137 --> 00:00:56,482
+"generate cash like lunatics."
+
+28
+00:00:56,866 --> 00:00:57,957
+Yet in his telling,
+
+29
+00:00:58,108 --> 00:01:01,254
+Google's and Amazon's cash flow has turned negative,
+
+30
+00:01:01,533 --> 00:01:03,181
+Microsoft is borderline,
+
+31
+00:01:03,356 --> 00:01:04,563
+and they're raising money.
+
+32
+00:01:05,167 --> 00:01:06,002
+Google, he says,
+
+33
+00:01:06,060 --> 00:01:08,916
+raised $85 billion in new shares.
+
+34
+00:01:09,300 --> 00:01:11,215
+That puts them at the mercy of lenders,
+
+35
+00:01:11,366 --> 00:01:12,504
+and lenders are fickle.
+
+36
+00:01:13,108 --> 00:01:14,489
+He points to CoreWeave,
+
+37
+00:01:14,582 --> 00:01:17,067
+a so-called neocloud that borrows to build data
+
+38
+00:01:17,125 --> 00:01:18,286
+centers and rents them out.
+
+39
+00:01:18,669 --> 00:01:19,714
+Its borrowing cost,
+
+40
+00:01:19,737 --> 00:01:22,802
+he says, jumped from 9% to 15%.
+
+41
+00:01:23,127 --> 00:01:25,670
+"At 15%, you can't build a data center."
+
+42
+00:01:26,053 --> 00:01:27,725
+And money may not even be the tightest
+
+43
+00:01:27,771 --> 00:01:28,143
+limit.
+
+44
+00:01:28,747 --> 00:01:30,709
+A reader who builds data centers in Michigan
+
+45
+00:01:30,755 --> 00:01:31,347
+wrote to him:
+
+46
+00:01:31,672 --> 00:01:33,658
+"the binding constraint is not money,
+
+47
+00:01:33,692 --> 00:01:34,447
+it's power."
+
+48
+00:01:34,958 --> 00:01:36,583
+There aren't even enough poles to carry the
+
+49
+00:01:36,630 --> 00:01:37,524
+electricity.

@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:02,926
+"If Anthropic and OpenAI went bankrupt tomorrow,
+
+2
+00:00:03,135 --> 00:00:04,911
+the US would go into a recession the
+
+3
+00:00:04,946 --> 00:00:05,596
+next day."
+
+4
+00:00:06,200 --> 00:00:07,535
+That's Steve Eisman,
+
+5
+00:00:07,628 --> 00:00:10,066
+the investor Steve Carell's character in The Big
+
+6
+00:00:10,136 --> 00:00:11,204
+Short is based on.
+
+7
+00:00:11,587 --> 00:00:14,524
+In 2008 he bet against subprime mortgages,
+
+8
+00:00:14,803 --> 00:00:15,813
+and his fund made,
+
+9
+00:00:15,836 --> 00:00:16,544
+by his count,
+
+10
+00:00:16,579 --> 00:00:17,566
+about $1 billion.
+
+11
+00:00:18,077 --> 00:00:20,306
+Now, on The Diary of a CEO with
+
+12
+00:00:20,329 --> 00:00:23,069
+Steven Bartlett, he argues the whole AI trade
+
+13
+00:00:23,139 --> 00:00:24,613
+rests on just 2 companies.
+
+14
+00:00:24,938 --> 00:00:25,728
+Is it a bubble?
+
+15
+00:00:26,239 --> 00:00:28,328
+"I lean in the direction of yes," he
+
+16
+00:00:28,398 --> 00:00:30,883
+says. But he's not 100% sure.
+
+17
+00:00:31,266 --> 00:00:32,845
+Here are his 4 risks:
+
+18
+00:00:32,961 --> 00:00:34,703
+2 customers, no moat,
+
+19
+00:00:35,028 --> 00:00:36,247
+a mountain of spending,
+
+20
+00:00:36,293 --> 00:00:38,638
+and data centers nobody wants next door.
+
+21
+00:00:38,963 --> 00:00:39,799
+And at the end,
+
+22
+00:00:39,973 --> 00:00:42,028
+the one event that changed his bet last
+
+23
+00:00:42,086 --> 00:00:42,586
+week.

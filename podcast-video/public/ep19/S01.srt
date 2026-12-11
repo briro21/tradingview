@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:02,624
+Part one. Two customers hold up everything.
+
+2
+00:00:03,065 --> 00:00:04,389
+Start at the top of the chain:
+
+3
+00:00:04,540 --> 00:00:05,201
+Nvidia.
+
+4
+00:00:05,712 --> 00:00:08,150
+Eisman calls it the largest company on Earth,
+
+5
+00:00:08,266 --> 00:00:09,625
+and in its latest quarter,
+
+6
+00:00:09,694 --> 00:00:10,495
+he points out,
+
+7
+00:00:10,704 --> 00:00:12,666
+revenue grew over 100%.
+
+8
+00:00:12,992 --> 00:00:14,292
+For a company that size,
+
+9
+00:00:14,315 --> 00:00:16,068
+he calls that unbelievable.
+
+10
+00:00:16,672 --> 00:00:18,831
+But read Nvidia's own quarterly filing,
+
+11
+00:00:18,855 --> 00:00:21,664
+he says, and 70% of its revenue comes
+
+12
+00:00:21,699 --> 00:00:23,046
+from just 5 customers.
+
+13
+00:00:23,487 --> 00:00:25,612
+Those customers are the cloud giants:
+
+14
+00:00:25,995 --> 00:00:28,096
+Microsoft, Amazon, Google.
+
+15
+00:00:28,700 --> 00:00:29,861
+And by his math,
+
+16
+00:00:30,105 --> 00:00:32,659
+about 70% of the AI revenue those 3
+
+17
+00:00:32,729 --> 00:00:34,528
+generate comes from 2 tenants:
+
+18
+00:00:34,702 --> 00:00:36,305
+Anthropic and OpenAI.
+
+19
+00:00:36,908 --> 00:00:39,416
+That's roughly 25 to 30% of their cloud
+
+20
+00:00:39,474 --> 00:00:40,670
+revenue, he estimates.
+
+21
+00:00:41,366 --> 00:00:42,342
+Then there's Oracle.
+
+22
+00:00:42,667 --> 00:00:46,057
+Eisman says half of its $600 billion backlog,
+
+23
+00:00:46,301 --> 00:00:48,495
+its orders for future AI capacity,
+
+24
+00:00:48,646 --> 00:00:50,213
+comes from OpenAI alone.
+
+25
+00:00:50,655 --> 00:00:52,454
+When that backlog first jumped,
+
+26
+00:00:52,570 --> 00:00:56,529
+the stock went from $230 to $330.
+
+27
+00:00:56,773 --> 00:00:59,037
+Then people noticed where the orders came from.
+
+28
+00:00:59,548 --> 00:01:00,628
+Today, he says,
+
+29
+00:01:00,662 --> 00:01:02,473
+it's around $130.
+
+30
+00:01:03,077 --> 00:01:05,527
+In business that's called concentration risk.
+
+31
+00:01:06,131 --> 00:01:08,638
+Picture a software company with one customer.
+
+32
+00:01:09,080 --> 00:01:10,484
+If that customer leaves,
+
+33
+00:01:10,508 --> 00:01:11,645
+the company is gone.
+
+34
+00:01:12,087 --> 00:01:14,409
+If you want the AI money story explained
+
+35
+00:01:14,443 --> 00:01:15,593
+like this every week,
+
+36
+00:01:15,628 --> 00:01:17,532
+subscribe. It's free,
+
+37
+00:01:17,567 --> 00:01:19,552
+and it's how you'll catch the next chapter.
+
+38
+00:01:19,993 --> 00:01:21,119
+Now the scary number.
+
+39
+00:01:21,723 --> 00:01:23,186
+In its IPO filing,
+
+40
+00:01:23,221 --> 00:01:28,294
+Eisman says, Anthropic lists $895 billion in commitments
+
+41
+00:01:28,329 --> 00:01:29,455
+to these cloud companies.
+
+42
+00:01:29,664 --> 00:01:31,998
+"This company didn't exist a few years ago."
+
+43
+00:01:32,439 --> 00:01:33,507
+If either one failed,
+
+44
+00:01:33,542 --> 00:01:36,595
+he says, "the entire chain would stop."

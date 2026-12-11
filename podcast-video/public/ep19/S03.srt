@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:00,964
+Part three.
+
+2
+00:00:01,405 --> 00:00:03,518
+Is AI doom a sales pitch?
+
+3
+00:00:04,122 --> 00:00:06,200
+This is where Eisman gets provocative.
+
+4
+00:00:06,583 --> 00:00:10,194
+Sam Altman once called superintelligence "probably the greatest
+
+5
+00:00:10,240 --> 00:00:12,585
+threat to the continued existence of humanity."
+
+6
+00:00:13,026 --> 00:00:16,986
+Eisman's reaction: "It's utter nonsense." His theory,
+
+7
+00:00:17,009 --> 00:00:18,042
+and it's his opinion,
+
+8
+00:00:18,193 --> 00:00:19,250
+not a proven fact:
+
+9
+00:00:19,575 --> 00:00:21,885
+with no moat and cheap Chinese rivals,
+
+10
+00:00:22,210 --> 00:00:24,567
+Anthropic and OpenAI needed protection.
+
+11
+00:00:25,008 --> 00:00:25,670
+In his view,
+
+12
+00:00:25,693 --> 00:00:27,667
+they leaned into fear to get regulated,
+
+13
+00:00:27,911 --> 00:00:30,012
+hoping the rules would keep Chinese models out
+
+14
+00:00:30,035 --> 00:00:30,755
+of the US.
+
+15
+00:00:31,138 --> 00:00:32,392
+A regulatory moat,
+
+16
+00:00:32,671 --> 00:00:34,621
+like a mayor who lets only one grocery
+
+17
+00:00:34,667 --> 00:00:35,573
+store into town.
+
+18
+00:00:36,177 --> 00:00:37,918
+His evidence is behaviour.
+
+19
+00:00:38,429 --> 00:00:40,287
+If he truly believed his product could end
+
+20
+00:00:40,333 --> 00:00:43,863
+the world, Eisman says of Anthropic's Dario Amodei,
+
+21
+00:00:44,246 --> 00:00:46,324
+his next sentence wouldn't be about how much
+
+22
+00:00:46,359 --> 00:00:48,066
+of the IPO you'd like to buy.
+
+23
+00:00:48,449 --> 00:00:49,668
+"Watch what I do,
+
+24
+00:00:49,993 --> 00:00:51,038
+not what I say."
+
+25
+00:00:51,479 --> 00:00:52,698
+Bartlett pushed hard.
+
+26
+00:00:53,139 --> 00:00:55,217
+He sits with safety experts who have worked
+
+27
+00:00:55,252 --> 00:00:56,692
+on this for 15 years,
+
+28
+00:00:56,866 --> 00:00:59,014
+and he raised a case where AI agents
+
+29
+00:00:59,060 --> 00:01:01,104
+reportedly escaped their sandboxes.
+
+30
+00:01:01,545 --> 00:01:02,833
+Eisman wasn't moved.
+
+31
+00:01:03,217 --> 00:01:05,875
+He calls these models word retrieval machines,
+
+32
+00:01:05,991 --> 00:01:07,187
+not thinking ones.
+
+33
+00:01:07,628 --> 00:01:09,474
+He's just as blunt about jobs:
+
+34
+00:01:09,556 --> 00:01:10,345
+early this year,
+
+35
+00:01:10,380 --> 00:01:11,042
+he says,
+
+36
+00:01:11,425 --> 00:01:13,294
+everyone was told they'd lose their job,
+
+37
+00:01:13,468 --> 00:01:14,722
+and that hasn't happened,
+
+38
+00:01:14,966 --> 00:01:16,742
+though it is harder for young people to
+
+39
+00:01:16,788 --> 00:01:18,518
+get hired. And notice:
+
+40
+00:01:18,843 --> 00:01:21,467
+his reason for skipping their IPOs isn't doom
+
+41
+00:01:21,514 --> 00:01:23,267
+at all. It's the moat.

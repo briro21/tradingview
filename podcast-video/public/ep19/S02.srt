@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:00,824
+Part two.
+
+2
+00:00:01,207 --> 00:00:03,019
+Why can't they just keep growing?
+
+3
+00:00:03,529 --> 00:00:04,574
+Bartlett pushed back:
+
+4
+00:00:04,957 --> 00:00:06,954
+AI startups are making real money.
+
+5
+00:00:07,279 --> 00:00:09,509
+One told him it hit $1 billion in
+
+6
+00:00:09,578 --> 00:00:10,902
+annual recurring revenue,
+
+7
+00:00:11,018 --> 00:00:12,829
+ARR, in a couple of years.
+
+8
+00:00:13,526 --> 00:00:14,838
+Eisman isn't impressed.
+
+9
+00:00:15,348 --> 00:00:17,787
+"I love when people say ARR.
+
+10
+00:00:18,031 --> 00:00:20,155
+They're so full of it." His point:
+
+11
+00:00:20,480 --> 00:00:22,849
+ARR can be one good day multiplied by
+
+12
+00:00:22,930 --> 00:00:23,917
+365.
+
+13
+00:00:24,300 --> 00:00:25,205
+And the 2 leaders,
+
+14
+00:00:25,229 --> 00:00:27,446
+he argues, got a sugar rush from something
+
+15
+00:00:27,504 --> 00:00:28,723
+called token maxing.
+
+16
+00:00:29,048 --> 00:00:31,103
+Tokens are what AI charges for,
+
+17
+00:00:31,277 --> 00:00:33,135
+about three quarters of a word each.
+
+18
+00:00:33,576 --> 00:00:34,737
+Last year, he says,
+
+19
+00:00:34,911 --> 00:00:37,593
+bosses told engineers to use AI all day
+
+20
+00:00:37,628 --> 00:00:38,313
+and all night,
+
+21
+00:00:38,754 --> 00:00:39,822
+whatever it cost.
+
+22
+00:00:40,333 --> 00:00:41,436
+Then the bills arrived.
+
+23
+00:00:41,761 --> 00:00:43,793
+He cites a report that Uber ran through
+
+24
+00:00:43,828 --> 00:00:46,324
+its entire AI budget in about 3 months.
+
+25
+00:00:46,765 --> 00:00:47,496
+By this summer,
+
+26
+00:00:47,519 --> 00:00:48,239
+in his telling,
+
+27
+00:00:48,518 --> 00:00:49,865
+token maxing stopped.
+
+28
+00:00:50,375 --> 00:00:52,721
+You can see it in Anthropic's own IPO
+
+29
+00:00:52,802 --> 00:00:53,847
+filing, he says.
+
+30
+00:00:54,172 --> 00:00:55,240
+In the second quarter,
+
+31
+00:00:55,414 --> 00:00:58,421
+revenue grew 150% from the quarter before.
+
+32
+00:00:59,025 --> 00:00:59,745
+In the third,
+
+33
+00:00:59,803 --> 00:01:00,848
+45%.
+
+34
+00:01:01,231 --> 00:01:02,798
+Still fast, but slowing.
+
+35
+00:01:03,309 --> 00:01:04,354
+Then there's the moat.
+
+36
+00:01:04,737 --> 00:01:06,652
+A moat is the water around a castle:
+
+37
+00:01:06,977 --> 00:01:08,498
+it keeps competitors out.
+
+38
+00:01:09,009 --> 00:01:11,447
+Google search had the biggest moat in history.
+
+39
+00:01:12,399 --> 00:01:14,129
+AI models, Eisman argues,
+
+40
+00:01:14,222 --> 00:01:15,162
+have almost none.
+
+41
+00:01:15,673 --> 00:01:17,659
+Chinese open-weight models are good enough,
+
+42
+00:01:17,902 --> 00:01:19,748
+and he says they cost about one tenth
+
+43
+00:01:19,795 --> 00:01:21,629
+as much. "You don't need to take a
+
+44
+00:01:21,675 --> 00:01:23,533
+Mercedes Benz to the grocery store."
+
+45
+00:01:24,044 --> 00:01:25,112
+You can take a bike.
+
+46
+00:01:25,205 --> 00:01:26,494
+And users, he says,
+
+47
+00:01:26,563 --> 00:01:27,759
+have no loyalty.
+
+48
+00:01:28,003 --> 00:01:30,232
+They try whatever shows up next.

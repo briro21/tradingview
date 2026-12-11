@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:02,264
+So what does a Big Short investor actually
+
+2
+00:00:02,334 --> 00:00:02,833
+do?
+
+3
+00:00:03,274 --> 00:00:04,772
+He says he cut his own risk:
+
+4
+00:00:04,946 --> 00:00:06,153
+he still owns Nvidia,
+
+5
+00:00:06,362 --> 00:00:07,814
+but he hedged about half of it.
+
+6
+00:00:08,255 --> 00:00:11,285
+He'd skip the Anthropic and OpenAI IPOs because
+
+7
+00:00:11,308 --> 00:00:12,272
+of the moat problem.
+
+8
+00:00:12,713 --> 00:00:14,466
+If you believe the AI story,
+
+9
+00:00:14,640 --> 00:00:16,242
+he prefers picks and shovels:
+
+10
+00:00:16,486 --> 00:00:18,762
+networking, power, cooling,
+
+11
+00:00:18,971 --> 00:00:21,978
+the companies that get paid whoever's model wins.
+
+12
+00:00:22,419 --> 00:00:24,462
+And for someone with $1,000,
+
+13
+00:00:24,509 --> 00:00:26,355
+his advice is boring on purpose:
+
+14
+00:00:26,958 --> 00:00:29,478
+buy an S&P 500 index fund,
+
+15
+00:00:29,652 --> 00:00:31,591
+keep adding, and don't try to time the
+
+16
+00:00:31,626 --> 00:00:33,228
+market. His view,
+
+17
+00:00:33,286 --> 00:00:34,703
+not financial advice.
+
+18
+00:00:35,028 --> 00:00:37,663
+So, if Anthropic and OpenAI failed tomorrow?
+
+19
+00:00:38,104 --> 00:00:39,347
+In Eisman's telling,
+
+20
+00:00:39,672 --> 00:00:42,121
+America goes into recession the next day.
+
+21
+00:00:42,365 --> 00:00:44,850
+Not a 2008-style banking collapse,
+
+22
+00:00:45,175 --> 00:00:46,022
+but a real one.
+
+23
+00:00:46,301 --> 00:00:47,195
+What to watch:
+
+24
+00:00:47,241 --> 00:00:48,344
+their revenue growth,
+
+25
+00:00:48,669 --> 00:00:51,455
+the borrowing costs of neoclouds like CoreWeave,
+
+26
+00:00:51,664 --> 00:00:53,638
+and how many towns say no to data
+
+27
+00:00:53,696 --> 00:00:54,253
+centers.
+
+28
+00:00:54,695 --> 00:00:56,959
+Which long podcast should we break down next?
+
+29
+00:00:57,469 --> 00:00:58,665
+Tell us in the comments.
+
+30
+00:00:58,990 --> 00:01:00,407
+And if you want more of the AI
+
+31
+00:01:00,453 --> 00:01:01,928
+money story explained like this,
+
+32
+00:01:02,009 --> 00:01:02,880
+subscribe.

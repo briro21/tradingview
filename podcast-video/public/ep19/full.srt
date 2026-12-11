@@ -1,0 +1,1119 @@
+1
+00:00:00,000 --> 00:00:02,926
+"If Anthropic and OpenAI went bankrupt tomorrow,
+
+2
+00:00:03,135 --> 00:00:04,911
+the US would go into a recession the
+
+3
+00:00:04,946 --> 00:00:05,596
+next day."
+
+4
+00:00:06,200 --> 00:00:07,535
+That's Steve Eisman,
+
+5
+00:00:07,628 --> 00:00:10,066
+the investor Steve Carell's character in The Big
+
+6
+00:00:10,136 --> 00:00:11,204
+Short is based on.
+
+7
+00:00:11,587 --> 00:00:14,524
+In 2008 he bet against subprime mortgages,
+
+8
+00:00:14,803 --> 00:00:15,813
+and his fund made,
+
+9
+00:00:15,836 --> 00:00:16,544
+by his count,
+
+10
+00:00:16,579 --> 00:00:17,566
+about $1 billion.
+
+11
+00:00:18,077 --> 00:00:20,306
+Now, on The Diary of a CEO with
+
+12
+00:00:20,329 --> 00:00:23,069
+Steven Bartlett, he argues the whole AI trade
+
+13
+00:00:23,139 --> 00:00:24,613
+rests on just 2 companies.
+
+14
+00:00:24,938 --> 00:00:25,728
+Is it a bubble?
+
+15
+00:00:26,239 --> 00:00:28,328
+"I lean in the direction of yes," he
+
+16
+00:00:28,398 --> 00:00:30,883
+says. But he's not 100% sure.
+
+17
+00:00:31,266 --> 00:00:32,845
+Here are his 4 risks:
+
+18
+00:00:32,961 --> 00:00:34,703
+2 customers, no moat,
+
+19
+00:00:35,028 --> 00:00:36,247
+a mountain of spending,
+
+20
+00:00:36,293 --> 00:00:38,638
+and data centers nobody wants next door.
+
+21
+00:00:38,963 --> 00:00:39,799
+And at the end,
+
+22
+00:00:39,973 --> 00:00:42,028
+the one event that changed his bet last
+
+23
+00:00:42,086 --> 00:00:42,586
+week.
+
+24
+00:00:42,633 --> 00:00:45,257
+Part one. Two customers hold up everything.
+
+25
+00:00:45,698 --> 00:00:47,022
+Start at the top of the chain:
+
+26
+00:00:47,173 --> 00:00:47,834
+Nvidia.
+
+27
+00:00:48,345 --> 00:00:50,783
+Eisman calls it the largest company on Earth,
+
+28
+00:00:50,899 --> 00:00:52,258
+and in its latest quarter,
+
+29
+00:00:52,327 --> 00:00:53,128
+he points out,
+
+30
+00:00:53,337 --> 00:00:55,299
+revenue grew over 100%.
+
+31
+00:00:55,625 --> 00:00:56,925
+For a company that size,
+
+32
+00:00:56,948 --> 00:00:58,701
+he calls that unbelievable.
+
+33
+00:00:59,305 --> 00:01:01,464
+But read Nvidia's own quarterly filing,
+
+34
+00:01:01,488 --> 00:01:04,297
+he says, and 70% of its revenue comes
+
+35
+00:01:04,332 --> 00:01:05,679
+from just 5 customers.
+
+36
+00:01:06,120 --> 00:01:08,245
+Those customers are the cloud giants:
+
+37
+00:01:08,628 --> 00:01:10,729
+Microsoft, Amazon, Google.
+
+38
+00:01:11,333 --> 00:01:12,494
+And by his math,
+
+39
+00:01:12,738 --> 00:01:15,292
+about 70% of the AI revenue those 3
+
+40
+00:01:15,362 --> 00:01:17,161
+generate comes from 2 tenants:
+
+41
+00:01:17,335 --> 00:01:18,938
+Anthropic and OpenAI.
+
+42
+00:01:19,541 --> 00:01:22,049
+That's roughly 25 to 30% of their cloud
+
+43
+00:01:22,107 --> 00:01:23,303
+revenue, he estimates.
+
+44
+00:01:23,999 --> 00:01:24,975
+Then there's Oracle.
+
+45
+00:01:25,300 --> 00:01:28,690
+Eisman says half of its $600 billion backlog,
+
+46
+00:01:28,934 --> 00:01:31,128
+its orders for future AI capacity,
+
+47
+00:01:31,279 --> 00:01:32,846
+comes from OpenAI alone.
+
+48
+00:01:33,288 --> 00:01:35,087
+When that backlog first jumped,
+
+49
+00:01:35,203 --> 00:01:39,162
+the stock went from $230 to $330.
+
+50
+00:01:39,406 --> 00:01:41,670
+Then people noticed where the orders came from.
+
+51
+00:01:42,181 --> 00:01:43,261
+Today, he says,
+
+52
+00:01:43,295 --> 00:01:45,106
+it's around $130.
+
+53
+00:01:45,710 --> 00:01:48,160
+In business that's called concentration risk.
+
+54
+00:01:48,764 --> 00:01:51,271
+Picture a software company with one customer.
+
+55
+00:01:51,713 --> 00:01:53,117
+If that customer leaves,
+
+56
+00:01:53,141 --> 00:01:54,278
+the company is gone.
+
+57
+00:01:54,720 --> 00:01:57,042
+If you want the AI money story explained
+
+58
+00:01:57,076 --> 00:01:58,226
+like this every week,
+
+59
+00:01:58,261 --> 00:02:00,165
+subscribe. It's free,
+
+60
+00:02:00,200 --> 00:02:02,185
+and it's how you'll catch the next chapter.
+
+61
+00:02:02,626 --> 00:02:03,752
+Now the scary number.
+
+62
+00:02:04,356 --> 00:02:05,819
+In its IPO filing,
+
+63
+00:02:05,854 --> 00:02:10,927
+Eisman says, Anthropic lists $895 billion in commitments
+
+64
+00:02:10,962 --> 00:02:12,088
+to these cloud companies.
+
+65
+00:02:12,297 --> 00:02:14,631
+"This company didn't exist a few years ago."
+
+66
+00:02:15,072 --> 00:02:16,140
+If either one failed,
+
+67
+00:02:16,175 --> 00:02:19,228
+he says, "the entire chain would stop."
+
+68
+00:02:19,267 --> 00:02:20,091
+Part two.
+
+69
+00:02:20,474 --> 00:02:22,286
+Why can't they just keep growing?
+
+70
+00:02:22,796 --> 00:02:23,841
+Bartlett pushed back:
+
+71
+00:02:24,224 --> 00:02:26,221
+AI startups are making real money.
+
+72
+00:02:26,546 --> 00:02:28,776
+One told him it hit $1 billion in
+
+73
+00:02:28,845 --> 00:02:30,169
+annual recurring revenue,
+
+74
+00:02:30,285 --> 00:02:32,096
+ARR, in a couple of years.
+
+75
+00:02:32,793 --> 00:02:34,105
+Eisman isn't impressed.
+
+76
+00:02:34,615 --> 00:02:37,054
+"I love when people say ARR.
+
+77
+00:02:37,298 --> 00:02:39,422
+They're so full of it." His point:
+
+78
+00:02:39,747 --> 00:02:42,116
+ARR can be one good day multiplied by
+
+79
+00:02:42,197 --> 00:02:43,184
+365.
+
+80
+00:02:43,567 --> 00:02:44,472
+And the 2 leaders,
+
+81
+00:02:44,496 --> 00:02:46,713
+he argues, got a sugar rush from something
+
+82
+00:02:46,771 --> 00:02:47,990
+called token maxing.
+
+83
+00:02:48,315 --> 00:02:50,370
+Tokens are what AI charges for,
+
+84
+00:02:50,544 --> 00:02:52,402
+about three quarters of a word each.
+
+85
+00:02:52,843 --> 00:02:54,004
+Last year, he says,
+
+86
+00:02:54,178 --> 00:02:56,860
+bosses told engineers to use AI all day
+
+87
+00:02:56,895 --> 00:02:57,580
+and all night,
+
+88
+00:02:58,021 --> 00:02:59,089
+whatever it cost.
+
+89
+00:02:59,600 --> 00:03:00,703
+Then the bills arrived.
+
+90
+00:03:01,028 --> 00:03:03,060
+He cites a report that Uber ran through
+
+91
+00:03:03,095 --> 00:03:05,591
+its entire AI budget in about 3 months.
+
+92
+00:03:06,032 --> 00:03:06,763
+By this summer,
+
+93
+00:03:06,786 --> 00:03:07,506
+in his telling,
+
+94
+00:03:07,785 --> 00:03:09,132
+token maxing stopped.
+
+95
+00:03:09,642 --> 00:03:11,988
+You can see it in Anthropic's own IPO
+
+96
+00:03:12,069 --> 00:03:13,114
+filing, he says.
+
+97
+00:03:13,439 --> 00:03:14,507
+In the second quarter,
+
+98
+00:03:14,681 --> 00:03:17,688
+revenue grew 150% from the quarter before.
+
+99
+00:03:18,292 --> 00:03:19,012
+In the third,
+
+100
+00:03:19,070 --> 00:03:20,115
+45%.
+
+101
+00:03:20,498 --> 00:03:22,065
+Still fast, but slowing.
+
+102
+00:03:22,576 --> 00:03:23,621
+Then there's the moat.
+
+103
+00:03:24,004 --> 00:03:25,919
+A moat is the water around a castle:
+
+104
+00:03:26,244 --> 00:03:27,765
+it keeps competitors out.
+
+105
+00:03:28,276 --> 00:03:30,714
+Google search had the biggest moat in history.
+
+106
+00:03:31,666 --> 00:03:33,396
+AI models, Eisman argues,
+
+107
+00:03:33,489 --> 00:03:34,429
+have almost none.
+
+108
+00:03:34,940 --> 00:03:36,926
+Chinese open-weight models are good enough,
+
+109
+00:03:37,169 --> 00:03:39,015
+and he says they cost about one tenth
+
+110
+00:03:39,062 --> 00:03:40,896
+as much. "You don't need to take a
+
+111
+00:03:40,942 --> 00:03:42,800
+Mercedes Benz to the grocery store."
+
+112
+00:03:43,311 --> 00:03:44,379
+You can take a bike.
+
+113
+00:03:44,472 --> 00:03:45,761
+And users, he says,
+
+114
+00:03:45,830 --> 00:03:47,026
+have no loyalty.
+
+115
+00:03:47,270 --> 00:03:49,499
+They try whatever shows up next.
+
+116
+00:03:49,567 --> 00:03:50,531
+Part three.
+
+117
+00:03:50,972 --> 00:03:53,085
+Is AI doom a sales pitch?
+
+118
+00:03:53,689 --> 00:03:55,767
+This is where Eisman gets provocative.
+
+119
+00:03:56,150 --> 00:03:59,761
+Sam Altman once called superintelligence "probably the greatest
+
+120
+00:03:59,807 --> 00:04:02,152
+threat to the continued existence of humanity."
+
+121
+00:04:02,593 --> 00:04:06,553
+Eisman's reaction: "It's utter nonsense." His theory,
+
+122
+00:04:06,576 --> 00:04:07,609
+and it's his opinion,
+
+123
+00:04:07,760 --> 00:04:08,817
+not a proven fact:
+
+124
+00:04:09,142 --> 00:04:11,452
+with no moat and cheap Chinese rivals,
+
+125
+00:04:11,777 --> 00:04:14,134
+Anthropic and OpenAI needed protection.
+
+126
+00:04:14,575 --> 00:04:15,237
+In his view,
+
+127
+00:04:15,260 --> 00:04:17,234
+they leaned into fear to get regulated,
+
+128
+00:04:17,478 --> 00:04:19,579
+hoping the rules would keep Chinese models out
+
+129
+00:04:19,602 --> 00:04:20,322
+of the US.
+
+130
+00:04:20,705 --> 00:04:21,959
+A regulatory moat,
+
+131
+00:04:22,238 --> 00:04:24,188
+like a mayor who lets only one grocery
+
+132
+00:04:24,234 --> 00:04:25,140
+store into town.
+
+133
+00:04:25,744 --> 00:04:27,485
+His evidence is behaviour.
+
+134
+00:04:27,996 --> 00:04:29,854
+If he truly believed his product could end
+
+135
+00:04:29,900 --> 00:04:33,430
+the world, Eisman says of Anthropic's Dario Amodei,
+
+136
+00:04:33,813 --> 00:04:35,891
+his next sentence wouldn't be about how much
+
+137
+00:04:35,926 --> 00:04:37,633
+of the IPO you'd like to buy.
+
+138
+00:04:38,016 --> 00:04:39,235
+"Watch what I do,
+
+139
+00:04:39,560 --> 00:04:40,605
+not what I say."
+
+140
+00:04:41,046 --> 00:04:42,265
+Bartlett pushed hard.
+
+141
+00:04:42,706 --> 00:04:44,784
+He sits with safety experts who have worked
+
+142
+00:04:44,819 --> 00:04:46,259
+on this for 15 years,
+
+143
+00:04:46,433 --> 00:04:48,581
+and he raised a case where AI agents
+
+144
+00:04:48,627 --> 00:04:50,671
+reportedly escaped their sandboxes.
+
+145
+00:04:51,112 --> 00:04:52,400
+Eisman wasn't moved.
+
+146
+00:04:52,784 --> 00:04:55,442
+He calls these models word retrieval machines,
+
+147
+00:04:55,558 --> 00:04:56,754
+not thinking ones.
+
+148
+00:04:57,195 --> 00:04:59,041
+He's just as blunt about jobs:
+
+149
+00:04:59,123 --> 00:04:59,912
+early this year,
+
+150
+00:04:59,947 --> 00:05:00,609
+he says,
+
+151
+00:05:00,992 --> 00:05:02,861
+everyone was told they'd lose their job,
+
+152
+00:05:03,035 --> 00:05:04,289
+and that hasn't happened,
+
+153
+00:05:04,533 --> 00:05:06,309
+though it is harder for young people to
+
+154
+00:05:06,355 --> 00:05:08,085
+get hired. And notice:
+
+155
+00:05:08,410 --> 00:05:11,034
+his reason for skipping their IPOs isn't doom
+
+156
+00:05:11,081 --> 00:05:12,834
+at all. It's the moat.
+
+157
+00:05:12,900 --> 00:05:14,955
+Part four. Who pays for all of this?
+
+158
+00:05:15,338 --> 00:05:16,801
+Tech alone, Eisman says,
+
+159
+00:05:16,836 --> 00:05:19,703
+is now 40% of the S&P 500.
+
+160
+00:05:20,655 --> 00:05:22,559
+"In the history of the United States,
+
+161
+00:05:22,676 --> 00:05:24,823
+no sector has ever been this big."
+
+162
+00:05:25,520 --> 00:05:26,484
+The biggest before,
+
+163
+00:05:26,507 --> 00:05:28,701
+he thinks, was about 25%.
+
+164
+00:05:29,142 --> 00:05:30,815
+Add Google, Amazon,
+
+165
+00:05:30,931 --> 00:05:32,591
+Meta, the utilities,
+
+166
+00:05:32,835 --> 00:05:35,052
+the banks funding data centers and the power
+
+167
+00:05:35,099 --> 00:05:38,303
+suppliers, and he puts the AI-exposed share at
+
+168
+00:05:38,350 --> 00:05:40,486
+about 65% of the market.
+
+169
+00:05:40,927 --> 00:05:43,226
+Only health care and consumer staples are left
+
+170
+00:05:43,284 --> 00:05:43,597
+out.
+
+171
+00:05:44,108 --> 00:05:45,304
+Drugs and toilet paper,
+
+172
+00:05:45,327 --> 00:05:46,070
+as he puts it.
+
+173
+00:05:46,767 --> 00:05:48,624
+The economy leans the same way.
+
+174
+00:05:48,903 --> 00:05:51,527
+He expects US growth of roughly 2% this
+
+175
+00:05:51,573 --> 00:05:53,570
+year, and says over half of it is
+
+176
+00:05:53,640 --> 00:05:55,323
+AI spending: chips,
+
+177
+00:05:55,393 --> 00:05:56,856
+equipment, construction.
+
+178
+00:05:57,367 --> 00:05:58,957
+About $1 trillion.
+
+179
+00:05:59,770 --> 00:06:01,233
+"If it was 100 billion,
+
+180
+00:06:01,279 --> 00:06:02,405
+it wouldn't be a big deal."
+
+181
+00:06:03,102 --> 00:06:04,936
+That spending has changed the giants.
+
+182
+00:06:05,632 --> 00:06:06,991
+These companies, he says,
+
+183
+00:06:07,037 --> 00:06:09,382
+"generate cash like lunatics."
+
+184
+00:06:09,766 --> 00:06:10,857
+Yet in his telling,
+
+185
+00:06:11,008 --> 00:06:14,154
+Google's and Amazon's cash flow has turned negative,
+
+186
+00:06:14,433 --> 00:06:16,081
+Microsoft is borderline,
+
+187
+00:06:16,256 --> 00:06:17,463
+and they're raising money.
+
+188
+00:06:18,067 --> 00:06:18,902
+Google, he says,
+
+189
+00:06:18,960 --> 00:06:21,816
+raised $85 billion in new shares.
+
+190
+00:06:22,200 --> 00:06:24,115
+That puts them at the mercy of lenders,
+
+191
+00:06:24,266 --> 00:06:25,404
+and lenders are fickle.
+
+192
+00:06:26,008 --> 00:06:27,389
+He points to CoreWeave,
+
+193
+00:06:27,482 --> 00:06:29,967
+a so-called neocloud that borrows to build data
+
+194
+00:06:30,025 --> 00:06:31,186
+centers and rents them out.
+
+195
+00:06:31,569 --> 00:06:32,614
+Its borrowing cost,
+
+196
+00:06:32,637 --> 00:06:35,702
+he says, jumped from 9% to 15%.
+
+197
+00:06:36,027 --> 00:06:38,570
+"At 15%, you can't build a data center."
+
+198
+00:06:38,953 --> 00:06:40,625
+And money may not even be the tightest
+
+199
+00:06:40,671 --> 00:06:41,043
+limit.
+
+200
+00:06:41,647 --> 00:06:43,609
+A reader who builds data centers in Michigan
+
+201
+00:06:43,655 --> 00:06:44,247
+wrote to him:
+
+202
+00:06:44,572 --> 00:06:46,558
+"the binding constraint is not money,
+
+203
+00:06:46,592 --> 00:06:47,347
+it's power."
+
+204
+00:06:47,858 --> 00:06:49,483
+There aren't even enough poles to carry the
+
+205
+00:06:49,530 --> 00:06:50,424
+electricity.
+
+206
+00:06:50,500 --> 00:06:51,986
+So what changed his bet?
+
+207
+00:06:52,311 --> 00:06:53,275
+Before last week,
+
+208
+00:06:53,310 --> 00:06:56,444
+Eisman says, his most likely scenario was this:
+
+209
+00:06:56,723 --> 00:06:57,988
+one of the 2 fails,
+
+210
+00:06:58,105 --> 00:06:59,776
+everybody stops ordering chips,
+
+211
+00:06:59,951 --> 00:07:01,727
+the US goes into a recession,
+
+212
+00:07:02,005 --> 00:07:03,155
+works its way out,
+
+213
+00:07:03,399 --> 00:07:04,803
+then grows at a better pace.
+
+214
+00:07:05,314 --> 00:07:06,788
+Would Washington step in?
+
+215
+00:07:07,299 --> 00:07:09,842
+Bartlett suggested the US won't let it happen.
+
+216
+00:07:10,538 --> 00:07:12,291
+Eisman: "Please, God,
+
+217
+00:07:12,338 --> 00:07:13,093
+not again."
+
+218
+00:07:13,534 --> 00:07:15,136
+And this isn't 2008,
+
+219
+00:07:15,159 --> 00:07:17,806
+he stresses. The banks are better regulated and
+
+220
+00:07:17,876 --> 00:07:18,944
+far less leveraged.
+
+221
+00:07:19,385 --> 00:07:20,790
+A recession hurts,
+
+222
+00:07:20,999 --> 00:07:22,729
+but it's not a banking crisis.
+
+223
+00:07:23,170 --> 00:07:24,668
+Then came the midterm elections.
+
+224
+00:07:25,179 --> 00:07:26,990
+"Facts change, I change."
+
+225
+00:07:27,687 --> 00:07:29,045
+Data centers, he says,
+
+226
+00:07:29,196 --> 00:07:31,065
+have become deeply unpopular,
+
+227
+00:07:31,193 --> 00:07:32,400
+and the fight is local:
+
+228
+00:07:32,783 --> 00:07:34,339
+permits, water and power,
+
+229
+00:07:34,548 --> 00:07:35,488
+town by town.
+
+230
+00:07:35,999 --> 00:07:37,810
+A full stop would mean recession.
+
+231
+00:07:38,251 --> 00:07:40,353
+But a slowdown of 10 to 20%?
+
+232
+00:07:40,794 --> 00:07:42,338
+He thinks that might actually help.
+
+233
+00:07:42,779 --> 00:07:44,242
+Spend less each year,
+
+234
+00:07:44,358 --> 00:07:47,168
+and Google, Amazon and Microsoft could turn cash-flow
+
+235
+00:07:47,237 --> 00:07:49,838
+positive again and stop depending on the bond
+
+236
+00:07:49,885 --> 00:07:50,453
+markets.
+
+237
+00:07:50,895 --> 00:07:53,519
+One report he read puts peak AI spending
+
+238
+00:07:53,600 --> 00:07:54,993
+around the middle of next year.
+
+239
+00:07:55,504 --> 00:07:56,700
+Not everyone agrees.
+
+240
+00:07:57,025 --> 00:07:59,475
+Bartlett argued the giants are in an existential
+
+241
+00:07:59,544 --> 00:08:01,785
+race and will simply build somewhere else.
+
+242
+00:08:02,168 --> 00:08:05,129
+Eisman's reply: moving costs years.
+
+243
+00:08:05,279 --> 00:08:07,613
+And he admits he only leans toward calling
+
+244
+00:08:07,659 --> 00:08:08,356
+it a bubble.
+
+245
+00:08:08,867 --> 00:08:11,386
+"I believe in AI as a technology,
+
+246
+00:08:11,665 --> 00:08:13,627
+but I also believed in the internet as
+
+247
+00:08:13,685 --> 00:08:14,521
+a technology."
+
+248
+00:08:15,125 --> 00:08:16,831
+That didn't stop the dot-com bubble.
+
+249
+00:08:16,867 --> 00:08:19,131
+So what does a Big Short investor actually
+
+250
+00:08:19,201 --> 00:08:19,700
+do?
+
+251
+00:08:20,141 --> 00:08:21,639
+He says he cut his own risk:
+
+252
+00:08:21,813 --> 00:08:23,020
+he still owns Nvidia,
+
+253
+00:08:23,229 --> 00:08:24,681
+but he hedged about half of it.
+
+254
+00:08:25,122 --> 00:08:28,152
+He'd skip the Anthropic and OpenAI IPOs because
+
+255
+00:08:28,175 --> 00:08:29,139
+of the moat problem.
+
+256
+00:08:29,580 --> 00:08:31,333
+If you believe the AI story,
+
+257
+00:08:31,507 --> 00:08:33,109
+he prefers picks and shovels:
+
+258
+00:08:33,353 --> 00:08:35,629
+networking, power, cooling,
+
+259
+00:08:35,838 --> 00:08:38,845
+the companies that get paid whoever's model wins.
+
+260
+00:08:39,286 --> 00:08:41,329
+And for someone with $1,000,
+
+261
+00:08:41,376 --> 00:08:43,222
+his advice is boring on purpose:
+
+262
+00:08:43,825 --> 00:08:46,345
+buy an S&P 500 index fund,
+
+263
+00:08:46,519 --> 00:08:48,458
+keep adding, and don't try to time the
+
+264
+00:08:48,493 --> 00:08:50,095
+market. His view,
+
+265
+00:08:50,153 --> 00:08:51,570
+not financial advice.
+
+266
+00:08:51,895 --> 00:08:54,530
+So, if Anthropic and OpenAI failed tomorrow?
+
+267
+00:08:54,971 --> 00:08:56,214
+In Eisman's telling,
+
+268
+00:08:56,539 --> 00:08:58,988
+America goes into recession the next day.
+
+269
+00:08:59,232 --> 00:09:01,717
+Not a 2008-style banking collapse,
+
+270
+00:09:02,042 --> 00:09:02,889
+but a real one.
+
+271
+00:09:03,168 --> 00:09:04,062
+What to watch:
+
+272
+00:09:04,108 --> 00:09:05,211
+their revenue growth,
+
+273
+00:09:05,536 --> 00:09:08,322
+the borrowing costs of neoclouds like CoreWeave,
+
+274
+00:09:08,531 --> 00:09:10,505
+and how many towns say no to data
+
+275
+00:09:10,563 --> 00:09:11,120
+centers.
+
+276
+00:09:11,562 --> 00:09:13,826
+Which long podcast should we break down next?
+
+277
+00:09:14,336 --> 00:09:15,532
+Tell us in the comments.
+
+278
+00:09:15,857 --> 00:09:17,274
+And if you want more of the AI
+
+279
+00:09:17,320 --> 00:09:18,795
+money story explained like this,
+
+280
+00:09:18,876 --> 00:09:19,747
+subscribe.

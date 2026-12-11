@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:01,486
+So what changed his bet?
+
+2
+00:00:01,811 --> 00:00:02,775
+Before last week,
+
+3
+00:00:02,810 --> 00:00:05,944
+Eisman says, his most likely scenario was this:
+
+4
+00:00:06,223 --> 00:00:07,488
+one of the 2 fails,
+
+5
+00:00:07,605 --> 00:00:09,276
+everybody stops ordering chips,
+
+6
+00:00:09,451 --> 00:00:11,227
+the US goes into a recession,
+
+7
+00:00:11,505 --> 00:00:12,655
+works its way out,
+
+8
+00:00:12,899 --> 00:00:14,303
+then grows at a better pace.
+
+9
+00:00:14,814 --> 00:00:16,288
+Would Washington step in?
+
+10
+00:00:16,799 --> 00:00:19,342
+Bartlett suggested the US won't let it happen.
+
+11
+00:00:20,038 --> 00:00:21,791
+Eisman: "Please, God,
+
+12
+00:00:21,838 --> 00:00:22,593
+not again."
+
+13
+00:00:23,034 --> 00:00:24,636
+And this isn't 2008,
+
+14
+00:00:24,659 --> 00:00:27,306
+he stresses. The banks are better regulated and
+
+15
+00:00:27,376 --> 00:00:28,444
+far less leveraged.
+
+16
+00:00:28,885 --> 00:00:30,290
+A recession hurts,
+
+17
+00:00:30,499 --> 00:00:32,229
+but it's not a banking crisis.
+
+18
+00:00:32,670 --> 00:00:34,168
+Then came the midterm elections.
+
+19
+00:00:34,679 --> 00:00:36,490
+"Facts change, I change."
+
+20
+00:00:37,187 --> 00:00:38,545
+Data centers, he says,
+
+21
+00:00:38,696 --> 00:00:40,565
+have become deeply unpopular,
+
+22
+00:00:40,693 --> 00:00:41,900
+and the fight is local:
+
+23
+00:00:42,283 --> 00:00:43,839
+permits, water and power,
+
+24
+00:00:44,048 --> 00:00:44,988
+town by town.
+
+25
+00:00:45,499 --> 00:00:47,310
+A full stop would mean recession.
+
+26
+00:00:47,751 --> 00:00:49,853
+But a slowdown of 10 to 20%?
+
+27
+00:00:50,294 --> 00:00:51,838
+He thinks that might actually help.
+
+28
+00:00:52,279 --> 00:00:53,742
+Spend less each year,
+
+29
+00:00:53,858 --> 00:00:56,668
+and Google, Amazon and Microsoft could turn cash-flow
+
+30
+00:00:56,737 --> 00:00:59,338
+positive again and stop depending on the bond
+
+31
+00:00:59,385 --> 00:00:59,953
+markets.
+
+32
+00:01:00,395 --> 00:01:03,019
+One report he read puts peak AI spending
+
+33
+00:01:03,100 --> 00:01:04,493
+around the middle of next year.
+
+34
+00:01:05,004 --> 00:01:06,200
+Not everyone agrees.
+
+35
+00:01:06,525 --> 00:01:08,975
+Bartlett argued the giants are in an existential
+
+36
+00:01:09,044 --> 00:01:11,285
+race and will simply build somewhere else.
+
+37
+00:01:11,668 --> 00:01:14,629
+Eisman's reply: moving costs years.
+
+38
+00:01:14,779 --> 00:01:17,113
+And he admits he only leans toward calling
+
+39
+00:01:17,159 --> 00:01:17,856
+it a bubble.
+
+40
+00:01:18,367 --> 00:01:20,886
+"I believe in AI as a technology,
+
+41
+00:01:21,165 --> 00:01:23,127
+but I also believed in the internet as
+
+42
+00:01:23,185 --> 00:01:24,021
+a technology."
+
+43
+00:01:24,625 --> 00:01:26,331
+That didn't stop the dot-com bubble.
