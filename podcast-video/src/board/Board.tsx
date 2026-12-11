@@ -27,7 +27,7 @@ export type Item = Base &
   );
 // `drawn`: panel langsung tampil utuh di frame pertama (cold open, tanpa kertas kosong).
 // `pace`: pengali durasi gambar (< 1 = lebih cepat).
-export type Beat = { at: string; items: Item[]; drawn?: boolean; pace?: number };
+export type Beat = { at: string; items: Item[]; drawn?: boolean; pace?: number; part?: boolean };
 
 // Panel = satu "halaman" di papan; kamera berpindah antar panel.
 export type Layout = { w: number; h: number; gapX: number; gapY: number; cols: number; offsetY: number };

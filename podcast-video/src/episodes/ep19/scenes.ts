@@ -471,7 +471,7 @@ const S04: Beat[] = [
 ];
 
 const S05: Beat[] = [
-  { at: "So what changed his bet?", items: titleArt("THE TWIST", "WHAT CHANGED HIS BET?", "scene_three_watch") },
+  { at: "So what changed his bet?", part: true, items: titleArt("PART 5", "WHAT CHANGED HIS BET?", "scene_three_watch") },
   {
     at: "Before last week, Eisman says,",
     items: [
@@ -559,7 +559,7 @@ const S05: Beat[] = [
 ];
 
 const S06: Beat[] = [
-  { at: "So what does a Big", items: titleArt("WHAT HE DOES", "A BIG SHORT INVESTOR'S MOVES", "scene_insurance_policy") },
+  { at: "So what does a Big", part: true, items: titleArt("PART 6", "WHAT A BIG SHORT INVESTOR DOES", "scene_insurance_policy") },
   {
     at: "He says he cut his",
     items: [

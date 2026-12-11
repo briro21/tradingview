@@ -21,8 +21,8 @@ In this video:
 2:19 Part 2: Why can't they keep growing?
 3:49 Part 3: Is AI doom a sales pitch?
 5:12 Part 4: Who pays for all of this?
-6:50 What changed his bet
-8:16 What a Big Short investor actually does
+6:50 Part 5: What changed his bet?
+8:16 Part 6: What a Big Short investor does
 
 This is an independent animated summary and commentary. It presents Steve Eisman's and Steven Bartlett's views as they stated them, not as established fact; the companies named may see it very differently. Not financial advice. Characters are illustrated likenesses, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original episode goes to its creators. Watch the full episode:
 ▶ The Diary Of A CEO: "Billionaire's WARNING: The AI Bubble Is A Massive Lie! | Steve Eisman" https://www.youtube.com/watch?v=4Unch--PmW0
