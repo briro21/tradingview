@@ -3,5 +3,10 @@
   "ep": "ep14",
   "A": "CloseUp",
   "B": "BigNumber"
+ },
+ {
+  "ep": "ep20",
+  "A": "Versus",
+  "B": "HeroProp"
  }
 ]
