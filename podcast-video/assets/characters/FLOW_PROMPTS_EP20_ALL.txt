@@ -1,0 +1,342 @@
+EP20 Google Flow prompts: 'AI: Bubble or Boom?' Ed Zitron (bear) vs Cathie Wood (bull). Each prompt starts with the exact file name to save.
+Background colours identify people: Ed Zitron = YELLOW (as in Ep16/18), Cathie Wood = PEACH.
+Characters 1:1: Ed's expressions use ed_zitron_neutral.png as ingredient (from Ep16; or upload assets/characters/ed_zitron/neutral.png from the repo). Make cathie_wood_neutral first with a public photo of her as ingredient; every Cathie expression then uses cathie_wood_neutral as ingredient (check the face matches). If you are not sure the photo is the right person, skip that person.
+Scenes 16:9, no ingredient. thumb_bg_* are thumbnail backgrounds. Props 1:1, one object each on plain light grey.
+
+Total: 84 images (15 characters, 49 scenes, 20 props). Send them in batches or a zip, any order.
+
+===== 1. ed_zitron_explaining.png | 1:1 | ingredient: ed_zitron_neutral.png (from Ep16; or upload assets/characters/ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: ed_zitron_explaining.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: explaining a point patiently, one open palm held forward at chest height, mouth slightly open. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 2. ed_zitron_skeptical.png | 1:1 | ingredient: ed_zitron_neutral.png (from Ep16; or upload assets/characters/ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: ed_zitron_skeptical.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: deeply skeptical, one eyebrow raised high, a small doubtful smirk, head tilted. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 3. ed_zitron_mocking.png | 1:1 | ingredient: ed_zitron_neutral.png (from Ep16; or upload assets/characters/ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: ed_zitron_mocking.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: amused and sarcastic, a wide knowing grin, both hands raised making air quotes beside his head. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 4. ed_zitron_warning.png | 1:1 | ingredient: ed_zitron_neutral.png (from Ep16; or upload assets/characters/ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: ed_zitron_warning.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: stern warning, eyebrows lowered, one index finger raised beside the face, mouth closed. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 5. ed_zitron_laughing.png | 1:1 | ingredient: ed_zitron_neutral.png (from Ep16; or upload assets/characters/ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: ed_zitron_laughing.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: laughing out loud with genuine amusement, eyes crinkled, mouth open. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 6. ed_zitron_furious.png | 1:1 | ingredient: ed_zitron_neutral.png (from Ep16; or upload assets/characters/ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: ed_zitron_furious.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: very intense and fired up, eyes wide, mouth open as if shouting, pointing one finger straight at the viewer. Strong emotion, still a respectful likeness, not grotesque. (for the THUMBNAIL) Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 7. cathie_wood_neutral.png | 1:1 | ingredient: a public photo of Cathie Wood (founder of ARK Invest). If unsure it is her, skip =====
+Save the generated image with the exact file name: cathie_wood_neutral.png
+Flat cut-paper collage illustration of the woman in the reference image (Cathie Wood, American investor, founder and CEO of ARK Invest), keeping her face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, a slight warm smile, mouth closed.
+
+===== 8. cathie_wood_confident.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_confident.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: confident and composed, a calm assured smile, chin slightly raised. Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 9. cathie_wood_explaining.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_explaining.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: explaining with enthusiasm, one open palm held forward at chest height, mouth slightly open mid-sentence. Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 10. cathie_wood_optimistic.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_optimistic.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: bright and optimistic, a big warm smile, eyes lit up. Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 11. cathie_wood_thoughtful.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_thoughtful.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: thoughtful, looking slightly upward, one finger resting on her chin, mouth closed. Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 12. cathie_wood_concerned.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_concerned.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: concerned, eyebrows slightly drawn together, lips pressed, a serious look. Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 13. cathie_wood_laughing.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_laughing.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: laughing warmly with genuine amusement, eyes crinkled, mouth open. Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 14. cathie_wood_pointing_up.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_pointing_up.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: excited and certain, one index finger pointing straight up as if saying 'it's early', a big confident smile. (for the THUMBNAIL) Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 15. cathie_wood_excited.png | 1:1 | ingredient: cathie_wood_neutral.png =====
+Save the generated image with the exact file name: cathie_wood_excited.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: thrilled, eyes wide, both hands raised open at shoulder height, a big open smile. Strong emotion, still a respectful likeness. (for the THUMBNAIL) Respectful, not a caricature. Plain flat pale peach (#F6DDCC) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 16. scene_vs_arena.png | 16:9 | Hook: bear vs bull =====
+Save the generated image with the exact file name: scene_vs_arena.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A boxing ring seen from the front at night under spotlights: the left corner draped in red with a paper bear figure, the right corner draped in green with a paper bull figure, an AI chip lying in the middle of the canvas. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 17. scene_two_studios.png | 16:9 | 2 podcasts side by side =====
+Save the generated image with the exact file name: scene_two_studios.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Two small podcast studios side by side like a split screen, each with a desk, a microphone on an arm and headphones, a glowing on-air lamp above each, one lit red, one lit green. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 18. scene_chip_stocks_fall.png | 16:9 | Nvidia returns, AI stocks fall =====
+Save the generated image with the exact file name: scene_chip_stocks_fall.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A tall tower built from computer chips standing on a stock chart whose line drops sharply, red arrows pointing down, small paper shares fluttering off the tower. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 19. scene_four_rounds.png | 16:9 | 4 rounds =====
+Save the generated image with the exact file name: scene_four_rounds.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Four boxing round cards pinned on ring ropes in a row, each card blank, a brass ring bell hanging above, spotlight from above. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 20. scene_bridge_meet.png | 16:9 | The one thing they agree on =====
+Save the generated image with the exact file name: scene_bridge_meet.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Two halves of a bridge reaching toward each other over a dark river, one half red and one half green, almost touching in the middle, a single yellow lamp where they meet. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 21. scene_dotcom_ruins.png | 16:9 | Round 1: dot-com again? =====
+Save the generated image with the exact file name: scene_dotcom_ruins.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Old 2000-era beige computer monitors and modems half buried in rubble and sand like ruins, cracked screens, a faded sunset behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 22. scene_telecom_bad_debt.png | 16:9 | Lucent and Nortel: loans turned to bad debt =====
+Save the generated image with the exact file name: scene_telecom_bad_debt.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Old telecom switch cabinets and phone towers, with a chain of paper loan notes running from the supplier's warehouse to a crumbling customer building, the notes turning grey and torn. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 23. scene_locked_ledgers.png | 16:9 | Big Tech never discloses AI revenue =====
+Save the generated image with the exact file name: scene_locked_ledgers.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Four tall locked ledger boxes on a shelf, each sealed with a padlock and a wax seal, a small magnifying glass on the floor in front of them. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 24. scene_dark_fiber.png | 16:9 | Fiber went dark for 20 years =====
+Save the generated image with the exact file name: scene_dark_fiber.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: An underground cross-section: bundles of fiber optic cables running through the soil, almost all of them dark, only one strand faintly glowing. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 25. scene_seeds_bloom.png | 16:9 | Seeds planted in 2000 now in bloom =====
+Save the generated image with the exact file name: scene_seeds_bloom.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A cross-section of soil: small seeds buried deep at the bottom, roots rising, and above ground glowing flowers shaped like circuit boards and chips in full bloom. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 26. scene_tech_milestones.png | 16:9 | Cloud 2006, deep learning 2012, transformers 2017 =====
+Save the generated image with the exact file name: scene_tech_milestones.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A winding path climbing a hill with three signposts along it: the first with a cloud symbol, the second with a neural network of dots and lines, the third with stacked attention blocks, a sunrise at the top. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 27. scene_dna_cost_drop.png | 16:9 | Genome: $2.7 billion to under $100 =====
+Save the generated image with the exact file name: scene_dna_cost_drop.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A glowing DNA double helix standing on the left, a huge price tag hanging from it shrinking into a tiny price tag on the right. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 28. scene_scar_tissue_exit.png | 16:9 | Been there, done that, we're out =====
+Save the generated image with the exact file name: scene_scar_tissue_exit.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A row of old trading screens showing falling charts, and next to them an open fire-exit door with a green exit light, footprints leading out. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 29. scene_subscribe_stage.png | 16:9 | Subscribe =====
+Save the generated image with the exact file name: scene_subscribe_stage.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A small theatre stage with a red curtain, a brass bell on a stand under a single spotlight, rows of empty seats in the dark. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 30. scene_orbital_datacenter.png | 16:9 | Round 2: SpaceX orbital data centers =====
+Save the generated image with the exact file name: scene_orbital_datacenter.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Small data center modules with solar panels orbiting a dark blue Earth, glowing chips visible through their windows, stars behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 31. scene_sell_button.png | 16:9 | ARK starts selling, then stops =====
+Save the generated image with the exact file name: scene_sell_button.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A trading desk with a big red sell button half pressed, a hand-sized stop sign leaning on it, a stock chart on a screen behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 32. scene_stock_jump.png | 16:9 | Nvidia jumps 30% =====
+Save the generated image with the exact file name: scene_stock_jump.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A stock chart line that dips and then shoots up steeply like a rocket launch, a paper rocket at the tip, sparks below. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 33. scene_gpu_shortage.png | 16:9 | GPUs in very short supply =====
+Save the generated image with the exact file name: scene_gpu_shortage.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Long empty warehouse shelves with only one glowing GPU box left on them, a long queue of server racks waiting in line outside the door. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 34. scene_iou_mountain.png | 16:9 | $80 billion of accounts receivable =====
+Save the generated image with the exact file name: scene_iou_mountain.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A glowing computer chip sitting on top of a tall pile of paper IOU notes and unpaid invoices, some notes blowing away. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 35. scene_coreweave_bonds.png | 16:9 | CoreWeave and its bonds =====
+Save the generated image with the exact file name: scene_coreweave_bonds.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A data center building balanced on a wobbly stack of bond certificates, one corner propped up by a bigger chip-shaped block. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 36. scene_circular_props.png | 16:9 | Supplier propping up its customers =====
+Save the generated image with the exact file name: scene_circular_props.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Two crates leaning on each other: a big crate pushing up a smaller one that leans back onto it, arrows of coins circling between them in a loop. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 37. scene_megaphone_claim.png | 16:9 | Round 3: Oracle says it's fully funded =====
+Save the generated image with the exact file name: scene_megaphone_claim.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A giant megaphone on a podium blaring toward a city of data centers, sound waves spreading, a vault behind the podium with its door barely open. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 38. scene_half_empty_vault.png | 16:9 | What a company says when it has no money =====
+Save the generated image with the exact file name: scene_half_empty_vault.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A huge bank vault with its door wide open, almost empty inside except for a few coins on the floor, a confident flag planted on top of the vault. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 39. scene_gear_mountain.png | 16:9 | $300-400 billion of data center gear =====
+Save the generated image with the exact file name: scene_gear_mountain.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A mountain of stacked server racks, cable spools and cooling units in shipping crates under construction cranes. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 40. scene_sublease_maze.png | 16:9 | Renting and subleasing capacity =====
+Save the generated image with the exact file name: scene_sublease_maze.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Two data center buildings connected by a maze of arrows and keys passing back and forth between them, a question mark shaped path drawn in dotted lines. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 41. scene_bond_toll_gate.png | 16:9 | The bond market decides what gets built =====
+Save the generated image with the exact file name: scene_bond_toll_gate.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A toll gate made of giant bond certificates blocking a road that leads to a half-built data center, a line of construction trucks waiting. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 42. scene_abandoned_fiber.png | 16:9 | Fiber's painful lesson =====
+Save the generated image with the exact file name: scene_abandoned_fiber.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Old giant cable spools abandoned in a field at dusk, dusty and overgrown with weeds, a faded fence around them. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 43. scene_rates_two_readings.png | 16:9 | Rising rates: growth or warning? =====
+Save the generated image with the exact file name: scene_rates_two_readings.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A split scene: on the left a thermometer with a red warning glow, on the right a green growth arrow climbing over factory roofs, a thin line dividing them. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 44. scene_ipo_bell.png | 16:9 | Round 4: Anthropic's IPO =====
+Save the generated image with the exact file name: scene_ipo_bell.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A stock exchange balcony with a large brass bell, confetti falling, a trading floor below with screens. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 45. scene_seed_to_tower.png | 16:9 | $4 billion to about $1.5 trillion =====
+Save the generated image with the exact file name: scene_seed_to_tower.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A tiny coin seed on the left growing into a giant glowing tower of coins and buildings on the right, a curved growth path between them. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 46. scene_below_deal_line.png | 16:9 | It broke its deal price =====
+Save the generated image with the exact file name: scene_below_deal_line.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A stock chart where the line dips just below a dotted horizontal line, a small warning flag planted where it crosses. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 47. scene_safety_marketing_stage.png | 16:9 | A brilliant marketing company =====
+Save the generated image with the exact file name: scene_safety_marketing_stage.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A glowing warning sign with a robot head symbol on a theatre stage under bright spotlights, as if it were a product launch. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 48. scene_lockup_cage.png | 16:9 | Locked-up shares get released =====
+Save the generated image with the exact file name: scene_lockup_cage.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Large cage doors swinging open and a flood of paper share certificates pouring out onto a trading floor. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 49. scene_valuation_scale.png | 16:9 | Anthropic barely above OpenAI =====
+Save the generated image with the exact file name: scene_valuation_scale.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A balance scale holding two tall towers of nearly equal height, one tower with a big vault of cash at its base, the scale almost level. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 50. scene_down_round_stairs.png | 16:9 | A down round =====
+Save the generated image with the exact file name: scene_down_round_stairs.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A staircase going down into the dark, each step a smaller stack of coins, a single lamp at the top. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 51. scene_cash_pipes.png | 16:9 | The flow of cash doesn't seem right =====
+Save the generated image with the exact file name: scene_cash_pipes.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A tangle of pipes carrying coins, one big inflow pipe and several leaking joints dripping coins into puddles, a pressure gauge on the wall. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 52. scene_museum_label.png | 16:9 | The next Anthropic, in 10 years =====
+Save the generated image with the exact file name: scene_museum_label.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: An empty museum pedestal under a spotlight with a small blank label plate, a velvet rope in front. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 53. scene_lender_window.png | 16:9 | Where they agree: money comes from lenders =====
+Save the generated image with the exact file name: scene_lender_window.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A bank teller window with bars, a line of small data center buildings queuing in front of it like customers. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 54. scene_nervous_floor.png | 16:9 | The market is nervous =====
+Save the generated image with the exact file name: scene_nervous_floor.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A trading floor at night with screens flickering red and green, papers scattered, chairs pushed back. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 55. scene_stadium_parking_lot.png | 16:9 | In the parking lot before the anthem =====
+Save the generated image with the exact file name: scene_stadium_parking_lot.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A huge empty stadium parking lot at dusk, floodlights just turning on, the stadium still dark in the distance. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 56. scene_empty_magic_hat.png | 16:9 | The magic tricks are gone =====
+Save the generated image with the exact file name: scene_empty_magic_hat.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A magician's top hat on a small stage, turned over and empty, a wand lying beside it, a single spotlight. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 57. scene_scoreboard.png | 16:9 | The scorecard =====
+Save the generated image with the exact file name: scene_scoreboard.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A vintage stadium scoreboard with two blank columns, one framed red and one framed green, four empty rows, lights around the edge. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 58. scene_watch_gauges.png | 16:9 | What to watch =====
+Save the generated image with the exact file name: scene_watch_gauges.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A control panel with three large round gauges, needles pointing to different levels, small warning lights between them. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 59. scene_satellite_portfolio.png | 16:9 | ARK as a satellite, 5-10% =====
+Save the generated image with the exact file name: scene_satellite_portfolio.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A large planet made of a pie chart with a small slice-shaped moon orbiting it, stars behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 60. scene_profit_jar.png | 16:9 | Take profits in rallies =====
+Save the generated image with the exact file name: scene_profit_jar.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A glass jar of gold coins with its lid on, sitting on a shelf beside a rising stock chart, a small ladder leaning on the shelf. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 61. scene_vote_boxes.png | 16:9 | Bubble or boom? Vote in the comments =====
+Save the generated image with the exact file name: scene_vote_boxes.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Two ballot boxes side by side on a stage, one red with a paper bear figure on top, one green with a paper bull figure on top, ballots flying in. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 62. thumb_bg_bear_vs_bull.png | 16:9 | THUMBNAIL background: bear vs bull =====
+Save the generated image with the exact file name: thumb_bg_bear_vs_bull.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side, strong contrast. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: Dramatic face-off: a red paper bear on the left and a green paper bull on the right, nose to nose over a glowing AI chip that is cracking, sparks between them, high contrast. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 63. thumb_bg_bubble_or_boom.png | 16:9 | THUMBNAIL background: bubble or boom =====
+Save the generated image with the exact file name: thumb_bg_bubble_or_boom.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side, strong contrast. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: A giant shiny soap bubble with an AI chip floating inside, a crack starting on its surface, while behind it a rocket launches upward, high contrast. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 64. thumb_bg_split_storm_sun.png | 16:9 | THUMBNAIL background: split world =====
+Save the generated image with the exact file name: thumb_bg_split_storm_sun.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, muted red (#E5484D) for the bear side and green (#3DBE7A) for the bull side, strong contrast. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: The frame split down the middle: the left half a red stormy sky over a falling stock chart, the right half a green sunny sky over a rising stock chart, high contrast. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 65. prop_bear_figure.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_bear_figure.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a standing paper bear figure in muted red, facing right, fierce but friendly
+
+===== 66. prop_bull_figure.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_bull_figure.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a standing paper bull figure in green, facing left, horns forward, confident
+
+===== 67. prop_ring_bell.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_ring_bell.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a brass boxing ring bell with a small hammer
+
+===== 68. prop_boxing_glove_red.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_boxing_glove_red.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a single red boxing glove
+
+===== 69. prop_boxing_glove_green.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_boxing_glove_green.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a single green boxing glove
+
+===== 70. prop_crt_monitor.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_crt_monitor.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: an old beige 2000-era CRT computer monitor with a cracked screen
+
+===== 71. prop_fiber_spool.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_fiber_spool.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a large wooden spool of fiber optic cable with a few glowing strand ends
+
+===== 72. prop_dna_helix.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_dna_helix.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a glowing DNA double helix standing upright
+
+===== 73. prop_iou_note.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_iou_note.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a single paper IOU note folded and pinned with a red clip
+
+===== 74. prop_orbital_module.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_orbital_module.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a small data center module with solar panel wings, like a satellite
+
+===== 75. prop_vault_door.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_vault_door.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a round heavy bank vault door slightly open
+
+===== 76. prop_cage_open.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_cage_open.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: an open metal cage with its door swung wide
+
+===== 77. prop_magic_hat.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_magic_hat.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a black magician's top hat lying on its side with a wand
+
+===== 78. prop_floodlight.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_floodlight.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a stadium floodlight tower head with four lamps
+
+===== 79. prop_seed_sprout.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_seed_sprout.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a small seed with a green sprout and two leaves growing from it
+
+===== 80. prop_coin_jar.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_coin_jar.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a glass jar full of gold coins with a lid
+
+===== 81. prop_pie_satellite.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_pie_satellite.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a pie chart disc with one small slice pulled out and floating beside it like a moon
+
+===== 82. prop_trophy.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_trophy.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a gold trophy cup
+
+===== 83. prop_thermometer.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_thermometer.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a tall glass thermometer with a red level
+
+===== 84. prop_stopwatch.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_stopwatch.png
+Single object illustration in flat cut-paper collage style: shapes cut from coloured paper, thin clean white outline around the object, soft drop shadow, subtle paper grain. Exactly ONE object, centred, the whole object fully visible with generous empty margin on all sides. Plain flat light-grey (#E6E6E6) background, completely empty. No text, no letters, no numbers, no logos, no people, no hands. Warm yellow (#FFC83D), navy and white colours with a few accents. Square 1:1, high resolution, crisp edges. Object: a silver stopwatch
