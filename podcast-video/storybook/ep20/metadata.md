@@ -46,7 +46,7 @@ Who won each round? Dot-com, Nvidia, who pays, Anthropic's IPO: reply with BEAR 
 
 ## Thumbnail
 ```
-Main: pick from the Flow thumbnail test (thumb_T1..T6) plus thumbnails/ep20/A + B.
+Main: thumbnails/ep20/A.png ("BUBBLE / OR BOOM?", Zitron vs Wood on a storm/sun split). Test & Compare: A + B (B = "WILL IT POP?", the AI bubble hero) + your Flow T1-T6.
 Layout this episode: Versus (Ep19 was CloseUp). Thumbnail words: "BUBBLE OR BOOM?"
 ```
 
