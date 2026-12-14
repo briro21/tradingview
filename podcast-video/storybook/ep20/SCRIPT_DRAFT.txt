@@ -1,0 +1,85 @@
+===== S00
+"I think people realize they are being conned." That's Ed Zitron, one of the loudest AI bears. "We are in such early innings when it comes to AI." That's Cathie Wood of ARK Invest, one of its biggest bulls.
+
+Both recorded the same week, right after Nvidia brought back Jensen Huang and AI stocks fell. So is AI a bubble or a boom? We put their 2 latest podcasts side by side: Zitron on The Tech Report, Wood on Inside the Rope.
+
+4 rounds: the dot-com question, Nvidia, who pays, and Anthropic's IPO. And at the end, the one thing they both agree on.
+
+===== S01
+Round one. Is this dot-com all over again?
+
+Zitron's answer is yes, and worse. He says he called it worse than dot-com back in January 2026. Now Bloomberg is comparing Nvidia to Lucent and Nortel, a comparison he says he made in November 2025. Those were telecom suppliers that lent money to their own customers. When the customers ran aground, the loans turned into bad debt and wrecked the suppliers too.
+
+His other point: Microsoft, Google, Amazon and Meta have never directly told shareholders how much they earn from AI. Microsoft, he says, mentioned a run rate just 3 times in 2 years. "You can't go back," he says, "when you start thinking like me."
+
+Wood takes the same history and flips it. The seeds of today's boom, she says, were planted in the 20 years that ended with the tech and telecom bubble. Back then the fiber went dark for 20 years. The technology wasn't ready: the cloud only arrived in 2006, deep learning in 2012, transformers in 2017.
+
+Now, she argues, it is ready, and costs have collapsed. Sequencing one human genome cost $2.7 billion in 2003. Today it's below $100. Her read on the sell-off: today's tech leaders were young in 2000, and their scar tissue says "Been there, done that. Nope. We're out." ARK, she says, "would argue vehemently against that."
+
+If you want the AI money story explained from both sides every week, subscribe. It's free.
+
+Round 1 is history. Round 2 is the most valuable company on Earth.
+
+===== S02
+Round two. What happens to Nvidia?
+
+Wood starts with her own trade. ARK had pushed Nvidia into its top 10 after SpaceX said it would source from Nvidia for its orbital data centers. Then the Jensen Huang crisis hit, and ARK began selling about as much as it had added. "We didn't finish the trade, thank God," she says. The next Monday, the stock jumped about 30%.
+
+Her takeaway from the whole saga: GPUs are "in very short supply." And her verdict: "Nvidia is going to do very, very well over the years."
+
+Zitron says bringing Jensen back fixes nothing. "It doesn't resolve CoreWeave's debt problems. It doesn't make OpenAI more solvent." Then he points to a number in Nvidia's latest earnings: over $80 billion of accounts receivable. That's money customers owe Nvidia but haven't paid yet. He links the jump to Nvidia offering year-long payment terms to investment-grade customers.
+
+CoreWeave is where they collide. It's the neocloud Nvidia has backed, and the one making headlines over its bonds. Wood says that on Nvidia's earnings call, finance chief Colette Kress clearly signalled support for CoreWeave, "but the market still doesn't believe that." Zitron's Lucent comparison says the opposite: when a supplier props up its own customers, the risk comes back to the supplier.
+
+So the bull sees a shortage: demand bigger than supply. The bear sees an IOU: sales on credit. Both can be true at once. Which is why Round 3 matters more.
+
+===== S03
+Round three. Who pays for the data centers?
+
+Zitron's exhibit is one tweet. Oracle posted: "Oracle has secured all the funding we need to fulfill our contract with OpenAI." Any reports saying otherwise, it added, are wrong.
+
+His reading: "This is, to be clear, this is what a company says when it doesn't have any money." The contract, he notes, means $300 to $400 billion of data center gear. "What do you mean you have all the money?" Oracle says it will turn free-cash-flow positive in the second half of fiscal 2028. "I don't think that's true," Zitron says. He also cites a TD Cowen channel check that reportedly found Nvidia renting data center capacity and subleasing it to Oracle, plus vendor financing whose size nobody knows. If it's tens of billions, he argues, part of Nvidia's revenue depends on Oracle getting paid by OpenAI.
+
+Here's the surprise. Wood worries about the money too. "The bond market now is deciding whether these data centers should be built," she says. "That's a problem." Tech, she explains, used to need little debt: low fixed costs, viral apps. The last time it leaned on bonds was fiber, at the height of the telecom bubble, and "they learned a painful lesson back then."
+
+But she reads rising rates differently. In her view, real yields are rising because growth is speeding up, not because of inflation. The bear hears a warning. The bull hears a boom.
+
+And no company tests both views like the one that just went public.
+
+===== S04
+Round four. Anthropic's IPO.
+
+Wood has a personal stake. ARK's venture fund first bought into Anthropic in early 2023, when it was worth about $4 billion. Now she puts it at around $1.5 trillion, "maybe a little less." She even notes it broke its deal price that day. Still, she calls it "a brilliant run."
+
+She's not starry-eyed about the company, though. She calls Anthropic "a brilliant marketing company," and says one of the largest AI companies wants "regulatory capture." ARK, she says, disagrees with that.
+
+Zitron says the IPO "went very badly." His reasons: locked-up shares get released in December, twice in January and once in February, which he says nearly doubles the shares that can trade. And he says Anthropic's market value, around $1.2 trillion, is barely above OpenAI's private valuation of $1.25 trillion, even though Anthropic holds about $200 billion in cash.
+
+He also asks a simple question: why does Anthropic need so much money? In its updated filing, he says, it lists a minimum spend of about $30 billion in 2027, while, by his count, it spent only about $6 to $7 billion on compute. "The flow of cash doesn't seem right," he says.
+
+That's his real worry: if the stronger company trades that low, OpenAI's next fundraise could be a down round, a lower price than the last. "In 10 years," he predicts, people will call something "the next Anthropic," and "I don't think it's going to be in positive terms."
+
+So after 4 rounds, where do they actually land?
+
+===== S05
+Where they agree.
+
+First, money now comes from lenders. Zitron points to CoreWeave's debt and to debt deals being cut. Wood says the bond market is deciding which data centers get built.
+
+Second, Anthropic is not just a safety lab. Wood calls it a brilliant marketing company. Zitron mocks CEO Dario Amodei for promising to cure biology while telling everyone to be scared.
+
+Third, the stock market is nervous. They just disagree on what that means. To Wood, it's scar tissue from 2000 and "a great time to move in." To Zitron, it's people realising they are being conned.
+
+Where they split is time. Wood says we're "in the parking lot before you sing your national anthem." Zitron says the magic tricks are gone.
+
+Here's the scorecard. Dot-com: Zitron says history repeats, Wood says the seeds finally bloomed. Nvidia: shortage or IOUs. The money: both worry about debt. Anthropic: a brilliant run, or a warning sign for every AI IPO.
+
+===== S06
+So what should you watch?
+
+Zitron says a Wall Street contact told him that if Anthropic's fourth-quarter revenue comes in under $21 billion, "everyone's going to flip." Watch Oracle's financing, and watch what lenders charge the data center builders.
+
+And Wood's advice is about behaviour, not hype. ARK, she says, should be a satellite, not your core: about 5% of your stocks, maybe 10 if you're aggressive. Take profits in rallies so you have the nerve to buy in sell-offs. Her view, not financial advice.
+
+So, bubble or boom? Tell us who won each round in the comments. And if you want more of the AI money story explained like this, subscribe.
+

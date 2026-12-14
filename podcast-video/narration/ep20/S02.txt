@@ -1,0 +1,11 @@
+Round two. What happens to Nvidia?
+
+Wood starts with her own trade. ARK had pushed Nvidia into its top 10 after SpaceX said it would source from Nvidia for its orbital data centers. Then the Jensen Huang crisis hit, and ARK began selling about as much as it had added. "We didn't finish the trade, thank God," she says. The next Monday, the stock jumped about 30%.
+
+Her takeaway from the whole saga: GPUs are "in very short supply." And her verdict: "Nvidia is going to do very, very well over the years."
+
+Zitron says bringing Jensen back fixes nothing. "It doesn't resolve CoreWeave's debt problems. It doesn't make OpenAI more solvent." Then he points to a number in Nvidia's latest earnings: over $80 billion of accounts receivable. That's money customers owe Nvidia but haven't paid yet. He links the jump to Nvidia offering year-long payment terms to investment-grade customers.
+
+CoreWeave is where they collide. It's the neocloud Nvidia has backed, and the one making headlines over its bonds. Wood says that on Nvidia's earnings call, finance chief Colette Kress clearly signalled support for CoreWeave, "but the market still doesn't believe that." Zitron's Lucent comparison says the opposite: when a supplier props up its own customers, the risk comes back to the supplier.
+
+So the bull sees a shortage: demand bigger than supply. The bear sees an IOU: sales on credit. Both can be true at once. Which is why Round 3 matters more.

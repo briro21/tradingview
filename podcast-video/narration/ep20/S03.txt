@@ -1,0 +1,11 @@
+Round three. Who pays for the data centers?
+
+Zitron's exhibit is one tweet. Oracle posted: "Oracle has secured all the funding we need to fulfill our contract with OpenAI." Any reports saying otherwise, it added, are wrong.
+
+His reading: "This is, to be clear, this is what a company says when it doesn't have any money." The contract, he notes, means $300 to $400 billion of data center gear. "What do you mean you have all the money?" Oracle says it will turn free-cash-flow positive in the second half of fiscal 2028. "I don't think that's true," Zitron says. He also cites a TD Cowen channel check that reportedly found Nvidia renting data center capacity and subleasing it to Oracle, plus vendor financing whose size nobody knows. If it's tens of billions, he argues, part of Nvidia's revenue depends on Oracle getting paid by OpenAI.
+
+Here's the surprise. Wood worries about the money too. "The bond market now is deciding whether these data centers should be built," she says. "That's a problem." Tech, she explains, used to need little debt: low fixed costs, viral apps. The last time it leaned on bonds was fiber, at the height of the telecom bubble, and "they learned a painful lesson back then."
+
+But she reads rising rates differently. In her view, real yields are rising because growth is speeding up, not because of inflation. The bear hears a warning. The bull hears a boom.
+
+And no company tests both views like the one that just went public.

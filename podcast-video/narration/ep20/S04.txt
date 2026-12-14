@@ -1,0 +1,13 @@
+Round four. Anthropic's IPO.
+
+Wood has a personal stake. ARK's venture fund first bought into Anthropic in early 2023, when it was worth about $4 billion. Now she puts it at around $1.5 trillion, "maybe a little less." She even notes it broke its deal price that day. Still, she calls it "a brilliant run."
+
+She's not starry-eyed about the company, though. She calls Anthropic "a brilliant marketing company," and says one of the largest AI companies wants "regulatory capture." ARK, she says, disagrees with that.
+
+Zitron says the IPO "went very badly." His reasons: locked-up shares get released in December, twice in January and once in February, which he says nearly doubles the shares that can trade. And he says Anthropic's market value, around $1.2 trillion, is barely above OpenAI's private valuation of $1.25 trillion, even though Anthropic holds about $200 billion in cash.
+
+He also asks a simple question: why does Anthropic need so much money? In its updated filing, he says, it lists a minimum spend of about $30 billion in 2027, while, by his count, it spent only about $6 to $7 billion on compute. "The flow of cash doesn't seem right," he says.
+
+That's his real worry: if the stronger company trades that low, OpenAI's next fundraise could be a down round, a lower price than the last. "In 10 years," he predicts, people will call something "the next Anthropic," and "I don't think it's going to be in positive terms."
+
+So after 4 rounds, where do they actually land?
