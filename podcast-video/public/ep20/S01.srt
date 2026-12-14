@@ -1,0 +1,211 @@
+1
+00:00:00,000 --> 00:00:03,669
+Round one. Is this dot-com all over again?
+
+2
+00:00:04,098 --> 00:00:05,712
+Zitron's answer is yes,
+
+3
+00:00:05,979 --> 00:00:06,873
+and worse.
+
+4
+00:00:07,303 --> 00:00:09,462
+He says he called it worse than dot-com
+
+5
+00:00:09,543 --> 00:00:11,691
+back in January 2026.
+
+6
+00:00:12,121 --> 00:00:14,733
+Now Bloomberg is comparing Nvidia to Lucent and
+
+7
+00:00:14,803 --> 00:00:15,604
+Nortel,
+
+8
+00:00:15,964 --> 00:00:18,402
+a comparison he says he made in November
+
+9
+00:00:18,483 --> 00:00:19,760
+2025.
+
+10
+00:00:20,434 --> 00:00:22,721
+Those were telecom suppliers that lent money to
+
+11
+00:00:22,790 --> 00:00:23,940
+their own customers.
+
+12
+00:00:24,509 --> 00:00:26,401
+When the customers ran aground,
+
+13
+00:00:26,599 --> 00:00:28,712
+the loans turned into bad debt and wrecked
+
+14
+00:00:28,735 --> 00:00:29,907
+the suppliers too.
+
+15
+00:00:30,476 --> 00:00:31,463
+His other point:
+
+16
+00:00:31,730 --> 00:00:34,911
+Microsoft, Google, Amazon and Meta
+
+17
+00:00:35,271 --> 00:00:37,906
+have never directly told shareholders how much they
+
+18
+00:00:37,953 --> 00:00:38,974
+earn from AI.
+
+19
+00:00:39,543 --> 00:00:41,076
+Microsoft, he says,
+
+20
+00:00:41,343 --> 00:00:43,525
+mentioned a run rate just 3 times in
+
+21
+00:00:43,595 --> 00:00:44,373
+2 years.
+
+22
+00:00:44,861 --> 00:00:47,252
+"You can't go back," he says,
+
+23
+00:00:47,392 --> 00:00:49,284
+"when you start thinking like me."
+
+24
+00:00:49,957 --> 00:00:52,036
+Wood takes the same history and flips it.
+
+25
+00:00:52,466 --> 00:00:54,126
+The seeds of today's boom,
+
+26
+00:00:54,149 --> 00:00:56,599
+she says, were planted in the 20 years
+
+27
+00:00:56,634 --> 00:00:58,793
+that ended with the tech and telecom bubble.
+
+28
+00:00:59,281 --> 00:01:01,452
+Back then the fiber went dark for 20
+
+29
+00:01:01,521 --> 00:01:02,055
+years.
+
+30
+00:01:02,485 --> 00:01:04,226
+The technology wasn't ready:
+
+31
+00:01:04,586 --> 00:01:07,083
+the cloud only arrived in 2006,
+
+32
+00:01:07,443 --> 00:01:09,277
+deep learning in 2012,
+
+33
+00:01:09,765 --> 00:01:12,261
+transformers in 2017.
+
+34
+00:01:12,934 --> 00:01:14,107
+Now, she argues,
+
+35
+00:01:14,176 --> 00:01:15,024
+it is ready,
+
+36
+00:01:15,105 --> 00:01:16,568
+and costs have collapsed.
+
+37
+00:01:17,056 --> 00:01:21,224
+Sequencing one human genome cost $2.7 billion in
+
+38
+00:01:21,270 --> 00:01:22,327
+2003.
+
+39
+00:01:23,000 --> 00:01:24,788
+Today it's below $100.
+
+40
+00:01:25,148 --> 00:01:26,553
+Her read on the sell-off:
+
+41
+00:01:26,599 --> 00:01:29,316
+today's tech leaders were young in 2000,
+
+42
+00:01:29,548 --> 00:01:32,219
+and their scar tissue says "Been there,
+
+43
+00:01:32,381 --> 00:01:33,856
+done that. Nope.
+
+44
+00:01:34,285 --> 00:01:34,982
+We're out."
+
+45
+00:01:35,551 --> 00:01:36,654
+ARK, she says,
+
+46
+00:01:36,735 --> 00:01:38,906
+"would argue vehemently against that."
+
+47
+00:01:39,393 --> 00:01:41,843
+If you want the AI money story explained
+
+48
+00:01:41,913 --> 00:01:43,410
+from both sides every week,
+
+49
+00:01:43,434 --> 00:01:44,177
+subscribe.
+
+50
+00:01:44,536 --> 00:01:45,361
+It's free.
+
+51
+00:01:45,930 --> 00:01:47,555
+Round 1 is history.
+
+52
+00:01:47,822 --> 00:01:50,225
+Round 2 is the most valuable company on
+
+53
+00:01:50,272 --> 00:01:50,899
+Earth.

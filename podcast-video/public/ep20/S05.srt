@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:01,115
+Where they agree.
+
+2
+00:00:01,602 --> 00:00:04,017
+First, money now comes from lenders.
+
+3
+00:00:04,377 --> 00:00:07,372
+Zitron points to CoreWeave's debt and to debt
+
+4
+00:00:07,454 --> 00:00:08,568
+deals being cut.
+
+5
+00:00:09,474 --> 00:00:11,854
+Wood says the bond market is deciding which
+
+6
+00:00:11,923 --> 00:00:13,305
+data centers get built.
+
+7
+00:00:13,978 --> 00:00:16,730
+Second, Anthropic is not just a safety lab.
+
+8
+00:00:17,159 --> 00:00:19,539
+Wood calls it a brilliant marketing company.
+
+9
+00:00:20,027 --> 00:00:23,858
+Zitron mocks CEO Dario Amodei for promising to
+
+10
+00:00:23,951 --> 00:00:24,984
+cure biology
+
+11
+00:00:25,344 --> 00:00:27,121
+while telling everyone to be scared.
+
+12
+00:00:27,689 --> 00:00:29,721
+Third, the stock market is nervous.
+
+13
+00:00:30,081 --> 00:00:32,148
+They just disagree on what that means.
+
+14
+00:00:32,508 --> 00:00:35,108
+To Wood, it's scar tissue from 2000 and
+
+15
+00:00:35,131 --> 00:00:36,710
+"a great time to move in."
+
+16
+00:00:37,198 --> 00:00:39,705
+To Zitron, it's people realising they are being
+
+17
+00:00:39,787 --> 00:00:40,448
+conned.
+
+18
+00:00:41,226 --> 00:00:43,014
+Where they split is time.
+
+19
+00:00:43,444 --> 00:00:46,288
+Wood says we're "in the parking lot before
+
+20
+00:00:46,323 --> 00:00:47,821
+you sing your national anthem."
+
+21
+00:00:48,494 --> 00:00:50,630
+Zitron says the magic tricks are gone.
+
+22
+00:00:51,060 --> 00:00:52,325
+Here's the scorecard.
+
+23
+00:00:52,813 --> 00:00:53,718
+Dot-com:
+
+24
+00:00:54,392 --> 00:00:56,586
+Zitron says history repeats,
+
+25
+00:00:56,679 --> 00:00:58,641
+Wood says the seeds finally bloomed.
+
+26
+00:00:59,071 --> 00:01:01,857
+Nvidia: shortage or IOUs.
+
+27
+00:01:02,217 --> 00:01:04,028
+The money: both worry about debt.
+
+28
+00:01:04,341 --> 00:01:06,466
+Anthropic: a brilliant run,
+
+29
+00:01:06,733 --> 00:01:09,891
+or a warning sign for every AI IPO.

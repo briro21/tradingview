@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:02,786
+"I think people realize they are being conned."
+
+2
+00:00:03,146 --> 00:00:04,621
+That's Ed Zitron,
+
+3
+00:00:04,714 --> 00:00:06,513
+one of the loudest AI bears.
+
+4
+00:00:06,827 --> 00:00:09,044
+"We are in such early innings when it
+
+5
+00:00:09,091 --> 00:00:10,228
+comes to AI."
+
+6
+00:00:10,716 --> 00:00:13,142
+That's Cathie Wood of ARK Invest,
+
+7
+00:00:13,375 --> 00:00:15,000
+one of its biggest bulls.
+
+8
+00:00:15,360 --> 00:00:17,357
+Both recorded the same week,
+
+9
+00:00:17,671 --> 00:00:20,724
+right after Nvidia brought back Jensen Huang and
+
+10
+00:00:20,759 --> 00:00:22,152
+AI stocks fell.
+
+11
+00:00:22,721 --> 00:00:25,484
+So is AI a bubble or a boom?
+
+12
+00:00:26,157 --> 00:00:28,363
+We put their 2 latest podcasts side by
+
+13
+00:00:28,445 --> 00:00:28,944
+side:
+
+14
+00:00:29,431 --> 00:00:31,068
+Zitron on The Tech Report,
+
+15
+00:00:31,741 --> 00:00:33,436
+Wood on Inside the Rope.
+
+16
+00:00:34,005 --> 00:00:35,770
+4 rounds: the dot-com question,
+
+17
+00:00:35,840 --> 00:00:37,662
+Nvidia, who pays,
+
+18
+00:00:37,697 --> 00:00:39,683
+and Anthropic's IPO.
+
+19
+00:00:40,112 --> 00:00:41,018
+And at the end,
+
+20
+00:00:41,157 --> 00:00:42,864
+the one thing they both agree on.

@@ -1,0 +1,195 @@
+1
+00:00:00,000 --> 00:00:03,077
+Round four. Anthropic's IPO.
+
+2
+00:00:03,564 --> 00:00:05,271
+Wood has a personal stake.
+
+3
+00:00:05,759 --> 00:00:08,487
+ARK's venture fund first bought into Anthropic in
+
+4
+00:00:08,557 --> 00:00:11,668
+early 2023, when it was worth about $4
+
+5
+00:00:11,714 --> 00:00:12,086
+billion.
+
+6
+00:00:13,142 --> 00:00:16,057
+Now she puts it at around $1.5 trillion,
+
+7
+00:00:16,417 --> 00:00:17,601
+"maybe a little less."
+
+8
+00:00:18,088 --> 00:00:20,074
+She even notes it broke its deal price
+
+9
+00:00:20,109 --> 00:00:20,712
+that day.
+
+10
+00:00:21,281 --> 00:00:23,301
+Still, she calls it "a brilliant run."
+
+11
+00:00:23,789 --> 00:00:25,774
+She's not starry-eyed about the company,
+
+12
+00:00:25,798 --> 00:00:26,157
+though.
+
+13
+00:00:26,831 --> 00:00:30,395
+She calls Anthropic "a brilliant marketing company," and
+
+14
+00:00:30,465 --> 00:00:33,077
+says one of the largest AI companies wants
+
+15
+00:00:33,123 --> 00:00:34,667
+"regulatory capture."
+
+16
+00:00:35,445 --> 00:00:36,490
+ARK, she says,
+
+17
+00:00:36,560 --> 00:00:37,895
+disagrees with that.
+
+18
+00:00:38,255 --> 00:00:41,796
+Zitron says the IPO "went very badly."
+
+19
+00:00:42,283 --> 00:00:43,259
+His reasons:
+
+20
+00:00:43,619 --> 00:00:46,033
+locked-up shares get released in December,
+
+21
+00:00:46,300 --> 00:00:48,739
+twice in January and once in February,
+
+22
+00:00:49,006 --> 00:00:51,455
+which he says nearly doubles the shares that
+
+23
+00:00:51,502 --> 00:00:52,233
+can trade.
+
+24
+00:00:52,593 --> 00:00:55,066
+And he says Anthropic's market value,
+
+25
+00:00:55,112 --> 00:00:57,446
+around $1.2 trillion,
+
+26
+00:00:57,492 --> 00:01:00,581
+is barely above OpenAI's private valuation
+
+27
+00:01:00,941 --> 00:01:03,088
+of $1.25 trillion,
+
+28
+00:01:03,576 --> 00:01:06,432
+even though Anthropic holds about $200 billion in
+
+29
+00:01:06,502 --> 00:01:07,059
+cash.
+
+30
+00:01:07,732 --> 00:01:09,672
+He also asks a simple question:
+
+31
+00:01:09,939 --> 00:01:12,052
+why does Anthropic need so much money?
+
+32
+00:01:12,621 --> 00:01:14,118
+In its updated filing,
+
+33
+00:01:14,142 --> 00:01:16,707
+he says, it lists a minimum spend of
+
+34
+00:01:16,777 --> 00:01:19,505
+about $30 billion in 2027,
+
+35
+00:01:19,935 --> 00:01:21,363
+while, by his count,
+
+36
+00:01:21,398 --> 00:01:22,814
+it spent only about $6
+
+37
+00:01:23,488 --> 00:01:25,682
+to $7 billion on compute.
+
+38
+00:01:26,042 --> 00:01:28,562
+"The flow of cash doesn't seem right," he
+
+39
+00:01:28,631 --> 00:01:29,177
+says.
+
+40
+00:01:29,850 --> 00:01:31,185
+That's his real worry:
+
+41
+00:01:31,453 --> 00:01:34,413
+if the stronger company trades that low,
+
+42
+00:01:34,727 --> 00:01:38,349
+OpenAI's next fundraise could be a down round,
+
+43
+00:01:38,662 --> 00:01:40,578
+a lower price than the last.
+
+44
+00:01:41,356 --> 00:01:43,341
+"In 10 years," he predicts,
+
+45
+00:01:43,539 --> 00:01:46,790
+people will call something "the next Anthropic,"
+
+46
+00:01:47,149 --> 00:01:48,833
+and "I don't think it's going to be
+
+47
+00:01:48,868 --> 00:01:50,168
+in positive terms."
+
+48
+00:01:50,656 --> 00:01:51,956
+So after 4 rounds,
+
+49
+00:01:51,991 --> 00:01:53,639
+where do they actually land?

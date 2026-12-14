@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:02,740
+Round three. Who pays for the data centers?
+
+2
+00:00:03,309 --> 00:00:05,480
+Zitron's exhibit is one tweet.
+
+3
+00:00:05,909 --> 00:00:09,543
+Oracle posted: "Oracle has secured all the funding
+
+4
+00:00:09,613 --> 00:00:12,388
+we need to fulfill our contract with OpenAI."
+
+5
+00:00:12,875 --> 00:00:14,582
+Any reports saying otherwise,
+
+6
+00:00:14,605 --> 00:00:16,103
+it added, are wrong.
+
+7
+00:00:16,533 --> 00:00:18,123
+His reading: "This is,
+
+8
+00:00:18,170 --> 00:00:19,145
+to be clear,
+
+9
+00:00:19,412 --> 00:00:20,933
+this is what a company says when it
+
+10
+00:00:20,968 --> 00:00:22,117
+doesn't have any money."
+
+11
+00:00:22,686 --> 00:00:24,149
+The contract, he notes,
+
+12
+00:00:24,230 --> 00:00:28,085
+means $300 to $400 billion of data center
+
+13
+00:00:28,154 --> 00:00:28,549
+gear.
+
+14
+00:00:28,979 --> 00:00:30,244
+"What do you mean you have all the
+
+15
+00:00:30,291 --> 00:00:30,709
+money?"
+
+16
+00:00:31,382 --> 00:00:35,063
+Oracle says it will turn free-cash-flow positive in
+
+17
+00:00:35,109 --> 00:00:37,953
+the second half of fiscal 2028.
+
+18
+00:00:38,731 --> 00:00:40,717
+"I don't think that's true," Zitron says.
+
+19
+00:00:40,984 --> 00:00:43,468
+He also cites a TD Cowen channel check
+
+20
+00:00:43,828 --> 00:00:47,253
+that reportedly found Nvidia renting data center capacity
+
+21
+00:00:47,566 --> 00:00:49,667
+and subleasing it to Oracle,
+
+22
+00:00:50,027 --> 00:00:53,092
+plus vendor financing whose size nobody knows.
+
+23
+00:00:53,661 --> 00:00:55,275
+If it's tens of billions,
+
+24
+00:00:55,298 --> 00:00:58,189
+he argues, part of Nvidia's revenue depends on
+
+25
+00:00:58,294 --> 00:01:00,291
+Oracle getting paid by OpenAI.
+
+26
+00:01:00,778 --> 00:01:01,928
+Here's the surprise.
+
+27
+00:01:02,357 --> 00:01:04,006
+Wood worries about the money too.
+
+28
+00:01:04,493 --> 00:01:07,094
+"The bond market now is deciding whether these
+
+29
+00:01:07,164 --> 00:01:10,136
+data centers should be built," she says.
+
+30
+00:01:10,229 --> 00:01:11,448
+"That's a problem."
+
+31
+00:01:12,354 --> 00:01:13,758
+Tech, she explains,
+
+32
+00:01:13,956 --> 00:01:15,465
+used to need little debt:
+
+33
+00:01:15,825 --> 00:01:17,009
+low fixed costs,
+
+34
+00:01:17,241 --> 00:01:18,333
+viral apps.
+
+35
+00:01:18,762 --> 00:01:20,515
+The last time it leaned on bonds was
+
+36
+00:01:20,620 --> 00:01:23,301
+fiber, at the height of the telecom bubble,
+
+37
+00:01:23,615 --> 00:01:26,866
+and "they learned a painful lesson back then."
+
+38
+00:01:27,434 --> 00:01:29,942
+But she reads rising rates differently.
+
+39
+00:01:30,302 --> 00:01:31,196
+In her view,
+
+40
+00:01:31,324 --> 00:01:33,774
+real yields are rising because growth is speeding
+
+41
+00:01:33,855 --> 00:01:36,026
+up, not because of inflation.
+
+42
+00:01:36,513 --> 00:01:37,930
+The bear hears a warning.
+
+43
+00:01:38,290 --> 00:01:39,753
+The bull hears a boom.
+
+44
+00:01:40,112 --> 00:01:42,597
+And no company tests both views like the
+
+45
+00:01:42,667 --> 00:01:44,071
+one that just went public.
