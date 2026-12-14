@@ -1,0 +1,34 @@
+EP20 THUMBNAIL PROMPTS for Google Flow: "AI: Bubble or Boom? Ed Zitron vs Cathie Wood". Make each one 16:9.
+Ingredients (use the images you already made in Flow):
+  ED    = the BEARDED Ed Zitron with glasses, shouting and pointing (Man_shouting_with_pointing_finger_4b2b47...). Do NOT use the clean-shaven man; that is not him.
+  CATHIE = the blonde Cathie Wood with glasses, pointing up (Woman_pointing_up...) or excited (Collage_character_expressing_exc...).
+Every prompt below tests a different idea, so the CTR comparison tells us something:
+  T1 = bright VS split          T2 = one giant object + tiny faces   T3 = close-up faces, no scene
+  T4 = big number               T5 = yellow background (not dark)    T6 = "who's right?" question
+Each prompt asks for the text in the image. If the letters come out wrong, use the same prompt without the TEXT part and I will add the text.
+Thumbnail rules used throughout: max 3-4 words, faces fill a third of the frame, high contrast, one focal point, readable on a phone.
+
+
+===== T1. thumb_T1_vs_split.png | 16:9 | ingredients: ED + CATHIE =====
+Save the generated image with the exact file name: thumb_T1_vs_split.png
+YouTube thumbnail, 16:9, flat cut-paper collage style with thin white outlines and soft drop shadows. The frame is split diagonally down the middle with a jagged torn-paper edge: the LEFT half is a saturated red (#E5212E) background with a falling jagged stock chart line and a cracking soap bubble, the RIGHT half is a saturated green (#1FB954) background with a rising chart arrow and a small paper rocket. On the left, the bearded man with glasses from the first reference image, shouting and pointing at the viewer, large, from the chest up, filling the left third. On the right, the woman with glasses from the second reference image, smiling confidently and pointing up, large, from the chest up, filling the right third. In the centre, a huge bold yellow "VS" with a black outline. TEXT across the top centre in huge heavy condensed white capital letters with a thick black outline: "BUBBLE OR BOOM?". No other text, no logos. Very high contrast, bright, readable at small size.
+
+===== T2. thumb_T2_giant_bubble.png | 16:9 | ingredients: ED + CATHIE =====
+Save the generated image with the exact file name: thumb_T2_giant_bubble.png
+YouTube thumbnail, 16:9, flat cut-paper collage style with thin white outlines and soft drop shadows. Background: a bright teal-to-deep-blue gradient sky. Centre: one GIANT shiny soap bubble filling most of the frame, a glowing golden AI computer chip floating inside it, a big jagged crack spreading across the bubble with small shards flying off. Bottom left corner: the bearded man with glasses from the first reference image, small, chest up, shouting and pointing at the bubble. Bottom right corner: the woman with glasses from the second reference image, small, chest up, smiling and pointing up at the bubble. TEXT at the top in huge heavy condensed yellow (#FFD400) capital letters with a thick black outline: "WILL IT POP?". No other text, no logos. Very high contrast, one clear focal point, readable at small size.
+
+===== T3. thumb_T3_faces_closeup.png | 16:9 | ingredients: ED + CATHIE =====
+Save the generated image with the exact file name: thumb_T3_faces_closeup.png
+YouTube thumbnail, 16:9, flat cut-paper collage style with thin white outlines and soft drop shadows. Two very large head-and-shoulders portraits side by side, faces filling almost the full height of the frame, no scene behind them. Left: the bearded man with glasses from the first reference image, furious, mouth open, eyebrows down, against a flat solid red (#E5212E) background. Right: the woman with glasses from the second reference image, beaming with a big confident smile, against a flat solid green (#1FB954) background. A thin white lightning-bolt line separates the two halves. TEXT along the bottom in huge heavy condensed white capital letters with a thick black outline: "AI IS A CON?" on the red side and "AI IS EARLY" on the green side. No other text, no logos. Very high contrast, readable at small size.
+
+===== T4. thumb_T4_big_number.png | 16:9 | ingredients: ED + CATHIE =====
+Save the generated image with the exact file name: thumb_T4_big_number.png
+YouTube thumbnail, 16:9, flat cut-paper collage style with thin white outlines and soft drop shadows. Background: solid dark charcoal with a faint paper texture. Centre-left: a giant bold number in bright yellow (#FFD400) heavy condensed letters with a black outline: "$1.5 TRILLION", and directly under it a smaller white line: "BUBBLE?". Behind the number, a tall tower of gold coins with a red crack running up it. Right side: the bearded man with glasses from the first reference image, large, chest up, shouting and pointing at the number; just behind his shoulder, smaller, the woman with glasses from the second reference image, smiling calmly. No other text, no logos. Very high contrast, readable at small size.
+
+===== T5. thumb_T5_yellow_pop.png | 16:9 | ingredients: ED + CATHIE =====
+Save the generated image with the exact file name: thumb_T5_yellow_pop.png
+YouTube thumbnail, 16:9, flat cut-paper collage style with thin white outlines and soft drop shadows. Background: flat bright lemon yellow (#FFE14D), no scene, very clean. Left: the bearded man with glasses from the first reference image, large, chest up, shouting and pointing at the viewer, with a small red downward arrow beside him. Right: the woman with glasses from the second reference image, large, chest up, excited with both hands raised, with a small green upward arrow beside her. Between them, at the bottom, a small cracked soap bubble with a computer chip inside. TEXT at the top centre in huge heavy condensed black capital letters: "BUBBLE OR BOOM?". No other text, no logos. Very high contrast, bold, readable at small size.
+
+===== T6. thumb_T6_whos_right.png | 16:9 | ingredients: ED + CATHIE =====
+Save the generated image with the exact file name: thumb_T6_whos_right.png
+YouTube thumbnail, 16:9, flat cut-paper collage style with thin white outlines and soft drop shadows. Background: a boxing ring under bright spotlights, ropes in red on the left and green on the right, dark arena behind. Left corner: the bearded man with glasses from the first reference image, large, chest up, wearing a red boxing glove on one hand, shouting. Right corner: the woman with glasses from the second reference image, large, chest up, wearing a green boxing glove on one hand, smiling and pointing up. Between them, a glowing golden AI computer chip on the ring floor. TEXT at the top centre in huge heavy condensed white capital letters with a thick black outline: "WHO'S RIGHT ON AI?", with the question mark in yellow. No other text, no logos. Very high contrast, readable at small size.
