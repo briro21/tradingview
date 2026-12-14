@@ -14,7 +14,8 @@ from scipy import ndimage
 
 def cut(src, dst):
     im = np.asarray(Image.open(src).convert("RGB")).astype(int)
-    corner = np.median(np.concatenate([im[:20, :20].reshape(-1, 3), im[-20:, -20:].reshape(-1, 3)]), 0)
+    # top corners only: a bust often fills the bottom corners with the jacket
+    corner = np.median(np.concatenate([im[:20, :20].reshape(-1, 3), im[:20, -20:].reshape(-1, 3)]), 0)
     # background = the corner colour (grey or a pale tint) and its drop shadow: same hue, at most ~45
     # levels darker; the white outline is brighter than the background, so it is kept
     lum, blum = im.sum(2) / 3, corner.sum() / 3

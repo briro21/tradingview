@@ -1,0 +1,59 @@
+{
+ "title": "AI: Bubble or Boom?",
+ "date": "Dec 2026",
+ "endscreen": 20,
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "targetDurationSeconds": 600,
+ "endVideos": [],
+ "ctaAt": 118,
+ "cta": "AI money, both sides",
+ "nexts": [
+  [
+   70,
+   "COMING UP",
+   "why the bull flips the dot-com story"
+  ],
+  [
+   124,
+   "NEXT",
+   "ARK's Nvidia trade"
+  ],
+  [
+   178,
+   "NEXT",
+   "the $80 billion IOU"
+  ],
+  [
+   236,
+   "COMING UP",
+   "who pays for the data centers"
+  ],
+  [
+   300,
+   "NEXT",
+   "the bull who worries about debt"
+  ],
+  [
+   380,
+   "COMING UP",
+   "an IPO that \"went very badly\""
+  ],
+  [
+   445,
+   "NEXT",
+   "where they actually agree"
+  ],
+  [
+   505,
+   "COMING UP",
+   "the $21 billion number to watch"
+  ]
+ ],
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 20,
+ "duration": 607.967
+}
