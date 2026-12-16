@@ -1,0 +1,59 @@
+{
+ "title": "TIME's Person of the Year Fears His Own AI",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 21,
+ "date": "Dec 2026",
+ "endscreen": 20,
+ "duration": 553.967,
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "targetDurationSeconds": 560,
+ "endVideos": [],
+ "ctaAt": 119,
+ "cta": "AI money, explained",
+ "nexts": [
+  [
+   70,
+   "COMING UP",
+   "the line that made headlines"
+  ],
+  [
+   126,
+   "NEXT",
+   "\"we don't know how they work\""
+  ],
+  [
+   180,
+   "COMING UP",
+   "too dangerous to release?"
+  ],
+  [
+   240,
+   "NEXT",
+   "the Model 7 twist"
+  ],
+  [
+   300,
+   "COMING UP",
+   "a speed limit for AI"
+  ],
+  [
+   360,
+   "NEXT",
+   "his shot at Jensen Huang"
+  ],
+  [
+   420,
+   "COMING UP",
+   "the tragic hero question"
+  ],
+  [
+   470,
+   "NEXT",
+   "the $21 billion number to watch"
+  ]
+ ]
+}

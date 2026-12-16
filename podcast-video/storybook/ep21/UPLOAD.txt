@@ -1,0 +1,52 @@
+=== TITLE ===
+TIME's Person of the Year Fears His Own AI | Dario Amodei
+
+(backup titles)
+"We Don't Know How They Work": Dario Amodei on 60 Minutes, Explained
+Dario Amodei Wants a Speed Limit for AI. Here's Why.
+
+=== GUEST ===
+Dario Amodei
+
+=== CATEGORY ===
+Science & Technology
+
+=== THUMBNAIL ===
+Main: thumbnails/ep21/A.png. Test & Compare: A + B + C (see thumbnails/ep21/). Flow prompts for alternative backgrounds: assets/characters/FLOW_PROMPTS_EP21_THUMBS.txt.
+Thumbnail words: "HE FEARS HIS OWN AI"
+
+=== DESCRIPTION (copy everything between the lines) ===
+--------------------------------------------------------------------------------
+"We don't know how they work." That's Dario Amodei, CEO of Anthropic, talking about his own AI models. He just took Anthropic public in what Reuters calls the largest IPO ever, and TIME named him its 2026 Person of the Year. In an 81-minute extended interview with 60 Minutes, he was asked if Anthropic has models too dangerous to release. His answer: "No, no." One day after the taping, Anthropic published a risk update on an unreleased model, Model 7.
+
+In this video:
+- Why TIME picked him (and the ownership disclosure TIME made in its feature)
+- "Like growing a plant, not designing a bridge": what he says about how AI works, and why he builds it
+- Cryptography, the NSA, the 3 gates, and the Model 7 report
+- Why he wants a "speed limit" on AI, and his shot at other tech bosses
+- His critics, and what to watch next
+
+0:00 The man who fears his own AI
+0:46 Part 1: Why Dario Amodei?
+2:05 Part 2: "We don't know how they work."
+3:36 Part 3: Too dangerous to release?
+5:23 Part 4: A speed limit for AI
+7:02 Not everyone buys it
+8:04 What to watch
+
+This is an independent animated summary and commentary. It presents Dario Amodei's views as he stated them in the interview, not as established fact; the people and companies he mentions may see it very differently. Reporting on Model 7 is attributed to the coverage cited. TIME is owned by Marc Benioff, whose venture arm invests in Anthropic, as TIME disclosed. Figures are as the speakers or the cited outlets gave them. Not financial advice. Characters are illustrated likenesses, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original interview goes to 60 Minutes / CBS News. Watch the full interview:
+▶ 60 Minutes, "Extended Interview: Anthropic CEO Dario Amodei" https://www.youtube.com/watch?v=drOg1MMECHI
+▶ CBS News: https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/
+Sources: ABC News, Reuters, TheWrap, Fox Business, The Next Web (links in storybook sources).
+
+Hero, salesman, or the man building what he fears? Tell us in the comments.
+We listen to the long interviews so you don't have to. Subscribe.
+
+#DarioAmodei #Anthropic #AI
+--------------------------------------------------------------------------------
+
+=== TAGS ===
+Dario Amodei, Anthropic, Claude, TIME Person of the Year, Person of the Year 2026, 60 Minutes, Ross Douthat, AI safety, Model 7, AI speed limit, recursive self-improvement, Anthropic IPO, AI regulation, California AI bill, Jensen Huang, Cathie Wood, Ed Zitron, AI risk, AI explained
+
+=== PINNED COMMENT ===
+Hero, salesman, or the man building what he fears? Reply with one word. (Three things to watch: the speed-limit bills, Model 7, and Anthropic's Q4 revenue vs $21B.)
