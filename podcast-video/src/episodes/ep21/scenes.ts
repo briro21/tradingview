@@ -27,7 +27,7 @@ const S00: Beat[] = [
     items: [
       SCENE("scene_glowing_black_box", { dim: 0.6 }),
       DA("serious"),
-      QUOTE("We don't know how they work.", SD, { x: 930, y: 300 }),
+      QUOTE("We don't know how they work.", SD, { x: 980, y: 300 }),
       T("THE MAN WHO FEARS HIS OWN AI", 1100, 560, { size: 52, color: red, at: "his own AI" }),
     ],
   },
@@ -172,7 +172,7 @@ const S02: Beat[] = [
       SCENE("scene_plant_vs_bridge", { dim: 0.6 }),
       DA("explaining"),
       H("self-organizing, from huge amounts of data", 1100, 170, { size: 38, at: "self-organizing" }),
-      QUOTE("a little bit more like growing a plant than it is like designing a bridge", SD, { x: 930, y: 380, at: "a little bit more" }),
+      QUOTE("a little bit more like growing a plant than it is like designing a bridge", SD, { x: 980, y: 380, at: "a little bit more" }),
       PROP("plant_pot_wires", 1200, 640, 150, { enter: "rise", idle: "bob", at: "growing a plant" }),
       PROP("bridge_blueprint", 1450, 640, 150, { enter: "pop", idle: "none", at: "designing a bridge" }),
     ],
@@ -194,7 +194,7 @@ const S02: Beat[] = [
     items: [
       SCENE("scene_inevitable_road", { dim: 0.6 }),
       DA("serious"),
-      QUOTE("someone in the world is going to do it", SD, { x: 930, y: 340 }),
+      QUOTE("someone in the world is going to do it", SD, { x: 980, y: 340 }),
     ],
   },
   {
@@ -222,7 +222,7 @@ const S02: Beat[] = [
     items: [
       SCENE("scene_dna_cost_drop", { dim: 0.65 }),
       DA("thoughtful"),
-      QUOTE("The pace of medical progress, it really matters", SD, { x: 930, y: 340 }),
+      QUOTE("The pace of medical progress, it really matters", SD, { x: 980, y: 340 }),
     ],
   },
   {
@@ -281,7 +281,7 @@ const S03: Beat[] = [
     items: [
       SCENE("scene_bank_internet_codes", { dim: 0.65 }),
       DA("warning"),
-      QUOTE("Our codes were never as secure as we thought they were", SD, { x: 930, y: 340 }),
+      QUOTE("Our codes were never as secure as we thought they were", SD, { x: 980, y: 340 }),
     ],
   },
   {
@@ -368,7 +368,7 @@ const S03: Beat[] = [
     items: [
       SCENE("scene_bet_scale", { dim: 0.6 }),
       DA("pushing_back"),
-      QUOTE("my view is the chance is much lower than that", SD, { x: 930, y: 260 }),
+      QUOTE("my view is the chance is much lower than that", SD, { x: 980, y: 300 }),
       H("and he doesn't think in odds", 1100, 470, { size: 40, at: "doesn't think in odds" }),
     ],
   },
@@ -376,8 +376,7 @@ const S03: Beat[] = [
     at: "His rule: each step should",
     items: [
       SCENE("scene_zero_risk_dial", { dim: 0.7 }),
-      T("HIS RULE", 1100, 170, { size: 70 }),
-      QUOTE("very close to a 0% chance of causing any catastrophe", SD, { x: 930, y: 360 }),
+      QUOTE("very close to a 0% chance of causing any catastrophe", SD, { x: 980, y: 360 }),
       PROP("gauge_dial", 1450, 620, 140, { enter: "pop", idle: "none", at: "catastrophe" }),
     ],
   },
@@ -411,7 +410,7 @@ const S04: Beat[] = [
     items: [
       SCENE("scene_faster_gears", { dim: 0.6 }),
       DA("worried"),
-      QUOTE("the faster it makes the next thing", SD, { x: 930, y: 340 }),
+      QUOTE("the faster it makes the next thing", SD, { x: 980, y: 340 }),
     ],
   },
   {
@@ -419,7 +418,7 @@ const S04: Beat[] = [
     items: [
       SCENE("scene_speed_limit_highway", { dim: 0.6 }),
       DA("stop"),
-      QUOTE("We need a speed limit on it", SD, { x: 930, y: 260 }),
+      QUOTE("We need a speed limit on it", SD, { x: 980, y: 300 }),
       PROP("speed_limit_sign", 1450, 640, 150, { enter: "pop", idle: "none", at: "speed limit" }),
       H("so humans can follow what's happening", 1100, 470, { size: 40, at: "follow what's happening" }),
     ],
@@ -437,7 +436,7 @@ const S04: Beat[] = [
     at: "His image: \"we don't need",
     items: [
       SCENE("scene_car_under_limit", { dim: 0.6 }),
-      QUOTE("we don't need to stop the car", SD, { x: 930, y: 260 }),
+      QUOTE("we don't need to stop the car", SD, { x: 980, y: 300 }),
       H("just keep it under the limit", 1100, 460, { size: 44, at: "under the limit" }),
       PROP("speedometer", 1450, 640, 140, { enter: "pop", idle: "none", at: "under the limit" }),
     ],
@@ -448,7 +447,7 @@ const S04: Beat[] = [
       SCENE("scene_stop_barrier", { dim: 0.6 }),
       DA("serious"),
       H("if it still looks unsafe...", 1100, 200, { size: 44, at: "still looks unsafe" }),
-      QUOTE("maybe we should stop the whole thing", SD, { x: 930, y: 380 }),
+      QUOTE("maybe we should stop the whole thing", SD, { x: 980, y: 380 }),
     ],
   },
   {
@@ -476,7 +475,7 @@ const S04: Beat[] = [
     items: [
       SCENE("scene_glowing_black_box", { dim: 0.7 }),
       DA("warning"),
-      QUOTE("I don't think they understand the nature of these systems", SD, { x: 930, y: 300 }),
+      QUOTE("I don't think they understand the nature of these systems", SD, { x: 980, y: 300 }),
       H("to him, AI is closer to drug design", 1100, 540, { size: 40, at: "To him" }),
       PROP("medicine_vial", 1450, 660, 120, { enter: "pop", idle: "bob", at: "drug design" }),
     ],
@@ -537,10 +536,19 @@ const S05: Beat[] = [
     at: "Our last video added two",
     items: [
       SCENE("scene_marketing_spotlight", { dim: 0.6 }),
-      CW("confident", 400),
-      ZI("smug", 1250, "Ed Zitron"),
-      QUOTE("a brilliant marketing company", "Cathie Wood, Inside the Rope", { x: 820, y: 220 }),
-      H("Zitron mocked him: cure biology, but be scared", 800, 720, { size: 36, color: red, at: "mocked Amodei" }),
+      CW("confident"),
+      T("TWO MORE CRITICS", 1100, 150, { size: 60, at: "two more critics" }),
+      QUOTE("a brilliant marketing company", "Cathie Wood, Inside the Rope", { x: 980, y: 380, at: "a brilliant marketing" }),
+    ],
+  },
+  {
+    at: "Ed Zitron mocked Amodei for",
+    items: [
+      SCENE("scene_safety_marketing_stage", { dim: 0.65 }),
+      ZI("smug", 400),
+      H("Ed Zitron mocked him:", 1100, 200, { size: 44, at: "mocked Amodei" }),
+      T("CURE BIOLOGY...", 1100, 320, { size: 70, at: "cure biology" }),
+      T("...BUT BE SCARED", 1100, 440, { size: 70, color: red, at: "be scared" }),
     ],
   },
   {
@@ -559,7 +567,7 @@ const S05: Beat[] = [
     items: [
       SCENE("scene_tragic_hero_stage_b", { dim: 0.65 }),
       DA("pushing_back"),
-      QUOTE("this isn't about any one person", SD, { x: 930, y: 340 }),
+      QUOTE("this isn't about any one person", SD, { x: 980, y: 340 }),
     ],
   },
 ];
@@ -591,7 +599,7 @@ const S06: Beat[] = [
       T("3. THE MONEY", 1100, 160, { size: 70, at: "the money" }),
       H("Zitron, citing a Wall Street contact:", 1100, 260, { size: 38, at: "Wall Street contact" }),
       T("Q4 REVENUE < $21 BILLION?", 1100, 370, { size: 58, color: red, at: "$21 billion" }),
-      QUOTE("everyone's going to flip", "Ed Zitron, The Tech Report", { x: 930, y: 540 }),
+      QUOTE("everyone's going to flip", "Ed Zitron, The Tech Report", { x: 980, y: 540 }),
     ],
   },
   {
@@ -601,7 +609,7 @@ const S06: Beat[] = [
       DA("confident"),
       T("IN 50 YEARS", 1100, 170, { size: 74, at: "In 50 years" }),
       H("he hopes people say he tried his best", 1100, 260, { size: 38, at: "tried his best" }),
-      QUOTE("the honorable and brave decisions outweighed the inevitable mistakes", SD, { x: 930, y: 450, at: "the honorable" }),
+      QUOTE("the honorable and brave decisions outweighed the inevitable mistakes", SD, { x: 980, y: 450, at: "the honorable" }),
     ],
   },
   {
