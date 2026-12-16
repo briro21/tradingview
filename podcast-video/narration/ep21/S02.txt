@@ -1,0 +1,11 @@
+Part two. "We don't know how they work."
+
+Here's the line that made headlines. AI models, he says, learn in a self-organizing way from huge amounts of data. "We don't know how they work." It's "a little bit more like growing a plant than it is like designing a bridge."
+
+And the recipe is simple. Interviewer Ross Douthat read back one of his essays: the formula for powerful AI is incredibly simple, and it was probably inevitable. Amodei's twist: simple doesn't mean easy. It takes chips and data. But once you know the formula, "someone in the world is going to do it."
+
+So why build it? His answer is personal. His father died in 2007, after years of illness that included hepatitis C. The treatments then had a cure rate of something like 50%. A few years later, new drugs reached 95% to 98%. "The pace of medical progress, it really matters," he says.
+
+Now he says his models are finally good enough to help. A team of 50 to 100 people uses them to search human genomes. He says Claude has cut some clinical trial reports from months to a few days. And he wants it to chase rare diseases that only a few hundred people have, which drug companies skip because you can't spread the cost across 200 patients instead of a million.
+
+That's the dream. Then 60 Minutes asked about the danger.

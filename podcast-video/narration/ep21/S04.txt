@@ -1,0 +1,11 @@
+Part four. A speed limit for AI.
+
+The real fear, he explains, is recursive self-improvement: AI that writes the code for the next AI. By his estimate, two years ago it sped up Anthropic's work by about 5%. A year ago, 10%. Six months ago, maybe 20 or 30%. The faster a thing is, he says, "the faster it makes the next thing."
+
+So he wants a circuit breaker. "We need a speed limit on it," he says, so humans can follow what's happening. Why not ban it? Because that would ban writing code with AI, and he doesn't want everyone going back to punch cards. His image: "we don't need to stop the car." Just keep it under the limit. And if, at that speed, it still looks unsafe, "maybe we should stop the whole thing."
+
+He says 2 new California bills already include many of his ideas.
+
+He also takes a shot at other tech bosses. Douthat named Jensen Huang and Mark Zuckerberg. Amodei said "people like that" treat AI safety as just an engineering problem: find the bug, fix the bug. "I don't think they understand the nature of these systems," he says. To him, AI is closer to drug design.
+
+And President Trump? Amodei says he raised this at a White House dinner. He quotes the president saying superintelligence is going to be really super, and sometimes "a little too super." Amodei's reading: that's the core idea, in one line.

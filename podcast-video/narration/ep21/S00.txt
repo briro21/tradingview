@@ -1,0 +1,5 @@
+"We don't know how they work." That's Dario Amodei, the CEO of Anthropic, talking about his own AI models. He just took Anthropic public in what Reuters calls the largest IPO ever, and TIME has named him its 2026 Person of the Year.
+
+In an 81-minute extended interview with 60 Minutes, he was asked if Anthropic has models too dangerous to release. His answer: "No, no." Yet one day after he taped it, his own company published a report saying its safeguards might not catch an unreleased model, called Model 7, if it tried to go rogue.
+
+So why him, what does he actually believe, and what does he want Washington to do? And at the end, the question he couldn't fully answer.

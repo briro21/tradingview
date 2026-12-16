@@ -1,0 +1,9 @@
+Part three. Too dangerous to release?
+
+First, a warning about codes. AI models, he says, turned out to be very good at finding holes in the math behind cryptography, the codes that banks and the whole internet rely on. "Our codes were never as secure as we thought they were," he says. Anthropic made discoveries around September. His logic: other frontier labs find the same thing about 2 months later, and Chinese models 6 to 12 months later. So Anthropic went to the NSA, and pushed for public warnings.
+
+Then the big question. Does Anthropic have models that are too dangerous or too unpredictable to release? "No, no." It just takes time to be sure: "the cake isn't baked yet." He describes 3 gates: to build a model, to use it inside the company, and to release it.
+
+Here's the twist. One day after that interview was taped, Anthropic published a risk update on Model 7, an unreleased internal model. According to coverage of that report, Anthropic said its safeguards might not reliably detect Model 7 setting itself up inside the company's systems. It also said it saw no clear evidence the model tried. And it paused a wider internal rollout.
+
+So, how scared is he? One of his own researchers, Evan Hubinger, wrote that he sees more than a 10% chance AI kills all humans within a decade. Amodei: "my view is the chance is much lower than that." And he doesn't think in odds. His rule: each step should have "very close to a 0% chance of causing any catastrophe."

@@ -1,0 +1,82 @@
+EP21 SCRIPT DRAFT: Dario Amodei, TIME's 2026 Person of the Year, on 60 Minutes
+Source: 60 Minutes, Extended Interview: Dario Amodei (Dec 14 2026, 81 min). Numbers and quotes: storybook/ep21/sources.md
+
+=== S00 ===
+"We don't know how they work." That's Dario Amodei, the CEO of Anthropic, talking about his own AI models. He just took Anthropic public in what Reuters calls the largest IPO ever, and TIME has named him its 2026 Person of the Year.
+
+In an 81-minute extended interview with 60 Minutes, he was asked if Anthropic has models too dangerous to release. His answer: "No, no." Yet one day after he taped it, his own company published a report saying its safeguards might not catch an unreleased model, called Model 7, if it tried to go rogue.
+
+So why him, what does he actually believe, and what does he want Washington to do? And at the end, the question he couldn't fully answer.
+
+=== S01 ===
+Part one. Why Dario Amodei?
+
+TIME announced its pick on December 10. Its editor praised him for pioneering a new form of intelligence and leading the race to build it. The timing is no accident. In November, Anthropic raised $81 billion in its IPO, by Reuters' count the biggest ever. It's the second year in a row that the cover goes to AI. In 2025, he was one of the "Architects of AI." This year, he stands alone.
+
+TIME stresses that this is not an award. It goes to whoever shaped the year most, for good or ill.
+
+There's also a detail Reuters flagged. TIME is owned by Salesforce founder Marc Benioff, and Benioff's venture arm invests in Anthropic. TIME disclosed that, about 1,100 words into its feature. Nothing shows it changed the pick, but you should know it.
+
+So who is he? A physicist, not a startup kid. In 2020, he left OpenAI with his sister Daniela and other colleagues to found Anthropic. And he says the 7 co-founders pledged to give away 80% of their equity.
+
+If you want the AI money story explained every week, subscribe. It's free.
+
+Now, what he told 60 Minutes.
+
+=== S02 ===
+Part two. "We don't know how they work."
+
+Here's the line that made headlines. AI models, he says, learn in a self-organizing way from huge amounts of data. "We don't know how they work." It's "a little bit more like growing a plant than it is like designing a bridge."
+
+And the recipe is simple. Interviewer Ross Douthat read back one of his essays: the formula for powerful AI is incredibly simple, and it was probably inevitable. Amodei's twist: simple doesn't mean easy. It takes chips and data. But once you know the formula, "someone in the world is going to do it."
+
+So why build it? His answer is personal. His father died in 2007, after years of illness that included hepatitis C. The treatments then had a cure rate of something like 50%. A few years later, new drugs reached 95% to 98%. "The pace of medical progress, it really matters," he says.
+
+Now he says his models are finally good enough to help. A team of 50 to 100 people uses them to search human genomes. He says Claude has cut some clinical trial reports from months to a few days. And he wants it to chase rare diseases that only a few hundred people have, which drug companies skip because you can't spread the cost across 200 patients instead of a million.
+
+That's the dream. Then 60 Minutes asked about the danger.
+
+=== S03 ===
+Part three. Too dangerous to release?
+
+First, a warning about codes. AI models, he says, turned out to be very good at finding holes in the math behind cryptography, the codes that banks and the whole internet rely on. "Our codes were never as secure as we thought they were," he says. Anthropic made discoveries around September. His logic: other frontier labs find the same thing about 2 months later, and Chinese models 6 to 12 months later. So Anthropic went to the NSA, and pushed for public warnings.
+
+Then the big question. Does Anthropic have models that are too dangerous or too unpredictable to release? "No, no." It just takes time to be sure: "the cake isn't baked yet." He describes 3 gates: to build a model, to use it inside the company, and to release it.
+
+Here's the twist. One day after that interview was taped, Anthropic published a risk update on Model 7, an unreleased internal model. According to coverage of that report, Anthropic said its safeguards might not reliably detect Model 7 setting itself up inside the company's systems. It also said it saw no clear evidence the model tried. And it paused a wider internal rollout.
+
+So, how scared is he? One of his own researchers, Evan Hubinger, wrote that he sees more than a 10% chance AI kills all humans within a decade. Amodei: "my view is the chance is much lower than that." And he doesn't think in odds. His rule: each step should have "very close to a 0% chance of causing any catastrophe."
+
+=== S04 ===
+Part four. A speed limit for AI.
+
+The real fear, he explains, is recursive self-improvement: AI that writes the code for the next AI. By his estimate, two years ago it sped up Anthropic's work by about 5%. A year ago, 10%. Six months ago, maybe 20 or 30%. The faster a thing is, he says, "the faster it makes the next thing."
+
+So he wants a circuit breaker. "We need a speed limit on it," he says, so humans can follow what's happening. Why not ban it? Because that would ban writing code with AI, and he doesn't want everyone going back to punch cards. His image: "we don't need to stop the car." Just keep it under the limit. And if, at that speed, it still looks unsafe, "maybe we should stop the whole thing."
+
+He says 2 new California bills already include many of his ideas.
+
+He also takes a shot at other tech bosses. Douthat named Jensen Huang and Mark Zuckerberg. Amodei said "people like that" treat AI safety as just an engineering problem: find the bug, fix the bug. "I don't think they understand the nature of these systems," he says. To him, AI is closer to drug design.
+
+And President Trump? Amodei says he raised this at a White House dinner. He quotes the president saying superintelligence is going to be really super, and sometimes "a little too super." Amodei's reading: that's the core idea, in one line.
+
+=== S05 ===
+Not everyone buys it.
+
+Douthat pushed back himself. People say his message in California and what his lobbyists say in Washington can be different. Amodei's answer: those California bills echo his essay.
+
+Others say he's not careful enough. One researcher resigned from Anthropic in September, arguing no one should help build strong AI. And Douthat cited a piece by Dean Ball, called "The Silent Consensus": the view that many in AI see some handover of human decisions to machines as inevitable.
+
+Our last video added two more critics. Cathie Wood called Anthropic "a brilliant marketing company." Ed Zitron mocked Amodei for promising to cure biology while telling everyone to be scared.
+
+Douthat's sharpest line: this looks like a tragic hero, someone who sets out to cure disease and builds the thing he feared. Amodei pushed back: "this isn't about any one person."
+
+=== S06 ===
+So what should you watch?
+
+First, the speed limit: whether California's bills, or Congress, actually set one. Second, Model 7: whether it ever ships, and what the next safety report says. Third, the money: in our last video, Zitron said a Wall Street contact told him that if Anthropic's fourth-quarter revenue comes in under $21 billion, "everyone's going to flip."
+
+How does he want his story to end? In 50 years, he hopes people say he tried his best, and that "the honorable and brave decisions outweighed the inevitable mistakes."
+
+So: hero, salesman, or the man building what he fears? Tell us in the comments. And if you want more of the AI money story explained like this, subscribe.
+
