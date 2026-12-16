@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:00,894
+Part one.
+
+2
+00:00:01,800 --> 00:00:03,367
+Why Dario Amodei?
+
+3
+00:00:03,437 --> 00:00:05,526
+TIME announced its pick on December 10.
+
+4
+00:00:06,304 --> 00:00:08,673
+Its editor praised him for pioneering a new
+
+5
+00:00:08,742 --> 00:00:11,343
+form of intelligence and leading the race to
+
+6
+00:00:11,424 --> 00:00:11,981
+build it.
+
+7
+00:00:12,341 --> 00:00:14,083
+The timing is no accident.
+
+8
+00:00:14,861 --> 00:00:18,262
+In November, Anthropic raised $81 billion in its
+
+9
+00:00:18,309 --> 00:00:21,281
+IPO, by Reuters' count the biggest ever.
+
+10
+00:00:21,954 --> 00:00:23,696
+It's the second year in a row that
+
+11
+00:00:23,719 --> 00:00:25,228
+the cover goes to AI.
+
+12
+00:00:25,716 --> 00:00:28,560
+In 2025, he was one of the "Architects
+
+13
+00:00:28,595 --> 00:00:29,373
+of AI."
+
+14
+00:00:29,861 --> 00:00:31,440
+This year, he stands alone.
+
+15
+00:00:31,927 --> 00:00:34,424
+TIME stresses that this is not an award.
+
+16
+00:00:34,853 --> 00:00:37,303
+It goes to whoever shaped the year most,
+
+17
+00:00:37,384 --> 00:00:38,359
+for good or ill.
+
+18
+00:00:38,789 --> 00:00:41,123
+There's also a detail Reuters flagged.
+
+19
+00:00:41,552 --> 00:00:44,373
+TIME is owned by Salesforce founder Marc Benioff,
+
+20
+00:00:44,571 --> 00:00:47,334
+and Benioff's venture arm invests in Anthropic.
+
+21
+00:00:47,822 --> 00:00:48,971
+TIME disclosed that,
+
+22
+00:00:48,994 --> 00:00:51,781
+about 1,100 words into its feature.
+
+23
+00:00:52,559 --> 00:00:54,022
+Nothing shows it changed the pick,
+
+24
+00:00:54,045 --> 00:00:54,916
+but you should know it.
+
+25
+00:00:55,020 --> 00:00:56,088
+So who is he?
+
+26
+00:00:56,402 --> 00:00:58,631
+A physicist, not a startup kid.
+
+27
+00:00:59,118 --> 00:01:02,172
+In 2020, he left OpenAI with his sister
+
+28
+00:01:02,241 --> 00:01:04,981
+Daniela and other colleagues to found Anthropic.
+
+29
+00:01:05,341 --> 00:01:07,954
+And he says the 7 co-founders pledged to
+
+30
+00:01:08,000 --> 00:01:09,997
+give away 80% of their equity.
+
+31
+00:01:10,566 --> 00:01:12,703
+If you want the AI money story explained
+
+32
+00:01:12,795 --> 00:01:14,351
+every week, subscribe.
+
+33
+00:01:14,781 --> 00:01:15,547
+It's free.
+
+34
+00:01:16,220 --> 00:01:18,113
+Now, what he told 60 Minutes.

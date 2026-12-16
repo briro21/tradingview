@@ -1,0 +1,967 @@
+1
+00:00:00,000 --> 00:00:01,521
+"We don't know how they work."
+
+2
+00:00:01,950 --> 00:00:03,193
+That's Dario Amodei,
+
+3
+00:00:03,274 --> 00:00:04,807
+the CEO of Anthropic,
+
+4
+00:00:04,830 --> 00:00:06,490
+talking about his own AI models.
+
+5
+00:00:06,850 --> 00:00:09,300
+He just took Anthropic public in what Reuters
+
+6
+00:00:09,346 --> 00:00:11,262
+calls the largest IPO ever,
+
+7
+00:00:11,691 --> 00:00:15,047
+and TIME has named him its 2026 Person
+
+8
+00:00:15,093 --> 00:00:15,685
+of the Year.
+
+9
+00:00:16,045 --> 00:00:19,388
+In an 81-minute extended interview with 60 Minutes,
+
+10
+00:00:19,551 --> 00:00:22,059
+he was asked if Anthropic has models too
+
+11
+00:00:22,105 --> 00:00:23,173
+dangerous to release.
+
+12
+00:00:23,661 --> 00:00:25,495
+His answer: "No,
+
+13
+00:00:25,635 --> 00:00:26,145
+no."
+
+14
+00:00:26,819 --> 00:00:28,665
+Yet one day after he taped it,
+
+15
+00:00:28,897 --> 00:00:31,300
+his own company published a report saying its
+
+16
+00:00:31,335 --> 00:00:34,481
+safeguards might not catch an unreleased model,
+
+17
+00:00:34,679 --> 00:00:36,048
+called Model 7,
+
+18
+00:00:36,281 --> 00:00:37,581
+if it tried to go rogue.
+
+19
+00:00:38,069 --> 00:00:39,102
+So why him,
+
+20
+00:00:39,264 --> 00:00:40,901
+what does he actually believe,
+
+21
+00:00:41,064 --> 00:00:43,374
+and what does he want Washington to do?
+
+22
+00:00:43,862 --> 00:00:44,640
+And at the end,
+
+23
+00:00:44,663 --> 00:00:46,857
+the question he couldn't fully answer.
+
+24
+00:00:46,900 --> 00:00:47,794
+Part one.
+
+25
+00:00:48,700 --> 00:00:50,267
+Why Dario Amodei?
+
+26
+00:00:50,337 --> 00:00:52,426
+TIME announced its pick on December 10.
+
+27
+00:00:53,204 --> 00:00:55,573
+Its editor praised him for pioneering a new
+
+28
+00:00:55,642 --> 00:00:58,243
+form of intelligence and leading the race to
+
+29
+00:00:58,324 --> 00:00:58,881
+build it.
+
+30
+00:00:59,241 --> 00:01:00,983
+The timing is no accident.
+
+31
+00:01:01,761 --> 00:01:05,162
+In November, Anthropic raised $81 billion in its
+
+32
+00:01:05,209 --> 00:01:08,181
+IPO, by Reuters' count the biggest ever.
+
+33
+00:01:08,854 --> 00:01:10,596
+It's the second year in a row that
+
+34
+00:01:10,619 --> 00:01:12,128
+the cover goes to AI.
+
+35
+00:01:12,616 --> 00:01:15,460
+In 2025, he was one of the "Architects
+
+36
+00:01:15,495 --> 00:01:16,273
+of AI."
+
+37
+00:01:16,761 --> 00:01:18,340
+This year, he stands alone.
+
+38
+00:01:18,827 --> 00:01:21,324
+TIME stresses that this is not an award.
+
+39
+00:01:21,753 --> 00:01:24,203
+It goes to whoever shaped the year most,
+
+40
+00:01:24,284 --> 00:01:25,259
+for good or ill.
+
+41
+00:01:25,689 --> 00:01:28,023
+There's also a detail Reuters flagged.
+
+42
+00:01:28,452 --> 00:01:31,273
+TIME is owned by Salesforce founder Marc Benioff,
+
+43
+00:01:31,471 --> 00:01:34,234
+and Benioff's venture arm invests in Anthropic.
+
+44
+00:01:34,722 --> 00:01:35,871
+TIME disclosed that,
+
+45
+00:01:35,894 --> 00:01:38,681
+about 1,100 words into its feature.
+
+46
+00:01:39,459 --> 00:01:40,922
+Nothing shows it changed the pick,
+
+47
+00:01:40,945 --> 00:01:41,816
+but you should know it.
+
+48
+00:01:41,920 --> 00:01:42,988
+So who is he?
+
+49
+00:01:43,302 --> 00:01:45,531
+A physicist, not a startup kid.
+
+50
+00:01:46,018 --> 00:01:49,072
+In 2020, he left OpenAI with his sister
+
+51
+00:01:49,141 --> 00:01:51,881
+Daniela and other colleagues to found Anthropic.
+
+52
+00:01:52,241 --> 00:01:54,854
+And he says the 7 co-founders pledged to
+
+53
+00:01:54,900 --> 00:01:56,897
+give away 80% of their equity.
+
+54
+00:01:57,466 --> 00:01:59,603
+If you want the AI money story explained
+
+55
+00:01:59,695 --> 00:02:01,251
+every week, subscribe.
+
+56
+00:02:01,681 --> 00:02:02,447
+It's free.
+
+57
+00:02:03,120 --> 00:02:05,013
+Now, what he told 60 Minutes.
+
+58
+00:02:05,067 --> 00:02:05,938
+Part two.
+
+59
+00:02:06,425 --> 00:02:07,795
+"We don't know how they work."
+
+60
+00:02:08,283 --> 00:02:10,199
+Here's the line that made headlines.
+
+61
+00:02:10,872 --> 00:02:12,428
+AI models, he says,
+
+62
+00:02:12,695 --> 00:02:15,667
+learn in a self-organizing way from huge amounts
+
+63
+00:02:15,702 --> 00:02:16,340
+of data.
+
+64
+00:02:16,700 --> 00:02:18,314
+"We don't know how they work."
+
+65
+00:02:18,674 --> 00:02:20,392
+It's "a little bit more like growing a
+
+66
+00:02:20,473 --> 00:02:22,784
+plant than it is like designing a bridge."
+
+67
+00:02:23,213 --> 00:02:24,769
+And the recipe is simple.
+
+68
+00:02:25,129 --> 00:02:27,671
+Interviewer Ross Douthat read back one of his
+
+69
+00:02:27,753 --> 00:02:28,449
+essays:
+
+70
+00:02:29,227 --> 00:02:32,884
+the formula for powerful AI is incredibly simple,
+
+71
+00:02:33,117 --> 00:02:34,904
+and it was probably inevitable.
+
+72
+00:02:35,264 --> 00:02:38,237
+Amodei's twist: simple doesn't mean easy.
+
+73
+00:02:38,399 --> 00:02:39,967
+It takes chips and data.
+
+74
+00:02:40,327 --> 00:02:42,219
+But once you know the formula,
+
+75
+00:02:42,381 --> 00:02:44,053
+"someone in the world is going to do
+
+76
+00:02:44,135 --> 00:02:44,390
+it."
+
+77
+00:02:44,750 --> 00:02:45,981
+So why build it?
+
+78
+00:02:46,410 --> 00:02:47,838
+His answer is personal.
+
+79
+00:02:48,105 --> 00:02:50,195
+His father died in 2007,
+
+80
+00:02:50,218 --> 00:02:51,484
+after years of illness
+
+81
+00:02:51,844 --> 00:02:53,980
+that included hepatitis C.
+
+82
+00:02:54,757 --> 00:02:57,254
+The treatments then had a cure rate of
+
+83
+00:02:57,323 --> 00:02:58,821
+something like 50%.
+
+84
+00:02:59,181 --> 00:03:00,435
+A few years later,
+
+85
+00:03:00,504 --> 00:03:03,941
+new drugs reached 95% to 98%.
+
+86
+00:03:04,614 --> 00:03:06,472
+"The pace of medical progress,
+
+87
+00:03:06,507 --> 00:03:08,376
+it really matters," he says.
+
+88
+00:03:08,736 --> 00:03:11,046
+Now he says his models are finally good
+
+89
+00:03:11,081 --> 00:03:11,882
+enough to help.
+
+90
+00:03:12,242 --> 00:03:14,657
+A team of 50 to 100 people uses
+
+91
+00:03:14,703 --> 00:03:16,317
+them to search human genomes.
+
+92
+00:03:16,886 --> 00:03:19,371
+He says Claude has cut some clinical trial
+
+93
+00:03:19,440 --> 00:03:21,391
+reports from months to a few days.
+
+94
+00:03:21,751 --> 00:03:24,316
+And he wants it to chase rare diseases
+
+95
+00:03:24,351 --> 00:03:26,127
+that only a few hundred people have,
+
+96
+00:03:26,557 --> 00:03:29,111
+which drug companies skip because you can't spread
+
+97
+00:03:29,134 --> 00:03:31,352
+the cost across 200 patients instead of a
+
+98
+00:03:31,398 --> 00:03:31,839
+million.
+
+99
+00:03:32,269 --> 00:03:33,221
+That's the dream.
+
+100
+00:03:33,581 --> 00:03:36,042
+Then 60 Minutes asked about the danger.
+
+101
+00:03:36,100 --> 00:03:36,994
+Part three.
+
+102
+00:03:37,482 --> 00:03:38,979
+Too dangerous to release?
+
+103
+00:03:39,548 --> 00:03:41,243
+First, a warning about codes.
+
+104
+00:03:41,603 --> 00:03:43,263
+AI models, he says,
+
+105
+00:03:43,496 --> 00:03:45,260
+turned out to be very good at finding
+
+106
+00:03:45,330 --> 00:03:47,350
+holes in the math behind cryptography,
+
+107
+00:03:47,710 --> 00:03:49,718
+the codes that banks and the whole internet
+
+108
+00:03:49,788 --> 00:03:50,566
+rely on.
+
+109
+00:03:51,135 --> 00:03:53,410
+"Our codes were never as secure as we
+
+110
+00:03:53,456 --> 00:03:55,186
+thought they were," he says.
+
+111
+00:03:55,755 --> 00:03:58,518
+Anthropic made discoveries around September.
+
+112
+00:03:58,878 --> 00:04:02,338
+His logic: other frontier labs find the same
+
+113
+00:04:02,385 --> 00:04:03,952
+thing about 2 months later,
+
+114
+00:04:04,184 --> 00:04:06,692
+and Chinese models 6 to 12 months later.
+
+115
+00:04:07,052 --> 00:04:09,338
+So Anthropic went to the NSA,
+
+116
+00:04:09,501 --> 00:04:11,231
+and pushed for public warnings.
+
+117
+00:04:11,904 --> 00:04:13,007
+Then the big question.
+
+118
+00:04:13,205 --> 00:04:15,921
+Does Anthropic have models that are too dangerous
+
+119
+00:04:16,014 --> 00:04:18,499
+or too unpredictable to release?
+
+120
+00:04:18,928 --> 00:04:21,726
+"No, no." It just takes time to be
+
+121
+00:04:21,796 --> 00:04:24,617
+sure: "the cake isn't baked yet."
+
+122
+00:04:25,047 --> 00:04:26,858
+He describes 3 gates:
+
+123
+00:04:27,218 --> 00:04:28,379
+to build a model,
+
+124
+00:04:28,692 --> 00:04:30,805
+to use it inside the company,
+
+125
+00:04:30,840 --> 00:04:31,943
+and to release it.
+
+126
+00:04:32,303 --> 00:04:33,301
+Here's the twist.
+
+127
+00:04:34,207 --> 00:04:36,308
+One day after that interview was taped,
+
+128
+00:04:36,541 --> 00:04:39,559
+Anthropic published a risk update on Model 7,
+
+129
+00:04:39,989 --> 00:04:42,160
+an unreleased internal model.
+
+130
+00:04:42,833 --> 00:04:44,830
+According to coverage of that report,
+
+131
+00:04:44,992 --> 00:04:48,650
+Anthropic said its safeguards might not reliably detect
+
+132
+00:04:48,696 --> 00:04:51,157
+Model 7 setting itself up inside the company's
+
+133
+00:04:51,180 --> 00:04:51,889
+systems.
+
+134
+00:04:52,376 --> 00:04:54,582
+It also said it saw no clear evidence
+
+135
+00:04:54,617 --> 00:04:55,639
+the model tried.
+
+136
+00:04:55,999 --> 00:04:58,762
+And it paused a wider internal rollout.
+
+137
+00:04:59,436 --> 00:05:01,084
+So, how scared is he?
+
+138
+00:05:01,862 --> 00:05:03,174
+One of his own researchers,
+
+139
+00:05:03,209 --> 00:05:05,867
+Evan Hubinger, wrote that he sees more than
+
+140
+00:05:05,914 --> 00:05:09,815
+a 10% chance AI kills all humans within
+
+141
+00:05:09,885 --> 00:05:10,604
+a decade.
+
+142
+00:05:11,034 --> 00:05:11,870
+Amodei:
+
+143
+00:05:12,439 --> 00:05:14,424
+"my view is the chance is much lower
+
+144
+00:05:14,470 --> 00:05:15,097
+than that."
+
+145
+00:05:15,526 --> 00:05:17,024
+And he doesn't think in odds.
+
+146
+00:05:17,094 --> 00:05:17,941
+His rule:
+
+147
+00:05:18,510 --> 00:05:20,623
+each step should have "very close to a
+
+148
+00:05:20,751 --> 00:05:23,793
+0% chance of causing any catastrophe."
+
+149
+00:05:23,833 --> 00:05:26,886
+Part four. A speed limit for AI.
+
+150
+00:05:26,968 --> 00:05:27,850
+The real fear,
+
+151
+00:05:27,885 --> 00:05:31,229
+he explains, is recursive self-improvement:
+
+152
+00:05:31,658 --> 00:05:33,667
+AI that writes the code for the next
+
+153
+00:05:33,736 --> 00:05:34,305
+AI.
+
+154
+00:05:34,735 --> 00:05:35,803
+By his estimate,
+
+155
+00:05:35,826 --> 00:05:38,450
+two years ago it sped up Anthropic's work
+
+156
+00:05:38,520 --> 00:05:39,855
+by about 5%.
+
+157
+00:05:40,215 --> 00:05:41,109
+A year ago,
+
+158
+00:05:41,178 --> 00:05:43,199
+10%. Six months ago,
+
+159
+00:05:43,512 --> 00:05:45,230
+maybe 20 or 30%.
+
+160
+00:05:45,497 --> 00:05:47,018
+The faster a thing is,
+
+161
+00:05:47,065 --> 00:05:49,642
+he says, "the faster it makes the next
+
+162
+00:05:49,677 --> 00:05:52,057
+thing." So he wants a circuit breaker.
+
+163
+00:05:52,220 --> 00:05:53,856
+"We need a speed limit on it," he
+
+164
+00:05:53,926 --> 00:05:56,921
+says, so humans can follow what's happening.
+
+165
+00:05:57,281 --> 00:05:58,303
+Why not ban it?
+
+166
+00:05:58,732 --> 00:06:01,670
+Because that would ban writing code with AI,
+
+167
+00:06:01,832 --> 00:06:04,003
+and he doesn't want everyone going back to
+
+168
+00:06:04,073 --> 00:06:04,944
+punch cards.
+
+169
+00:06:05,373 --> 00:06:07,463
+His image: "we don't need to stop the
+
+170
+00:06:07,498 --> 00:06:07,974
+car."
+
+171
+00:06:08,543 --> 00:06:10,052
+Just keep it under the limit.
+
+172
+00:06:10,412 --> 00:06:11,828
+And if, at that speed,
+
+173
+00:06:11,852 --> 00:06:13,326
+it still looks unsafe,
+
+174
+00:06:13,686 --> 00:06:16,240
+"maybe we should stop the whole thing."
+
+175
+00:06:16,809 --> 00:06:19,573
+He says 2 new California bills already include
+
+176
+00:06:19,619 --> 00:06:20,757
+many of his ideas.
+
+177
+00:06:21,117 --> 00:06:23,114
+He also takes a shot at other tech
+
+178
+00:06:23,183 --> 00:06:23,903
+bosses.
+
+179
+00:06:24,576 --> 00:06:27,618
+Douthat named Jensen Huang and Mark Zuckerberg.
+
+180
+00:06:28,187 --> 00:06:31,148
+Amodei said "people like that" treat AI safety
+
+181
+00:06:31,229 --> 00:06:33,284
+as just an engineering problem:
+
+182
+00:06:33,714 --> 00:06:34,527
+find the bug,
+
+183
+00:06:34,573 --> 00:06:35,502
+fix the bug.
+
+184
+00:06:36,280 --> 00:06:38,985
+"I don't think they understand the nature of
+
+185
+00:06:39,031 --> 00:06:40,877
+these systems," he says.
+
+186
+00:06:41,237 --> 00:06:44,720
+To him, AI is closer to drug design.
+
+187
+00:06:45,394 --> 00:06:46,659
+And President Trump?
+
+188
+00:06:47,437 --> 00:06:49,318
+Amodei says he raised this at a White
+
+189
+00:06:49,341 --> 00:06:50,131
+House dinner.
+
+190
+00:06:50,560 --> 00:06:53,486
+He quotes the president saying superintelligence is going
+
+191
+00:06:53,521 --> 00:06:54,833
+to be really super,
+
+192
+00:06:55,146 --> 00:06:58,119
+and sometimes "a little too super."
+
+193
+00:06:58,687 --> 00:07:01,625
+Amodei's reading: that's the core idea,
+
+194
+00:07:01,671 --> 00:07:02,844
+in one line.
+
+195
+00:07:02,900 --> 00:07:04,224
+Not everyone buys it.
+
+196
+00:07:05,001 --> 00:07:06,453
+Douthat pushed back himself.
+
+197
+00:07:06,940 --> 00:07:09,378
+People say his message in California and what
+
+198
+00:07:09,402 --> 00:07:11,700
+his lobbyists say in Washington can be different.
+
+199
+00:07:12,130 --> 00:07:13,268
+Amodei's answer:
+
+200
+00:07:13,628 --> 00:07:16,286
+those California bills echo his essay.
+
+201
+00:07:16,774 --> 00:07:18,608
+Others say he's not careful enough.
+
+202
+00:07:19,386 --> 00:07:22,718
+One researcher resigned from Anthropic in September,
+
+203
+00:07:23,032 --> 00:07:25,923
+arguing no one should help build strong AI.
+
+204
+00:07:26,492 --> 00:07:28,965
+And Douthat cited a piece by Dean Ball,
+
+205
+00:07:29,162 --> 00:07:31,182
+called "The Silent Consensus":
+
+206
+00:07:31,670 --> 00:07:33,771
+the view that many in AI see some
+
+207
+00:07:33,841 --> 00:07:36,837
+handover of human decisions to machines as inevitable.
+
+208
+00:07:37,150 --> 00:07:39,182
+Our last video added two more critics.
+
+209
+00:07:39,611 --> 00:07:43,048
+Cathie Wood called Anthropic "a brilliant marketing company."
+
+210
+00:07:43,535 --> 00:07:46,415
+Ed Zitron mocked Amodei for promising to cure
+
+211
+00:07:46,461 --> 00:07:49,225
+biology while telling everyone to be scared.
+
+212
+00:07:49,654 --> 00:07:51,256
+Douthat's sharpest line:
+
+213
+00:07:51,744 --> 00:07:53,741
+this looks like a tragic hero,
+
+214
+00:07:54,101 --> 00:07:57,178
+someone who sets out to cure disease and
+
+215
+00:07:57,259 --> 00:07:58,733
+builds the thing he feared.
+
+216
+00:07:59,511 --> 00:08:00,858
+Amodei pushed back:
+
+217
+00:08:01,218 --> 00:08:04,016
+"this isn't about any one person."
+
+218
+00:08:04,067 --> 00:08:05,379
+So what should you watch?
+
+219
+00:08:06,052 --> 00:08:07,260
+First, the speed limit:
+
+220
+00:08:07,620 --> 00:08:09,001
+whether California's bills,
+
+221
+00:08:09,024 --> 00:08:10,963
+or Congress, actually set one.
+
+222
+00:08:11,741 --> 00:08:13,158
+Second, Model 7:
+
+223
+00:08:13,425 --> 00:08:14,876
+whether it ever ships,
+
+224
+00:08:14,911 --> 00:08:17,012
+and what the next safety report says.
+
+225
+00:08:17,500 --> 00:08:18,707
+Third, the money:
+
+226
+00:08:19,485 --> 00:08:20,774
+in our last video,
+
+227
+00:08:20,936 --> 00:08:23,212
+Zitron said a Wall Street contact told him
+
+228
+00:08:23,247 --> 00:08:26,869
+that if Anthropic's fourth-quarter revenue comes in under
+
+229
+00:08:26,939 --> 00:08:28,262
+$21 billion,
+
+230
+00:08:28,750 --> 00:08:30,096
+"everyone's going to flip."
+
+231
+00:08:30,526 --> 00:08:32,430
+How does he want his story to end?
+
+232
+00:08:32,744 --> 00:08:33,730
+In 50 years,
+
+233
+00:08:33,754 --> 00:08:35,878
+he hopes people say he tried his best,
+
+234
+00:08:36,238 --> 00:08:39,895
+and that "the honorable and brave decisions outweighed
+
+235
+00:08:39,918 --> 00:08:41,323
+the inevitable mistakes."
+
+236
+00:08:41,753 --> 00:08:42,356
+So:
+
+237
+00:08:42,786 --> 00:08:45,955
+hero, salesman, or the man building what he
+
+238
+00:08:46,048 --> 00:08:46,687
+fears?
+
+239
+00:08:47,256 --> 00:08:48,649
+Tell us in the comments.
+
+240
+00:08:49,137 --> 00:08:50,762
+And if you want more of the AI
+
+241
+00:08:50,843 --> 00:08:52,457
+money story explained like this,
+
+242
+00:08:52,689 --> 00:08:53,897
+subscribe.

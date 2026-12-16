@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:00,894
+Part three.
+
+2
+00:00:01,382 --> 00:00:02,879
+Too dangerous to release?
+
+3
+00:00:03,448 --> 00:00:05,143
+First, a warning about codes.
+
+4
+00:00:05,503 --> 00:00:07,163
+AI models, he says,
+
+5
+00:00:07,396 --> 00:00:09,160
+turned out to be very good at finding
+
+6
+00:00:09,230 --> 00:00:11,250
+holes in the math behind cryptography,
+
+7
+00:00:11,610 --> 00:00:13,618
+the codes that banks and the whole internet
+
+8
+00:00:13,688 --> 00:00:14,466
+rely on.
+
+9
+00:00:15,035 --> 00:00:17,310
+"Our codes were never as secure as we
+
+10
+00:00:17,356 --> 00:00:19,086
+thought they were," he says.
+
+11
+00:00:19,655 --> 00:00:22,418
+Anthropic made discoveries around September.
+
+12
+00:00:22,778 --> 00:00:26,238
+His logic: other frontier labs find the same
+
+13
+00:00:26,285 --> 00:00:27,852
+thing about 2 months later,
+
+14
+00:00:28,084 --> 00:00:30,592
+and Chinese models 6 to 12 months later.
+
+15
+00:00:30,952 --> 00:00:33,238
+So Anthropic went to the NSA,
+
+16
+00:00:33,401 --> 00:00:35,131
+and pushed for public warnings.
+
+17
+00:00:35,804 --> 00:00:36,907
+Then the big question.
+
+18
+00:00:37,105 --> 00:00:39,821
+Does Anthropic have models that are too dangerous
+
+19
+00:00:39,914 --> 00:00:42,399
+or too unpredictable to release?
+
+20
+00:00:42,828 --> 00:00:45,626
+"No, no." It just takes time to be
+
+21
+00:00:45,696 --> 00:00:48,517
+sure: "the cake isn't baked yet."
+
+22
+00:00:48,947 --> 00:00:50,758
+He describes 3 gates:
+
+23
+00:00:51,118 --> 00:00:52,279
+to build a model,
+
+24
+00:00:52,592 --> 00:00:54,705
+to use it inside the company,
+
+25
+00:00:54,740 --> 00:00:55,843
+and to release it.
+
+26
+00:00:56,203 --> 00:00:57,201
+Here's the twist.
+
+27
+00:00:58,107 --> 00:01:00,208
+One day after that interview was taped,
+
+28
+00:01:00,441 --> 00:01:03,459
+Anthropic published a risk update on Model 7,
+
+29
+00:01:03,889 --> 00:01:06,060
+an unreleased internal model.
+
+30
+00:01:06,733 --> 00:01:08,730
+According to coverage of that report,
+
+31
+00:01:08,892 --> 00:01:12,550
+Anthropic said its safeguards might not reliably detect
+
+32
+00:01:12,596 --> 00:01:15,057
+Model 7 setting itself up inside the company's
+
+33
+00:01:15,080 --> 00:01:15,789
+systems.
+
+34
+00:01:16,276 --> 00:01:18,482
+It also said it saw no clear evidence
+
+35
+00:01:18,517 --> 00:01:19,539
+the model tried.
+
+36
+00:01:19,899 --> 00:01:22,662
+And it paused a wider internal rollout.
+
+37
+00:01:23,336 --> 00:01:24,984
+So, how scared is he?
+
+38
+00:01:25,762 --> 00:01:27,074
+One of his own researchers,
+
+39
+00:01:27,109 --> 00:01:29,767
+Evan Hubinger, wrote that he sees more than
+
+40
+00:01:29,814 --> 00:01:33,715
+a 10% chance AI kills all humans within
+
+41
+00:01:33,785 --> 00:01:34,504
+a decade.
+
+42
+00:01:34,934 --> 00:01:35,770
+Amodei:
+
+43
+00:01:36,339 --> 00:01:38,324
+"my view is the chance is much lower
+
+44
+00:01:38,370 --> 00:01:38,997
+than that."
+
+45
+00:01:39,426 --> 00:01:40,924
+And he doesn't think in odds.
+
+46
+00:01:40,994 --> 00:01:41,841
+His rule:
+
+47
+00:01:42,410 --> 00:01:44,523
+each step should have "very close to a
+
+48
+00:01:44,651 --> 00:01:47,693
+0% chance of causing any catastrophe."

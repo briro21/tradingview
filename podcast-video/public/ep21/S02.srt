@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:00,871
+Part two.
+
+2
+00:00:01,358 --> 00:00:02,728
+"We don't know how they work."
+
+3
+00:00:03,216 --> 00:00:05,132
+Here's the line that made headlines.
+
+4
+00:00:05,805 --> 00:00:07,361
+AI models, he says,
+
+5
+00:00:07,628 --> 00:00:10,600
+learn in a self-organizing way from huge amounts
+
+6
+00:00:10,635 --> 00:00:11,273
+of data.
+
+7
+00:00:11,633 --> 00:00:13,247
+"We don't know how they work."
+
+8
+00:00:13,607 --> 00:00:15,325
+It's "a little bit more like growing a
+
+9
+00:00:15,406 --> 00:00:17,717
+plant than it is like designing a bridge."
+
+10
+00:00:18,146 --> 00:00:19,702
+And the recipe is simple.
+
+11
+00:00:20,062 --> 00:00:22,604
+Interviewer Ross Douthat read back one of his
+
+12
+00:00:22,686 --> 00:00:23,382
+essays:
+
+13
+00:00:24,160 --> 00:00:27,817
+the formula for powerful AI is incredibly simple,
+
+14
+00:00:28,050 --> 00:00:29,837
+and it was probably inevitable.
+
+15
+00:00:30,197 --> 00:00:33,170
+Amodei's twist: simple doesn't mean easy.
+
+16
+00:00:33,332 --> 00:00:34,900
+It takes chips and data.
+
+17
+00:00:35,260 --> 00:00:37,152
+But once you know the formula,
+
+18
+00:00:37,314 --> 00:00:38,986
+"someone in the world is going to do
+
+19
+00:00:39,068 --> 00:00:39,323
+it."
+
+20
+00:00:39,683 --> 00:00:40,914
+So why build it?
+
+21
+00:00:41,343 --> 00:00:42,771
+His answer is personal.
+
+22
+00:00:43,038 --> 00:00:45,128
+His father died in 2007,
+
+23
+00:00:45,151 --> 00:00:46,417
+after years of illness
+
+24
+00:00:46,777 --> 00:00:48,913
+that included hepatitis C.
+
+25
+00:00:49,690 --> 00:00:52,187
+The treatments then had a cure rate of
+
+26
+00:00:52,256 --> 00:00:53,754
+something like 50%.
+
+27
+00:00:54,114 --> 00:00:55,368
+A few years later,
+
+28
+00:00:55,437 --> 00:00:58,874
+new drugs reached 95% to 98%.
+
+29
+00:00:59,547 --> 00:01:01,405
+"The pace of medical progress,
+
+30
+00:01:01,440 --> 00:01:03,309
+it really matters," he says.
+
+31
+00:01:03,669 --> 00:01:05,979
+Now he says his models are finally good
+
+32
+00:01:06,014 --> 00:01:06,815
+enough to help.
+
+33
+00:01:07,175 --> 00:01:09,590
+A team of 50 to 100 people uses
+
+34
+00:01:09,636 --> 00:01:11,250
+them to search human genomes.
+
+35
+00:01:11,819 --> 00:01:14,304
+He says Claude has cut some clinical trial
+
+36
+00:01:14,373 --> 00:01:16,324
+reports from months to a few days.
+
+37
+00:01:16,684 --> 00:01:19,249
+And he wants it to chase rare diseases
+
+38
+00:01:19,284 --> 00:01:21,060
+that only a few hundred people have,
+
+39
+00:01:21,490 --> 00:01:24,044
+which drug companies skip because you can't spread
+
+40
+00:01:24,067 --> 00:01:26,285
+the cost across 200 patients instead of a
+
+41
+00:01:26,331 --> 00:01:26,772
+million.
+
+42
+00:01:27,202 --> 00:01:28,154
+That's the dream.
+
+43
+00:01:28,514 --> 00:01:30,975
+Then 60 Minutes asked about the danger.

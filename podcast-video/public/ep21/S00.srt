@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:01,521
+"We don't know how they work."
+
+2
+00:00:01,950 --> 00:00:03,193
+That's Dario Amodei,
+
+3
+00:00:03,274 --> 00:00:04,807
+the CEO of Anthropic,
+
+4
+00:00:04,830 --> 00:00:06,490
+talking about his own AI models.
+
+5
+00:00:06,850 --> 00:00:09,300
+He just took Anthropic public in what Reuters
+
+6
+00:00:09,346 --> 00:00:11,262
+calls the largest IPO ever,
+
+7
+00:00:11,691 --> 00:00:15,047
+and TIME has named him its 2026 Person
+
+8
+00:00:15,093 --> 00:00:15,685
+of the Year.
+
+9
+00:00:16,045 --> 00:00:19,388
+In an 81-minute extended interview with 60 Minutes,
+
+10
+00:00:19,551 --> 00:00:22,059
+he was asked if Anthropic has models too
+
+11
+00:00:22,105 --> 00:00:23,173
+dangerous to release.
+
+12
+00:00:23,661 --> 00:00:25,495
+His answer: "No,
+
+13
+00:00:25,635 --> 00:00:26,145
+no."
+
+14
+00:00:26,819 --> 00:00:28,665
+Yet one day after he taped it,
+
+15
+00:00:28,897 --> 00:00:31,300
+his own company published a report saying its
+
+16
+00:00:31,335 --> 00:00:34,481
+safeguards might not catch an unreleased model,
+
+17
+00:00:34,679 --> 00:00:36,048
+called Model 7,
+
+18
+00:00:36,281 --> 00:00:37,581
+if it tried to go rogue.
+
+19
+00:00:38,069 --> 00:00:39,102
+So why him,
+
+20
+00:00:39,264 --> 00:00:40,901
+what does he actually believe,
+
+21
+00:00:41,064 --> 00:00:43,374
+and what does he want Washington to do?
+
+22
+00:00:43,862 --> 00:00:44,640
+And at the end,
+
+23
+00:00:44,663 --> 00:00:46,857
+the question he couldn't fully answer.

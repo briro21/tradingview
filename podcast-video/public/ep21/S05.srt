@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:01,324
+Not everyone buys it.
+
+2
+00:00:02,101 --> 00:00:03,553
+Douthat pushed back himself.
+
+3
+00:00:04,040 --> 00:00:06,478
+People say his message in California and what
+
+4
+00:00:06,502 --> 00:00:08,800
+his lobbyists say in Washington can be different.
+
+5
+00:00:09,230 --> 00:00:10,368
+Amodei's answer:
+
+6
+00:00:10,728 --> 00:00:13,386
+those California bills echo his essay.
+
+7
+00:00:13,874 --> 00:00:15,708
+Others say he's not careful enough.
+
+8
+00:00:16,486 --> 00:00:19,818
+One researcher resigned from Anthropic in September,
+
+9
+00:00:20,132 --> 00:00:23,023
+arguing no one should help build strong AI.
+
+10
+00:00:23,592 --> 00:00:26,065
+And Douthat cited a piece by Dean Ball,
+
+11
+00:00:26,262 --> 00:00:28,282
+called "The Silent Consensus":
+
+12
+00:00:28,770 --> 00:00:30,871
+the view that many in AI see some
+
+13
+00:00:30,941 --> 00:00:33,937
+handover of human decisions to machines as inevitable.
+
+14
+00:00:34,250 --> 00:00:36,282
+Our last video added two more critics.
+
+15
+00:00:36,711 --> 00:00:40,148
+Cathie Wood called Anthropic "a brilliant marketing company."
+
+16
+00:00:40,635 --> 00:00:43,515
+Ed Zitron mocked Amodei for promising to cure
+
+17
+00:00:43,561 --> 00:00:46,325
+biology while telling everyone to be scared.
+
+18
+00:00:46,754 --> 00:00:48,356
+Douthat's sharpest line:
+
+19
+00:00:48,844 --> 00:00:50,841
+this looks like a tragic hero,
+
+20
+00:00:51,201 --> 00:00:54,278
+someone who sets out to cure disease and
+
+21
+00:00:54,359 --> 00:00:55,833
+builds the thing he feared.
+
+22
+00:00:56,611 --> 00:00:57,958
+Amodei pushed back:
+
+23
+00:00:58,318 --> 00:01:01,116
+"this isn't about any one person."

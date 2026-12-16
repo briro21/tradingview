@@ -1,0 +1,183 @@
+1
+00:00:00,000 --> 00:00:03,053
+Part four. A speed limit for AI.
+
+2
+00:00:03,135 --> 00:00:04,017
+The real fear,
+
+3
+00:00:04,052 --> 00:00:07,396
+he explains, is recursive self-improvement:
+
+4
+00:00:07,825 --> 00:00:09,834
+AI that writes the code for the next
+
+5
+00:00:09,903 --> 00:00:10,472
+AI.
+
+6
+00:00:10,902 --> 00:00:11,970
+By his estimate,
+
+7
+00:00:11,993 --> 00:00:14,617
+two years ago it sped up Anthropic's work
+
+8
+00:00:14,687 --> 00:00:16,022
+by about 5%.
+
+9
+00:00:16,382 --> 00:00:17,276
+A year ago,
+
+10
+00:00:17,345 --> 00:00:19,366
+10%. Six months ago,
+
+11
+00:00:19,679 --> 00:00:21,397
+maybe 20 or 30%.
+
+12
+00:00:21,664 --> 00:00:23,185
+The faster a thing is,
+
+13
+00:00:23,232 --> 00:00:25,809
+he says, "the faster it makes the next
+
+14
+00:00:25,844 --> 00:00:28,224
+thing." So he wants a circuit breaker.
+
+15
+00:00:28,387 --> 00:00:30,023
+"We need a speed limit on it," he
+
+16
+00:00:30,093 --> 00:00:33,088
+says, so humans can follow what's happening.
+
+17
+00:00:33,448 --> 00:00:34,470
+Why not ban it?
+
+18
+00:00:34,899 --> 00:00:37,837
+Because that would ban writing code with AI,
+
+19
+00:00:37,999 --> 00:00:40,170
+and he doesn't want everyone going back to
+
+20
+00:00:40,240 --> 00:00:41,111
+punch cards.
+
+21
+00:00:41,540 --> 00:00:43,630
+His image: "we don't need to stop the
+
+22
+00:00:43,665 --> 00:00:44,141
+car."
+
+23
+00:00:44,710 --> 00:00:46,219
+Just keep it under the limit.
+
+24
+00:00:46,579 --> 00:00:47,995
+And if, at that speed,
+
+25
+00:00:48,019 --> 00:00:49,493
+it still looks unsafe,
+
+26
+00:00:49,853 --> 00:00:52,407
+"maybe we should stop the whole thing."
+
+27
+00:00:52,976 --> 00:00:55,740
+He says 2 new California bills already include
+
+28
+00:00:55,786 --> 00:00:56,924
+many of his ideas.
+
+29
+00:00:57,284 --> 00:00:59,281
+He also takes a shot at other tech
+
+30
+00:00:59,350 --> 00:01:00,070
+bosses.
+
+31
+00:01:00,743 --> 00:01:03,785
+Douthat named Jensen Huang and Mark Zuckerberg.
+
+32
+00:01:04,354 --> 00:01:07,315
+Amodei said "people like that" treat AI safety
+
+33
+00:01:07,396 --> 00:01:09,451
+as just an engineering problem:
+
+34
+00:01:09,881 --> 00:01:10,694
+find the bug,
+
+35
+00:01:10,740 --> 00:01:11,669
+fix the bug.
+
+36
+00:01:12,447 --> 00:01:15,152
+"I don't think they understand the nature of
+
+37
+00:01:15,198 --> 00:01:17,044
+these systems," he says.
+
+38
+00:01:17,404 --> 00:01:20,887
+To him, AI is closer to drug design.
+
+39
+00:01:21,561 --> 00:01:22,826
+And President Trump?
+
+40
+00:01:23,604 --> 00:01:25,485
+Amodei says he raised this at a White
+
+41
+00:01:25,508 --> 00:01:26,298
+House dinner.
+
+42
+00:01:26,727 --> 00:01:29,653
+He quotes the president saying superintelligence is going
+
+43
+00:01:29,688 --> 00:01:31,000
+to be really super,
+
+44
+00:01:31,313 --> 00:01:34,286
+and sometimes "a little too super."
+
+45
+00:01:34,854 --> 00:01:37,792
+Amodei's reading: that's the core idea,
+
+46
+00:01:37,838 --> 00:01:39,011
+in one line.
