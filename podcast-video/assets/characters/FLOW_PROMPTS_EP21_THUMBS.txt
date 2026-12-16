@@ -1,0 +1,28 @@
+EP21 thumbnail prompts for Google Flow (for comparison with thumbnails/ep21/A-C.png made in the repo).
+IMPORTANT (lesson from Ep20): ALWAYS add the named character image as an ingredient, otherwise Flow invents a different face. If the face does not match Dario, discard the image.
+No real logos (no TIME logo, no Anthropic logo). Keep text short: 2-5 words. If Flow misspells the text, generate WITHOUT text and we add the text in the repo.
+Promise rule: thumbnail words should appear in the first 15 s of the video. Safe words: HE FEARS HIS OWN AI / WE DON'T KNOW HOW THEY WORK / PERSON OF THE YEAR. (T2, T5, T6 are said later in the video: test only as B variants.)
+
+===== 1. thumb_T1_black_box.png | 16:9 | ingredient: dario_amodei_shocked.png (assets/characters/dario_amodei/shocked.png) =====
+Save the generated image with the exact file name: thumb_T1_black_box.png
+Use the uploaded character image as the person: keep exactly the same face, curly dark hair, black glasses, dark blazer and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D). The man on the left third of the frame, large, from mid-chest up, eyes wide and alarmed, looking at the viewer. On the right, a huge black cube cracking open with blinding yellow light and tangled glowing wires bursting out toward him. Big bold white and yellow text on the right top: "HE FEARS HIS OWN AI".
+
+===== 2. thumb_T2_speed_limit.png | 16:9 | ingredient: dario_amodei_stop.png (assets/characters/dario_amodei/stop.png) =====
+Save the generated image with the exact file name: thumb_T2_speed_limit.png
+Use the uploaded character image as the person: keep exactly the same face, curly dark hair, black glasses, dark blazer and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). The man in the left half, both palms up facing the viewer as if saying slow down, serious face. Behind him on the right, a glowing circuit highway rushing toward the viewer with motion blur and a giant round red-rimmed speed limit sign. Big bold text top right: "AI SPEED LIMIT?".
+
+===== 3. thumb_T3_quote.png | 16:9 | ingredient: dario_amodei_worried.png (assets/characters/dario_amodei/worried.png) =====
+Save the generated image with the exact file name: thumb_T3_quote.png
+Use the uploaded character image as the person: keep exactly the same face, curly dark hair, black glasses, dark blazer and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). The man on the left, worried, hands clasped. On the right, a dark server room with spinning red alarm lights and a cracked glass containment tube glowing orange. Big bold text on the right in three lines: "WE DON'T KNOW HOW THEY WORK", the last word in red.
+
+===== 4. thumb_T4_person_of_year.png | 16:9 | ingredient: dario_amodei_neutral.png (assets/characters/dario_amodei/neutral.png) =====
+Save the generated image with the exact file name: thumb_T4_person_of_year.png
+Use the uploaded character image as the person: keep exactly the same face, curly dark hair, black glasses, dark blazer and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). The man in the centre inside a thick red magazine-cover border (no magazine name, no logo), calm serious face, yellow light rays behind him. Big bold text at the top: "PERSON OF THE YEAR", and at the bottom in yellow: "WHO FEARS HIS OWN AI".
+
+===== 5. thumb_T5_model7.png | 16:9 | ingredient: dario_amodei_serious.png (assets/characters/dario_amodei/serious.png) =====
+Save the generated image with the exact file name: thumb_T5_model7.png
+Use the uploaded character image as the person: keep exactly the same face, curly dark hair, black glasses, dark blazer and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). The man on the left, serious, looking sideways at a tall glass containment cylinder on the right holding a glowing AI core with a thin crack in the glass, red warning light above. Big bold text top right: "MODEL 7" in huge yellow, under it in white: "TOO DANGEROUS?".
+
+===== 6. thumb_T6_hero_or_salesman.png | 16:9 | ingredient: dario_amodei_neutral.png + optional theatre masks =====
+Save the generated image with the exact file name: thumb_T6_hero_or_salesman.png
+Use the uploaded character image as the person: keep exactly the same face, curly dark hair, black glasses, dark blazer and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D). The man in the centre, neutral face, split lighting: the left half of the background warm golden with a heroic sunrise, the right half dark with stage spotlights like a product launch. A smiling and a sad theatre mask floating beside him. Big bold text: "HERO" on the left in yellow, "OR SALESMAN?" on the right in white.

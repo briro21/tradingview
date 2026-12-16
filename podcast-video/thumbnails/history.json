@@ -8,5 +8,11 @@
   "ep": "ep20",
   "A": "CloseUp",
   "B": "Versus"
+ },
+ {
+  "ep": "ep21",
+  "A": "CloseUp",
+  "B": "Quote",
+  "C": "Frame"
  }
 ]
