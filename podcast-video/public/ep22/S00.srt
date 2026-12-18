@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:02,566
+"Regretfully, I do believe that computers are being
+
+2
+00:00:02,659 --> 00:00:04,122
+smuggled with our chips in it."
+
+3
+00:00:04,609 --> 00:00:06,072
+That's Jensen Huang,
+
+4
+00:00:06,142 --> 00:00:09,021
+under oath, before the Senate Banking Committee,
+
+5
+00:00:09,334 --> 00:00:12,063
+which is investigating Nvidia's chip exports,
+
+6
+00:00:12,132 --> 00:00:13,293
+on December 3.
+
+7
+00:00:13,967 --> 00:00:15,163
+Just days earlier,
+
+8
+00:00:15,395 --> 00:00:17,369
+he had gotten his job back as CEO
+
+9
+00:00:17,415 --> 00:00:19,784
+of Nvidia after 11 days out.
+
+10
+00:00:20,352 --> 00:00:22,106
+In our last video on him,
+
+11
+00:00:22,268 --> 00:00:24,323
+his biographer explained why the board took him
+
+12
+00:00:24,358 --> 00:00:24,845
+back.
+
+13
+00:00:25,333 --> 00:00:27,643
+This time, the senators wanted answers.
+
+14
+00:00:28,003 --> 00:00:30,105
+Over a hearing of more than 3 hours,
+
+15
+00:00:30,337 --> 00:00:32,647
+he told them the president called him twice
+
+16
+00:00:32,682 --> 00:00:33,634
+about his job.
+
+17
+00:00:34,203 --> 00:00:36,711
+He said he never volunteered his relationship with
+
+18
+00:00:36,746 --> 00:00:39,834
+a Megaspeed executive to Nvidia's board.
+
+19
+00:00:40,194 --> 00:00:42,887
+And he said he still doesn't believe Megaspeed
+
+20
+00:00:42,969 --> 00:00:44,594
+diverted chips to China.
+
+21
+00:00:45,267 --> 00:00:46,208
+Two weeks later,
+
+22
+00:00:46,278 --> 00:00:48,240
+the Commerce Secretary said it did.
+
+23
+00:00:48,727 --> 00:00:50,086
+So what did he admit,
+
+24
+00:00:50,399 --> 00:00:51,734
+what did he deny,
+
+25
+00:00:51,897 --> 00:00:53,545
+and what could happen next?

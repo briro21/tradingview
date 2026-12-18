@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:01,033
+Two weeks later.
+
+2
+00:00:01,103 --> 00:00:02,508
+On December 17,
+
+3
+00:00:02,543 --> 00:00:04,261
+Commerce Secretary Howard Lutnick
+
+4
+00:00:04,621 --> 00:00:05,805
+sat in the same chair.
+
+5
+00:00:06,293 --> 00:00:07,686
+Remember, Huang had said:
+
+6
+00:00:08,046 --> 00:00:10,704
+"I do not believe Megaspeed diverted chips to
+
+7
+00:00:10,774 --> 00:00:11,389
+China."
+
+8
+00:00:11,749 --> 00:00:14,779
+Lutnick's version: "They diverted some chips to China
+
+9
+00:00:14,919 --> 00:00:16,045
+and we're indicting them."
+
+10
+00:00:16,533 --> 00:00:17,984
+According to Chairman Scott,
+
+11
+00:00:18,182 --> 00:00:22,082
+the Justice Department has indicted three individuals over
+
+12
+00:00:22,164 --> 00:00:24,985
+alleged access to restricted technology.
+
+13
+00:00:25,415 --> 00:00:26,703
+And Lutnick went further:
+
+14
+00:00:27,063 --> 00:00:29,223
+"I think Alice Huang is going to be
+
+15
+00:00:29,257 --> 00:00:29,931
+indicted."
+
+16
+00:00:30,418 --> 00:00:32,230
+She has not been charged as of his
+
+17
+00:00:32,300 --> 00:00:35,341
+testimony, and as Scott himself said,
+
+18
+00:00:35,574 --> 00:00:37,756
+an indictment is not a conviction.
+
+19
+00:00:38,430 --> 00:00:40,717
+Lutnick also defended his department:
+
+20
+00:00:41,077 --> 00:00:43,701
+"It was BIS that found Megaspeed."
+
+21
+00:00:44,060 --> 00:00:47,509
+BIS is the Commerce Department's export enforcement arm,
+
+22
+00:00:47,776 --> 00:00:48,983
+with, he says,
+
+23
+00:00:49,216 --> 00:00:51,445
+290 law enforcement agents.
+
+24
+00:00:51,805 --> 00:00:53,836
+So the two stories now clash.
+
+25
+00:00:54,196 --> 00:00:57,308
+Huang says Nvidia didn't believe its customer was
+
+26
+00:00:57,377 --> 00:00:58,480
+diverting chips.
+
+27
+00:00:58,910 --> 00:01:01,905
+The Commerce Secretary says that customer did.

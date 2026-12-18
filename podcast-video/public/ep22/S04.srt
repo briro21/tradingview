@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:00,720
+Part four.
+
+2
+00:00:01,498 --> 00:00:02,136
+The board.
+
+3
+00:00:02,566 --> 00:00:03,471
+Third admission:
+
+4
+00:00:03,901 --> 00:00:05,294
+the board was kept in the dark.
+
+5
+00:00:05,782 --> 00:00:07,976
+"I did not volunteer my affairs to the
+
+6
+00:00:07,999 --> 00:00:09,799
+board of directors or the company."
+
+7
+00:00:10,286 --> 00:00:11,308
+Did the board ask?
+
+8
+00:00:11,540 --> 00:00:13,816
+"The board did not ask me directly until
+
+9
+00:00:13,897 --> 00:00:14,512
+recently."
+
+10
+00:00:14,942 --> 00:00:16,208
+Then came succession.
+
+11
+00:00:16,521 --> 00:00:19,470
+Huang runs Nvidia with about 60 direct reports
+
+12
+00:00:19,517 --> 00:00:20,527
+and no named heir.
+
+13
+00:00:20,887 --> 00:00:23,708
+His reason: "if I would've assigned an heir
+
+14
+00:00:23,754 --> 00:00:25,252
+apparent 10 years ago,
+
+15
+00:00:25,519 --> 00:00:28,572
+it would be precisely the wrong person today."
+
+16
+00:00:29,246 --> 00:00:31,603
+Republican Senator Bill Hagerty's verdict:
+
+17
+00:00:31,963 --> 00:00:33,646
+"I would give the board of directors of
+
+18
+00:00:33,739 --> 00:00:35,875
+Nvidia an F on corporate governance."
+
+19
+00:00:36,444 --> 00:00:40,531
+Another senator suggested subpoenaing the board members themselves.
+
+20
+00:00:41,018 --> 00:00:42,504
+Scott Galloway, on Pivot,
+
+21
+00:00:42,702 --> 00:00:44,722
+says Huang broke the first rule of crisis
+
+22
+00:00:44,803 --> 00:00:45,384
+management:
+
+23
+00:00:46,162 --> 00:00:47,683
+you acknowledge the problem.
+
+24
+00:00:48,042 --> 00:00:48,983
+His view:
+
+25
+00:00:49,343 --> 00:00:52,698
+if Huang had taken responsibility and stepped aside,
+
+26
+00:00:53,058 --> 00:00:54,892
+"America loves to forgive."
+
+27
+00:00:55,380 --> 00:00:57,330
+Instead, Galloway says,
+
+28
+00:00:57,597 --> 00:01:00,988
+he seemed "so over lawyered," and kept saying
+
+29
+00:01:01,069 --> 00:01:01,974
+"I believe."
+
+30
+00:01:02,462 --> 00:01:04,621
+And his own lawyer may not help.
+
+31
+00:01:05,109 --> 00:01:07,953
+According to Republican Congressman Brian Mast,
+
+32
+00:01:08,034 --> 00:01:09,288
+as Pivot reported,
+
+33
+00:01:09,555 --> 00:01:11,901
+Nvidia's general counsel Tim Teter
+
+34
+00:01:12,260 --> 00:01:15,267
+contradicted Huang in his closed-door testimony.
+
+35
+00:01:15,755 --> 00:01:19,134
+Nvidia says Teter's testimony builds on Huang's.

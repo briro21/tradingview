@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:02,067
+Part one. How we got here.
+
+2
+00:00:03,123 --> 00:00:06,235
+Quick recap. Nvidia sells the chips that power
+
+3
+00:00:06,327 --> 00:00:07,314
+much of AI.
+
+4
+00:00:07,628 --> 00:00:10,008
+Some of its most advanced chips can't legally
+
+5
+00:00:10,054 --> 00:00:10,832
+go to China.
+
+6
+00:00:11,192 --> 00:00:13,444
+In November, Huang stepped down after what he
+
+7
+00:00:13,514 --> 00:00:15,894
+called a code of conduct violation,
+
+8
+00:00:16,463 --> 00:00:19,133
+linked to his relationship with Alice Huang,
+
+9
+00:00:19,446 --> 00:00:21,629
+a former executive at Megaspeed,
+
+10
+00:00:21,710 --> 00:00:22,918
+a Singapore customer.
+
+11
+00:00:23,696 --> 00:00:26,946
+Senator Elizabeth Warren calls her a suspected Chinese
+
+12
+00:00:26,970 --> 00:00:27,643
+spy.
+
+13
+00:00:28,421 --> 00:00:31,393
+Under oath, Huang answered the accusation:
+
+14
+00:00:31,660 --> 00:00:33,900
+"I did not believe she was a spy."
+
+15
+00:00:34,469 --> 00:00:35,479
+Eleven days later,
+
+16
+00:00:35,502 --> 00:00:36,629
+the board brought him back.
+
+17
+00:00:36,989 --> 00:00:39,601
+Under oath, he insisted he jumped first:
+
+18
+00:00:39,868 --> 00:00:41,900
+"The board did not ask me to leave."
+
+19
+00:00:42,387 --> 00:00:44,303
+He also apologized to his family and his
+
+20
+00:00:44,373 --> 00:00:44,942
+company:
+
+21
+00:00:45,429 --> 00:00:48,517
+"I take full responsibility for these mistakes and
+
+22
+00:00:48,599 --> 00:00:49,887
+I'm deeply sorry."
+
+23
+00:00:50,665 --> 00:00:52,558
+The chairman, Republican Tim Scott,
+
+24
+00:00:52,581 --> 00:00:53,336
+set the tone:
+
+25
+00:00:53,765 --> 00:00:55,738
+"I don't care how rich you are or
+
+26
+00:00:55,820 --> 00:00:58,420
+how indispensable you or others think you are."
+
+27
+00:00:58,989 --> 00:01:01,253
+If you want the AI money story explained
+
+28
+00:01:01,288 --> 00:01:02,960
+every week, subscribe.
+
+29
+00:01:03,320 --> 00:01:04,133
+It's free.
+
+30
+00:01:04,620 --> 00:01:06,594
+Now, the three things he admitted.
