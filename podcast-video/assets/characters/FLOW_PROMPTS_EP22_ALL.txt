@@ -1,0 +1,335 @@
+EP22 Google Flow prompts: 'Jensen Huang Under Oath' (sequel to Ep14: Senate hearing Dec 3, Lutnick hearing Dec 17, Pivot). Each prompt starts with the exact file name to save.
+Characters 1:1: for Jensen Huang and Scott Galloway upload their neutral.png from the repo as ingredient. For every new person make <name>_neutral first with a public photo as ingredient, then use it as ingredient for each expression (check the face matches). If unsure it is the right person, skip.
+Background colours identify people: Warren = lilac pink, Tim Scott = sky blue, Warner = sand, Hagerty = mint grey, Lutnick = apricot, Kara Swisher = steel blue-grey.
+Already in the repo: Jensen Huang (neutral, confident, smug, worried), Scott Galloway (neutral, confident, angry), Donald Trump.
+Never show anyone doing an alleged act. Scenes 16:9, no ingredient, no people. thumb_bg_* = thumbnail backgrounds WITHOUT people. Props 1:1 on plain light grey.
+
+Total: 82 images (31 characters, 36 scenes, 3 thumbnail backgrounds, 12 props).
+
+===== 1. jensen_huang_serious.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_serious.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: serious and tense, lips pressed, looking straight at the viewer, under pressure. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 2. jensen_huang_sweating.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_sweating.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: nervous under questioning, a few small sweat drops on the forehead, a tight forced smile. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 3. jensen_huang_explaining.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_explaining.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: explaining carefully, one open palm held forward at chest height, mouth slightly open. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 4. jensen_huang_sad.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_sad.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: remorseful, eyes lowered, head slightly bowed, mouth closed, apologetic. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 5. jensen_huang_pushing_back.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_pushing_back.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: politely disagreeing, one hand raised palm out, a firm calm face. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 6. jensen_huang_thoughtful.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_thoughtful.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: thoughtful, looking slightly upward, one hand touching his chin. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 7. jensen_huang_oath.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_oath.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: right hand raised at shoulder height as if taking an oath, serious face, looking straight ahead. (for the THUMBNAIL) Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 8. jensen_huang_shocked.png | 1:1 | ingredient: jensen_huang_neutral.png (upload assets/characters/jensen_huang/neutral.png from the repo) =====
+Save the generated image with the exact file name: jensen_huang_shocked.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: very surprised and alarmed, eyes wide, mouth slightly open. Strong emotion, still a respectful likeness, not grotesque. (for the THUMBNAIL) Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 9. elizabeth_warren_neutral.png | 1:1 | ingredient: a public photo of Elizabeth Warren. If unsure it is the right person, skip =====
+Save the generated image with the exact file name: elizabeth_warren_neutral.png
+Flat cut-paper collage illustration of the woman in the reference image (Elizabeth Warren, US Senator from Massachusetts), keeping her face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale lilac pink (#EAD7E8) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 10. elizabeth_warren_angry.png | 1:1 | ingredient: elizabeth_warren_neutral.png =====
+Save the generated image with the exact file name: elizabeth_warren_angry.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: stern and angry, eyebrows lowered, pointing one finger forward, mouth open mid-question. Respectful, not a caricature. Plain flat pale lilac pink (#EAD7E8) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 11. elizabeth_warren_skeptical.png | 1:1 | ingredient: elizabeth_warren_neutral.png =====
+Save the generated image with the exact file name: elizabeth_warren_skeptical.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: skeptical, one eyebrow raised, lips pressed, head tilted. Respectful, not a caricature. Plain flat pale lilac pink (#EAD7E8) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 12. elizabeth_warren_pushing_back.png | 1:1 | ingredient: elizabeth_warren_neutral.png =====
+Save the generated image with the exact file name: elizabeth_warren_pushing_back.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: pressing a tough question, leaning in, one hand open toward the viewer. Respectful, not a caricature. Plain flat pale lilac pink (#EAD7E8) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 13. tim_scott_neutral.png | 1:1 | ingredient: a public photo of Tim Scott. If unsure it is the right person, skip =====
+Save the generated image with the exact file name: tim_scott_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Tim Scott, US Senator from South Carolina, chairman of the Senate Banking Committee), keeping his face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale sky blue (#D3E3F2) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 14. tim_scott_serious.png | 1:1 | ingredient: tim_scott_neutral.png =====
+Save the generated image with the exact file name: tim_scott_serious.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: serious and firm, eyebrows slightly lowered, looking straight at the viewer. Respectful, not a caricature. Plain flat pale sky blue (#D3E3F2) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 15. tim_scott_warning.png | 1:1 | ingredient: tim_scott_neutral.png =====
+Save the generated image with the exact file name: tim_scott_warning.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: stern warning, one index finger raised beside the face. Respectful, not a caricature. Plain flat pale sky blue (#D3E3F2) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 16. mark_warner_neutral.png | 1:1 | ingredient: a public photo of Mark Warner. If unsure it is the right person, skip =====
+Save the generated image with the exact file name: mark_warner_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Mark Warner, US Senator from Virginia), keeping his face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale sand (#EDE4D3) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 17. mark_warner_skeptical.png | 1:1 | ingredient: mark_warner_neutral.png =====
+Save the generated image with the exact file name: mark_warner_skeptical.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: skeptical, one eyebrow raised, a doubtful half smile. Respectful, not a caricature. Plain flat pale sand (#EDE4D3) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 18. mark_warner_curious.png | 1:1 | ingredient: mark_warner_neutral.png =====
+Save the generated image with the exact file name: mark_warner_curious.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: asking a pointed question, head tilted, one hand open. Respectful, not a caricature. Plain flat pale sand (#EDE4D3) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 19. bill_hagerty_neutral.png | 1:1 | ingredient: a public photo of Bill Hagerty. If unsure it is the right person, skip =====
+Save the generated image with the exact file name: bill_hagerty_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Bill Hagerty, US Senator from Tennessee), keeping his face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale mint grey (#DCE6E0) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 20. bill_hagerty_serious.png | 1:1 | ingredient: bill_hagerty_neutral.png =====
+Save the generated image with the exact file name: bill_hagerty_serious.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: serious and disapproving, lips pressed, slight frown. Respectful, not a caricature. Plain flat pale mint grey (#DCE6E0) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 21. howard_lutnick_neutral.png | 1:1 | ingredient: a public photo of Howard Lutnick. If unsure it is the right person, skip =====
+Save the generated image with the exact file name: howard_lutnick_neutral.png
+Flat cut-paper collage illustration of the man in the reference image (Howard Lutnick, US Secretary of Commerce), keeping his face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale apricot (#F6E2CF) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 22. howard_lutnick_confident.png | 1:1 | ingredient: howard_lutnick_neutral.png =====
+Save the generated image with the exact file name: howard_lutnick_confident.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: confident, a broad assured smile, chin raised. Respectful, not a caricature. Plain flat pale apricot (#F6E2CF) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 23. howard_lutnick_explaining.png | 1:1 | ingredient: howard_lutnick_neutral.png =====
+Save the generated image with the exact file name: howard_lutnick_explaining.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: explaining forcefully, one hand chopping the air, mouth open. Respectful, not a caricature. Plain flat pale apricot (#F6E2CF) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 24. howard_lutnick_smug.png | 1:1 | ingredient: howard_lutnick_neutral.png =====
+Save the generated image with the exact file name: howard_lutnick_smug.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: pleased with himself, a small smug smile, arms crossed. Respectful, not a caricature. Plain flat pale apricot (#F6E2CF) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 25. kara_swisher_neutral.png | 1:1 | ingredient: a public photo of Kara Swisher. If unsure it is the right person, skip =====
+Save the generated image with the exact file name: kara_swisher_neutral.png
+Flat cut-paper collage illustration of the woman in the reference image (Kara Swisher, American tech journalist and podcast host of Pivot, usually wearing dark aviator sunglasses), keeping her face, hairstyle, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale steel blue-grey (#DADFE8) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.
+
+===== 26. kara_swisher_laughing.png | 1:1 | ingredient: kara_swisher_neutral.png =====
+Save the generated image with the exact file name: kara_swisher_laughing.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: laughing out loud, mouth open, head tilted back slightly. Respectful, not a caricature. Plain flat pale steel blue-grey (#DADFE8) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 27. kara_swisher_angry.png | 1:1 | ingredient: kara_swisher_neutral.png =====
+Save the generated image with the exact file name: kara_swisher_angry.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: exasperated and fired up, both hands raised, mouth open. Respectful, not a caricature. Plain flat pale steel blue-grey (#DADFE8) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 28. kara_swisher_skeptical.png | 1:1 | ingredient: kara_swisher_neutral.png =====
+Save the generated image with the exact file name: kara_swisher_skeptical.png
+The same cut-paper collage character as the reference image: same woman, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: unimpressed, one eyebrow raised above her sunglasses, lips pressed. Respectful, not a caricature. Plain flat pale steel blue-grey (#DADFE8) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 29. scott_galloway_explaining.png | 1:1 | ingredient: scott_galloway_neutral.png (upload assets/characters/scott_galloway/neutral.png from the repo) =====
+Save the generated image with the exact file name: scott_galloway_explaining.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: explaining a point patiently, one open palm held forward, mouth slightly open. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 30. scott_galloway_laughing.png | 1:1 | ingredient: scott_galloway_neutral.png (upload assets/characters/scott_galloway/neutral.png from the repo) =====
+Save the generated image with the exact file name: scott_galloway_laughing.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: laughing out loud, eyes crinkled, mouth open. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 31. scott_galloway_warning.png | 1:1 | ingredient: scott_galloway_neutral.png (upload assets/characters/scott_galloway/neutral.png from the repo) =====
+Save the generated image with the exact file name: scott_galloway_warning.png
+The same cut-paper collage character as the reference image: same man, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: stern warning, one index finger raised beside the face. Respectful, not a caricature. Plain flat the same plain background colour as the reference background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.
+
+===== 32. scene_witness_table.png | 16:9 | Hook: under oath at the Senate =====
+Save the generated image with the exact file name: scene_witness_table.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A Senate hearing room seen from behind the senators' raised curved dais: a single witness table below with one microphone, a glass of water and an empty chair, bright TV lights. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 33. scene_smuggled_crates.png | 16:9 | Chips being smuggled =====
+Save the generated image with the exact file name: scene_smuggled_crates.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A dark night port: a wooden shipping crate cracked open on a dock, glowing computer chips spilling out, a cargo ship in the fog behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 34. scene_eleven_day_door.png | 16:9 | Back after 11 days =====
+Save the generated image with the exact file name: scene_eleven_day_door.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A revolving glass door of a futuristic headquarters at night, a calendar with torn-off pages swirling through it. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 35. scene_two_stories_clash.png | 16:9 | Two testimonies clash =====
+Save the generated image with the exact file name: scene_two_stories_clash.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: Two identical wooden witness microphones facing each other across a dark table, a jagged yellow lightning crack between them. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 36. scene_nvidia_hq_night.png | 16:9 | How we got here =====
+Save the generated image with the exact file name: scene_nvidia_hq_night.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A futuristic triangular-glass tech headquarters at night, glowing green-yellow windows, mirrored in a calm pond (no logo). Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 37. scene_export_wall.png | 16:9 | Some chips can't go to China =====
+Save the generated image with the exact file name: scene_export_wall.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A tall barrier wall with a locked gate across a road, a pallet of glowing chip boxes stopped in front of it, a dark distant city beyond. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 38. scene_singapore_warehouse.png | 16:9 | Megaspeed, a Singapore customer =====
+Save the generated image with the exact file name: scene_singapore_warehouse.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A warehouse at night with a Singapore-style skyline beyond the open door, stacks of sealed boxes, some boxes never opened, a forklift. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 39. scene_apology_podium.png | 16:9 | I'm deeply sorry =====
+Save the generated image with the exact file name: scene_apology_podium.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A single wooden podium under one spotlight in a dark room, a crumpled paper on the floor, a glass of water. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 40. scene_chairman_gavel.png | 16:9 | I don't care how rich you are =====
+Save the generated image with the exact file name: scene_chairman_gavel.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A wooden gavel striking its block on a senate dais, a nameplate with no text, dramatic light from above. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 41. scene_supply_chain_leak.png | 16:9 | Along the path, there are sources of leakages =====
+Save the generated image with the exact file name: scene_supply_chain_leak.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A long pipeline running from a chip factory to a computer assembly plant to a data center, with small cracks along the pipe where glowing chips drip out into the dark. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 42. scene_front_page_stack.png | 16:9 | Front page stories about your own business =====
+Save the generated image with the exact file name: scene_front_page_stack.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A desk with a tall stack of newspapers, the top one showing a large photo of computer chips and a shipping crate (no readable text), a coffee cup. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 43. scene_counting_chips.png | 16:9 | Studied all the deployments =====
+Save the generated image with the exact file name: scene_counting_chips.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A long accountant's ledger and an abacus beside rows of GPU boxes, a magnifying glass, some rows trailing off into darkness uncounted. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 44. scene_megaspeed_billions.png | 16:9 | $13.3 billion in contracts =====
+Save the generated image with the exact file name: scene_megaspeed_billions.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A huge mountain of sealed chip boxes and gold coins in a dark warehouse, a tiny ladder leaning against it. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 45. scene_compliance_room.png | 16:9 | New compliance officer and fleet intelligence =====
+Save the generated image with the exact file name: scene_compliance_room.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A new office with a radar screen showing dots over a world map, three new empty chairs and a fresh ID badge on the desk. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 46. scene_h20_scrapped.png | 16:9 | H20 work in progress scrapped =====
+Save the generated image with the exact file name: scene_h20_scrapped.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A factory line where half-made chips fall off the end of a conveyor into a big scrap bin, a wall calendar with nine pages hanging. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 47. scene_american_stack_globe.png | 16:9 | World's AI on American technology =====
+Save the generated image with the exact file name: scene_american_stack_globe.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A globe wrapped in glowing circuit lines spreading from one continent, small data centers sprouting along the lines. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 48. scene_ringing_phone.png | 16:9 | The president called him twice =====
+Save the generated image with the exact file name: scene_ringing_phone.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A vintage desk telephone ringing on a polished desk, a window behind showing a white columned building at night. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 49. scene_two_phones.png | 16:9 | Two calls from the president, one from the vice president =====
+Save the generated image with the exact file name: scene_two_phones.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: Two ringing telephones on one desk and a third smaller phone beside them, cords tangling together. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 50. scene_sealed_assurance.png | 16:9 | Assurances to the board =====
+Save the generated image with the exact file name: scene_sealed_assurance.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A sealed envelope with a gold wax seal slid across a long boardroom table toward empty chairs. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 51. scene_clean_bill.png | 16:9 | A clean bill of health before the investigation ends =====
+Save the generated image with the exact file name: scene_clean_bill.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A doctor's clipboard with a big green check mark lying on top of an open, unfinished investigation file with papers sticking out. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 52. scene_conflict_briefcase.png | 16:9 | Owning Nvidia stock: appearance of conflicts =====
+Save the generated image with the exact file name: scene_conflict_briefcase.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A stock certificate peeking out of a briefcase next to a government podium, a thin red thread tying them together. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 53. scene_gold_ballroom.png | 16:9 | $25 million for the ballroom =====
+Save the generated image with the exact file name: scene_gold_ballroom.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A grand gold-encrusted ballroom under construction with scaffolding, chandeliers, and a large donation box full of coins. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 54. scene_dark_boardroom.png | 16:9 | The board kept in the dark =====
+Save the generated image with the exact file name: scene_dark_boardroom.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A dark boardroom with a long table, one chair at the head lit by a narrow beam, all other chairs in shadow, an unopened envelope on the table. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 55. scene_sixty_strings.png | 16:9 | 60 direct reports =====
+Save the generated image with the exact file name: scene_sixty_strings.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: One central desk with sixty thin strings running out to sixty tiny desks arranged in a big circle, like a spider web. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 56. scene_empty_heir_chair.png | 16:9 | No heir apparent =====
+Save the generated image with the exact file name: scene_empty_heir_chair.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A tall CEO chair beside a smaller empty chair under a spotlight, a crown resting on the big chair only. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 57. scene_failing_grade.png | 16:9 | An F on corporate governance =====
+Save the generated image with the exact file name: scene_failing_grade.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A school report card with a big red failing stamp (no letters) on a boardroom table, a red pen beside it. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 58. scene_crisis_playbook.png | 16:9 | First rule of crisis management =====
+Save the generated image with the exact file name: scene_crisis_playbook.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: An open playbook on a lectern with simple step diagrams, a microphone and a white flag folded beside it. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 59. scene_lawyer_wall.png | 16:9 | So over lawyered =====
+Save the generated image with the exact file name: scene_lawyer_wall.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A podium surrounded by a tall wall of stacked legal binders and briefcases, only a small gap to speak through. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 60. scene_closed_door.png | 16:9 | Closed-door testimony contradicts him =====
+Save the generated image with the exact file name: scene_closed_door.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A heavy closed wooden door with light leaking from the gap underneath, a small brass plate (no text), a hallway in shadow. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 61. scene_same_chair_later.png | 16:9 | Two weeks later, the same chair =====
+Save the generated image with the exact file name: scene_same_chair_later.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: The same senate witness table and microphone, with a desk calendar showing two weeks of pages torn off. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 62. scene_indictment_files.png | 16:9 | Indictments =====
+Save the generated image with the exact file name: scene_indictment_files.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: Three thick legal folders with red ribbons and official seals stacked under a gavel, a dark courthouse window behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 63. scene_bis_enforcement.png | 16:9 | BIS found Megaspeed =====
+Save the generated image with the exact file name: scene_bis_enforcement.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A port at night seen from above with shipping containers, a giant magnifying glass with a searchlight beam over one container that glows. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 64. scene_clearance_badge.png | 16:9 | Security clearance could be revoked =====
+Save the generated image with the exact file name: scene_clearance_badge.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents, with a muted red (#E5484D) warning accent. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: A government security ID badge on a lanyard (no text, no photo), a pair of scissors about to cut the lanyard. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 65. scene_subpoena_envelope.png | 16:9 | Subpoena the board =====
+Save the generated image with the exact file name: scene_subpoena_envelope.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: An official envelope with a big seal flying toward a glass corporate headquarters at night. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 66. scene_successor_spotlight.png | 16:9 | Will Nvidia name a successor? =====
+Save the generated image with the exact file name: scene_successor_spotlight.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: An empty leather CEO chair alone on a stage under a spotlight, a row of smaller chairs in the shadows behind. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.
+
+===== 67. scene_jury_vote.png | 16:9 | Should the board have taken him back? =====
+Save the generated image with the exact file name: scene_jury_vote.png
+Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no flags with text, no people. 16:9, high resolution. Scene: Two big ballot boxes on a stage, one with a check symbol, one with a cross symbol, paper ballots scattered. Keep the centre of the frame calm and dark (empty space for large text); put the main subject low in the frame and along the edges.
+
+===== 68. thumb_bg_hearing_red.png | 16:9 | THUMBNAIL background: hearing room =====
+Save the generated image with the exact file name: thumb_bg_hearing_red.png
+THUMBNAIL background only. Flat cut-paper collage illustration with thin white outlines and paper grain, very high contrast, bold and simple, readable at small size. Deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). No text, no letters, no numbers, no logos, NO PEOPLE and no faces (a character is added later). 16:9, high resolution. Scene: a Senate hearing dais seen from the witness seat, glowing red, dramatic spotlights pointing down at an empty witness microphone in the bottom right. Leave the left 45% dark and empty.
+
+===== 69. thumb_bg_smuggled_chips.png | 16:9 | THUMBNAIL background: smuggled chips =====
+Save the generated image with the exact file name: thumb_bg_smuggled_chips.png
+THUMBNAIL background only. Flat cut-paper collage illustration with thin white outlines and paper grain, very high contrast, bold and simple, readable at small size. Deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). No text, no letters, no numbers, no logos, NO PEOPLE and no faces (a character is added later). 16:9, high resolution. Scene: a cracked shipping crate on the right with blinding glowing chips spilling out, red alarm light from above. Leave the left 45% dark and empty.
+
+===== 70. thumb_bg_split_clash.png | 16:9 | THUMBNAIL background: split clash =====
+Save the generated image with the exact file name: thumb_bg_split_clash.png
+THUMBNAIL background only. Flat cut-paper collage illustration with thin white outlines and paper grain, very high contrast, bold and simple, readable at small size. Deep navy (#101A2E) with bright yellow (#FFC83D), red (#E5484D). No text, no letters, no numbers, no logos, NO PEOPLE and no faces (a character is added later). 16:9, high resolution. Scene: a split background: left half deep red, right half deep navy, a jagged white lightning tear down the middle, small chips flying from the tear.
+
+===== 71. prop_gavel.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_gavel.png
+One single object: a wooden judge's gavel and its round block. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 72. prop_vintage_phone.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_vintage_phone.png
+One single object: a vintage desk telephone with a curly cord, ringing. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 73. prop_chip_crate.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_chip_crate.png
+One single object: a small wooden crate with glowing computer chips inside. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 74. prop_report_card_red.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_report_card_red.png
+One single object: a school report card with a big red stamp (no letters). Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours, with red (#E5484D). Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 75. prop_id_badge.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_id_badge.png
+One single object: a government ID badge on a lanyard, no text, no photo. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 76. prop_scissors.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_scissors.png
+One single object: an open pair of scissors. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 77. prop_subpoena_envelope.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_subpoena_envelope.png
+One single object: an official envelope with a big wax seal. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 78. prop_legal_folder.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_legal_folder.png
+One single object: a thick legal folder tied with a red ribbon. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours, with red (#E5484D). Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 79. prop_crown.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_crown.png
+One single object: a small golden crown. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 80. prop_briefcase.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_briefcase.png
+One single object: a black leather briefcase. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 81. prop_calendar_11.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_calendar_11.png
+One single object: a desk calendar with torn pages flying off. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.
+
+===== 82. prop_radar_screen.png | 1:1 | prop =====
+Save the generated image with the exact file name: prop_radar_screen.png
+One single object: a round radar screen with glowing dots. Flat cut-paper collage style, thin white outline, soft drop shadow, subtle paper grain, navy and yellow (#FFC83D) colours. Centred, filling about 70% of the frame, on a plain flat light grey (#E6E6E6) background, completely empty: no text, no numbers, no logos, no other objects. Square image, high resolution, crisp edges.

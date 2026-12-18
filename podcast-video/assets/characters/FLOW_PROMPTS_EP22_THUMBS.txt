@@ -1,0 +1,19 @@
+EP22 thumbnail prompts for Google Flow (for comparison with the thumbnails made in the repo).
+ALWAYS add the named character image as an ingredient, otherwise Flow invents a different face. No real logos. If Flow misspells the text, generate WITHOUT text and we add it in the repo.
+Promise rule: words like UNDER OATH / ADMITTED / SMUGGLED / 11 DAYS are said in the first 15 s of the video.
+
+===== 1. thumb_T1_under_oath.png | 16:9 | ingredient: jensen_huang_oath.png (or jensen_huang/neutral.png) =====
+Save the generated image with the exact file name: thumb_T1_under_oath.png
+Use the uploaded character image as the person: keep exactly the same face, short black-and-grey hair, black leather jacket and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. The man on the left third, large, right hand raised as if taking an oath, serious face. Behind him a Senate hearing dais glowing red with spotlights. Big bold text top right: "UNDER OATH" in yellow, under it in white: "WHAT HE ADMITTED".
+
+===== 2. thumb_T2_smuggled.png | 16:9 | ingredient: jensen_huang_worried.png =====
+Save the generated image with the exact file name: thumb_T2_smuggled.png
+Use the uploaded character image as the person: keep exactly the same face, short black-and-grey hair, black leather jacket and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. The man on the left, worried, looking sideways at a cracked shipping crate on the right with glowing chips spilling out, red alarm light. Big bold text top right: "\"CHIPS ARE BEING SMUGGLED\"".
+
+===== 3. thumb_T3_two_stories.png | 16:9 | ingredient: jensen_huang_serious.png + howard_lutnick_confident.png =====
+Save the generated image with the exact file name: thumb_T3_two_stories.png
+Use the uploaded character image as the person: keep exactly the same face, short black-and-grey hair, black leather jacket and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. Split screen with a jagged white lightning tear: the first man on the left (red side), the second man on the right (navy side). Big bold text at the top: "TWO STORIES" in yellow.
+
+===== 4. thumb_T4_eleven_days_later.png | 16:9 | ingredient: jensen_huang_shocked.png =====
+Save the generated image with the exact file name: thumb_T4_eleven_days_later.png
+Use the uploaded character image as the person: keep exactly the same face, short black-and-grey hair, black leather jacket and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. The man on the left, alarmed. Right side: a torn calendar flying apart and a Senate dais in red. Big bold text: "BACK FOR 11 DAYS..." in white, "THEN THE SENATE" in yellow.
