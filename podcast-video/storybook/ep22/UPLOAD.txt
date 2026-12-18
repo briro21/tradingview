@@ -1,0 +1,59 @@
+=== TITLE ===
+Jensen Huang Under Oath on Smuggled Nvidia Chips
+
+(backup titles)
+Jensen Huang Under Oath: The 3 Things He Admitted to the Senate
+Nvidia's CEO Under Oath: Smuggled Chips, Trump's Calls, and a Board Kept in the Dark
+Jensen Huang Told the Senate One Story. Two Weeks Later, Lutnick Told Another.
+
+=== GUEST ===
+Jensen Huang
+
+=== CATEGORY ===
+Science & Technology
+
+=== THUMBNAIL ===
+Main: thumbnails/ep22/A.png. Test & Compare: A + B + C (or D_flow, your own Flow concept) (see thumbnails/ep22/). Flow prompts for alternative backgrounds: assets/characters/FLOW_PROMPTS_EP22_THUMBS.txt. Your own Flow concepts: thumbnails/ep22/flow_concepts/.
+Thumbnail words: "UNDER OATH"
+
+=== DESCRIPTION (copy everything between the lines) ===
+--------------------------------------------------------------------------------
+"Regretfully, I do believe that computers are being smuggled with our chips in it." That's Jensen Huang, under oath, before the Senate Banking Committee on December 3, days after Nvidia's board brought him back as CEO following 11 days out. Over more than 3 hours, he said the president called him twice about his job, that he never volunteered his relationship with a Megaspeed executive to Nvidia's board, and that he still doesn't believe Megaspeed diverted chips to China. Two weeks later, Commerce Secretary Howard Lutnick told the same committee that it did.
+
+In this video:
+- How we got here: the 11 days, Alice Huang, and Huang's apology
+- Admission 1, the chips: suspected smuggling, Warren's "front page" question, the $13.3B Megaspeed number cited on Pivot, and the H20 ban
+- Admission 2, the phone calls: Trump, JD Vance, and Warner's "clean bill of health" point
+- Admission 3, the board: no heir, Hagerty's "F on corporate governance", and Scott Galloway's crisis-management take
+- Two weeks later: Lutnick says Megaspeed diverted chips, and what to watch next
+
+0:00 Jensen Huang, under oath
+0:53 Part 1: How we got here
+2:00 Part 2: The chips
+3:51 Part 3: The phone calls
+5:07 Part 4: The board
+6:26 Two weeks later
+7:28 What to watch
+
+This is an independent animated summary and commentary. Allegations are allegations: Alice Huang has not been charged as of Lutnick's testimony, an indictment is not a conviction, and Jensen Huang denies knowingly selling to anyone diverting chips. Senators' and commentators' views are attributed to them. Figures are as the speakers or the cited reports gave them. Not financial advice. Characters are illustrated likenesses, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original testimony and commentary goes to the sources below:
+▶ Senate Banking Committee hearing with Jensen Huang, Dec 3 (PBS NewsHour): https://www.youtube.com/watch?v=WB6H2CXILKw
+▶ Transcript, Tech Policy Press: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+▶ Commerce Secretary Howard Lutnick's testimony, Dec 17, transcript, Tech Policy Press: https://techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee
+▶ Pivot with Kara Swisher and Scott Galloway, Dec 4 episode (Vox Media Podcast Network)
+
+Part one of this story: our earlier video on why Nvidia's board took him back, with his biographer Stephen Witt.
+
+Should Nvidia's board have taken him back? Tell us in the comments.
+We listen to the long hearings and podcasts so you don't have to. Subscribe.
+
+#JensenHuang #Nvidia #AI
+--------------------------------------------------------------------------------
+
+=== TAGS ===
+Jensen Huang, Nvidia, Jensen Huang Senate, Jensen Huang testimony, Senate Banking Committee, Nvidia hearing, Megaspeed, Alice Huang, chip smuggling, export controls, Howard Lutnick, Elizabeth Warren, Mark Warner, Tim Scott, Bill Hagerty, Pivot, Scott Galloway, Kara Swisher, Nvidia board, AI chips China, H20
+
+=== PINNED COMMENT ===
+Should Nvidia's board have taken him back? Yes or no. (Three things to watch: indictments, his security clearance, and whether Congress subpoenas the board.)
+
+=== END SCREEN ===
+Link the earlier Jensen Huang video (Ep14, "Why Did Nvidia Take Jensen Huang Back After 11 Days?") as the end-screen video.
