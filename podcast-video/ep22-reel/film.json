@@ -1,0 +1,59 @@
+{
+ "title": "Jensen Huang Under Oath",
+ "formats": [
+  "16x9"
+ ],
+ "poster": 0,
+ "case": 22,
+ "date": "Dec 2026",
+ "endscreen": 20,
+ "duration": 515.633,
+ "style": "cutout",
+ "coldOpenLook": "dark",
+ "targetDurationSeconds": 520,
+ "endVideos": [],
+ "ctaAt": 115,
+ "cta": "AI money, explained",
+ "nexts": [
+  [
+   62,
+   "COMING UP",
+   "\"I did not believe she was a spy\""
+  ],
+  [
+   124,
+   "NEXT",
+   "the $13.3 billion question"
+  ],
+  [
+   180,
+   "COMING UP",
+   "the president called. Twice."
+  ],
+  [
+   236,
+   "NEXT",
+   "the $25 million ballroom"
+  ],
+  [
+   286,
+   "COMING UP",
+   "an F on corporate governance"
+  ],
+  [
+   360,
+   "NEXT",
+   "the Commerce Secretary's answer"
+  ],
+  [
+   440,
+   "COMING UP",
+   "3 things to watch"
+  ],
+  [
+   470,
+   "NEXT",
+   "should the board have taken him back?"
+  ]
+ ]
+}
