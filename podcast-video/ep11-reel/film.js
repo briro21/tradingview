@@ -553,11 +553,11 @@ function drawExpert(ctx, it, age) {
 }
 function drawQuote(ctx, it, age) {
   const k = M.spring(age, SPRING.snappy); if (k <= 0) return;
-  const x = PX(it.x ?? (VERT ? 450 : 800)), y = PY(it.y ?? 430), w = VERT ? 960 : 1300, pad = VERT ? 50 : 70;
+  const x = PX(it.x ?? (VERT ? 450 : 800)), y = PY(it.y ?? 430), w = it.w ? it.w * SC : (VERT ? 960 : 1300), pad = VERT ? 50 : 70;
   ctx.save(); ctx.translate(x, y); ctx.rotate(-0.02); ctx.scale(Math.min(k, 1.04), Math.min(k, 1.04));
   ctx.font = font(58, 600, UI);
   const words = it.text.split(' '), lines = []; let cur = '';
-  for (const wd of words) { const t2 = cur ? cur + ' ' + wd : wd; if (ctx.measureText(t2).width > w - pad * 2 && cur) { lines.push(cur); cur = wd; } else cur = t2; }
+  for (const wd of words) { const t2 = cur ? cur + ' ' + wd : wd; if (ctx.measureText(t2).width > w - pad * 2 - 40 && cur) { lines.push(cur); cur = wd; } else cur = t2; }
   lines.push(cur);
   const h = pad * 2 + lines.length * 74 + 70;
   ctx.fillStyle = 'rgba(0,0,0,0.35)'; rrect(ctx, -w / 2 + 14, -h / 2 + 18, w, h, 6); ctx.fill();
@@ -776,6 +776,16 @@ const FRAMING = SHOTS.map((s) => {
     if (it.k === 'image' && it.anchor !== 'center') continue;
     const h = it.k === 'icon' ? 110 * (it.s ?? 1) : it.k === 'image' ? it.h * 0.5 : it.k === 'face' ? it.r : it.k === 'path' ? 0 : (it.size ?? 64) * 0.6;
     if (it.k === 'path' || it.k === 'scene') continue;
+    if (it.k === 'quote') {   // the card, not a line of type: wrap like drawQuote does (~31 px per glyph at 58 px)
+      const qw = it.w ? it.w * SC : (VERT ? 960 : 1300), pad = VERT ? 50 : 70;
+      const lines = Math.ceil(it.text.length * 31 / (qw - pad * 2 - 40));
+      const qh = (pad * 2 + lines * 74 + 70) * 0.52;
+      y0 = Math.min(y0, PY(it.y) - qh); y1 = Math.max(y1, PY(it.y) + qh); continue;
+    }
+    if (it.k === 'expert') {  // portrait drawn from y - 0.55h to y + 0.45h, name tag below
+      const eh = 420 * (it.s || 1) * SC;
+      y0 = Math.min(y0, PY(it.y) - eh * 0.55); y1 = Math.max(y1, PY(it.y) + eh * 0.45 + 90 * (it.s || 1)); continue;
+    }
     y0 = Math.min(y0, PY(it.y) - h); y1 = Math.max(y1, PY(it.y) + h);
   }
   if (y0 > y1 || s.drawn || s.part || richOf(s)) return { dy: 0, sc: 1 };

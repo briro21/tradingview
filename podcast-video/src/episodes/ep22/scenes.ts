@@ -30,8 +30,8 @@ const S00: Beat[] = [
     items: [
       SCENE("scene_witness_table", { dim: 0.6 }),
       JH("sweating"),
-      QUOTE("Regretfully, I do believe that computers are being smuggled with our chips in it.", SJ, { x: 980, y: 300 }),
-      T("UNDER OATH", 1100, 600, { size: 80, color: red, at: "under oath" }),
+      QUOTE("Regretfully, I do believe that computers are being smuggled with our chips in it.", SJ, { x: 1085, w: 880, y: 410 }),
+      T("UNDER OATH", 1085, 760, { size: 80, color: red, at: "under oath" }),
     ],
   },
   {
@@ -123,7 +123,7 @@ const S01: Beat[] = [
     items: [
       SCENE("scene_witness_table", { dim: 0.65 }),
       JH("pushing_back"),
-      QUOTE("I did not believe she was a spy.", SJ, { x: 980, y: 360 }),
+      QUOTE("I did not believe she was a spy.", SJ, { x: 1085, w: 880, y: 360 }),
     ],
   },
   {
@@ -141,7 +141,7 @@ const S01: Beat[] = [
       SCENE("scene_apology_podium", { dim: 0.6 }),
       JH("sad"),
       H("to his family and his company", 1100, 640, { size: 40, at: "his family" }),
-      QUOTE("I take full responsibility for these mistakes and I'm deeply sorry.", SJ, { x: 980, y: 320, at: "I take full" }),
+      QUOTE("I take full responsibility for these mistakes and I'm deeply sorry.", SJ, { x: 1085, w: 880, y: 360, at: "I take full" }),
     ],
   },
   {
@@ -149,7 +149,7 @@ const S01: Beat[] = [
     items: [
       SCENE("scene_chairman_gavel", { dim: 0.6 }),
       TS("serious"),
-      QUOTE("I don't care how rich you are or how indispensable you or others think you are.", "Sen. Tim Scott, Chairman", { x: 980, y: 330, at: "I don't care" }),
+      QUOTE("I don't care how rich you are or how indispensable you or others think you are.", "Sen. Tim Scott, Chairman", { x: 1085, w: 880, y: 359, at: "I don't care" }),
     ],
   },
   {
@@ -204,7 +204,7 @@ const S02: Beat[] = [
     items: [
       SCENE("scene_counting_chips", { dim: 0.65 }),
       JH("explaining"),
-      QUOTE("Along the path, there are sources of leakages.", SJ, { x: 980, y: 360 }),
+      QUOTE("Along the path, there are sources of leakages.", SJ, { x: 1085, w: 880, y: 360 }),
     ],
   },
   {
@@ -222,7 +222,7 @@ const S02: Beat[] = [
     items: [
       SCENE("scene_front_page_stack", { dim: 0.6 }),
       EW("angry"),
-      QUOTE("are you the only CEO in the world who doesn't read front page stories about your own business?", "Sen. Elizabeth Warren", { x: 980, y: 330 }),
+      QUOTE("are you the only CEO in the world who doesn't read front page stories about your own business?", "Sen. Elizabeth Warren", { x: 1085, w: 880, y: 394 }),
     ],
   },
   {
@@ -261,7 +261,7 @@ const S02: Beat[] = [
     items: [
       SCENE("scene_smuggled_crates", { dim: 0.6 }),
       JH("thoughtful"),
-      QUOTE("no company alone can stop smuggling.", SJ, { x: 980, y: 360, at: "no company alone" }),
+      QUOTE("no company alone can stop smuggling.", SJ, { x: 1085, w: 880, y: 360, at: "no company alone" }),
     ],
   },
   {
@@ -281,7 +281,7 @@ const S02: Beat[] = [
       JH("explaining"),
       T("H20: BANNED", 1100, 170, { size: 70, color: red, at: "banned the H20" }),
       H("built only for China, work scrapped", 1100, 270, { size: 38, at: "scrap work" }),
-      QUOTE("our supply chain is nine months old.", SJ, { x: 980, y: 500, at: "our supply chain" }),
+      QUOTE("our supply chain is nine months old.", SJ, { x: 1085, w: 880, y: 500, at: "our supply chain" }),
     ],
   },
 ];
@@ -303,7 +303,7 @@ const S03: Beat[] = [
       SCENE("scene_two_phones", { dim: 0.6 }),
       MW("curious"),
       H("who did you talk to in those 11 days?", 1100, 180, { size: 40 }),
-      QUOTE("I spoke to Vice President Vance and I spoke to the president.", SJ, { x: 980, y: 440, at: "I spoke to Vice" }),
+      QUOTE("I spoke to Vice President Vance and I spoke to the president.", SJ, { x: 1085, w: 880, y: 440, at: "I spoke to Vice" }),
     ],
   },
   {
@@ -332,9 +332,9 @@ const S03: Beat[] = [
     items: [
       SCENE("scene_clean_bill", { dim: 0.6 }),
       MW("skeptical"),
-      H("investigations: still going on", 1100, 630, { size: 40, at: "still going on" }),
-      QUOTE("Usually in our system, an investigation is completed before somebody can give you a clean bill of health.", "Sen. Mark Warner", { x: 980, y: 320, at: "Usually in our system" }),
-      H("...before any \"clean bill of health\"?", 1100, 710, { size: 36, at: "clean bill" }),
+      H("investigations: still going on", 1085, 775, { size: 36, at: "still going on" }),
+      QUOTE("Usually in our system, an investigation is completed before somebody can give you a clean bill of health.", "Sen. Mark Warner", { x: 1085, w: 880, y: 430, at: "Usually in our system" }),
+      PROP("legal_folder", 1480, 760, 120, { enter: "pop", idle: "bob", at: "clean bill" }),
     ],
   },
   {
@@ -366,8 +366,8 @@ const S04: Beat[] = [
     items: [
       SCENE("scene_closed_door", { dim: 0.65 }),
       JH("serious"),
-      T("ADMISSION 3", 1100, 140, { size: 66, color: red }),
-      QUOTE("I did not volunteer my affairs to the board of directors or the company.", SJ, { x: 980, y: 380, at: "I did not volunteer" }),
+      T("ADMISSION 3", 1085, 105, { size: 66, color: red }),
+      QUOTE("I did not volunteer my affairs to the board of directors or the company.", SJ, { x: 1085, w: 880, y: 420, at: "I did not volunteer" }),
     ],
   },
   {
@@ -392,8 +392,8 @@ const S04: Beat[] = [
     at: "His reason: \"if I would've",
     items: [
       SCENE("scene_empty_heir_chair", { dim: 0.6 }),
-      QUOTE("if I would've assigned an heir apparent 10 years ago, it would be precisely the wrong person today.", SJ, { x: 800, y: 360 }),
-      T("NO HEIR, ON PURPOSE", 800, 680, { size: 54, color: red, at: "precisely the wrong" }),
+      QUOTE("if I would've assigned an heir apparent 10 years ago, it would be precisely the wrong person today.", SJ, { x: 800, y: 420 }),
+      T("NO HEIR, ON PURPOSE", 800, 740, { size: 54, color: red, at: "precisely the wrong" }),
     ],
   },
   {
@@ -401,9 +401,9 @@ const S04: Beat[] = [
     items: [
       SCENE("scene_failing_grade", { dim: 0.6 }),
       BH("serious"),
-      QUOTE("I would give the board of directors of Nvidia an F on corporate governance.", "Sen. Bill Hagerty", { x: 980, y: 300, at: "I would give" }),
+      QUOTE("I would give the board of directors of Nvidia an F on corporate governance.", "Sen. Bill Hagerty", { x: 1085, w: 880, y: 400, at: "I would give" }),
       PROP("report_card_red", 1450, 640, 160, { enter: "pop", idle: "bob", at: "an F on" }),
-      H("another senator: subpoena the board", 1100, 620, { size: 38, at: "subpoenaing" }),
+      H("another senator: subpoena the board", 1050, 710, { size: 38, at: "subpoenaing" }),
     ],
   },
   {
@@ -474,7 +474,7 @@ const S05: Beat[] = [
     items: [
       SCENE("scene_bis_enforcement", { dim: 0.6 }),
       HL("smug"),
-      QUOTE("I think Alice Huang is going to be indicted.", "Howard Lutnick, Commerce Secretary", { x: 980, y: 300 }),
+      QUOTE("I think Alice Huang is going to be indicted.", "Howard Lutnick, Commerce Secretary", { x: 1085, w: 880, y: 300 }),
       H("not charged as of his testimony", 1100, 560, { size: 38, at: "has not been charged" }),
       H("Chairman Scott:", 1100, 630, { size: 34, at: "Scott himself" }),
       T("AN INDICTMENT IS NOT A CONVICTION", 1100, 700, { size: 38, color: red, at: "not a conviction" }),
