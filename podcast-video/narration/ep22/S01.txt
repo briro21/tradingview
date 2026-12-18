@@ -1,0 +1,11 @@
+Part one. How we got here.
+
+Quick recap. Nvidia sells the chips that power much of AI. Some of its most advanced chips can't legally go to China. In November, Huang stepped down after what he called a code of conduct violation, linked to his relationship with Alice Huang, a former executive at Megaspeed, a Singapore customer. Senator Elizabeth Warren calls her a suspected Chinese spy. Under oath, Huang answered the accusation: "I did not believe she was a spy."
+
+Eleven days later, the board brought him back. Under oath, he insisted he jumped first: "The board did not ask me to leave." He also apologized to his family and his company: "I take full responsibility for these mistakes and I'm deeply sorry."
+
+The chairman, Republican Tim Scott, set the tone: "I don't care how rich you are or how indispensable you or others think you are."
+
+If you want the AI money story explained every week, subscribe. It's free.
+
+Now, the three things he admitted.

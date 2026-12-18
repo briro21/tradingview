@@ -1,0 +1,75 @@
+=== S00 ===
+"Regretfully, I do believe that computers are being smuggled with our chips in it." That's Jensen Huang, under oath, before the Senate Banking Committee, which is investigating Nvidia's chip exports, on December 3. Just days earlier, he had gotten his job back as CEO of Nvidia after 11 days out. In our last video on him, his biographer explained why the board took him back. This time, the senators wanted answers.
+
+Over a hearing of more than 3 hours, he told them the president called him twice about his job. He said he never volunteered his relationship with a Megaspeed executive to Nvidia's board. And he said he still doesn't believe Megaspeed diverted chips to China. Two weeks later, the Commerce Secretary said it did.
+
+So what did he admit, what did he deny, and what could happen next?
+
+=== S01 ===
+Part one. How we got here.
+
+Quick recap. Nvidia sells the chips that power much of AI. Some of its most advanced chips can't legally go to China. In November, Huang stepped down after what he called a code of conduct violation, linked to his relationship with Alice Huang, a former executive at Megaspeed, a Singapore customer. Senator Elizabeth Warren calls her a suspected Chinese spy. Under oath, Huang answered the accusation: "I did not believe she was a spy."
+
+Eleven days later, the board brought him back. Under oath, he insisted he jumped first: "The board did not ask me to leave." He also apologized to his family and his company: "I take full responsibility for these mistakes and I'm deeply sorry."
+
+The chairman, Republican Tim Scott, set the tone: "I don't care how rich you are or how indispensable you or others think you are."
+
+If you want the AI money story explained every week, subscribe. It's free.
+
+Now, the three things he admitted.
+
+=== S02 ===
+Part two. The chips.
+
+First admission: the suspected smuggling is real. "Regretfully, I do believe that computers are being smuggled with our chips in it." His explanation, according to his testimony: Nvidia sells chips to computer makers, who sell to data centers and clouds. "Along the path, there are sources of leakages."
+
+Senator Warren wasn't buying it. She said that in November 2025, Huang told Bloomberg he had "chased down every single concern." And that two months ago, he said he had studied all the deployments of Nvidia's GPUs. Her question: "are you the only CEO in the world who doesn't read front page stories about your own business?" His answer: "I made statements that were truthful."
+
+How big was Megaspeed? On the Pivot podcast, the hosts, citing reports, put Megaspeed's contracts for Nvidia hardware at $13.3 billion. In the Senate, Huang gave no number, but promised the committee the data.
+
+His fixes: a new chief compliance officer, a new vice president of global intelligence, a board committee on export controls, and software he calls fleet intelligence to detect suspected smuggling. But according to Huang, "no company alone can stop smuggling."
+
+He also pushed back on the rules themselves. His view: America should get the most advanced chips first, but the world's AI should be built on American technology. And sudden bans are costly. When the US abruptly banned the H20, a chip built only for China, Nvidia had to scrap work in progress, because "our supply chain is nine months old."
+
+=== S03 ===
+Part three. The phone calls.
+
+Second admission: the White House got involved. Senator Mark Warner asked who he spoke to during his 11 days out. "I spoke to Vice President Vance and I spoke to the president." How many times did the president call? "he called me twice." The first call, Huang said, was about his family, and the president said he would be delighted if Huang came back as CEO.
+
+Vance, he said, offered Nvidia's board access to the administration, and assurances that his return would not pose a national security risk. Warner's point: investigations into Megaspeed were still going on. "Usually in our system, an investigation is completed before somebody can give you a clean bill of health."
+
+Warner also asked if the president ever mentioned owning Nvidia stock. Huang said: not one time. Warner called it, at the least, an appearance of conflicts of interest.
+
+And Warren listed the money: according to her, Huang gave a million dollars to Trump's inauguration, and Nvidia pledged $25 million to the White House ballroom. Huang says there was no deal behind his return.
+
+=== S04 ===
+Part four. The board.
+
+Third admission: the board was kept in the dark. "I did not volunteer my affairs to the board of directors or the company." Did the board ask? "The board did not ask me directly until recently."
+
+Then came succession. Huang runs Nvidia with about 60 direct reports and no named heir. His reason: "if I would've assigned an heir apparent 10 years ago, it would be precisely the wrong person today." Republican Senator Bill Hagerty's verdict: "I would give the board of directors of Nvidia an F on corporate governance." Another senator suggested subpoenaing the board members themselves.
+
+Scott Galloway, on Pivot, says Huang broke the first rule of crisis management: you acknowledge the problem. His view: if Huang had taken responsibility and stepped aside, "America loves to forgive." Instead, Galloway says, he seemed "so over lawyered," and kept saying "I believe."
+
+And his own lawyer may not help. According to Republican Congressman Brian Mast, as Pivot reported, Nvidia's general counsel Tim Teter contradicted Huang in his closed-door testimony. Nvidia says Teter's testimony builds on Huang's.
+
+=== S05 ===
+Two weeks later.
+
+On December 17, Commerce Secretary Howard Lutnick sat in the same chair. Remember, Huang had said: "I do not believe Megaspeed diverted chips to China." Lutnick's version: "They diverted some chips to China and we're indicting them."
+
+According to Chairman Scott, the Justice Department has indicted three individuals over alleged access to restricted technology. And Lutnick went further: "I think Alice Huang is going to be indicted." She has not been charged as of his testimony, and as Scott himself said, an indictment is not a conviction.
+
+Lutnick also defended his department: "It was BIS that found Megaspeed." BIS is the Commerce Department's export enforcement arm, with, he says, 290 law enforcement agents.
+
+So the two stories now clash. Huang says Nvidia didn't believe its customer was diverting chips. The Commerce Secretary says that customer did.
+
+=== S06 ===
+So what should you watch?
+
+First, indictments: whether Alice Huang or others are charged, and what the charges say about Nvidia. Second, his security clearance. On Pivot, the hosts predict it could be revoked, citing Admiral James Stavridis. Third, the board: whether Congress subpoenas it, and whether Nvidia names a successor.
+
+None of this is proven, and Huang denies knowingly selling to anyone diverting chips. This is not financial advice.
+
+In our first video, the question was why the board took him back. Now it's whether that was a mistake. Should Nvidia's board have taken him back? Tell us in the comments. And if you want more of the AI money story explained like this, subscribe.
+

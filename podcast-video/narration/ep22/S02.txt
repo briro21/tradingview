@@ -1,0 +1,11 @@
+Part two. The chips.
+
+First admission: the suspected smuggling is real. "Regretfully, I do believe that computers are being smuggled with our chips in it." His explanation, according to his testimony: Nvidia sells chips to computer makers, who sell to data centers and clouds. "Along the path, there are sources of leakages."
+
+Senator Warren wasn't buying it. She said that in November 2025, Huang told Bloomberg he had "chased down every single concern." And that two months ago, he said he had studied all the deployments of Nvidia's GPUs. Her question: "are you the only CEO in the world who doesn't read front page stories about your own business?" His answer: "I made statements that were truthful."
+
+How big was Megaspeed? On the Pivot podcast, the hosts, citing reports, put Megaspeed's contracts for Nvidia hardware at $13.3 billion. In the Senate, Huang gave no number, but promised the committee the data.
+
+His fixes: a new chief compliance officer, a new vice president of global intelligence, a board committee on export controls, and software he calls fleet intelligence to detect suspected smuggling. But according to Huang, "no company alone can stop smuggling."
+
+He also pushed back on the rules themselves. His view: America should get the most advanced chips first, but the world's AI should be built on American technology. And sudden bans are costly. When the US abruptly banned the H20, a chip built only for China, Nvidia had to scrap work in progress, because "our supply chain is nine months old."
