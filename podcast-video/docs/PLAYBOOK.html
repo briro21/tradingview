@@ -36,11 +36,11 @@
 <body>
 
 <div class="cover">
-  <div class="sub">PLAYBOOK UMUM · DIUJI LEWAT PRODUKSI 18 VIDEO + 34 SHORTS</div>
+  <div class="sub">PLAYBOOK UMUM · DIUJI LEWAT PRODUKSI 22 VIDEO + 34 SHORTS</div>
   <h1>Membangun Channel YouTube<br>Faceless dengan AI</h1>
   <p>Alur kerja, skill, prompt, aturan editorial, template, dan pelajaran analitik untuk membuat channel YouTube baru dengan <b>niche dan format apa pun</b>: explainer, ringkasan buku, sejarah, keuangan, sains, biografi, listicle, tutorial, atau ringkasan podcast.</p>
   <p>Contoh angka dan kasus diambil dari channel <b>Mindset Distilled</b> (ringkasan animasi podcast). Itu hanya studi kasus, bukan format wajib.</p>
-  <p class="small" style="color:#b9c2d3">Versi: 9 Desember 2026 · Bahasa kerja: Indonesia · Bahasa isi video: Inggris (bisa diganti)</p>
+  <p class="small" style="color:#b9c2d3">Versi: 21 Desember 2026 (update: pelajaran Ep22–23) · Bahasa kerja: Indonesia · Bahasa isi video: Inggris (bisa diganti)</p>
 </div>
 
 <div class="ai">
@@ -126,10 +126,14 @@
   <li><b>Bukti dari studi kasus:</b> topik Ed Zitron (median pihak ketiga sekitar 25k) menghasilkan video terbaik (6.000 view di channel 5 subscriber). Mark Cuban (median sekitar 74) hanya mendapat 5 view.</li>
   <li>Sedikit kompetitor biasanya berarti <b>tidak ada permintaan</b>, bukan peluang.</li>
   <li>Pilih: niche yang sudah terbukti, sumber atau tokoh kredibel dengan klaim tegas (cocok dengan pola "[Kredensial] WARNS:"), topik yang masih naik, atau pertanyaan evergreen yang terus dicari. Hindari siklus berita yang terlalu ramai dan cerita yang bertumpu pada tuduhan tak terbukti terhadap individu.</li>
+  <li><b>Update Desember:</b> median pihak ketiga per tokoh bulan ini: Ed Zitron sekitar 7.400 (tertinggi), Steve Eisman 1.200, Scott Galloway 960, Michael Burry 710, Cathie Wood 430. Tokoh dengan median rendah tetap bisa dipakai sebagai <b>lawan debat</b> asalkan wawancara aslinya besar (Andy Jassy di All-In: 338k).</li>
+  <li><b>Format debat dua sisi</b> ("X vs Y", bear vs bull) dengan tokoh yang sudah terbukti menarik penonton adalah format terkuat di studi kasus. Kembali ke format ini bila impressions turun.</li>
   <li><b>Ide dari AI lain:</b> cek dulu apakah naskahnya benar-benar dari sumber. Ide Gemini untuk Ep18 ternyata sintesis umum: judul "10x" karangan dan klaim tanpa sumber. Yang layak diambil hanya hook dan strukturnya.</li>
 </ul>
 <pre>yt-dlp --flat-playlist -J "https://www.youtube.com/results?search_query=AI+bubble&amp;sp=CAMSAggD"   # minggu ini, by views
-python3 scripts/topic_demand.py "TOPIK ATAU TOKOH 1" "TOPIK 2::Nama Channel/Show"</pre>
+python3 scripts/topic_demand.py "TOPIK ATAU TOKOH 1" "TOPIK 2::Nama Channel/Show"
+python3 scripts/week_long.py "AI bubble"                    # video panjang minggu ini, urut view
+python3 scripts/demand_named.py "Ed Zitron" "Andy Jassy"    # median view bulan ini, judul memuat nama belakang</pre>
 
 <h2>5. Naskah: struktur, retensi, kejujuran</h2>
 <table>
@@ -140,6 +144,7 @@ python3 scripts/topic_demand.py "TOPIK ATAU TOKOH 1" "TOPIK 2::Nama Channel/Show
 <tr><td>S05</td><td>6:30–7:30</td><td>Sisi lain: bantahan, pendapat pihak lain, hal yang belum diketahui.</td></tr>
 <tr><td>S06</td><td>7:30–akhir</td><td>Kesimpulan atau yang harus diamati, apa artinya bagi penonton, disclaimer bila perlu, ajakan komentar ("topik apa berikutnya?").</td></tr>
 </table>
+<div class="box"><b>Varian format debat (X vs Y):</b> S00 dibuka dengan kutipan tajam pihak bear + kata judul sebelum 0:10, lalu kutipan bull. Sebut jujur: "They never spoke to each other. We put them side by side." S01–S04 = 4 ronde, setiap ronde satu klaim bear lalu jawaban bull (atau sebaliknya), ditutup satu kalimat "So the bear sees X. The bull sees Y." S05 = di mana mereka sepakat + scorecard per ronde. S06 = apa yang harus diamati + "not financial advice" + "Tell us who won each round". Bila satu pihak tidak pernah membahas klaim pihak lain, katakan itu ("Jassy wasn't asked about Nvidia's payment terms"). Tamu ketiga (mis. ekonom di podcast pihak bear) boleh jadi suara pendukung.</div>
 <div class="two"><div>
 <h3>Retensi</h3>
 <ul>
@@ -157,7 +162,7 @@ python3 scripts/topic_demand.py "TOPIK ATAU TOKOH 1" "TOPIK 2::Nama Channel/Show
   <li>Tulis angka sebagai digit ($1.4 trillion, 2030). Lebih hemat karakter dan dibaca benar.</li>
   <li>Kalau perlu memindah kalimat setelah voice jadi, potong-sambung audio lama di jeda (splice) supaya tidak bayar dua kali.</li>
 </ul></div></div>
-<div class="box warn"><b>Kejujuran (wajib):</b> setiap opini, angka, atau prediksi diatribusikan ("he says", "by his count", "his own estimate"). Kutipan langsung hanya jika <b>persis ada di sumber</b> (transkrip, buku, artikel). Tuduhan (fraud, spy, illegal, dll.) wajib memakai "alleged / reportedly / according to". Setiap angka punya baris di <code>sources.md</code> (angka | sumber + menit | link). Buang serangan pribadi dan angka yang tidak jelas terdengar di audio.</div>
+<div class="box warn"><b>Kejujuran (wajib):</b> setiap opini, angka, atau prediksi diatribusikan ("he says", "by his count", "his own estimate"). Kutipan langsung hanya jika <b>persis ada di sumber</b> (transkrip, buku, artikel). Tuduhan (fraud, spy, illegal, dll.) wajib memakai "alleged / reportedly / according to". Setiap angka punya baris di <code>sources.md</code> (angka | sumber + menit | link). Buang serangan pribadi dan angka yang tidak jelas terdengar di audio. Label opini tetap opini: "in my opinion, textbook channel stuffing" ditulis sebagai pendapat tokoh, termasuk penyangkalan yang ia ucapkan sendiri ("this isn't fraud, according to Zitron himself"). Kata tuduhan yang dicek: spy, smuggl*, fraud*, brib*, illegal*, corrupt*, launder*, theft, dll.; kata hedge yang diterima: alleged, reportedly, according to, accused, claims, investigat*, charged.</div>
 
 <h2>6. Voice-over</h2>
 <ul>
@@ -171,14 +176,15 @@ python3 scripts/topic_demand.py "TOPIK ATAU TOKOH 1" "TOPIK 2::Nama Channel/Show
 ELEVENLABS_API_KEY=proxy-injected python3 scripts/generate_voiceover_el.py --episode epN --speed 1.0 --budget 9000</pre>
 
 <h2>7. Art: paket prompt Google Flow</h2>
-<p>User menginginkan <b>sebanyak mungkin</b> prompt supaya tidak ada layar kosong. Satu episode biasanya terdiri dari: 6–10 karakter, 40–50 scene, 45–55 props. Setiap prompt <b>dimulai</b> dengan kalimat penamaan file, karena hasil unduhan Flow bernama acak dan harus dicocokkan lewat konten atau warna latar.</p>
+<p>User menginginkan <b>sebanyak mungkin</b> prompt supaya tidak ada layar kosong. Satu episode biasanya terdiri dari: 6–10 karakter, 40–50 scene, 45–55 props. Setelah pustaka besar (studi kasus: 360+ scene, 180+ props), pakai ulang art lama dulu dan pesan hanya yang spesifik (Ep23: 14 karakter, 30 scene, 6 props baru). <b>Katakan ke user</b> bila jumlahnya di bawah panduan, dan tawarkan tambahan. Untuk tokoh yang sudah ada di repo, minta user meng-upload <code>assets/characters/&lt;slug&gt;/neutral.png</code> sebagai ingredient. Sajikan prompt sebagai <b>halaman copy</b> (Artifact) dengan tombol Copy per kartu, Copy semua, filter per kelompok, dan Tandai selesai, plus file .txt di repo. Setiap prompt <b>dimulai</b> dengan kalimat penamaan file, karena hasil unduhan Flow bernama acak dan harus dicocokkan lewat konten atau warna latar.</p>
 <h3>Karakter: neutral (pakai foto publik orangnya sebagai ingredient)</h3>
 <pre>Save the generated image with the exact file name: NAME_neutral.png
 Flat cut-paper collage illustration of the person in the reference image (FULL NAME, ROLE), keeping their face, hair, beard if any, glasses if any, and usual style of clothing from the reference. Made of shapes cut from coloured paper, a thin clean white outline around the whole figure, a soft drop shadow, subtle paper grain texture. Friendly and respectful, a likeness but not a caricature, no exaggerated features. Upper body only, from the top of the head to mid-chest, facing the viewer straight on, centred, head filling the upper half of the frame. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props, no microphone, no other people. Square image, high resolution, crisp edges. Expression: calm and attentive, mouth closed.</pre>
 <h3>Karakter: ekspresi (ingredient = file neutral)</h3>
 <pre>Save the generated image with the exact file name: NAME_worried.png
 The same cut-paper collage character as the reference image: same person, same clothes, same hair, same paper style with thin white outline, soft drop shadow and paper grain. Exactly the same framing, size and position. Change only the face, hands and shoulders. Expression: serious and concerned, eyebrows drawn together, mouth in a flat line. Respectful, not a caricature. Plain flat pale butter-yellow (#F3E9C6) background, completely empty: no text, no logo, no props. Square image, high resolution, crisp edges.</pre>
-<div class="box warn"><b>Wajib dicek:</b> Flow kadang <b>mengabaikan ingredient</b>, sehingga ekspresi yang dihasilkan menggambar orang lain (terjadi di Ep18: 9 dari 10 gambar salah orang). Buat contact sheet dan bandingkan dengan neutral (kacamata, janggut, rambut). Kalau ragu orangnya benar, <b>jangan dipakai</b>. Warna latar per orang: kuning #F3E9C6, rose #F2D7D5, biru #D6E4F0, hijau #D9EAD3, lavender #E4DDF0, peach, abu-abu.</div>
+<div class="box warn"><b>Wajib dicek:</b> Flow kadang <b>mengabaikan ingredient</b>, sehingga ekspresi yang dihasilkan menggambar orang lain (terjadi di Ep18: 9 dari 10 gambar salah orang). Buat contact sheet dan bandingkan dengan neutral (kacamata, janggut, rambut). Kalau ragu orangnya benar, <b>jangan dipakai</b>. Warna latar per orang: kuning #F3E9C6, rose #F2D7D5, biru #D6E4F0, hijau #D9EAD3, lavender #E4DDF0, teal #CFE8E4, olive #E3E6CF, peach, abu-abu.</div>
+<div class="box"><b>Cut-out:</b> latar terang → <code>scripts/cutout_character.py</code>. Latar gelap atau hitam (Flow kadang mengabaikan warna latar) → <code>scripts/rembg_cut.py</code> dengan model isnet-general-use (di Ep22, potongan Jensen berlatar hitam rusak dengan cutout biasa dan bersih dengan rembg).</div>
 <h3>Scene 16:9</h3>
 <pre>Save the generated image with the exact file name: scene_NAME.png
 Flat cut-paper collage illustration, shapes cut from coloured paper with thin white outlines, soft drop shadows and subtle paper grain. Deep navy blue palette (#101A2E) with warm yellow (#FFC83D) accents. No text, no letters, no numbers, no logos, no people. 16:9, high resolution. Scene: &lt;ONE CONCRETE VISUAL METAPHOR&gt;. Keep the right half of the frame calm and dark (empty space for large text); put the main subject in the left half.</pre>
@@ -190,12 +196,15 @@ Single object illustration in flat cut-paper collage style: shapes cut from colo
 <h2>8. Animasi (motion reel, Claude Code)</h2>
 <ul>
   <li>Engine canvas (template ep11-reel): film adalah fungsi waktu, dirender per frame, dengan whip cut, teks kata demi kata, watermark kata kunci, kartu bab "PART n", teaser NEXT, kartu CTA.</li>
-  <li><b>Beat DSL</b> (scenes.ts): <code>SCENE(img,{dim})</code>, <code>T</code> teks besar, <code>H</code> teks kecil, <code>PROP(name,x,y,h,{enter,idle,shakeAt,at})</code>, <code>EXPERT(name,mood,x,y,s,{role})</code>, <code>QUOTE(text,source,{y})</code>, <code>BARS</code>, <code>FLOW</code>, <code>TIMELINE</code>, <code>O</code> lingkaran. Panggung logis 1600×900, pusat x=800.</li>
-  <li><code>at</code> = 3–6 kata narasi tempat item muncul. Item harus ditulis <b>urut sesuai ucapan</b>.</li>
+  <li><b>Beat DSL</b> (scenes.ts): <code>SCENE(img,{dim})</code>, <code>T</code> teks besar, <code>H</code> teks kecil, <code>PROP(name,x,y,h,{enter,idle,shakeAt,at})</code>, <code>EXPERT(name,mood,x,y,s,{role})</code>, <code>QUOTE(text,source,{x,y,w,at})</code>, <code>BARS</code>, <code>FLOW</code>, <code>TIMELINE</code>, <code>O</code> lingkaran. Panggung logis 1600×900, pusat x=800.</li>
+  <li><code>at</code> = 3–6 kata narasi tempat item muncul. Item harus ditulis <b>urut sesuai ucapan</b>. <code>shakeAt</code> juga harus kata di dalam beat yang sama.</li>
+  <li>Item non-teks-kecil pertama di setiap beat ("hero") ditarik ke awal beat. Kalau baris pertama berupa H lalu T, T akan muncul terlalu cepat: jadikan baris pertama T.</li>
 </ul>
 <h3>Pelajaran layout (dari stills)</h3>
 <ul>
-  <li><b>Kartu kutipan:</b> taruh di tengah (x default 800, y 400–440) <b>tanpa karakter di sebelahnya</b>. Kutipan panjang dipecah jadi dua shot. Kamera condong ke item terbaru, jadi props di bawah mendorong kartu terpotong ke atas.</li>
+  <li><b>Kartu kutipan tidak boleh menutupi karakter</b> (feedback user di Ep22). Tanpa karakter: taruh di tengah (x 800, y 400–440). Dengan karakter di kiri (x 400): <code>QUOTE(text, src, {x: 1085, w: 880, y})</code>, dengan y ≥ 120 + tinggi kartu/2. Perkiraan: baris ≈ ceil(panjang teks/23), tinggi ≈ (140 + 74·baris + 70)·0,95. Kutipan panjang dipecah jadi dua shot.</li>
+  <li><b>Engine (film.js):</b> opsi lebar kartu <code>w</code>, pemecahan baris memakai lebar kartu, dan FRAMING menghitung tinggi kartu dan potret karakter. Tanpa perbaikan FRAMING, auto-zoom menggeser shot sehingga kartu terpotong. Perbaikan ini sudah ada di template ep11-reel; episode lama yang folder reel-nya dibuat sebelum Ep22 perlu disalin ulang.</li>
+  <li>Jauhkan item dari pojok kanan atas saat ada badge NEXT, dan dari tag nama karakter.</li>
   <li>Props kecil di pojok (x 220–250, y 720–740) aman. Hindari props rendah di tengah saat ada kartu.</li>
   <li>Judul bab maksimal sekitar 18 karakter. Bagian yang tidak diucapkan "Part n" diberi <code>part: true</code> supaya label bab di pojok ikut ganti.</li>
   <li>Jangan memakai scene yang sama di dua shot berturut-turut (REPEAT). Harus ada item baru setidaknya setiap 6 detik (STATIC).</li>
@@ -203,8 +212,12 @@ Single object illustration in flat cut-paper collage style: shapes cut from colo
 </ul>
 <pre>python3 scripts/reel_prepare.py epN "Title"
 python3 scripts/check_reel_pacing.py epN
+python3 scripts/check_phrases.py src/episodes/epN/scenes.ts src/episodes/epN/timing.json   # setiap 'at' ada di beat-nya
+python3 scripts/check_items.py src/episodes/epN/scenes.ts src/episodes/epN/timing.json
 SK=$(ls -d /root/.claude/plugins/synced/*/*/skills/motion-reel|head -1)
+node $SK/scripts/render.mjs --film epN-reel --contact --every 8 --workers 3      # contact sheet seluruh video
 node $SK/scripts/render.mjs --film epN-reel --format 16x9 --at 2,40,85,230     # stills dulu
+node $SK/scripts/render.mjs --film epN-reel --hits                              # sebelum sfx
 node $SK/scripts/render.mjs --film epN-reel --format 16x9 --video-only --fps 30 --workers 4
 node $SK/scripts/sfx.mjs epN-reel &amp;&amp; node $SK/scripts/mix.mjs epN-reel --music-db -4 --sfx-db -2 --vo-db 2</pre>
 
@@ -248,6 +261,8 @@ Sources: &lt;daftar link sumber&gt;
 === TAGS ===             ~20 tag: topik, tokoh, istilah, pertanyaan yang dicari
 === PINNED COMMENT ===   satu pertanyaan opini yang mudah dijawab</pre>
 
+<p>Selain UPLOAD.txt, buat <b>halaman copy</b> (Artifact) untuk judul, backup title, deskripsi, chapter, tag, dan pinned comment: satu tombol Copy per bagian + Copy semua. <code>promise_check.py</code> membaca judul utama dari UPLOAD.txt; jalankan ulang setiap kali judul diganti.</p>
+
 <h2>11. Shorts</h2>
 <ul>
   <li><b>1–2 per video panjang</b> sudah cukup bila tujuannya menarik penonton ke video panjang. Di studi kasus, penonton Shorts mayoritas dari Indonesia, bukan target video panjang (pasar berbahasa Inggris): cek negara penonton Shorts sebelum memperbanyak.</li>
@@ -285,10 +300,10 @@ Sources: &lt;daftar link sumber&gt;
 
 <h2>13. Gate sebelum menyatakan "selesai"</h2>
 <ol>
-  <li><code>check_script.py epN</code>: angka ada di sources, tuduhan di-hedge, kutipan ditemukan di sumber/transkrip, panjang.</li>
-  <li>Persetujuan naskah oleh user <b>sebelum</b> voice dibuat (voice menghabiskan kuota).</li>
+  <li><code>check_script.py epN</code>: angka ada di sources, tuduhan di-hedge, kutipan ditemukan di sumber/transkrip (timestamp Whisper diabaikan, jadi kutipan yang terpotong pindah baris tetap cocok), panjang.</li>
+  <li>Persetujuan naskah oleh user <b>sebelum</b> voice dibuat (voice menghabiskan kuota). Kirim SCRIPT_DRAFT.txt dan tunggu jawaban, meskipun user sudah menyetujui topiknya (di Ep23 langkah ini terlewat).</li>
   <li><code>check_reel_pacing.py epN</code>: tidak ada STATIC, EMPTY, atau REPEAT; CTA 85–125 detik; teaser setiap 60–100 detik.</li>
-  <li>Still check: kartu kutipan utuh, teks tidak bertabrakan, label bab benar.</li>
+  <li>Still check: kartu kutipan utuh dan <b>tidak menutupi karakter</b>, teks tidak bertabrakan dengan badge NEXT atau tag nama, label bab benar.</li>
   <li><code>promise_check.py</code> untuk judul + setiap thumbnail.</li>
   <li>Setelah render: ffprobe durasi, audio -14 LUFS, cek frame dan bagian audio yang di-splice. Sampaikan jujur apa yang belum dicek dengan menonton.</li>
   <li>Commit dan push setiap milestone.</li>
@@ -304,6 +319,7 @@ Sources: &lt;daftar link sumber&gt;
 <tr><td>6,1k view hanya menghasilkan +4 subscriber; CTA setelah menit 2 hampir tidak terlihat</td><td>CTA lisan + kartu di 1:30–2:00 dengan satu alasan.</td></tr>
 <tr><td>Pembuka gelap bertahan lebih baik (44,5%) dibanding pembuka "dossier" (33–38%)</td><td>coldOpenLook "dark".</td></tr>
 <tr><td>Traffic didorong pencarian; topik non-niche mati</td><td>Kata yang dicari orang (tokoh, topik) di judul + tag; tetap di niche.</td></tr>
+<tr><td>13–19 Des: views −80%, impressions −75%, CTR 3,0%. Impressions 24 jam pertama: Ep21 = 67, Ep22 = 12, padahal episode Zitron sebelumnya 1.085 dan 695</td><td>Masalah distribusi, bukan retensi (3–4 view terlalu sedikit untuk menilai isi). Tunggu 48–72 jam, cek Restrictions dan sumber traffic, jangan ganti thumbnail terlalu cepat, kembali ke format debat AI-bubble yang terbukti, tambah Shorts.</td></tr>
 </table>
 
 <h2 class="pb">15. Setup channel baru: langkah pertama</h2>
@@ -331,12 +347,14 @@ epN-reel/film.json               style, nexts, ctaAt, endscreen, openFormed
 voice_cache/epN/                 cache voice (commit)
 thumbnails/epN/flow_A|B.png      thumbnail
 scripts/: check_script.py · check_reel_pacing.py · promise_check.py · reel_prepare.py
-          generate_voiceover_el.py · cutout_character.py · topic_demand.py · splice_voice.py</pre>
+          generate_voiceover_el.py · cutout_character.py · rembg_cut.py · topic_demand.py · splice_voice.py
+          check_phrases.py · check_items.py · week_long.py · demand_named.py · mapNN.py (Flow zip → aset) · thumbNN.py (thumbnail PIL)</pre>
 <pre># (opsional, bila sumbernya podcast) transkrip dari RSS
 curl -s "https://itunes.apple.com/search?term=SHOW&amp;entity=podcast"   # cari feedUrl
 curl -sL -o ep.mp3 &lt;enclosure url&gt; &amp;&amp; TH=4 python3 transcribe2.py ep.mp3 transcripts/epN/x.txt
 # gambar dari Flow (zip)
-python3 scripts/cutout_character.py in.jpg assets/props/NAME.png       # karakter &amp; props
+python3 scripts/cutout_character.py in.jpg assets/props/NAME.png       # karakter &amp; props, latar terang
+python3 -I scripts/rembg_cut.py isnet-general-use in.png=out.png       # latar gelap/hitam
 # scene: ImageOps.fit ke 1920x1072, simpan sebagai assets/scenes/NAME.jpg</pre>
 
 <h2>17. Contoh prompt pembuka untuk chat baru</h2>
