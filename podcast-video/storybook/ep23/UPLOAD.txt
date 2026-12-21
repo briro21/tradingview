@@ -12,9 +12,10 @@ Ed Zitron
 Science & Technology
 
 === THUMBNAIL ===
-Main: thumbnails/ep23/A.png ("DOT-COM MOMENT?", Zitron pointing, GPU bubble). Test & Compare: A + B ("ZITRON VS JASSY", red/green split) + your Flow concept thumbnails/ep23/flow_concepts/T1_dotcom_moment.jpg. Both A and B pass promise_check.
-Revised cut: "364 DAYS TO PAY" (T3) is now said at 0:06, so T3 also fits. Not recommended: T4 "$1 TRILLION OR A BUBBLE?" (said at 8:00) and T5 "BUBBLE?" (said at 0:44).
-Thumbnail words: "DOT-COM MOMENT?"
+Main (revised cut): thumbnails/ep23/C.png, POV: "YOU'RE NVIDIA. LET THEM PAY 364 DAYS LATER?" with Jassy as the customer. It matches the new hook word for word (0:00-0:08).
+Test & Compare: C + A ("DOT-COM MOMENT?", Zitron pointing, GPU bubble) + B ("ZITRON VS JASSY"). All pass promise_check.
+Not recommended: T4 "$1 TRILLION OR A BUBBLE?" (said at 8:00) and T5 "BUBBLE?" (said at 0:44).
+Thumbnail words: "YOU'RE NVIDIA. LET THEM PAY 364 DAYS LATER?"
 
 === DESCRIPTION (copy everything between the lines) ===
 --------------------------------------------------------------------------------
