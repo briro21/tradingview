@@ -1,14 +1,14 @@
-===== S00  HOOK · titik tegang  (148 kata)
-Imagine you're Nvidia. Your biggest customer wants tens of billions of dollars of chips. And you let them pay 364 days later. Is that confidence? Or is it, in Ed Zitron's words, "a place of desperation"?
+===== S00  HOOK 0:00-0:42  (98 kata)
+Imagine you're Nvidia. Your biggest customer wants tens of billions of dollars of chips, and you let them pay 364 days later. Is that confidence? Or, as Ed Zitron puts it, "a company operating from a place of desperation"?
 
-"This is a company operating from a place of desperation," Zitron says about Nvidia, and he asks whether Nvidia is having its dot-com moment. Amazon's CEO, Andy Jassy, sees the opposite: the biggest build-out "since the 50s when we built out highways and the bridges."
+Zitron asks whether Nvidia is having its dot-com moment. Amazon's CEO, Andy Jassy, sees the opposite: the biggest build-out "since the 50s when we built out highways and the bridges."
 
-Same week, same chips, two stories. Zitron made his case on Better Offline, in a monologue called NVIDIA's Dot Com Bubble Moment and a long talk with economist Paul Kedrosky. Jassy made his on All-In. In the next ten minutes, you'll follow one deal from the warehouse, to the bill, to the ending. And by the end, you'll have the one question to ask of any boom.
+In the next ten minutes, you'll follow one deal from the warehouse, to the bill, to the ending. And you'll leave with one question to ask of any boom.
 
-===== S01  AWAL & TARUHAN · satu gudang  (305 kata)
-It starts with one warehouse.
+===== S01  AWAL & TARUHAN 0:42-3:07 · satu gudang  (341 kata)
+Both men spoke the same week. Zitron on his show Better Offline, in a monologue called NVIDIA's Dot Com Bubble Moment, plus a long talk with economist Paul Kedrosky. Jassy on the All-In podcast. And Zitron's story starts with one warehouse.
 
-Zitron builds his case on other people's reporting. The Financial Times reported that Nvidia gave Amazon 364 days to pay for tens of billions of dollars of GPUs. Semafor reported the aim was, quote, "rushing to book the revenue from the deal within the 2026 fiscal year." And Business Insider reported that Amazon was warehousing billions of dollars of GPUs months before it had anywhere to install them.
+He builds his case on other people's reporting. The Financial Times reported that Nvidia gave Amazon 364 days to pay for tens of billions of dollars of GPUs. Semafor reported the aim was, quote, "rushing to book the revenue from the deal within the 2026 fiscal year." And Business Insider reported that Amazon was warehousing billions of dollars of GPUs months before it had anywhere to install them.
 
 Now put yourself in the seller's chair. You can book a giant sale today, if you let the buyer pay later. Zitron's reading of what Nvidia did: "in my opinion, textbook channel stuffing." That's when a seller pushes goods onto customers early, with sweet terms, to pull revenue forward. To be fair, according to Zitron himself, this isn't fraud. His complaint is that deals like this are meant to be disclosed.
 
@@ -20,20 +20,18 @@ So that's the stake. The same warehouse is either chips pushed onto a customer, 
 
 If you want the AI money story explained from both sides every week, subscribe. It's free.
 
-===== S02  ESKALASI 1 · pinjaman (dot-com echo)  (265 kata)
+===== S02  ESKALASI 1 3:07-4:34 · pinjaman (gema dot-com)  (205 kata)
 Amazon isn't alone, Zitron says.
 
 Again from Semafor's reporting: Nvidia gave Oracle $15.7 billion of vendor financing at a fixed 5.5% rate. In plain words, Nvidia lends its customer the money to buy Nvidia's chips. Oracle hasn't drawn on it yet. And Zitron says the rate is more than 3% below what Oracle would pay banks or other investors.
 
 If you remember the dot-com crash, this is where your stomach drops. Vendor financing and long payment terms were everywhere back then, at Lucent, Nortel and Cisco. When customers couldn't keep up with the payments, it all collapsed. Zitron calls these "the hallmarks of a company that just doesn't have diverse demand or growth."
 
-Jassy's answer to that exact fear is one word: diversity. Some companies, he says, have backlogs where "most of it ends up being just a couple companies." Not Amazon, he argues. "Roughly $580 billion of backlog," with "very good diversity." Anthropic and OpenAI have signed multi-year, multi-gigawatt commitments to Amazon's own Trainium chips. And he says about 80% of the Fortune 1000 use its Bedrock service in a meaningful way.
-
-His growth story is huge too. In its first 3 years, AWS was a $57 million run-rate business. In the first 3 years of generative AI, he says AWS AI revenue alone is over a $25 billion run rate. "About 440 times faster."
+Jassy's answer to that exact fear is one word: diversity. Some companies, he says, have backlogs where "most of it ends up being just a couple companies." Not Amazon, he argues. "Roughly $580 billion of backlog," with "very good diversity." Anthropic and OpenAI have signed multi-year, multi-gigawatt commitments to Amazon's own Trainium chips.
 
 But notice where Jassy's pitch leans: on Amazon's own chips, not Nvidia's. So both can be true. Amazon's demand can be broad while Nvidia's is narrow. And even with real demand, there's a bigger problem. Who pays the bill?
 
-===== S03  ESKALASI 2 · tagihannya  (267 kata)
+===== S03  ESKALASI 2 4:34-6:28 · tagihannya  (267 kata)
 Here's the bill.
 
 The All-In host put the number on the table: $77 billion of capital spending in a single quarter, and a $220 billion plan for this year. Jassy says next year Amazon will spend "meaningfully more."
@@ -46,7 +44,7 @@ Zitron puts it more bluntly. Token prices are going down, GPU prices are going u
 
 Here's the twist. Kedrosky thinks Amazon may be one of the safer players. Because AWS can bundle AI into a whole basket of cloud services, he says it's "probably in the long run, good for AWS." But he still expects huge impairments, big write-downs, along the way. So the danger isn't spread evenly. Which brings us to the turning point. What makes the music stop?
 
-===== S04  TITIK BALIK · apa yang menghentikan musiknya  (237 kata)
+===== S04  TITIK BALIK 6:28-8:15 · apa yang menghentikan musiknya  (252 kata)
 Kedrosky's answer is scarcity.
 
 He says Nvidia has ridden 3 waves of it: gaming, then crypto, then large language models. In a shortage, you over-order to keep your place in line. "I may only want 10 units, and I'm gonna order 100."
@@ -55,9 +53,9 @@ But add delays, and the line breaks. He points to new know-your-customer rules f
 
 Zitron's turning point is a single earnings report. He says Nvidia has promised investors over $670 billion in revenue in its next fiscal year, which starts in February 2027. "I think next year is when we finally see this company miss on earnings. And when that happens, hell follows."
 
-Jassy sees no cliff at all. He calls this the biggest build-out since the highways, and says that not building data centers here, and handing the lead to a country like China, "would be one of the greatest mistakes in the history of the country." His targets: about 40% revenue growth in both 2027 and 2028, on what he calls a roughly $185 billion run rate. And in 10 to 20 years, AWS at "over a trillion dollars in annual revenue."
+So now you're Jassy again. Prices are falling, and the shortage may be ending. Do you slow down? Jassy says no. He calls this the biggest build-out since the highways, and says that not building data centers here, and handing the lead to a country like China, "would be one of the greatest mistakes in the history of the country." His targets: about 40% revenue growth in both 2027 and 2028, on what he calls a roughly $185 billion run rate. And in 10 to 20 years, AWS at "over a trillion dollars in annual revenue."
 
-===== S05  KONSEKUENSI · di mana mereka sepakat  (134 kata)
+===== S05  KONSEKUENSI 8:15-9:12 · di mana mereka sepakat  (134 kata)
 So which ending happens? Look closer, and they agree on more than you'd think.
 
 Nobody doubts people use AI. "I'll give you the demand all day long," Kedrosky says. Jassy says "the demand is there." They split on whether that demand pays for the build. Kedrosky's warning is the railroads: people loved trains, and still about 60% of the track miles ever laid were abandoned.
@@ -66,8 +64,8 @@ They agree concentration is dangerous. Talking about AI models, Jassy says "havi
 
 And they agree timing is everything. Jassy says the money goes out years before it earns. Zitron's story is about money coming in late: chips delivered now, the bill paid a year later.
 
-===== S06  REFLEKSI · satu pertanyaan  (102 kata)
-So here's the one question to take from all this, for Nvidia or for any boom you see next. Not whether the demand is real. But who pays, and when.
+===== S06  REFLEKSI 9:12-10:00 · satu pertanyaan  (109 kata)
+So here's the one question to take with you. Next time you see a boom, a hot stock, a company everyone loves, skip the question everyone asks, whether the demand is real. Ask who pays, and when.
 
 For Nvidia, you can watch the answer arrive. Its next fiscal year starts in February 2027. Watch its receivables, and whether Oracle draws on that $15.7 billion facility. And watch Kedrosky's signal: the debt markets.
 

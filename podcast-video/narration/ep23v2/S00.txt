@@ -1,5 +1,5 @@
-Imagine you're Nvidia. Your biggest customer wants tens of billions of dollars of chips. And you let them pay 364 days later. Is that confidence? Or is it, in Ed Zitron's words, "a place of desperation"?
+Imagine you're Nvidia. Your biggest customer wants tens of billions of dollars of chips, and you let them pay 364 days later. Is that confidence? Or, as Ed Zitron puts it, "a company operating from a place of desperation"?
 
-"This is a company operating from a place of desperation," Zitron says about Nvidia, and he asks whether Nvidia is having its dot-com moment. Amazon's CEO, Andy Jassy, sees the opposite: the biggest build-out "since the 50s when we built out highways and the bridges."
+Zitron asks whether Nvidia is having its dot-com moment. Amazon's CEO, Andy Jassy, sees the opposite: the biggest build-out "since the 50s when we built out highways and the bridges."
 
-Same week, same chips, two stories. Zitron made his case on Better Offline, in a monologue called NVIDIA's Dot Com Bubble Moment and a long talk with economist Paul Kedrosky. Jassy made his on All-In. In the next ten minutes, you'll follow one deal from the warehouse, to the bill, to the ending. And by the end, you'll have the one question to ask of any boom.
+In the next ten minutes, you'll follow one deal from the warehouse, to the bill, to the ending. And you'll leave with one question to ask of any boom.
