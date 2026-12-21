@@ -1,0 +1,55 @@
+=== TITLE ===
+Is Nvidia Having Its Dot-Com Moment? Ed Zitron vs Andy Jassy
+
+(backup titles)
+Nvidia Gave Amazon 364 Days to Pay: Dot-Com Déjà Vu? Ed Zitron vs Andy Jassy
+AI Bubble or $1 Trillion AWS? Ed Zitron vs Amazon's Andy Jassy, Round by Round
+
+=== GUEST ===
+Ed Zitron
+
+=== CATEGORY ===
+Science & Technology
+
+=== THUMBNAIL ===
+Main: thumbnails/ep23/A.png. Test & Compare: A + B (+ your Flow concept). Flow prompts: assets/characters/FLOW_PROMPTS_EP23_THUMBS.txt.
+Thumbnail words: "DOT-COM MOMENT?"
+
+=== DESCRIPTION (copy everything between the lines) ===
+--------------------------------------------------------------------------------
+"This is a company operating from a place of desperation." That's Ed Zitron on Nvidia, after reports that it gave Amazon 364 days to pay for its GPUs. Amazon's CEO Andy Jassy sees something else: the biggest build-out "since the 50s when we built out highways and the bridges." Both spoke the same week. We put them side by side, round by round, with economist Paul Kedrosky on how bubbles burst. (They never debated each other: these are separate podcasts.)
+
+In this video:
+- Round 1: The Amazon deal: 364 days to pay, $81B of receivables, and what Zitron calls channel stuffing (his opinion)
+- Round 2: The dot-com echo: $15.7B of vendor financing to Oracle vs Amazon's $580B backlog
+- Round 3: The money: $220B of capex and "break even in two to three years" vs falling token prices
+- Round 4: How it ends: "hell follows" vs a $1 trillion AWS
+- Where they agree, the scorecard, and what to watch next
+
+0:00 Is Nvidia having its dot-com moment?
+0:49 Round 1: The Amazon deal
+2:44 Round 2: The dot-com echo
+4:46 Round 3: The money
+6:33 Round 4: How does it end?
+8:16 Where they agree
+9:35 What to watch
+
+This is an independent animated summary and commentary. Views and predictions are attributed to the people who stated them, not presented as established fact. Reports from the Financial Times, Semafor and Business Insider are as Ed Zitron cited them. "Channel stuffing" is Zitron's opinion; he says it isn't fraud. Andy Jassy was not asked about Nvidia's payment terms. Figures are as the speakers gave them. Not financial advice. Characters are illustrated likenesses, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original conversations goes to the sources below:
+▶ Better Offline, "Monologue: NVIDIA's Dot Com Bubble Moment" (Ed Zitron): https://www.youtube.com/watch?v=QwQHSThKwk0
+▶ Better Offline, "How Do Bubbles Burst? w/ Paul Kedrosky": https://www.youtube.com/watch?v=2uZmS5MxT8o
+▶ All-In, "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight": https://www.youtube.com/watch?v=cvQpGNXe4kw
+
+Who won each round? Tell us in the comments.
+We listen to the long podcasts so you don't have to. Subscribe.
+
+#Nvidia #AIBubble #Amazon
+--------------------------------------------------------------------------------
+
+=== TAGS ===
+Nvidia, AI bubble, Ed Zitron, Andy Jassy, Amazon, AWS, Better Offline, All-In podcast, Paul Kedrosky, dot-com bubble, Nvidia Amazon deal, channel stuffing, vendor financing, Oracle, accounts receivable, AI capex, data centers, Trainium, Nvidia earnings, is AI a bubble, Jensen Huang
+
+=== PINNED COMMENT ===
+Bubble or build-out? Who won more rounds: Zitron or Jassy? (Three things to watch: Nvidia's receivables, whether Oracle draws on the $15.7B, and Amazon's capex next year.)
+
+=== END SCREEN ===
+Link the earlier debate video (Ep20, "AI: Bubble or Boom? Ed Zitron vs Cathie Wood") as the end-screen video.
