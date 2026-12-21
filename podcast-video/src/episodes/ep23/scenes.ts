@@ -25,16 +25,27 @@ const Q = (text: string, src: string, y = 410, at?: string) => QUOTE(text, src, 
 
 const S00: Beat[] = [
   {
-    at: "\"This is a company operating",
+    at: "Imagine you're Nvidia. Your biggest",
     items: [
-      SCENE("scene_storm_over_fab", { dim: 0.6 }),
-      ZI("furious"),
-      Q("This is a company operating from a place of desperation.", SZ, 380),
-      T("ED ZITRON ON NVIDIA", 1085, 740, { size: 54, color: red, at: "talking about Nvidia" }),
+      SCENE("scene_payment_far_away", { dim: 0.55 }),
+      T("IMAGINE YOU'RE NVIDIA", 1100, 200, { size: 66 }),
+      H("Is Nvidia having its dot-com moment? Ed Zitron vs Andy Jassy", 1100, 90, { size: 28, color: red, at: "Your biggest customer" }),
+      H("your biggest customer wants tens of billions of chips", 1100, 310, { size: 36, at: "tens of billions" }),
+      T("PAY 364 DAYS LATER", 1100, 430, { size: 70, color: red, at: "364 days" }),
+      PROP("calendar_365", 1150, 680, 180, { enter: "pop", idle: "bob", at: "364 days" }),
     ],
   },
   {
-    at: "So is Nvidia having its",
+    at: "Is that confidence? Or, as",
+    items: [
+      SCENE("scene_storm_over_fab", { dim: 0.6 }),
+      ZI("furious"),
+      T("CONFIDENCE?", 1085, 150, { size: 60, color: blue }),
+      Q("a company operating from a place of desperation", SZ, 440, "a company operating"),
+    ],
+  },
+  {
+    at: "Zitron asks whether Nvidia is",
     items: [
       SCENE("scene_dotcom_mirror", { dim: 0.55 }),
       T("IS NVIDIA HAVING ITS", 1100, 230, { size: 62 }),
@@ -52,45 +63,36 @@ const S00: Beat[] = [
     ],
   },
   {
-    at: "Both spoke the same week.",
-    items: [
-      SCENE("scene_two_studios", { dim: 0.65 }),
-      T("SAME WEEK", 800, 150, { size: 100 }),
-      H("Better Offline monologue:", 450, 280, { size: 34, color: red, at: "Better Offline monologue" }),
-      H("\"NVIDIA's Dot Com Bubble Moment\"", 450, 340, { size: 34, at: "Dot Com Bubble" }),
-      H("+ economist Paul Kedrosky on how bubbles burst", 450, 410, { size: 32, color: red, at: "Paul Kedrosky" }),
-      PROP("bear_figure", 450, 620, 200, { enter: "rise", idle: "bob", at: "how bubbles burst" }),
-      H("All-In: the Andy Jassy interview", 1150, 300, { size: 34, color: blue, at: "All-In interview" }),
-      PROP("bull_figure", 1150, 620, 200, { enter: "rise", idle: "bob", at: "All-In interview" }),
-    ],
-  },
-  {
-    at: "They never spoke to each",
-    items: [
-      SCENE("scene_vs_arena", { dim: 0.6 }),
-      T("THEY NEVER SPOKE", 800, 250, { size: 90 }),
-      T("SIDE BY SIDE", 800, 420, { size: 110, color: red, at: "side by side" }),
-    ],
-  },
-  {
-    at: "4 rounds: the Amazon deal,",
+    at: "In the next ten minutes,",
     items: [
       SCENE("scene_four_rounds", { dim: 0.7 }),
-      T("4 ROUNDS", 800, 150, { size: 90 }),
-      PROP("ring_bell", 1420, 160, 120, { enter: "pop", idle: "none", shakeAt: "how it ends" }),
-      T("1. THE AMAZON DEAL", 800, 270, { size: 58, at: "Amazon deal" }),
-      T("2. THE DOT-COM ECHO", 800, 360, { size: 58, at: "dot-com echo" }),
-      T("3. THE MONEY", 800, 450, { size: 58, at: "the money" }),
-      T("4. HOW IT ENDS", 800, 540, { size: 58, at: "how it ends" }),
-      H("+ where they actually agree", 800, 660, { size: 46, color: blue, at: "actually agree" }),
+      T("ONE DEAL, FOLLOWED", 800, 150, { size: 80 }),
+      T("1. THE WAREHOUSE", 800, 290, { size: 64, at: "the warehouse" }),
+      T("2. THE BILL", 800, 390, { size: 64, at: "the bill" }),
+      T("3. THE ENDING", 800, 490, { size: 64, at: "the ending" }),
+      H("+ one question to ask of any boom", 800, 620, { size: 46, color: blue, at: "one question" }),
+      PROP("ring_bell", 1420, 160, 120, { enter: "pop", idle: "none", shakeAt: "any boom" }),
     ],
   },
 ];
 
 const S01: Beat[] = [
-  { at: "Round one. The Amazon deal.", part: true, items: titleArt("ROUND 1", "THE AMAZON DEAL", "scene_payment_far_away") },
+  { at: "Both men spoke the same", part: true, items: titleArt("PART 1", "THE WAREHOUSE", "scene_gpu_warehouse_waiting") },
   {
-    at: "Zitron builds his case on",
+    at: "Zitron on his show Better",
+    items: [
+      SCENE("scene_two_studios", { dim: 0.65 }),
+      T("SAME WEEK", 800, 150, { size: 100 }),
+      H("Better Offline monologue:", 450, 280, { size: 34, color: red, at: "Better Offline" }),
+      H("\"NVIDIA's Dot Com Bubble Moment\"", 450, 340, { size: 34, at: "Dot Com Bubble" }),
+      H("+ economist Paul Kedrosky", 450, 410, { size: 32, color: red, at: "Paul Kedrosky" }),
+      PROP("bear_figure", 450, 620, 200, { enter: "rise", idle: "bob", at: "Paul Kedrosky" }),
+      H("All-In: the Andy Jassy interview", 1150, 300, { size: 34, color: blue, at: "All-In podcast" }),
+      PROP("bull_figure", 1150, 620, 200, { enter: "rise", idle: "bob", at: "All-In podcast" }),
+    ],
+  },
+  {
+    at: "He builds his case on",
     items: [
       SCENE("scene_front_page_stack", { dim: 0.65 }),
       ZI("explaining"),
@@ -120,12 +122,23 @@ const S01: Beat[] = [
     ],
   },
   {
-    at: "Zitron's reading: \"in my opinion,",
+    at: "Now put yourself in the",
+    items: [
+      SCENE("scene_fiscal_rush", { dim: 0.7 }),
+      T("YOU'RE THE SELLER", 800, 230, { size: 90 }),
+      T("BOOK A GIANT SALE TODAY", 800, 380, { size: 64, color: blue, at: "giant sale" }),
+      H("if you let the buyer pay later", 800, 490, { size: 46, color: red, at: "pay later" }),
+    ],
+  },
+  {
+    at: "Zitron's reading of what Nvidia",
     items: [
       SCENE("scene_channel_stuffing", { dim: 0.6 }),
       ZI("warning"),
       Q("in my opinion, textbook channel stuffing.", SZ, 360),
-      H("pushing goods onto customers early to pull revenue forward", 1085, 700, { size: 32, at: "pushes goods" }),
+      H("Zitron's opinion, not a ruling", 1085, 140, { size: 32, color: red, at: "textbook channel" }),
+      T("GOODS PUSHED EARLY", 1085, 680, { size: 46, color: red, at: "pushes goods" }),
+      H("with sweet terms, to pull revenue forward", 1085, 770, { size: 32, at: "sweet terms" }),
     ],
   },
   {
@@ -139,7 +152,7 @@ const S01: Beat[] = [
     ],
   },
   {
-    at: "His exhibit is Nvidia's receivables,",
+    at: "His evidence is Nvidia's receivables,",
     items: [
       SCENE("scene_iou_mountain", { dim: 0.7 }),
       BARS("Nvidia's receivables, per Zitron", [
@@ -158,11 +171,11 @@ const S01: Beat[] = [
     ],
   },
   {
-    at: "Now the other side of",
+    at: "Now switch chairs. You're Jassy,",
     items: [
       SCENE("scene_cloud_landlords", { dim: 0.6 }),
       AJ("neutral"),
-      T("THE OTHER SIDE", 1100, 220, { size: 76, color: blue }),
+      T("NOW YOU'RE JASSY", 1100, 220, { size: 76, color: blue }),
       H("Jassy wasn't asked about Nvidia's payment terms", 1100, 340, { size: 36, at: "wasn't asked" }),
       T("DEMAND IS NOT THE PROBLEM", 1100, 470, { size: 50, at: "demand is not" }),
     ],
@@ -195,14 +208,15 @@ const S01: Beat[] = [
     ],
   },
   {
-    at: "So, two readings of the",
+    at: "So that's the stake. The",
     items: [
       SCENE("scene_warehouse_boxes", { dim: 0.7 }),
       T("ONE WAREHOUSE, TWO READINGS", 800, 150, { size: 56 }),
-      T("BEAR: CHIPS PUSHED ONTO A CUSTOMER", 800, 300, { size: 48, color: red, at: "bear sees" }),
-      PROP("bear_figure", 300, 620, 180, { enter: "rise", idle: "bob", at: "bear sees" }),
-      T("BULL: CHIPS WAITING FOR POWER", 800, 410, { size: 48, color: blue, at: "bull sees" }),
-      PROP("bull_figure", 1300, 620, 180, { enter: "rise", idle: "bob", at: "bull sees" }),
+      T("CHIPS PUSHED ONTO A CUSTOMER?", 800, 300, { size: 48, color: red, at: "pushed onto" }),
+      PROP("bear_figure", 300, 620, 180, { enter: "rise", idle: "bob", at: "pushed onto" }),
+      T("OR CHIPS WAITING FOR POWER?", 800, 410, { size: 48, color: blue, at: "waiting for power" }),
+      PROP("bull_figure", 1300, 620, 180, { enter: "rise", idle: "bob", at: "waiting for power" }),
+      H("next: who else is getting sweet terms?", 800, 540, { size: 42, at: "who else" }),
     ],
   },
   {
@@ -216,20 +230,12 @@ const S01: Beat[] = [
       H("it's free", 800, 640, { size: 46, at: "It's free" }),
     ],
   },
-  {
-    at: "Round 1 is one deal.",
-    items: [
-      SCENE("scene_dotcom_1999", { dim: 0.65 }),
-      T("NEXT:", 800, 230, { size: 60, color: blue }),
-      T("HAVE WE SEEN THIS MOVIE BEFORE?", 800, 380, { size: 64, at: "seen this movie" }),
-    ],
-  },
 ];
 
 const S02: Beat[] = [
-  { at: "Round two. The dot-com echo.", part: true, items: titleArt("ROUND 2", "THE DOT-COM ECHO", "scene_telecom_2000") },
+  { at: "Amazon isn't alone, Zitron says.", part: true, items: titleArt("PART 2", "THE LOAN", "scene_telecom_2000") },
   {
-    at: "Zitron's second exhibit, again from",
+    at: "Again from Semafor's reporting: Nvidia",
     items: [
       SCENE("scene_lend_to_buy", { dim: 0.55 }),
       T("SEMAFOR, AS ZITRON CITES IT:", 1100, 160, { size: 42 }),
@@ -259,10 +265,10 @@ const S02: Beat[] = [
     ],
   },
   {
-    at: "Why that matters to him:",
+    at: "If you remember the dot-com",
     items: [
       SCENE("scene_telecom_bad_debt", { dim: 0.6 }),
-      T("THE DOT-COM ERA", 800, 170, { size: 70, color: red }),
+      T("THE DOT-COM ERA", 800, 170, { size: 70, color: red, at: "stomach drops" }),
       H("vendor financing + long payment terms", 800, 450, { size: 44, at: "long payment terms" }),
       T("LUCENT", 400, 330, { size: 72, at: "Lucent" }),
       T("NORTEL", 800, 330, { size: 72, at: "Nortel" }),
@@ -278,7 +284,7 @@ const S02: Beat[] = [
     ],
   },
   {
-    at: "He calls these \"the hallmarks",
+    at: "Zitron calls these \"the hallmarks",
     items: [
       SCENE("scene_one_customer_shop", { dim: 0.6 }),
       ZI("warning"),
@@ -323,47 +329,28 @@ const S02: Beat[] = [
     ],
   },
   {
-    at: "And he says about 80%",
+    at: "But notice where Jassy's pitch",
     items: [
-      SCENE("scene_many_towers_cloud", { dim: 0.6 }),
-      T("~80%", 1100, 260, { size: 150, color: blue, at: "80%" }),
-      H("of the Fortune 1000 use Bedrock, he says", 1100, 400, { size: 42, at: "Fortune 1000" }),
-    ],
-  },
-  {
-    at: "His growth story is huge",
-    items: [
-      SCENE("scene_growth_rockets", { dim: 0.55 }),
-      BARS("Run rate after 3 years, per Jassy", [
-        { label: "AWS, early days", value: 0.057, text: "$57M", at: "57 million" },
-        { label: "AWS AI, gen-AI era", value: 25, text: "$25B+", hi: true, at: "generative AI" },
-      ], { note: "\"about 440 times faster\"", noteAt: "440 times" }),
-      PROP("rocket", 1450, 720, 150, { enter: "rise", idle: "bob", at: "AI revenue alone" }),
-    ],
-  },
-  {
-    at: "Notice where Jassy's pitch leans:",
-    items: [
-      SCENE("scene_custom_chip_bench", { dim: 0.7 }),
+      SCENE("scene_many_towers_cloud", { dim: 0.7 }),
       T("NOTICE:", 800, 200, { size: 60, color: blue }),
       T("AMAZON'S OWN CHIPS", 800, 330, { size: 90, at: "own chips" }),
       T("NOT NVIDIA'S", 800, 460, { size: 90, color: red, at: "not Nvidia's" }),
     ],
   },
   {
-    at: "So the bear says Nvidia's",
+    at: "So both can be true.",
     items: [
       SCENE("scene_two_paths", { dim: 0.65 }),
-      T("BEAR: NVIDIA'S DEMAND IS NARROW", 800, 220, { size: 50, color: red }),
-      T("BULL: AMAZON'S DEMAND IS BROAD", 800, 340, { size: 50, color: blue, at: "demand is broad" }),
-      H("both can be true at the same time", 800, 470, { size: 46, at: "Both can be" }),
-      H("next: the bill", 800, 560, { size: 40, at: "the bill" }),
+      H("both can be true", 800, 160, { size: 46 }),
+      T("AMAZON'S DEMAND: BROAD", 800, 270, { size: 50, color: blue, at: "can be broad" }),
+      T("NVIDIA'S: MAYBE NARROW", 800, 380, { size: 50, color: red, at: "Nvidia's is narrow" }),
+      T("WHO PAYS THE BILL?", 800, 540, { size: 72, at: "Who pays" }),
     ],
   },
 ];
 
 const S03: Beat[] = [
-  { at: "Round three. The money.", part: true, items: titleArt("ROUND 3", "THE MONEY", "scene_capex_pour") },
+  { at: "Here's the bill.", part: true, items: titleArt("PART 3", "THE BILL", "scene_capex_pour") },
   {
     at: "The All-In host put the",
     items: [
@@ -372,10 +359,19 @@ const S03: Beat[] = [
         { label: "one quarter", value: 77, text: "$77B", at: "77 billion" },
         { label: "this year's plan", value: 220, text: "$220B", hi: true, at: "220 billion" },
       ], { note: "next year: \"meaningfully more\"", noteAt: "meaningfully more" }),
+      PROP("money_bag", 1500, 760, 140, { enter: "drop", idle: "bob", at: "Jassy says next" }),
     ],
   },
   {
-    at: "His defense is the cash",
+    at: "Picture yourself signing that check.",
+    items: [
+      SCENE("scene_debt_clock", { dim: 0.7 }),
+      T("YOU SIGN THE CHECK", 800, 300, { size: 96 }),
+      H("Jassy's defense: the cash cycle", 800, 440, { size: 48, color: blue, at: "cash cycle" }),
+    ],
+  },
+  {
+    at: "\"You have to lay out",
     items: [
       SCENE("scene_build_ahead", { dim: 0.6 }),
       AJ("explaining"),
@@ -404,12 +400,12 @@ const S03: Beat[] = [
     ],
   },
   {
-    at: "Paul Kedrosky, the economist on",
+    at: "That math only works if",
     items: [
       SCENE("scene_price_drop_tag", { dim: 0.6 }),
-      PK("explaining"),
-      T("THE OTHER SIDE OF THE MATH:", 1100, 220, { size: 46, color: red }),
-      T("THE PRICE", 1100, 360, { size: 110, at: "the price" }),
+      PK("explaining", 400, "Paul Kedrosky"),
+      T("ONLY IF THE PRICE HOLDS", 1100, 220, { size: 50, color: red }),
+      T("KEDROSKY: IT WON'T", 1100, 360, { size: 72, at: "says it won't" }),
     ],
   },
   {
@@ -472,21 +468,21 @@ const S03: Beat[] = [
     ],
   },
   {
-    at: "So the bull's math says",
+    at: "So the danger isn't spread",
     items: [
-      SCENE("scene_break_even_scale", { dim: 0.75 }),
-      T("BULL: BREAK EVEN IN 2–3 YEARS", 800, 280, { size: 54, color: blue }),
-      PROP("balance_scale", 300, 640, 200, { enter: "rise", idle: "sway", at: "2 to 3 years" }),
-      T("BEAR: THAT PRICE KEEPS FALLING", 800, 410, { size: 54, color: red, at: "bear's math" }),
-      PROP("price_tag", 1300, 640, 170, { enter: "drop", idle: "sway", shakeAt: "keeps falling" }),
+      SCENE("scene_storm_over_fab", { dim: 0.7 }),
+      H("the danger isn't spread evenly", 800, 200, { size: 46 }),
+      T("THE TURNING POINT:", 800, 330, { size: 60, color: blue, at: "turning point" }),
+      T("WHAT MAKES THE MUSIC STOP?", 800, 460, { size: 72, color: red, at: "music stop" }),
+      PROP("price_tag", 1350, 700, 150, { enter: "drop", idle: "sway", shakeAt: "music stop" }),
     ],
   },
 ];
 
 const S04: Beat[] = [
-  { at: "Round four. How does it", part: true, items: titleArt("ROUND 4", "HOW DOES IT END?", "scene_storm_over_fab") },
+  { at: "Kedrosky's answer is scarcity.", part: true, items: titleArt("PART 4", "THE TURNING POINT", "scene_scarcity_waves") },
   {
-    at: "Kedrosky's theory is about scarcity.",
+    at: "He says Nvidia has ridden",
     items: [
       SCENE("scene_scarcity_waves", { dim: 0.55 }),
       PK("explaining"),
@@ -498,7 +494,7 @@ const S04: Beat[] = [
     ],
   },
   {
-    at: "In a shortage, buyers over-order",
+    at: "In a shortage, you over-order",
     items: [
       SCENE("scene_order_pile", { dim: 0.55 }),
       PK("laughing"),
@@ -537,7 +533,7 @@ const S04: Beat[] = [
     ],
   },
   {
-    at: "Zitron's prediction is about Nvidia",
+    at: "Zitron's turning point is a",
     items: [
       SCENE("scene_nvidia_hq_night", { dim: 0.55 }),
       ZI("explaining"),
@@ -565,7 +561,17 @@ const S04: Beat[] = [
     ],
   },
   {
-    at: "Jassy's ending is the opposite.",
+    at: "So now you're Jassy again.",
+    items: [
+      SCENE("scene_two_clocks", { dim: 0.65 }),
+      T("YOU'RE JASSY AGAIN", 800, 170, { size: 72, color: blue }),
+      H("prices falling, shortage maybe ending", 800, 290, { size: 46, color: red, at: "Prices are falling" }),
+      T("DO YOU SLOW DOWN?", 800, 420, { size: 84, at: "slow down" }),
+      T("JASSY: NO", 800, 560, { size: 96, color: blue, at: "Jassy says no" }),
+    ],
+  },
+  {
+    at: "He calls this the biggest",
     items: [
       SCENE("scene_race_timeline", { dim: 0.6 }),
       AJ("warning"),
@@ -592,35 +598,16 @@ const S04: Beat[] = [
       Q("over a trillion dollars in annual revenue", SJ, 360, "over a trillion"),
     ],
   },
-  {
-    at: "So after 4 rounds, where",
-    items: [
-      SCENE("scene_vs_arena", { dim: 0.65 }),
-      T("AFTER 4 ROUNDS...", 800, 260, { size: 90 }),
-      T("WHERE DO THEY LAND?", 800, 420, { size: 90, color: blue, at: "actually land" }),
-    ],
-  },
 ];
 
 const S05: Beat[] = [
-  { at: "Where they agree.", part: true, items: titleArt("COMMON GROUND", "WHERE THEY AGREE", "scene_bridge_meet") },
+  { at: "So which ending happens? Look", part: true, items: titleArt("PART 5", "WHERE THEY AGREE", "scene_bridge_meet") },
   {
-    at: "First, timing is the whole",
-    items: [
-      SCENE("scene_two_clocks", { dim: 0.55 }),
-      T("1. TIMING", 1100, 180, { size: 80, color: blue }),
-      PROP("wall_clock", 1150, 690, 150, { enter: "pop", idle: "none", at: "timing is" }),
-      H("Jassy: money goes out years before it earns", 1100, 300, { size: 36, at: "money goes out" }),
-      H("Zitron: money comes in late", 1100, 380, { size: 36, color: red, at: "coming in late" }),
-      H("chips now, the bill a year later", 1100, 460, { size: 36, at: "a year later" }),
-    ],
-  },
-  {
-    at: "Second, nobody doubts people use",
+    at: "Nobody doubts people use AI.",
     items: [
       SCENE("scene_gpu_shortage", { dim: 0.6 }),
       PK("laughing"),
-      T("2. PEOPLE USE AI", 1100, 160, { size: 60, color: blue }),
+      T("1. PEOPLE USE AI", 1100, 160, { size: 60, color: blue }),
       Q("I'll give you the demand all day long", SK, 420, "all day long"),
       H("Jassy: \"the demand is there\"", 1085, 680, { size: 38, at: "demand is there" }),
     ],
@@ -636,11 +623,11 @@ const S05: Beat[] = [
     ],
   },
   {
-    at: "Third, concentration is dangerous. Talking",
+    at: "They agree concentration is dangerous.",
     items: [
       SCENE("scene_two_towers_power", { dim: 0.55 }),
       AJ("warning"),
-      T("3. CONCENTRATION IS DANGEROUS", 1085, 100, { size: 46, color: blue }),
+      T("2. CONCENTRATION IS DANGEROUS", 1085, 100, { size: 46, color: blue }),
       Q("having all that power invested in just a couple companies is very dangerous.", SJ, 430, "having all that power"),
       H("(Jassy, on AI models)", 1085, 790, { size: 30, at: "couple companies" }),
     ],
@@ -655,50 +642,41 @@ const S05: Beat[] = [
     ],
   },
   {
-    at: "Here's the scorecard. The Amazon",
+    at: "And they agree timing is",
     items: [
-      SCENE("scene_scoreboard", { dim: 0.7 }),
-      T("THE SCORECARD", 800, 110, { size: 62 }),
-      T("1. THE AMAZON DEAL", 800, 240, { size: 52, at: "The Amazon deal" }),
-      H("chips pushed early / or chips waiting for power", 800, 320, { size: 38, at: "pushed early" }),
-      PROP("delivery_truck", 300, 700, 170, { enter: "slideR", idle: "none", at: "waiting for power" }),
-      T("2. THE DOT-COM ECHO", 800, 440, { size: 52, at: "The dot-com echo" }),
-      H("Lucent-style vendor loans / or a $580B diverse backlog", 800, 520, { size: 38, at: "vendor financing like" }),
-      PROP("contract_scroll", 1300, 700, 160, { enter: "pop", idle: "bob", at: "backlog with diversity" }),
-    ],
-  },
-  {
-    at: "The money: break even in",
-    items: [
-      SCENE("scene_four_rounds", { dim: 0.7 }),
-      T("3. THE MONEY", 800, 200, { size: 52 }),
-      H("break even in 2–3 years / or prices ~13x cheaper", 800, 280, { size: 38, at: "prices falling" }),
-      T("4. THE ENDING", 800, 410, { size: 52, at: "The ending" }),
-      H("hell follows / or the biggest build since the highways", 800, 490, { size: 38, at: "hell follows" }),
-      PROP("trophy", 800, 700, 150, { enter: "pop", idle: "bob", at: "since the highways" }),
+      SCENE("scene_two_clocks", { dim: 0.55 }),
+      T("3. TIMING IS EVERYTHING", 1100, 180, { size: 60, color: blue }),
+      PROP("wall_clock", 1150, 690, 150, { enter: "pop", idle: "none", at: "timing is" }),
+      H("Jassy: money goes out years before it earns", 1100, 300, { size: 36, at: "money goes out" }),
+      H("Zitron: money comes in late", 1100, 380, { size: 36, color: red, at: "coming in late" }),
+      H("chips now, the bill a year later", 1100, 460, { size: 36, at: "a year later" }),
     ],
   },
 ];
 
 const S06: Beat[] = [
-  { at: "So what should you watch?", part: true, items: titleArt("WHAT TO WATCH", "4 SIGNALS", "scene_three_watch") },
+  { at: "So here's the one question", part: true, items: titleArt("PART 6", "ONE QUESTION", "scene_three_watch") },
   {
-    at: "Nvidia's next fiscal year starts",
+    at: "Next time you see a",
     items: [
-      SCENE("scene_iou_mountain", { dim: 0.7 }),
-      T("FROM FEB 2027:", 800, 170, { size: 56, color: blue }),
-      T("1. NVIDIA'S RECEIVABLES", 800, 290, { size: 60, at: "receivables" }),
-      T("2. ORACLE'S $15.7B", 800, 400, { size: 60, color: red, at: "15.7 billion" }),
+      SCENE("scene_growth_rockets", { dim: 0.65 }),
+      T("NEXT BOOM YOU SEE", 800, 160, { size: 70 }),
+      H("a hot stock, a company everyone loves", 800, 260, { size: 44, at: "hot stock" }),
+      T("SKIP: IS THE DEMAND REAL?", 800, 380, { size: 58, color: red, at: "skip the question" }),
+      T("ASK: WHO PAYS, AND WHEN?", 800, 520, { size: 76, color: blue, at: "who pays" }),
+      O(800, 520, 520, 70, blue, { at: "and when" }),
     ],
   },
   {
-    at: "Watch whether Amazon really spends",
+    at: "For Nvidia, you can watch",
     items: [
-      SCENE("scene_capex_pour", { dim: 0.7 }),
-      T("3. AMAZON'S SPENDING", 800, 200, { size: 56, color: blue }),
-      H("and whether AWS hits +40%", 800, 290, { size: 42, at: "40% growth" }),
-      PROP("bond_certificate", 800, 640, 170, { enter: "pop", idle: "bob", at: "Kedrosky's signal" }),
-      T("4. THE DEBT MARKETS", 800, 400, { size: 62, color: red, at: "debt markets" }),
+      SCENE("scene_iou_mountain", { dim: 0.7 }),
+      T("FOR NVIDIA: WATCH IT ARRIVE", 800, 110, { size: 50, color: blue }),
+      H("from February 2027", 800, 190, { size: 40, at: "February 2027" }),
+      T("NVIDIA'S RECEIVABLES", 800, 290, { size: 60, at: "receivables" }),
+      T("ORACLE'S $15.7B", 800, 400, { size: 60, color: red, at: "15.7 billion" }),
+      PROP("bond_certificate", 800, 660, 160, { enter: "pop", idle: "bob", at: "Kedrosky's signal" }),
+      T("THE DEBT MARKETS", 800, 510, { size: 60, color: red, at: "debt markets" }),
     ],
   },
   {
@@ -707,7 +685,7 @@ const S06: Beat[] = [
       SCENE("scene_comments_vote", { dim: 0.7 }),
       T("THEIR VIEWS, NOT FINANCIAL ADVICE", 800, 150, { size: 46 }),
       T("NVIDIA'S DOT-COM MOMENT?", 800, 280, { size: 70, color: red, at: "dot-com moment" }),
-      H("who won each round? tell us in the comments", 800, 380, { size: 42, at: "who won" }),
+      H("which ending do you believe? tell us in the comments", 800, 380, { size: 40, at: "which ending" }),
       T("SUBSCRIBE", 800, 560, { size: 90, color: red, at: "subscribe" }),
       O(800, 560, 280, 75, red, { at: "subscribe" }),
     ],

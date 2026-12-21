@@ -7,58 +7,53 @@
  "case": 23,
  "date": "Dec 2026",
  "endscreen": 20,
- "duration": 629.967,
+ "duration": 611.6,
  "style": "cutout",
  "coldOpenLook": "dark",
- "targetDurationSeconds": 630,
+ "targetDurationSeconds": 612,
  "endVideos": [],
  "ctaAt": 120,
  "cta": "AI money, explained",
  "nexts": [
   [
-   66,
+   70,
    "COMING UP",
    "\"an unpaid bill\""
   ],
   [
-   155,
-   "NEXT",
-   "have we seen this movie before?"
+   150,
+   "COMING UP",
+   "now you're Jassy"
   ],
   [
-   197,
+   210,
    "COMING UP",
    "$580 billion of \"diversity\""
   ],
   [
-   271,
-   "NEXT",
-   "the bill: $220 billion a year"
-  ],
-  [
-   343,
+   300,
    "COMING UP",
    "\"30% overbuilt\"?"
   ],
   [
-   387,
+   345,
    "NEXT",
-   "how does it end?"
+   "what makes the music stop?"
   ],
   [
-   426,
+   405,
    "COMING UP",
    "\"hell follows\""
   ],
   [
-   476,
-   "NEXT",
-   "where they agree"
+   455,
+   "COMING UP",
+   "do you slow down?"
   ],
   [
-   552,
-   "COMING UP",
-   "4 signals to watch"
+   520,
+   "NEXT",
+   "one question to ask of any boom"
   ]
  ]
 }
