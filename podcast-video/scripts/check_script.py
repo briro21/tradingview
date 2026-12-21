@@ -60,7 +60,7 @@ def main():
     quotes = [(sid, q) for sid, t in nar.items() for q in re.findall(r"\"([^\"]+)\"", t) if len(q.split()) >= 4]
     sc = ROOT / "src" / "episodes" / a.ep / "scenes.ts"
     if sc.exists():
-        quotes += [("scenes", q) for q in re.findall(r'QUOTE\(\s*"((?:[^"\\]|\\.)+)"', sc.read_text())]
+        quotes += [("scenes", q) for q in re.findall(r'\bQ(?:UOTE)?\(\s*"((?:[^"\\]|\\.)+)"', sc.read_text())]
     if quotes and not corpus:
         fails.append(f"QUOTES: {len(quotes)} quote(s) but no transcripts in {tdir}")
     for sid, q in quotes:
