@@ -1,143 +1,103 @@
 1
-00:00:00,000 --> 00:00:01,161
-Where they agree.
+00:00:00,000 --> 00:00:01,405
+So which ending happens?
 
 2
-00:00:01,649 --> 00:00:03,947
-First, timing is the whole game.
+00:00:02,183 --> 00:00:04,540
+Look closer, and they agree on more than
 
 3
-00:00:04,435 --> 00:00:06,745
-Jassy says the money goes out years before
+00:00:04,586 --> 00:00:05,213
+you'd think.
 
 4
-00:00:06,780 --> 00:00:07,407
-it earns.
+00:00:05,886 --> 00:00:07,802
+Nobody doubts people use AI.
 
 5
-00:00:07,895 --> 00:00:10,426
-Zitron's story is about money coming in late:
-
-6
-00:00:10,786 --> 00:00:12,214
-chips delivered now,
-
-7
-00:00:12,446 --> 00:00:13,793
-the bill paid a year later.
-
-8
-00:00:14,362 --> 00:00:17,275
-Second, nobody doubts people use AI.
-
-9
-00:00:17,705 --> 00:00:19,864
+00:00:08,707 --> 00:00:11,006
 "I'll give you the demand all day long,"
 
-10
-00:00:19,899 --> 00:00:21,107
+6
+00:00:11,134 --> 00:00:12,307
 Kedrosky says.
 
-11
-00:00:22,012 --> 00:00:24,775
+7
+00:00:13,212 --> 00:00:15,859
 Jassy says "the demand is there."
 
-12
-00:00:25,263 --> 00:00:27,329
+8
+00:00:16,347 --> 00:00:18,739
 They split on whether that demand pays for
 
-13
-00:00:27,364 --> 00:00:27,898
+9
+00:00:18,785 --> 00:00:19,342
 the build.
 
-14
-00:00:28,386 --> 00:00:30,743
+10
+00:00:19,830 --> 00:00:22,222
 Kedrosky's warning is the railroads:
 
-15
-00:00:31,103 --> 00:00:32,391
+11
+00:00:22,581 --> 00:00:24,102
 people loved trains,
 
-16
-00:00:32,426 --> 00:00:35,398
+12
+00:00:24,416 --> 00:00:27,225
 and still about 60% of the track miles
 
-17
-00:00:35,561 --> 00:00:37,070
+13
+00:00:27,330 --> 00:00:28,874
 ever laid were abandoned.
 
-18
-00:00:37,500 --> 00:00:39,961
-Third, concentration is dangerous.
+14
+00:00:29,362 --> 00:00:31,962
+They agree concentration is dangerous.
 
-19
-00:00:40,391 --> 00:00:41,761
+15
+00:00:32,636 --> 00:00:34,098
 Talking about AI models,
 
-20
-00:00:41,807 --> 00:00:42,655
+16
+00:00:34,133 --> 00:00:34,911
 Jassy says
 
-21
-00:00:43,084 --> 00:00:45,720
+17
+00:00:35,271 --> 00:00:37,755
 "having all that power invested in just a
 
-22
-00:00:45,813 --> 00:00:48,239
+18
+00:00:37,836 --> 00:00:39,973
 couple companies is very dangerous."
 
-23
-00:00:48,808 --> 00:00:51,676
+19
+00:00:40,751 --> 00:00:43,363
 Zitron's whole case is that Nvidia leans on
 
-24
-00:00:51,710 --> 00:00:52,953
+20
+00:00:43,398 --> 00:00:44,686
 a few giant buyers.
 
+21
+00:00:45,046 --> 00:00:47,008
+And they agree timing is everything.
+
+22
+00:00:47,786 --> 00:00:50,189
+Jassy says the money goes out years before
+
+23
+00:00:50,224 --> 00:00:50,909
+it earns.
+
+24
+00:00:51,687 --> 00:00:54,299
+Zitron's story is about money coming in late:
+
 25
-00:00:53,092 --> 00:00:54,207
-Here's the scorecard.
+00:00:54,729 --> 00:00:56,133
+chips delivered now,
 
 26
-00:00:54,694 --> 00:00:55,913
-The Amazon deal:
-
-27
-00:00:56,111 --> 00:00:57,376
-chips pushed early,
-
-28
-00:00:57,446 --> 00:00:58,909
-or chips waiting for power.
-
-29
-00:00:59,269 --> 00:01:00,847
-The dot-com echo:
-
-30
-00:01:01,335 --> 00:01:03,587
-vendor financing like Lucent,
-
-31
-00:01:03,947 --> 00:01:07,709
-or a $580 billion backlog with diversity.
-
-32
-00:01:08,069 --> 00:01:10,229
-The money: break even in 2 to 3
-
-33
-00:01:10,298 --> 00:01:13,236
-years, or prices falling 13-fold.
-
-34
-00:01:13,723 --> 00:01:14,466
-The ending:
-
-35
-00:01:14,826 --> 00:01:17,833
-hell follows, or the biggest build since the
-
-36
-00:01:17,880 --> 00:01:18,762
-highways.
+00:00:56,447 --> 00:00:58,142
+the bill paid a year later.

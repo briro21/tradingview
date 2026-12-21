@@ -1,179 +1,187 @@
 1
-00:00:00,000 --> 00:00:01,800
-Round four. How does it end?
+00:00:00,000 --> 00:00:03,088
+Kedrosky's answer is scarcity.
 
 2
-00:00:02,229 --> 00:00:04,632
-Kedrosky's theory is about scarcity.
-
-3
-00:00:04,992 --> 00:00:07,338
+00:00:03,402 --> 00:00:05,875
 He says Nvidia has ridden 3 waves of
 
-4
-00:00:07,407 --> 00:00:07,663
+3
+00:00:05,944 --> 00:00:06,235
 it:
 
-5
-00:00:08,092 --> 00:00:09,892
+4
+00:00:06,594 --> 00:00:08,139
 gaming, then crypto,
 
-6
-00:00:10,054 --> 00:00:11,668
+5
+00:00:08,336 --> 00:00:10,101
 then large language models.
 
-7
-00:00:12,028 --> 00:00:13,050
+6
+00:00:10,461 --> 00:00:11,529
 In a shortage,
 
-8
-00:00:13,317 --> 00:00:15,952
-buyers over-order to keep their place in line.
+7
+00:00:11,761 --> 00:00:14,106
+you over-order to keep your place in line.
 
-9
-00:00:16,266 --> 00:00:18,321
+8
+00:00:14,675 --> 00:00:16,591
 "I may only want 10 units,
 
-10
-00:00:18,356 --> 00:00:19,842
+9
+00:00:16,660 --> 00:00:18,309
 and I'm gonna order 100."
 
-11
-00:00:20,329 --> 00:00:21,467
+10
+00:00:18,739 --> 00:00:19,877
 But add delays,
 
-12
-00:00:21,513 --> 00:00:22,663
+11
+00:00:19,900 --> 00:00:20,991
 and the line breaks.
 
-13
-00:00:23,023 --> 00:00:25,728
+12
+00:00:21,305 --> 00:00:24,474
 He points to new know-your-customer rules for chip
 
-14
-00:00:25,809 --> 00:00:28,630
+13
+00:00:24,555 --> 00:00:27,539
 exports, and says he's hearing of one data
 
-15
-00:00:28,677 --> 00:00:31,428
+14
+00:00:27,609 --> 00:00:30,419
 center facing six months or more of paperwork.
 
-16
-00:00:31,916 --> 00:00:33,890
+15
+00:00:30,906 --> 00:00:32,764
 When chips stop being scarce,
 
-17
-00:00:34,122 --> 00:00:35,632
+16
+00:00:33,031 --> 00:00:34,494
 nobody needs to over-order.
 
-18
-00:00:36,061 --> 00:00:38,372
+17
+00:00:34,807 --> 00:00:37,802
 His timeline, from reading the debt markets:
 
+18
+00:00:38,116 --> 00:00:41,785
+"two, three quarters at max." And he thinks
+
 19
-00:00:38,441 --> 00:00:40,601
-"two, three quarters at max."
+00:00:41,866 --> 00:00:43,747
+the last act could be a wave of
 
 20
-00:00:41,088 --> 00:00:42,888
-And he thinks the last act could be
+00:00:43,909 --> 00:00:45,569
+AI IPOs.
 
 21
-00:00:42,923 --> 00:00:44,862
-a wave of AI IPOs.
+00:00:46,138 --> 00:00:49,412
+Zitron's turning point is a single earnings report.
 
 22
-00:00:45,430 --> 00:00:47,973
-Zitron's prediction is about Nvidia itself.
-
-23
-00:00:48,333 --> 00:00:51,944
+00:00:49,900 --> 00:00:53,894
 He says Nvidia has promised investors over $670
 
+23
+00:00:53,963 --> 00:00:54,567
+billion
+
 24
-00:00:52,048 --> 00:00:54,823
-billion in revenue in its next fiscal year,
+00:00:54,997 --> 00:00:57,214
+in revenue in its next fiscal year,
 
 25
-00:00:55,090 --> 00:00:57,992
+00:00:57,574 --> 00:01:00,105
 which starts in February 2027.
 
 26
-00:00:58,666 --> 00:01:01,069
+00:01:00,593 --> 00:01:02,589
 "I think next year is when we finally
 
 27
-00:01:01,139 --> 00:01:03,229
+00:01:02,659 --> 00:01:04,749
 see this company miss on earnings.
 
 28
-00:01:03,496 --> 00:01:04,587
+00:01:05,062 --> 00:01:06,363
 And when that happens,
 
 29
-00:01:04,657 --> 00:01:05,481
+00:01:06,467 --> 00:01:07,535
 hell follows."
 
 30
-00:01:06,259 --> 00:01:08,372
-Jassy's ending is the opposite.
+00:01:07,895 --> 00:01:09,811
+So now you're Jassy again.
 
 31
-00:01:08,685 --> 00:01:11,042
-He calls this the biggest build-out since the
+00:01:10,078 --> 00:01:11,216
+Prices are falling,
 
 32
-00:01:11,112 --> 00:01:14,095
-highways, and says that not building data centers
+00:01:11,239 --> 00:01:12,841
+and the shortage may be ending.
 
 33
-00:01:14,142 --> 00:01:14,548
-here,
+00:01:13,515 --> 00:01:14,455
+Do you slow down?
 
 34
-00:01:14,908 --> 00:01:16,766
-and handing the lead to a country like
+00:01:15,233 --> 00:01:16,394
+Jassy says no.
 
 35
-00:01:16,800 --> 00:01:19,436
-China, "would be one of the greatest mistakes
+00:01:16,661 --> 00:01:18,902
+He calls this the biggest build-out since the
 
 36
-00:01:19,471 --> 00:01:20,922
-in the history of the country."
+00:01:18,971 --> 00:01:22,152
+highways, and says that not building data centers
 
 37
-00:01:21,352 --> 00:01:22,408
-His targets:
+00:01:22,222 --> 00:01:24,439
+here, and handing the lead to a country
 
 38
-00:01:22,838 --> 00:01:27,052
-about 40% revenue growth in both 2027 and
+00:01:24,509 --> 00:01:27,040
+like China, "would be one of the greatest
 
 39
-00:01:27,134 --> 00:01:31,673
-2028, on what he calls a roughly $185
+00:01:27,087 --> 00:01:28,921
+mistakes in the history of the country."
 
 40
-00:01:31,754 --> 00:01:33,310
-billion run rate.
+00:01:29,699 --> 00:01:30,686
+His targets:
 
 41
-00:01:33,798 --> 00:01:35,435
-And in 10 to 20 years,
+00:01:31,115 --> 00:01:34,691
+about 40% revenue growth in both 2027 and
 
 42
-00:01:35,481 --> 00:01:38,778
-AWS at "over a trillion dollars in annual
+00:01:34,737 --> 00:01:35,736
+2028,
 
 43
-00:01:38,860 --> 00:01:39,417
-revenue."
+00:01:36,096 --> 00:01:39,950
+on what he calls a roughly $185 billion
 
 44
-00:01:39,777 --> 00:01:41,309
-So after 4 rounds,
+00:01:40,055 --> 00:01:40,717
+run rate.
 
 45
-00:01:41,437 --> 00:01:43,051
-where do they actually land?
+00:01:41,146 --> 00:01:42,864
+And in 10 to 20 years,
+
+46
+00:01:43,131 --> 00:01:46,011
+AWS at "over a trillion dollars in annual
+
+47
+00:01:46,092 --> 00:01:46,905
+revenue."

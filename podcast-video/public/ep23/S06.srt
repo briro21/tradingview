@@ -1,67 +1,95 @@
 1
-00:00:00,000 --> 00:00:01,173
-So what should you watch?
+00:00:00,000 --> 00:00:01,544
+So here's the one question to take with
 
 2
-00:00:01,660 --> 00:00:05,224
-Nvidia's next fiscal year starts in February 2027.
+00:00:01,579 --> 00:00:01,858
+you.
 
 3
-00:00:05,584 --> 00:00:07,059
-Watch its receivables,
+00:00:02,218 --> 00:00:03,669
+Next time you see a boom,
 
 4
-00:00:07,187 --> 00:00:10,530
-and whether Oracle draws on that $15.7 billion
+00:00:03,982 --> 00:00:05,132
+a hot stock,
 
 5
-00:00:10,623 --> 00:00:11,378
-facility.
+00:00:05,329 --> 00:00:06,885
+a company everyone loves,
 
 6
-00:00:12,051 --> 00:00:15,337
-Watch whether Amazon really spends meaningfully more,
+00:00:07,024 --> 00:00:08,847
+skip the question everyone asks,
 
 7
-00:00:15,650 --> 00:00:18,262
-and whether AWS hits that 40% growth.
+00:00:08,928 --> 00:00:10,565
+whether the demand is real.
 
 8
-00:00:18,460 --> 00:00:19,992
-And Kedrosky's signal:
+00:00:11,238 --> 00:00:12,225
+Ask who pays,
 
 9
-00:00:20,155 --> 00:00:21,107
-the debt markets.
+00:00:12,249 --> 00:00:12,852
+and when.
 
 10
-00:00:21,594 --> 00:00:22,477
-These are their views,
+00:00:13,282 --> 00:00:15,987
+For Nvidia, you can watch the answer arrive.
 
 11
-00:00:22,512 --> 00:00:23,800
-not financial advice.
+00:00:16,347 --> 00:00:19,505
+Its next fiscal year starts in February 2027.
 
 12
-00:00:24,288 --> 00:00:26,831
-So, is Nvidia having its dot-com moment?
+00:00:19,865 --> 00:00:21,200
+Watch its receivables,
 
 13
-00:00:27,260 --> 00:00:28,700
-Tell us who won each round in the
+00:00:21,223 --> 00:00:24,451
+and whether Oracle draws on that $15.7 billion
 
 14
-00:00:28,734 --> 00:00:29,361
-comments.
+00:00:24,578 --> 00:00:25,321
+facility.
 
 15
-00:00:29,791 --> 00:00:31,463
-And if you want more of the AI
+00:00:25,681 --> 00:00:27,411
+And watch Kedrosky's signal:
 
 16
-00:00:31,556 --> 00:00:33,251
-money story explained like this,
+00:00:27,771 --> 00:00:29,013
+the debt markets.
 
 17
-00:00:33,378 --> 00:00:34,505
+00:00:29,791 --> 00:00:30,801
+These are their views,
+
+18
+00:00:30,848 --> 00:00:32,171
+not financial advice.
+
+19
+00:00:32,740 --> 00:00:35,654
+So, is Nvidia having its dot-com moment?
+
+20
+00:00:36,223 --> 00:00:38,057
+Tell us in the comments which ending you
+
+21
+00:00:38,138 --> 00:00:38,742
+believe.
+
+22
+00:00:39,102 --> 00:00:40,634
+And if you want more of the AI
+
+23
+00:00:40,716 --> 00:00:42,260
+money story explained like this,
+
+24
+00:00:42,620 --> 00:00:43,746
 subscribe.
