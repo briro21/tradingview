@@ -1,0 +1,87 @@
+== S00
+"This is a company operating from a place of desperation." That's Ed Zitron, talking about Nvidia. So is Nvidia having its dot-com moment? Amazon's CEO, Andy Jassy, sees something else: the biggest build-out "since the 50s when we built out highways and the bridges."
+
+Both spoke the same week. Zitron recorded a Better Offline monologue called NVIDIA's Dot Com Bubble Moment, plus a long talk with economist Paul Kedrosky on how bubbles burst. Jassy sat down for the All-In interview. They never spoke to each other. We put them side by side.
+
+4 rounds: the Amazon deal, the dot-com echo, the money, and how it ends. And at the end, where they actually agree.
+
+== S01
+Round one. The Amazon deal.
+
+Zitron builds his case on other people's reporting. The Financial Times reported that Nvidia gave Amazon 364 days to pay for tens of billions of dollars of GPUs. Semafor reported the aim was, quote, "rushing to book the revenue from the deal within the 2026 fiscal year." And Business Insider reported that Amazon was warehousing billions of dollars of GPUs months before it had anywhere to install them.
+
+Zitron's reading: "in my opinion, textbook channel stuffing." That's when a seller pushes goods onto customers early, with sweet terms, to pull revenue forward. To be fair, according to Zitron himself, this isn't fraud. His complaint is that deals like this are meant to be disclosed.
+
+His exhibit is Nvidia's receivables, money customers owe but haven't paid yet. He says they ballooned to $81 billion in the latest quarter, up from $33.3 billion a year earlier. "Accounts receivable is, in simple terms, an unpaid bill."
+
+Now the other side of that warehouse. Jassy wasn't asked about Nvidia's payment terms. But he says demand is not Amazon's problem. "We could be growing faster than we already are," he says, "because the demand is there," if there weren't limits on power, memory and chips. And on power: "There is not as much power as we all want, but there is a lot of power."
+
+So, two readings of the same warehouse. The bear sees chips pushed onto a customer. The bull sees chips waiting for power.
+
+If you want the AI money story explained from both sides every week, subscribe. It's free.
+
+Round 1 is one deal. Round 2 is whether we've seen this movie before.
+
+== S02
+Round two. The dot-com echo.
+
+Zitron's second exhibit, again from Semafor's reporting: Nvidia gave Oracle $15.7 billion of vendor financing at a fixed 5.5% rate. In plain words, Nvidia lends its customer the money to buy Nvidia's chips. Oracle hasn't drawn on it yet. And Zitron says the rate is more than 3% below what Oracle would pay banks or other investors.
+
+Why that matters to him: in the dot-com bubble, vendor financing and long payment terms were everywhere, at Lucent, Nortel and Cisco. When customers couldn't keep up with the payments, it all collapsed. He calls these "the hallmarks of a company that just doesn't have diverse demand or growth."
+
+Jassy's answer to that exact worry is one word: diversity. Some companies, he says, have backlogs where "most of it ends up being just a couple companies." Not Amazon, he argues. "Roughly $580 billion of backlog," with "very good diversity." Anthropic and OpenAI have signed multi-year, multi-gigawatt commitments to Amazon's own Trainium chips. And he says about 80% of the Fortune 1000 use its Bedrock service in a meaningful way.
+
+His growth story is huge too. In its first 3 years, AWS was a $57 million run-rate business. In the first 3 years of generative AI, he says AWS AI revenue alone is over a $25 billion run rate. "About 440 times faster."
+
+Notice where Jassy's pitch leans: on Amazon's own chips, not Nvidia's. So the bear says Nvidia's demand is narrow and propped up. The bull says Amazon's demand is broad. Both can be true at the same time.
+
+Which brings us to the bill.
+
+== S03
+Round three. The money.
+
+The All-In host put the number on the table: $77 billion of capital spending in a single quarter, and a $220 billion plan for this year. Jassy says next year Amazon will spend "meaningfully more."
+
+His defense is the cash cycle. "You have to lay out capital in advance of when you can monetize it." Data centers are started more than 2 years ahead, but he calls them a 30-year asset. Servers and networking gear last about 5 to 6 years. Most of the big deals are 5-year deals. And "we break even in two to three years on that gear."
+
+Paul Kedrosky, the economist on Zitron's show, attacks the other side of that math: the price. He says performance-adjusted token prices are falling roughly 13-fold a year. And coding tools now reuse most of their work from cache, with hit rates he puts at well over 90% on many large apps. So the same chips can serve far more queries. His estimate: "we're probably already at least 30% overbuilt."
+
+Zitron puts it more bluntly. Token prices are going down, GPU prices are going up, and "that doesn't seem to work well."
+
+Here's the twist. Kedrosky thinks Amazon may be one of the safer players. Because AWS can bundle AI into a whole basket of cloud services, he says it's "probably in the long run, good for AWS." But he still expects huge impairments, big write-downs, along the way.
+
+So the bull's math says break even in 2 to 3 years. The bear's math says the price you break even on keeps falling.
+
+== S04
+Round four. How does it end?
+
+Kedrosky's theory is about scarcity. He says Nvidia has ridden 3 waves of it: gaming, then crypto, then large language models. In a shortage, buyers over-order to keep their place in line. "I may only want 10 units, and I'm gonna order 100."
+
+But add delays, and the line breaks. He points to new know-your-customer rules for chip exports, and says he's hearing of one data center facing six months or more of paperwork. When chips stop being scarce, nobody needs to over-order. His timeline, from reading the debt markets: "two, three quarters at max." And he thinks the last act could be a wave of AI IPOs.
+
+Zitron's prediction is about Nvidia itself. He says Nvidia has promised investors over $670 billion in revenue in its next fiscal year, which starts in February 2027. "I think next year is when we finally see this company miss on earnings. And when that happens, hell follows."
+
+Jassy's ending is the opposite. He calls this the biggest build-out since the highways, and says that not building data centers here, and handing the lead to a country like China, "would be one of the greatest mistakes in the history of the country." His targets: about 40% revenue growth in both 2027 and 2028, on what he calls a roughly $185 billion run rate. And in 10 to 20 years, AWS at "over a trillion dollars in annual revenue."
+
+So after 4 rounds, where do they actually land?
+
+== S05
+Where they agree.
+
+First, timing is the whole game. Jassy says the money goes out years before it earns. Zitron's story is about money coming in late: chips delivered now, the bill paid a year later.
+
+Second, nobody doubts people use AI. "I'll give you the demand all day long," Kedrosky says. Jassy says "the demand is there." They split on whether that demand pays for the build. Kedrosky's warning is the railroads: people loved trains, and still about 60% of the track miles ever laid were abandoned.
+
+Third, concentration is dangerous. Talking about AI models, Jassy says "having all that power invested in just a couple companies is very dangerous." Zitron's whole case is that Nvidia leans on a few giant buyers.
+
+Here's the scorecard. The Amazon deal: chips pushed early, or chips waiting for power. The dot-com echo: vendor financing like Lucent, or a $580 billion backlog with diversity. The money: break even in 2 to 3 years, or prices falling 13-fold. The ending: hell follows, or the biggest build since the highways.
+
+== S06
+So what should you watch?
+
+Nvidia's next fiscal year starts in February 2027. Watch its receivables, and whether Oracle draws on that $15.7 billion facility. Watch whether Amazon really spends meaningfully more, and whether AWS hits that 40% growth. And Kedrosky's signal: the debt markets.
+
+These are their views, not financial advice.
+
+So, is Nvidia having its dot-com moment? Tell us who won each round in the comments. And if you want more of the AI money story explained like this, subscribe.
+

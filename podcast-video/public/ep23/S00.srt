@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:02,287
+"This is a company operating from a place
+
+2
+00:00:02,322 --> 00:00:03,471
+of desperation."
+
+3
+00:00:03,901 --> 00:00:05,294
+That's Ed Zitron,
+
+4
+00:00:05,492 --> 00:00:07,094
+talking about Nvidia.
+
+5
+00:00:07,454 --> 00:00:10,101
+So is Nvidia having its dot-com moment?
+
+6
+00:00:11,157 --> 00:00:13,758
+Amazon's CEO, Andy Jassy,
+
+7
+00:00:13,793 --> 00:00:14,849
+sees something else:
+
+8
+00:00:15,209 --> 00:00:17,694
+the biggest build-out "since the 50s when we
+
+9
+00:00:17,775 --> 00:00:19,737
+built out highways and the bridges."
+
+10
+00:00:20,097 --> 00:00:21,548
+Both spoke the same week.
+
+11
+00:00:22,117 --> 00:00:25,646
+Zitron recorded a Better Offline monologue called NVIDIA's
+
+12
+00:00:25,809 --> 00:00:27,388
+Dot Com Bubble Moment,
+
+13
+00:00:27,748 --> 00:00:30,801
+plus a long talk with economist Paul Kedrosky
+
+14
+00:00:31,161 --> 00:00:32,647
+on how bubbles burst.
+
+15
+00:00:33,425 --> 00:00:35,422
+Jassy sat down for the All-In interview.
+
+16
+00:00:35,736 --> 00:00:37,257
+They never spoke to each other.
+
+17
+00:00:37,616 --> 00:00:39,370
+We put them side by side.
+
+18
+00:00:39,857 --> 00:00:41,970
+4 rounds: the Amazon deal,
+
+19
+00:00:42,202 --> 00:00:43,642
+the dot-com echo,
+
+20
+00:00:43,874 --> 00:00:45,337
+the money, and how it ends.
+
+21
+00:00:45,767 --> 00:00:46,777
+And at the end,
+
+22
+00:00:46,870 --> 00:00:48,623
+where they actually agree.

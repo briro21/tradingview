@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:01,800
+Round four. How does it end?
+
+2
+00:00:02,229 --> 00:00:04,632
+Kedrosky's theory is about scarcity.
+
+3
+00:00:04,992 --> 00:00:07,338
+He says Nvidia has ridden 3 waves of
+
+4
+00:00:07,407 --> 00:00:07,663
+it:
+
+5
+00:00:08,092 --> 00:00:09,892
+gaming, then crypto,
+
+6
+00:00:10,054 --> 00:00:11,668
+then large language models.
+
+7
+00:00:12,028 --> 00:00:13,050
+In a shortage,
+
+8
+00:00:13,317 --> 00:00:15,952
+buyers over-order to keep their place in line.
+
+9
+00:00:16,266 --> 00:00:18,321
+"I may only want 10 units,
+
+10
+00:00:18,356 --> 00:00:19,842
+and I'm gonna order 100."
+
+11
+00:00:20,329 --> 00:00:21,467
+But add delays,
+
+12
+00:00:21,513 --> 00:00:22,663
+and the line breaks.
+
+13
+00:00:23,023 --> 00:00:25,728
+He points to new know-your-customer rules for chip
+
+14
+00:00:25,809 --> 00:00:28,630
+exports, and says he's hearing of one data
+
+15
+00:00:28,677 --> 00:00:31,428
+center facing six months or more of paperwork.
+
+16
+00:00:31,916 --> 00:00:33,890
+When chips stop being scarce,
+
+17
+00:00:34,122 --> 00:00:35,632
+nobody needs to over-order.
+
+18
+00:00:36,061 --> 00:00:38,372
+His timeline, from reading the debt markets:
+
+19
+00:00:38,441 --> 00:00:40,601
+"two, three quarters at max."
+
+20
+00:00:41,088 --> 00:00:42,888
+And he thinks the last act could be
+
+21
+00:00:42,923 --> 00:00:44,862
+a wave of AI IPOs.
+
+22
+00:00:45,430 --> 00:00:47,973
+Zitron's prediction is about Nvidia itself.
+
+23
+00:00:48,333 --> 00:00:51,944
+He says Nvidia has promised investors over $670
+
+24
+00:00:52,048 --> 00:00:54,823
+billion in revenue in its next fiscal year,
+
+25
+00:00:55,090 --> 00:00:57,992
+which starts in February 2027.
+
+26
+00:00:58,666 --> 00:01:01,069
+"I think next year is when we finally
+
+27
+00:01:01,139 --> 00:01:03,229
+see this company miss on earnings.
+
+28
+00:01:03,496 --> 00:01:04,587
+And when that happens,
+
+29
+00:01:04,657 --> 00:01:05,481
+hell follows."
+
+30
+00:01:06,259 --> 00:01:08,372
+Jassy's ending is the opposite.
+
+31
+00:01:08,685 --> 00:01:11,042
+He calls this the biggest build-out since the
+
+32
+00:01:11,112 --> 00:01:14,095
+highways, and says that not building data centers
+
+33
+00:01:14,142 --> 00:01:14,548
+here,
+
+34
+00:01:14,908 --> 00:01:16,766
+and handing the lead to a country like
+
+35
+00:01:16,800 --> 00:01:19,436
+China, "would be one of the greatest mistakes
+
+36
+00:01:19,471 --> 00:01:20,922
+in the history of the country."
+
+37
+00:01:21,352 --> 00:01:22,408
+His targets:
+
+38
+00:01:22,838 --> 00:01:27,052
+about 40% revenue growth in both 2027 and
+
+39
+00:01:27,134 --> 00:01:31,673
+2028, on what he calls a roughly $185
+
+40
+00:01:31,754 --> 00:01:33,310
+billion run rate.
+
+41
+00:01:33,798 --> 00:01:35,435
+And in 10 to 20 years,
+
+42
+00:01:35,481 --> 00:01:38,778
+AWS at "over a trillion dollars in annual
+
+43
+00:01:38,860 --> 00:01:39,417
+revenue."
+
+44
+00:01:39,777 --> 00:01:41,309
+So after 4 rounds,
+
+45
+00:01:41,437 --> 00:01:43,051
+where do they actually land?

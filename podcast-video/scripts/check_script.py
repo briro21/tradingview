@@ -56,7 +56,7 @@ def main():
                 fails.append(f"CLAIM: {sid} unhedged: \"{sent[:110]}\"")
 
     tdir = Path(a.transcripts) if a.transcripts else ROOT / "transcripts" / a.ep
-    corpus = " ".join(norm(p.read_text()) for p in tdir.glob("*.txt")) if tdir.exists() else ""
+    corpus = " ".join(norm(re.sub(r"\[\d+:\d+(?::\d+)?\]", " ", p.read_text())) for p in tdir.glob("*.txt")) if tdir.exists() else ""
     quotes = [(sid, q) for sid, t in nar.items() for q in re.findall(r"\"([^\"]+)\"", t) if len(q.split()) >= 4]
     sc = ROOT / "src" / "episodes" / a.ep / "scenes.ts"
     if sc.exists():

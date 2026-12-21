@@ -1,0 +1,1079 @@
+1
+00:00:00,000 --> 00:00:02,287
+"This is a company operating from a place
+
+2
+00:00:02,322 --> 00:00:03,471
+of desperation."
+
+3
+00:00:03,901 --> 00:00:05,294
+That's Ed Zitron,
+
+4
+00:00:05,492 --> 00:00:07,094
+talking about Nvidia.
+
+5
+00:00:07,454 --> 00:00:10,101
+So is Nvidia having its dot-com moment?
+
+6
+00:00:11,157 --> 00:00:13,758
+Amazon's CEO, Andy Jassy,
+
+7
+00:00:13,793 --> 00:00:14,849
+sees something else:
+
+8
+00:00:15,209 --> 00:00:17,694
+the biggest build-out "since the 50s when we
+
+9
+00:00:17,775 --> 00:00:19,737
+built out highways and the bridges."
+
+10
+00:00:20,097 --> 00:00:21,548
+Both spoke the same week.
+
+11
+00:00:22,117 --> 00:00:25,646
+Zitron recorded a Better Offline monologue called NVIDIA's
+
+12
+00:00:25,809 --> 00:00:27,388
+Dot Com Bubble Moment,
+
+13
+00:00:27,748 --> 00:00:30,801
+plus a long talk with economist Paul Kedrosky
+
+14
+00:00:31,161 --> 00:00:32,647
+on how bubbles burst.
+
+15
+00:00:33,425 --> 00:00:35,422
+Jassy sat down for the All-In interview.
+
+16
+00:00:35,736 --> 00:00:37,257
+They never spoke to each other.
+
+17
+00:00:37,616 --> 00:00:39,370
+We put them side by side.
+
+18
+00:00:39,857 --> 00:00:41,970
+4 rounds: the Amazon deal,
+
+19
+00:00:42,202 --> 00:00:43,642
+the dot-com echo,
+
+20
+00:00:43,874 --> 00:00:45,337
+the money, and how it ends.
+
+21
+00:00:45,767 --> 00:00:46,777
+And at the end,
+
+22
+00:00:46,870 --> 00:00:48,623
+where they actually agree.
+
+23
+00:00:48,667 --> 00:00:49,747
+Round one.
+
+24
+00:00:50,107 --> 00:00:51,442
+The Amazon deal.
+
+25
+00:00:52,220 --> 00:00:55,180
+Zitron builds his case on other people's reporting.
+
+26
+00:00:55,540 --> 00:00:58,559
+The Financial Times reported that Nvidia gave Amazon
+
+27
+00:00:58,686 --> 00:01:01,647
+364 days to pay for tens of billions
+
+28
+00:01:01,682 --> 00:01:03,005
+of dollars of GPUs.
+
+29
+00:01:03,574 --> 00:01:05,304
+Semafor reported the aim was,
+
+30
+00:01:05,351 --> 00:01:05,850
+quote,
+
+31
+00:01:06,280 --> 00:01:08,892
+"rushing to book the revenue from the deal
+
+32
+00:01:08,961 --> 00:01:11,133
+within the 2026 fiscal year."
+
+33
+00:01:11,562 --> 00:01:14,859
+And Business Insider reported that Amazon was warehousing
+
+34
+00:01:14,987 --> 00:01:16,961
+billions of dollars of GPUs
+
+35
+00:01:17,448 --> 00:01:19,747
+months before it had anywhere to install them.
+
+36
+00:01:20,525 --> 00:01:23,520
+Zitron's reading: "in my opinion,
+
+37
+00:01:23,683 --> 00:01:25,262
+textbook channel stuffing."
+
+38
+00:01:25,749 --> 00:01:28,478
+That's when a seller pushes goods onto customers
+
+39
+00:01:28,524 --> 00:01:30,347
+early, with sweet terms,
+
+40
+00:01:30,544 --> 00:01:32,112
+to pull revenue forward.
+
+41
+00:01:32,599 --> 00:01:33,354
+To be fair,
+
+42
+00:01:33,377 --> 00:01:34,956
+according to Zitron himself,
+
+43
+00:01:34,991 --> 00:01:36,129
+this isn't fraud.
+
+44
+00:01:36,558 --> 00:01:38,834
+His complaint is that deals like this are
+
+45
+00:01:38,915 --> 00:01:40,157
+meant to be disclosed.
+
+46
+00:01:40,645 --> 00:01:43,246
+His exhibit is Nvidia's receivables,
+
+47
+00:01:43,443 --> 00:01:46,195
+money customers owe but haven't paid yet.
+
+48
+00:01:46,682 --> 00:01:49,503
+He says they ballooned to $81 billion in
+
+49
+00:01:49,538 --> 00:01:50,479
+the latest quarter,
+
+50
+00:01:50,839 --> 00:01:54,554
+up from $33.3 billion a year earlier.
+
+51
+00:01:54,914 --> 00:01:56,771
+"Accounts receivable is,
+
+52
+00:01:56,806 --> 00:01:58,118
+in simple terms,
+
+53
+00:01:58,280 --> 00:01:59,407
+an unpaid bill."
+
+54
+00:02:00,080 --> 00:02:01,775
+Now the other side of that warehouse.
+
+55
+00:02:02,263 --> 00:02:04,828
+Jassy wasn't asked about Nvidia's payment terms.
+
+56
+00:02:05,316 --> 00:02:07,975
+But he says demand is not Amazon's problem.
+
+57
+00:02:08,335 --> 00:02:10,587
+"We could be growing faster than we already
+
+58
+00:02:10,657 --> 00:02:11,655
+are," he says,
+
+59
+00:02:11,783 --> 00:02:13,548
+"because the demand is there,"
+
+60
+00:02:13,907 --> 00:02:15,823
+if there weren't limits on power,
+
+61
+00:02:16,183 --> 00:02:17,379
+memory and chips.
+
+62
+00:02:17,808 --> 00:02:18,981
+And on power:
+
+63
+00:02:19,109 --> 00:02:20,804
+"There is not as much power as we
+
+64
+00:02:20,873 --> 00:02:21,558
+all want,
+
+65
+00:02:21,918 --> 00:02:23,764
+but there is a lot of power."
+
+66
+00:02:24,124 --> 00:02:26,597
+So, two readings of the same warehouse.
+
+67
+00:02:26,910 --> 00:02:29,720
+The bear sees chips pushed onto a customer.
+
+68
+00:02:30,080 --> 00:02:32,367
+The bull sees chips waiting for power.
+
+69
+00:02:32,727 --> 00:02:35,130
+If you want the AI money story explained
+
+70
+00:02:35,165 --> 00:02:36,570
+from both sides every week,
+
+71
+00:02:36,837 --> 00:02:37,707
+subscribe.
+
+72
+00:02:38,067 --> 00:02:38,857
+It's free.
+
+73
+00:02:39,344 --> 00:02:41,074
+Round 1 is one deal.
+
+74
+00:02:41,434 --> 00:02:43,489
+Round 2 is whether we've seen this movie
+
+75
+00:02:43,524 --> 00:02:44,348
+before.
+
+76
+00:02:44,400 --> 00:02:46,652
+Round two. The dot-com echo.
+
+77
+00:02:47,082 --> 00:02:48,614
+Zitron's second exhibit,
+
+78
+00:02:48,974 --> 00:02:51,192
+again from Semafor's reporting:
+
+79
+00:02:51,970 --> 00:02:56,765
+Nvidia gave Oracle $15.7 billion of vendor financing
+
+80
+00:02:57,125 --> 00:02:59,946
+at a fixed 5.5% rate.
+
+81
+00:03:00,433 --> 00:03:01,525
+In plain words,
+
+82
+00:03:01,664 --> 00:03:03,975
+Nvidia lends its customer the money to buy
+
+83
+00:03:04,044 --> 00:03:05,263
+Nvidia's chips.
+
+84
+00:03:06,041 --> 00:03:07,911
+Oracle hasn't drawn on it yet.
+
+85
+00:03:08,224 --> 00:03:09,989
+And Zitron says the rate is more than
+
+86
+00:03:10,116 --> 00:03:11,266
+3% below
+
+87
+00:03:11,753 --> 00:03:14,633
+what Oracle would pay banks or other investors.
+
+88
+00:03:15,306 --> 00:03:16,699
+Why that matters to him:
+
+89
+00:03:16,931 --> 00:03:18,418
+in the dot-com bubble,
+
+90
+00:03:18,905 --> 00:03:22,179
+vendor financing and long payment terms were everywhere,
+
+91
+00:03:22,446 --> 00:03:25,047
+at Lucent, Nortel and Cisco.
+
+92
+00:03:25,535 --> 00:03:27,949
+When customers couldn't keep up with the payments,
+
+93
+00:03:28,019 --> 00:03:29,134
+it all collapsed.
+
+94
+00:03:29,563 --> 00:03:32,512
+He calls these "the hallmarks of a company
+
+95
+00:03:32,593 --> 00:03:35,577
+that just doesn't have diverse demand or growth."
+
+96
+00:03:36,355 --> 00:03:38,689
+Jassy's answer to that exact worry is one
+
+97
+00:03:38,723 --> 00:03:39,176
+word:
+
+98
+00:03:39,664 --> 00:03:40,546
+diversity.
+
+99
+00:03:40,976 --> 00:03:42,264
+Some companies, he says,
+
+100
+00:03:42,299 --> 00:03:45,202
+have backlogs where "most of it ends up
+
+101
+00:03:45,248 --> 00:03:47,872
+being just a couple companies." Not Amazon,
+
+102
+00:03:47,965 --> 00:03:53,364
+he argues. "Roughly $580 billion of backlog," with
+
+103
+00:03:53,387 --> 00:03:54,803
+"very good diversity."
+
+104
+00:03:55,291 --> 00:03:58,507
+Anthropic and OpenAI have signed multi-year,
+
+105
+00:03:58,739 --> 00:04:02,815
+multi-gigawatt commitments to Amazon's own Trainium chips.
+
+106
+00:04:03,174 --> 00:04:05,566
+And he says about 80% of the Fortune
+
+107
+00:04:05,589 --> 00:04:08,387
+1000 use its Bedrock service in a meaningful
+
+108
+00:04:08,457 --> 00:04:08,887
+way.
+
+109
+00:04:09,455 --> 00:04:11,476
+His growth story is huge too.
+
+110
+00:04:11,835 --> 00:04:13,484
+In its first 3 years,
+
+111
+00:04:13,577 --> 00:04:17,095
+AWS was a $57 million run-rate business.
+
+112
+00:04:17,525 --> 00:04:19,986
+In the first 3 years of generative AI,
+
+113
+00:04:20,300 --> 00:04:23,388
+he says AWS AI revenue alone is over
+
+114
+00:04:23,457 --> 00:04:25,768
+a $25 billion run rate.
+
+115
+00:04:26,128 --> 00:04:29,019
+"About 440 times faster."
+
+116
+00:04:29,692 --> 00:04:31,666
+Notice where Jassy's pitch leans:
+
+117
+00:04:31,979 --> 00:04:33,767
+on Amazon's own chips,
+
+118
+00:04:33,895 --> 00:04:34,881
+not Nvidia's.
+
+119
+00:04:35,311 --> 00:04:37,842
+So the bear says Nvidia's demand is narrow
+
+120
+00:04:37,888 --> 00:04:38,690
+and propped up.
+
+121
+00:04:39,119 --> 00:04:41,627
+The bull says Amazon's demand is broad.
+
+122
+00:04:42,056 --> 00:04:43,972
+Both can be true at the same time.
+
+123
+00:04:44,402 --> 00:04:46,166
+Which brings us to the bill.
+
+124
+00:04:46,233 --> 00:04:47,266
+Round three.
+
+125
+00:04:47,626 --> 00:04:48,242
+The money.
+
+126
+00:04:48,601 --> 00:04:50,494
+The All-In host put the number on the
+
+127
+00:04:50,529 --> 00:04:51,063
+table:
+
+128
+00:04:51,550 --> 00:04:55,022
+$77 billion of capital spending in a single
+
+129
+00:04:55,057 --> 00:04:58,296
+quarter, and a $220 billion plan for this
+
+130
+00:04:58,365 --> 00:04:58,783
+year.
+
+131
+00:04:59,457 --> 00:05:02,719
+Jassy says next year Amazon will spend "meaningfully
+
+132
+00:05:02,789 --> 00:05:03,242
+more."
+
+133
+00:05:03,729 --> 00:05:05,877
+His defense is the cash cycle.
+
+134
+00:05:06,109 --> 00:05:08,373
+"You have to lay out capital in advance
+
+135
+00:05:08,408 --> 00:05:09,824
+of when you can monetize it."
+
+136
+00:05:10,312 --> 00:05:12,227
+Data centers are started more than 2 years
+
+137
+00:05:12,274 --> 00:05:15,385
+ahead, but he calls them a 30-year asset.
+
+138
+00:05:15,815 --> 00:05:18,682
+Servers and networking gear last about 5 to
+
+139
+00:05:18,775 --> 00:05:19,600
+6 years.
+
+140
+00:05:20,273 --> 00:05:22,468
+Most of the big deals are 5-year deals.
+
+141
+00:05:22,735 --> 00:05:24,987
+And "we break even in two to three
+
+142
+00:05:25,033 --> 00:05:26,380
+years on that gear."
+
+143
+00:05:26,949 --> 00:05:30,142
+Paul Kedrosky, the economist on Zitron's show,
+
+144
+00:05:30,374 --> 00:05:32,359
+attacks the other side of that math:
+
+145
+00:05:32,789 --> 00:05:33,590
+the price.
+
+146
+00:05:34,020 --> 00:05:38,002
+He says performance-adjusted token prices are falling roughly
+
+147
+00:05:38,106 --> 00:05:39,720
+13-fold a year.
+
+148
+00:05:40,080 --> 00:05:42,530
+And coding tools now reuse most of their
+
+149
+00:05:42,576 --> 00:05:43,586
+work from cache,
+
+150
+00:05:43,946 --> 00:05:45,920
+with hit rates he puts at well over
+
+151
+00:05:46,048 --> 00:05:48,370
+90% on many large apps.
+
+152
+00:05:48,799 --> 00:05:50,506
+So the same chips can serve far more
+
+153
+00:05:50,552 --> 00:05:51,179
+queries.
+
+154
+00:05:51,609 --> 00:05:55,649
+His estimate: "we're probably already at least 30%
+
+155
+00:05:55,846 --> 00:05:56,740
+overbuilt."
+
+156
+00:05:57,170 --> 00:05:58,714
+Zitron puts it more bluntly.
+
+157
+00:05:59,144 --> 00:06:01,129
+Token prices are going down,
+
+158
+00:06:01,361 --> 00:06:03,346
+GPU prices are going up,
+
+159
+00:06:03,614 --> 00:06:05,831
+and "that doesn't seem to work well."
+
+160
+00:06:06,191 --> 00:06:07,189
+Here's the twist.
+
+161
+00:06:07,619 --> 00:06:10,011
+Kedrosky thinks Amazon may be one of the
+
+162
+00:06:10,046 --> 00:06:10,940
+safer players.
+
+163
+00:06:11,369 --> 00:06:14,759
+Because AWS can bundle AI into a whole
+
+164
+00:06:14,794 --> 00:06:16,420
+basket of cloud services,
+
+165
+00:06:16,617 --> 00:06:19,125
+he says it's "probably in the long run,
+
+166
+00:06:19,322 --> 00:06:20,715
+good for AWS."
+
+167
+00:06:21,075 --> 00:06:23,200
+But he still expects huge impairments,
+
+168
+00:06:23,432 --> 00:06:25,208
+big write-downs, along the way.
+
+169
+00:06:25,696 --> 00:06:27,902
+So the bull's math says break even in
+
+170
+00:06:27,995 --> 00:06:29,237
+2 to 3 years.
+
+171
+00:06:29,724 --> 00:06:31,779
+The bear's math says the price you break
+
+172
+00:06:31,861 --> 00:06:33,416
+even on keeps falling.
+
+173
+00:06:33,467 --> 00:06:35,267
+Round four. How does it end?
+
+174
+00:06:35,696 --> 00:06:38,099
+Kedrosky's theory is about scarcity.
+
+175
+00:06:38,459 --> 00:06:40,805
+He says Nvidia has ridden 3 waves of
+
+176
+00:06:40,874 --> 00:06:41,130
+it:
+
+177
+00:06:41,559 --> 00:06:43,359
+gaming, then crypto,
+
+178
+00:06:43,521 --> 00:06:45,135
+then large language models.
+
+179
+00:06:45,495 --> 00:06:46,517
+In a shortage,
+
+180
+00:06:46,784 --> 00:06:49,419
+buyers over-order to keep their place in line.
+
+181
+00:06:49,733 --> 00:06:51,788
+"I may only want 10 units,
+
+182
+00:06:51,823 --> 00:06:53,309
+and I'm gonna order 100."
+
+183
+00:06:53,796 --> 00:06:54,934
+But add delays,
+
+184
+00:06:54,980 --> 00:06:56,130
+and the line breaks.
+
+185
+00:06:56,490 --> 00:06:59,195
+He points to new know-your-customer rules for chip
+
+186
+00:06:59,276 --> 00:07:02,097
+exports, and says he's hearing of one data
+
+187
+00:07:02,144 --> 00:07:04,895
+center facing six months or more of paperwork.
+
+188
+00:07:05,383 --> 00:07:07,357
+When chips stop being scarce,
+
+189
+00:07:07,589 --> 00:07:09,099
+nobody needs to over-order.
+
+190
+00:07:09,528 --> 00:07:11,839
+His timeline, from reading the debt markets:
+
+191
+00:07:11,908 --> 00:07:14,068
+"two, three quarters at max."
+
+192
+00:07:14,555 --> 00:07:16,355
+And he thinks the last act could be
+
+193
+00:07:16,390 --> 00:07:18,329
+a wave of AI IPOs.
+
+194
+00:07:18,897 --> 00:07:21,440
+Zitron's prediction is about Nvidia itself.
+
+195
+00:07:21,800 --> 00:07:25,411
+He says Nvidia has promised investors over $670
+
+196
+00:07:25,515 --> 00:07:28,290
+billion in revenue in its next fiscal year,
+
+197
+00:07:28,557 --> 00:07:31,459
+which starts in February 2027.
+
+198
+00:07:32,133 --> 00:07:34,536
+"I think next year is when we finally
+
+199
+00:07:34,606 --> 00:07:36,696
+see this company miss on earnings.
+
+200
+00:07:36,963 --> 00:07:38,054
+And when that happens,
+
+201
+00:07:38,124 --> 00:07:38,948
+hell follows."
+
+202
+00:07:39,726 --> 00:07:41,839
+Jassy's ending is the opposite.
+
+203
+00:07:42,152 --> 00:07:44,509
+He calls this the biggest build-out since the
+
+204
+00:07:44,579 --> 00:07:47,562
+highways, and says that not building data centers
+
+205
+00:07:47,609 --> 00:07:48,015
+here,
+
+206
+00:07:48,375 --> 00:07:50,233
+and handing the lead to a country like
+
+207
+00:07:50,267 --> 00:07:52,903
+China, "would be one of the greatest mistakes
+
+208
+00:07:52,938 --> 00:07:54,389
+in the history of the country."
+
+209
+00:07:54,819 --> 00:07:55,875
+His targets:
+
+210
+00:07:56,305 --> 00:08:00,519
+about 40% revenue growth in both 2027 and
+
+211
+00:08:00,601 --> 00:08:05,140
+2028, on what he calls a roughly $185
+
+212
+00:08:05,221 --> 00:08:06,777
+billion run rate.
+
+213
+00:08:07,265 --> 00:08:08,902
+And in 10 to 20 years,
+
+214
+00:08:08,948 --> 00:08:12,245
+AWS at "over a trillion dollars in annual
+
+215
+00:08:12,327 --> 00:08:12,884
+revenue."
+
+216
+00:08:13,244 --> 00:08:14,776
+So after 4 rounds,
+
+217
+00:08:14,904 --> 00:08:16,518
+where do they actually land?
+
+218
+00:08:16,567 --> 00:08:17,728
+Where they agree.
+
+219
+00:08:18,216 --> 00:08:20,514
+First, timing is the whole game.
+
+220
+00:08:21,002 --> 00:08:23,312
+Jassy says the money goes out years before
+
+221
+00:08:23,347 --> 00:08:23,974
+it earns.
+
+222
+00:08:24,462 --> 00:08:26,993
+Zitron's story is about money coming in late:
+
+223
+00:08:27,353 --> 00:08:28,781
+chips delivered now,
+
+224
+00:08:29,013 --> 00:08:30,360
+the bill paid a year later.
+
+225
+00:08:30,929 --> 00:08:33,842
+Second, nobody doubts people use AI.
+
+226
+00:08:34,272 --> 00:08:36,431
+"I'll give you the demand all day long,"
+
+227
+00:08:36,466 --> 00:08:37,674
+Kedrosky says.
+
+228
+00:08:38,579 --> 00:08:41,342
+Jassy says "the demand is there."
+
+229
+00:08:41,830 --> 00:08:43,896
+They split on whether that demand pays for
+
+230
+00:08:43,931 --> 00:08:44,465
+the build.
+
+231
+00:08:44,953 --> 00:08:47,310
+Kedrosky's warning is the railroads:
+
+232
+00:08:47,670 --> 00:08:48,958
+people loved trains,
+
+233
+00:08:48,993 --> 00:08:51,965
+and still about 60% of the track miles
+
+234
+00:08:52,128 --> 00:08:53,637
+ever laid were abandoned.
+
+235
+00:08:54,067 --> 00:08:56,528
+Third, concentration is dangerous.
+
+236
+00:08:56,958 --> 00:08:58,328
+Talking about AI models,
+
+237
+00:08:58,374 --> 00:08:59,222
+Jassy says
+
+238
+00:08:59,651 --> 00:09:02,287
+"having all that power invested in just a
+
+239
+00:09:02,380 --> 00:09:04,806
+couple companies is very dangerous."
+
+240
+00:09:05,375 --> 00:09:08,243
+Zitron's whole case is that Nvidia leans on
+
+241
+00:09:08,277 --> 00:09:09,520
+a few giant buyers.
+
+242
+00:09:09,659 --> 00:09:10,774
+Here's the scorecard.
+
+243
+00:09:11,261 --> 00:09:12,480
+The Amazon deal:
+
+244
+00:09:12,678 --> 00:09:13,943
+chips pushed early,
+
+245
+00:09:14,013 --> 00:09:15,476
+or chips waiting for power.
+
+246
+00:09:15,836 --> 00:09:17,414
+The dot-com echo:
+
+247
+00:09:17,902 --> 00:09:20,154
+vendor financing like Lucent,
+
+248
+00:09:20,514 --> 00:09:24,276
+or a $580 billion backlog with diversity.
+
+249
+00:09:24,636 --> 00:09:26,796
+The money: break even in 2 to 3
+
+250
+00:09:26,865 --> 00:09:29,803
+years, or prices falling 13-fold.
+
+251
+00:09:30,290 --> 00:09:31,033
+The ending:
+
+252
+00:09:31,393 --> 00:09:34,400
+hell follows, or the biggest build since the
+
+253
+00:09:34,447 --> 00:09:35,329
+highways.
+
+254
+00:09:35,400 --> 00:09:36,573
+So what should you watch?
+
+255
+00:09:37,060 --> 00:09:40,624
+Nvidia's next fiscal year starts in February 2027.
+
+256
+00:09:40,984 --> 00:09:42,459
+Watch its receivables,
+
+257
+00:09:42,587 --> 00:09:45,930
+and whether Oracle draws on that $15.7 billion
+
+258
+00:09:46,023 --> 00:09:46,778
+facility.
+
+259
+00:09:47,451 --> 00:09:50,737
+Watch whether Amazon really spends meaningfully more,
+
+260
+00:09:51,050 --> 00:09:53,662
+and whether AWS hits that 40% growth.
+
+261
+00:09:53,860 --> 00:09:55,392
+And Kedrosky's signal:
+
+262
+00:09:55,555 --> 00:09:56,507
+the debt markets.
+
+263
+00:09:56,994 --> 00:09:57,877
+These are their views,
+
+264
+00:09:57,912 --> 00:09:59,200
+not financial advice.
+
+265
+00:09:59,688 --> 00:10:02,231
+So, is Nvidia having its dot-com moment?
+
+266
+00:10:02,660 --> 00:10:04,100
+Tell us who won each round in the
+
+267
+00:10:04,134 --> 00:10:04,761
+comments.
+
+268
+00:10:05,191 --> 00:10:06,863
+And if you want more of the AI
+
+269
+00:10:06,956 --> 00:10:08,651
+money story explained like this,
+
+270
+00:10:08,778 --> 00:10:09,905
+subscribe.
