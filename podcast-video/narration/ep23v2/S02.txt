@@ -1,9 +1,0 @@
-Amazon isn't alone, Zitron says.
-
-Again from Semafor's reporting: Nvidia gave Oracle $15.7 billion of vendor financing at a fixed 5.5% rate. In plain words, Nvidia lends its customer the money to buy Nvidia's chips. Oracle hasn't drawn on it yet. And Zitron says the rate is more than 3% below what Oracle would pay banks or other investors.
-
-If you remember the dot-com crash, this is where your stomach drops. Vendor financing and long payment terms were everywhere back then, at Lucent, Nortel and Cisco. When customers couldn't keep up with the payments, it all collapsed. Zitron calls these "the hallmarks of a company that just doesn't have diverse demand or growth."
-
-Jassy's answer to that exact fear is one word: diversity. Some companies, he says, have backlogs where "most of it ends up being just a couple companies." Not Amazon, he argues. "Roughly $580 billion of backlog," with "very good diversity." Anthropic and OpenAI have signed multi-year, multi-gigawatt commitments to Amazon's own Trainium chips.
-
-But notice where Jassy's pitch leans: on Amazon's own chips, not Nvidia's. So both can be true. Amazon's demand can be broad while Nvidia's is narrow. And even with real demand, there's a bigger problem. Who pays the bill?

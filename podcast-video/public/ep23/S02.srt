@@ -1,191 +1,159 @@
 1
-00:00:00,000 --> 00:00:02,252
-Round two. The dot-com echo.
+00:00:00,000 --> 00:00:01,265
+Amazon isn't alone,
 
 2
-00:00:02,682 --> 00:00:04,214
-Zitron's second exhibit,
+00:00:01,300 --> 00:00:04,238
+Zitron says. Again from Semafor's reporting:
 
 3
-00:00:04,574 --> 00:00:06,792
-again from Semafor's reporting:
-
-4
-00:00:07,570 --> 00:00:12,365
+00:00:04,470 --> 00:00:08,940
 Nvidia gave Oracle $15.7 billion of vendor financing
 
-5
-00:00:12,725 --> 00:00:15,546
+4
+00:00:09,172 --> 00:00:11,587
 at a fixed 5.5% rate.
 
-6
-00:00:16,033 --> 00:00:17,125
+5
+00:00:11,947 --> 00:00:12,887
 In plain words,
 
-7
-00:00:17,264 --> 00:00:19,575
+6
+00:00:12,910 --> 00:00:15,081
 Nvidia lends its customer the money to buy
 
-8
-00:00:19,644 --> 00:00:20,863
+7
+00:00:15,116 --> 00:00:16,149
 Nvidia's chips.
 
-9
-00:00:21,641 --> 00:00:23,511
+8
+00:00:16,637 --> 00:00:18,355
 Oracle hasn't drawn on it yet.
 
-10
-00:00:23,824 --> 00:00:25,589
+9
+00:00:18,622 --> 00:00:20,259
 And Zitron says the rate is more than
 
+10
+00:00:20,363 --> 00:00:23,417
+3% below what Oracle would pay banks or
+
 11
-00:00:25,716 --> 00:00:26,866
-3% below
+00:00:23,498 --> 00:00:24,427
+other investors.
 
 12
-00:00:27,353 --> 00:00:30,233
-what Oracle would pay banks or other investors.
+00:00:24,915 --> 00:00:26,935
+If you remember the dot-com crash,
 
 13
-00:00:30,906 --> 00:00:32,299
-Why that matters to him:
+00:00:26,958 --> 00:00:28,456
+this is where your stomach drops.
 
 14
-00:00:32,531 --> 00:00:34,018
-in the dot-com bubble,
+00:00:29,025 --> 00:00:32,310
+Vendor financing and long payment terms were everywhere
 
 15
-00:00:34,505 --> 00:00:37,779
-vendor financing and long payment terms were everywhere,
+00:00:32,344 --> 00:00:34,190
+back then, at Lucent,
 
 16
-00:00:38,046 --> 00:00:40,647
-at Lucent, Nortel and Cisco.
+00:00:34,272 --> 00:00:35,630
+Nortel and Cisco.
 
 17
-00:00:41,135 --> 00:00:43,549
+00:00:35,990 --> 00:00:38,231
 When customers couldn't keep up with the payments,
 
 18
-00:00:43,619 --> 00:00:44,734
+00:00:38,277 --> 00:00:39,427
 it all collapsed.
 
 19
-00:00:45,163 --> 00:00:48,112
-He calls these "the hallmarks of a company
+00:00:40,483 --> 00:00:43,595
+Zitron calls these "the hallmarks of a company
 
 20
-00:00:48,193 --> 00:00:51,177
+00:00:43,641 --> 00:00:46,486
 that just doesn't have diverse demand or growth."
 
 21
-00:00:51,955 --> 00:00:54,289
-Jassy's answer to that exact worry is one
+00:00:47,159 --> 00:00:49,551
+Jassy's answer to that exact fear is one
 
 22
-00:00:54,323 --> 00:00:54,776
+00:00:49,585 --> 00:00:50,038
 word:
 
 23
-00:00:55,264 --> 00:00:56,146
+00:00:50,526 --> 00:00:51,524
 diversity.
 
 24
-00:00:56,576 --> 00:00:57,864
+00:00:51,954 --> 00:00:53,417
 Some companies, he says,
 
 25
-00:00:57,899 --> 00:01:00,802
+00:00:53,452 --> 00:00:56,528
 have backlogs where "most of it ends up
 
 26
-00:01:00,848 --> 00:01:03,472
-being just a couple companies." Not Amazon,
+00:00:56,575 --> 00:00:58,177
+being just a couple companies."
 
 27
-00:01:03,565 --> 00:01:08,964
-he argues. "Roughly $580 billion of backlog," with
+00:00:58,606 --> 00:01:00,418
+Not Amazon, he argues.
 
 28
-00:01:08,987 --> 00:01:10,403
-"very good diversity."
+00:01:00,848 --> 00:01:04,818
+"Roughly $580 billion of backlog,"
 
 29
-00:01:10,891 --> 00:01:14,107
-Anthropic and OpenAI have signed multi-year,
+00:01:05,178 --> 00:01:06,850
+with "very good diversity."
 
 30
-00:01:14,339 --> 00:01:18,415
-multi-gigawatt commitments to Amazon's own Trainium chips.
+00:01:07,210 --> 00:01:10,426
+Anthropic and OpenAI have signed multi-year,
 
 31
-00:01:18,774 --> 00:01:21,166
-And he says about 80% of the Fortune
+00:01:10,739 --> 00:01:14,745
+multi-gigawatt commitments to Amazon's own Trainium chips.
 
 32
-00:01:21,189 --> 00:01:23,987
-1000 use its Bedrock service in a meaningful
+00:01:15,174 --> 00:01:17,577
+But notice where Jassy's pitch leans:
 
 33
-00:01:24,057 --> 00:01:24,487
-way.
-
-34
-00:01:25,055 --> 00:01:27,076
-His growth story is huge too.
-
-35
-00:01:27,435 --> 00:01:29,084
-In its first 3 years,
-
-36
-00:01:29,177 --> 00:01:32,695
-AWS was a $57 million run-rate business.
-
-37
-00:01:33,125 --> 00:01:35,586
-In the first 3 years of generative AI,
-
-38
-00:01:35,900 --> 00:01:38,988
-he says AWS AI revenue alone is over
-
-39
-00:01:39,057 --> 00:01:41,368
-a $25 billion run rate.
-
-40
-00:01:41,728 --> 00:01:44,619
-"About 440 times faster."
-
-41
-00:01:45,292 --> 00:01:47,266
-Notice where Jassy's pitch leans:
-
-42
-00:01:47,579 --> 00:01:49,367
+00:01:17,891 --> 00:01:19,795
 on Amazon's own chips,
 
-43
-00:01:49,495 --> 00:01:50,481
+34
+00:01:19,899 --> 00:01:20,967
 not Nvidia's.
 
-44
-00:01:50,911 --> 00:01:53,442
-So the bear says Nvidia's demand is narrow
+35
+00:01:21,397 --> 00:01:22,744
+So both can be true.
 
-45
-00:01:53,488 --> 00:01:54,290
-and propped up.
+36
+00:01:23,313 --> 00:01:26,494
+Amazon's demand can be broad while Nvidia's is
 
-46
-00:01:54,719 --> 00:01:57,227
-The bull says Amazon's demand is broad.
+37
+00:01:26,587 --> 00:01:27,144
+narrow.
 
-47
-00:01:57,656 --> 00:01:59,572
-Both can be true at the same time.
+38
+00:01:27,504 --> 00:01:29,245
+And even with real demand,
 
-48
-00:02:00,002 --> 00:02:01,766
-Which brings us to the bill.
+39
+00:01:29,443 --> 00:01:30,801
+there's a bigger problem.
+
+40
+00:01:31,114 --> 00:01:32,647
+Who pays the bill?

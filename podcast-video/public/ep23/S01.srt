@@ -1,211 +1,255 @@
 1
-00:00:00,000 --> 00:00:01,080
-Round one.
+00:00:00,000 --> 00:00:01,800
+Both men spoke the same week.
 
 2
-00:00:01,440 --> 00:00:02,775
-The Amazon deal.
+00:00:02,473 --> 00:00:04,748
+Zitron on his show Better Offline,
 
 3
-00:00:03,553 --> 00:00:06,513
-Zitron builds his case on other people's reporting.
+00:00:05,016 --> 00:00:08,440
+in a monologue called NVIDIA's Dot Com Bubble
 
 4
-00:00:06,873 --> 00:00:09,892
-The Financial Times reported that Nvidia gave Amazon
+00:00:08,487 --> 00:00:08,916
+Moment,
 
 5
-00:00:10,019 --> 00:00:12,980
-364 days to pay for tens of billions
+00:00:09,404 --> 00:00:12,516
+plus a long talk with economist Paul Kedrosky.
 
 6
-00:00:13,015 --> 00:00:14,338
-of dollars of GPUs.
+00:00:13,189 --> 00:00:15,012
+Jassy on the All-In podcast.
 
 7
-00:00:14,907 --> 00:00:16,637
-Semafor reported the aim was,
+00:00:15,279 --> 00:00:18,030
+And Zitron's story starts with one warehouse.
 
 8
-00:00:16,684 --> 00:00:17,183
-quote,
+00:00:18,518 --> 00:00:20,956
+He builds his case on other people's reporting.
 
 9
-00:00:17,613 --> 00:00:20,225
-"rushing to book the revenue from the deal
+00:00:21,316 --> 00:00:24,660
+The Financial Times reported that Nvidia gave Amazon
 
 10
-00:00:20,294 --> 00:00:22,466
-within the 2026 fiscal year."
+00:00:24,857 --> 00:00:28,120
+364 days to pay for tens of billions
 
 11
-00:00:22,895 --> 00:00:26,192
-And Business Insider reported that Amazon was warehousing
+00:00:28,154 --> 00:00:29,548
+of dollars of GPUs.
 
 12
-00:00:26,320 --> 00:00:28,294
-billions of dollars of GPUs
+00:00:30,221 --> 00:00:31,800
+Semafor reported the aim was,
 
 13
-00:00:28,781 --> 00:00:31,080
-months before it had anywhere to install them.
+00:00:31,870 --> 00:00:34,796
+quote, "rushing to book the revenue from the
 
 14
-00:00:31,858 --> 00:00:34,853
-Zitron's reading: "in my opinion,
+00:00:34,877 --> 00:00:37,803
+deal within the 2026 fiscal year."
 
 15
-00:00:35,016 --> 00:00:36,595
-textbook channel stuffing."
+00:00:38,232 --> 00:00:41,703
+And Business Insider reported that Amazon was warehousing
 
 16
-00:00:37,082 --> 00:00:39,811
-That's when a seller pushes goods onto customers
+00:00:41,843 --> 00:00:43,666
+billions of dollars of GPUs
 
 17
-00:00:39,857 --> 00:00:41,680
-early, with sweet terms,
+00:00:44,153 --> 00:00:46,661
+months before it had anywhere to install them.
 
 18
-00:00:41,877 --> 00:00:43,445
-to pull revenue forward.
+00:00:47,334 --> 00:00:49,076
+Now put yourself in the seller's chair.
 
 19
-00:00:43,932 --> 00:00:44,687
-To be fair,
+00:00:49,436 --> 00:00:51,421
+You can book a giant sale today,
 
 20
-00:00:44,710 --> 00:00:46,289
-according to Zitron himself,
+00:00:51,549 --> 00:00:53,186
+if you let the buyer pay later.
 
 21
-00:00:46,324 --> 00:00:47,462
-this isn't fraud.
+00:00:53,964 --> 00:00:56,135
+Zitron's reading of what Nvidia did:
 
 22
-00:00:47,891 --> 00:00:50,167
-His complaint is that deals like this are
+00:00:56,448 --> 00:00:57,830
+"in my opinion,
 
 23
-00:00:50,248 --> 00:00:51,490
-meant to be disclosed.
+00:00:57,957 --> 00:00:58,944
+textbook channel
 
 24
-00:00:51,978 --> 00:00:54,579
-His exhibit is Nvidia's receivables,
+00:00:59,432 --> 00:01:00,175
+stuffing."
 
 25
-00:00:54,776 --> 00:00:57,528
-money customers owe but haven't paid yet.
+00:01:00,953 --> 00:01:03,658
+That's when a seller pushes goods onto customers
 
 26
-00:00:58,015 --> 00:01:00,836
-He says they ballooned to $81 billion in
+00:01:03,751 --> 00:01:05,829
+early, with sweet terms,
 
 27
-00:01:00,871 --> 00:01:01,812
-the latest quarter,
+00:01:06,061 --> 00:01:07,582
+to pull revenue forward.
 
 28
-00:01:02,172 --> 00:01:05,887
-up from $33.3 billion a year earlier.
+00:01:08,070 --> 00:01:08,882
+To be fair,
 
 29
-00:01:06,247 --> 00:01:08,104
-"Accounts receivable is,
+00:01:08,906 --> 00:01:10,415
+according to Zitron himself,
 
 30
-00:01:08,139 --> 00:01:09,451
-in simple terms,
+00:01:10,450 --> 00:01:11,437
+this isn't fraud.
 
 31
-00:01:09,613 --> 00:01:10,740
-an unpaid bill."
+00:01:11,924 --> 00:01:13,979
+His complaint is that deals like this are
 
 32
-00:01:11,413 --> 00:01:13,108
-Now the other side of that warehouse.
+00:01:14,014 --> 00:01:15,175
+meant to be disclosed.
 
 33
-00:01:13,596 --> 00:01:16,161
-Jassy wasn't asked about Nvidia's payment terms.
+00:01:15,604 --> 00:01:18,159
+His evidence is Nvidia's receivables,
 
 34
-00:01:16,649 --> 00:01:19,308
-But he says demand is not Amazon's problem.
+00:01:18,426 --> 00:01:21,084
+money customers owe but haven't paid yet.
 
 35
-00:01:19,668 --> 00:01:21,920
-"We could be growing faster than we already
+00:01:21,514 --> 00:01:24,253
+He says they ballooned to $81 billion in
 
 36
-00:01:21,990 --> 00:01:22,988
-are," he says,
+00:01:24,277 --> 00:01:25,229
+the latest quarter,
 
 37
-00:01:23,116 --> 00:01:24,881
-"because the demand is there,"
+00:01:25,496 --> 00:01:28,770
+up from $33.3 billion a year earlier.
 
 38
-00:01:25,240 --> 00:01:27,156
-if there weren't limits on power,
+00:01:29,443 --> 00:01:31,185
+"Accounts receivable is,
 
 39
-00:01:27,516 --> 00:01:28,712
-memory and chips.
+00:01:31,219 --> 00:01:32,450
+in simple terms,
 
 40
-00:01:29,141 --> 00:01:30,314
-And on power:
+00:01:32,485 --> 00:01:33,634
+an unpaid bill."
 
 41
-00:01:30,442 --> 00:01:32,137
-"There is not as much power as we
+00:01:34,412 --> 00:01:35,620
+Now switch chairs.
 
 42
-00:01:32,206 --> 00:01:32,891
-all want,
+00:01:35,933 --> 00:01:38,279
+You're Jassy, and those chips are in your
 
 43
-00:01:33,251 --> 00:01:35,097
-but there is a lot of power."
+00:01:38,314 --> 00:01:38,999
+warehouse.
 
 44
-00:01:35,457 --> 00:01:37,930
-So, two readings of the same warehouse.
+00:01:39,486 --> 00:01:42,040
+Jassy wasn't asked about Nvidia's payment terms.
 
 45
-00:01:38,243 --> 00:01:41,053
-The bear sees chips pushed onto a customer.
+00:01:42,400 --> 00:01:45,163
+But he says demand is not Amazon's problem.
 
 46
-00:01:41,413 --> 00:01:43,700
-The bull sees chips waiting for power.
+00:01:45,523 --> 00:01:47,590
+"We could be growing faster than we already
 
 47
-00:01:44,060 --> 00:01:46,463
-If you want the AI money story explained
+00:01:47,636 --> 00:01:48,483
+are," he says,
 
 48
-00:01:46,498 --> 00:01:47,903
-from both sides every week,
+00:01:48,681 --> 00:01:50,271
+"because the demand is there,"
 
 49
-00:01:48,170 --> 00:01:49,040
-subscribe.
+00:01:50,631 --> 00:01:52,512
+if there weren't limits on power,
 
 50
-00:01:49,400 --> 00:01:50,190
-It's free.
+00:01:52,559 --> 00:01:53,638
+memory and chips.
 
 51
-00:01:50,677 --> 00:01:52,407
-Round 1 is one deal.
+00:01:53,998 --> 00:01:55,124
+And on power:
 
 52
-00:01:52,767 --> 00:01:54,822
-Round 2 is whether we've seen this movie
+00:01:55,484 --> 00:01:57,295
+"There is not as much power as we
 
 53
-00:01:54,857 --> 00:01:55,681
-before.
+00:01:57,365 --> 00:01:58,097
+all want,
+
+54
+00:01:58,526 --> 00:02:00,186
+but there is a lot of power."
+
+55
+00:02:00,616 --> 00:02:01,591
+So that's the stake.
+
+56
+00:02:02,020 --> 00:02:05,004
+The same warehouse is either chips pushed onto
+
+57
+00:02:05,074 --> 00:02:05,828
+a customer,
+
+58
+00:02:06,258 --> 00:02:07,802
+or chips waiting for power.
+
+59
+00:02:08,162 --> 00:02:09,462
+And if it's the first,
+
+60
+00:02:09,497 --> 00:02:10,983
+the next question is:
+
+61
+00:02:11,181 --> 00:02:13,352
+who else is getting sweet terms?
+
+62
+00:02:13,921 --> 00:02:16,324
+If you want the AI money story explained
+
+63
+00:02:16,347 --> 00:02:17,624
+from both sides every week,
+
+64
+00:02:17,671 --> 00:02:19,737
+subscribe. It's free.

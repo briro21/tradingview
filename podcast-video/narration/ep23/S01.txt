@@ -1,15 +1,13 @@
-Round one. The Amazon deal.
+Both men spoke the same week. Zitron on his show Better Offline, in a monologue called NVIDIA's Dot Com Bubble Moment, plus a long talk with economist Paul Kedrosky. Jassy on the All-In podcast. And Zitron's story starts with one warehouse.
 
-Zitron builds his case on other people's reporting. The Financial Times reported that Nvidia gave Amazon 364 days to pay for tens of billions of dollars of GPUs. Semafor reported the aim was, quote, "rushing to book the revenue from the deal within the 2026 fiscal year." And Business Insider reported that Amazon was warehousing billions of dollars of GPUs months before it had anywhere to install them.
+He builds his case on other people's reporting. The Financial Times reported that Nvidia gave Amazon 364 days to pay for tens of billions of dollars of GPUs. Semafor reported the aim was, quote, "rushing to book the revenue from the deal within the 2026 fiscal year." And Business Insider reported that Amazon was warehousing billions of dollars of GPUs months before it had anywhere to install them.
 
-Zitron's reading: "in my opinion, textbook channel stuffing." That's when a seller pushes goods onto customers early, with sweet terms, to pull revenue forward. To be fair, according to Zitron himself, this isn't fraud. His complaint is that deals like this are meant to be disclosed.
+Now put yourself in the seller's chair. You can book a giant sale today, if you let the buyer pay later. Zitron's reading of what Nvidia did: "in my opinion, textbook channel stuffing." That's when a seller pushes goods onto customers early, with sweet terms, to pull revenue forward. To be fair, according to Zitron himself, this isn't fraud. His complaint is that deals like this are meant to be disclosed.
 
-His exhibit is Nvidia's receivables, money customers owe but haven't paid yet. He says they ballooned to $81 billion in the latest quarter, up from $33.3 billion a year earlier. "Accounts receivable is, in simple terms, an unpaid bill."
+His evidence is Nvidia's receivables, money customers owe but haven't paid yet. He says they ballooned to $81 billion in the latest quarter, up from $33.3 billion a year earlier. "Accounts receivable is, in simple terms, an unpaid bill."
 
-Now the other side of that warehouse. Jassy wasn't asked about Nvidia's payment terms. But he says demand is not Amazon's problem. "We could be growing faster than we already are," he says, "because the demand is there," if there weren't limits on power, memory and chips. And on power: "There is not as much power as we all want, but there is a lot of power."
+Now switch chairs. You're Jassy, and those chips are in your warehouse. Jassy wasn't asked about Nvidia's payment terms. But he says demand is not Amazon's problem. "We could be growing faster than we already are," he says, "because the demand is there," if there weren't limits on power, memory and chips. And on power: "There is not as much power as we all want, but there is a lot of power."
 
-So, two readings of the same warehouse. The bear sees chips pushed onto a customer. The bull sees chips waiting for power.
+So that's the stake. The same warehouse is either chips pushed onto a customer, or chips waiting for power. And if it's the first, the next question is: who else is getting sweet terms?
 
 If you want the AI money story explained from both sides every week, subscribe. It's free.
-
-Round 1 is one deal. Round 2 is whether we've seen this movie before.
