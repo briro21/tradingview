@@ -12,7 +12,8 @@ Ed Zitron
 Science & Technology
 
 === THUMBNAIL ===
-Main: thumbnails/ep23/A.png. Test & Compare: A + B (+ your Flow concept). Flow prompts: assets/characters/FLOW_PROMPTS_EP23_THUMBS.txt.
+Main: thumbnails/ep23/A.png ("DOT-COM MOMENT?", Zitron pointing, GPU bubble). Test & Compare: A + B ("ZITRON VS JASSY", red/green split) + your Flow concept thumbnails/ep23/flow_concepts/T1_dotcom_moment.jpg. Both A and B pass promise_check.
+Not recommended: T3 "364 DAYS TO PAY" (said at 0:56, not in the first 15 s) and T4 "$1 TRILLION OR A BUBBLE?" (said at 8:07).
 Thumbnail words: "DOT-COM MOMENT?"
 
 === DESCRIPTION (copy everything between the lines) ===
