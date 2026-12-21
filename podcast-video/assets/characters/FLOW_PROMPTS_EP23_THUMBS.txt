@@ -1,0 +1,19 @@
+EP23 thumbnail prompts for Google Flow (for comparison with the thumbnails made in the repo).
+ALWAYS add the named character image as an ingredient, otherwise Flow invents a different face. No real logos. If Flow misspells the text, generate WITHOUT text and we add it in the repo.
+Promise rule: DOT-COM / NVIDIA / ZITRON / JASSY are said in the first 15 s of the video; 364 days and $1 trillion are said in the video.
+
+===== 1. thumb_T1_dotcom_moment.png | 16:9 | ingredient: ed_zitron_pointing.png (or ed_zitron/neutral.png) =====
+Save the generated image with the exact file name: thumb_T1_dotcom_moment.png
+Use the uploaded character image as the person: keep exactly the same face, hair, clothes and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. The man on the left third, large, pointing at the viewer. On the right a giant soap bubble with a glowing GPU chip inside, a pin about to pop it. Big bold text top right: "DOT-COM MOMENT?" in yellow.
+
+===== 2. thumb_T2_versus.png | 16:9 | ingredient: ed_zitron_furious.png + andy_jassy_confident.png =====
+Save the generated image with the exact file name: thumb_T2_versus.png
+Use the uploaded character image as the person: keep exactly the same face, hair, clothes and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. Split screen with a jagged white lightning tear: the first man on the left (red side, falling arrow), the second man on the right (teal side, rising arrow). Big bold text at the top: "BUBBLE OR BOOM?" in yellow.
+
+===== 3. thumb_T3_unpaid_bill.png | 16:9 | ingredient: ed_zitron_shocked.png =====
+Save the generated image with the exact file name: thumb_T3_unpaid_bill.png
+Use the uploaded character image as the person: keep exactly the same face, hair, clothes and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. The man on the left, alarmed. Right side: a towering stack of GPU server crates with a giant paper bill pinned to it, red spotlight. Big bold text: "364 DAYS TO PAY" in yellow, under it in white: "NVIDIA'S IOU".
+
+===== 4. thumb_T4_jassy_trillion.png | 16:9 | ingredient: andy_jassy_visionary.png =====
+Save the generated image with the exact file name: thumb_T4_jassy_trillion.png
+Use the uploaded character image as the person: keep exactly the same face, hair, clothes and cut-paper collage style with thin white outline. YouTube thumbnail, 16:9, bold, very high contrast, readable at small size. Flat cut-paper collage illustration, deep navy (#101A2E) with bright yellow (#FFC83D) and red (#E5484D). Never show anyone doing an alleged act. The man on the left, hand sweeping outward, confident. Right side: a 1950s highway interchange turning into a glowing data center city. Big bold text: "$1 TRILLION" in yellow, under it in white: "OR A BUBBLE?".
