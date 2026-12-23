@@ -1,0 +1,56 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Display;src:url(fonts/display.woff2)}@font-face{font-family:UI;src:url(fonts/ui.woff2);font-weight:100 900}@font-face{font-family:Mono;src:url(fonts/mono.woff2);font-weight:800}
+body{margin:0;background:#000}</style><canvas id="c" width="1920" height="1080"></canvas><script src="words.js"></script><script>
+const X=document.getElementById('c').getContext('2d'),W=1920,H=1080,Y='#FFC83D',INK='#F7F3EA',RED='#E5484D',BLUE='#5B9DFF',GRN='#3FB37F';
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ease=k=>1-Math.pow(1-cl(k),3),io=k=>{k=cl(k);return k*k*(3-2*k)},lerp=(a,b,k)=>a+(b-a)*k;
+const spring=x=>x<=0?0:1-Math.exp(-7*x)*Math.cos(11*x),h=(i,s=1)=>{const v=Math.sin(i*127.1+s*311.7)*43758.5453;return v-Math.floor(v)};
+const IM={};const load=n=>new Promise(r=>{const i=new Image;i.onload=()=>{IM[n]=i;r()};i.src=n+'.png'});
+const shadow=(b,y,a=.45)=>{X.shadowColor=`rgba(0,0,0,${a})`;X.shadowBlur=b;X.shadowOffsetY=y},nosh=()=>{X.shadowColor='transparent';X.shadowBlur=0;X.shadowOffsetY=0};
+function txt(s,x,y,size,col=INK,o={}){X.save();X.globalAlpha*=o.a??1;X.translate(x,y);if(o.r)X.rotate(o.r);if(o.s!=null)X.scale(o.s,o.s);X.font=`${o.w||400} ${size}px ${o.f||'Display'}`;X.textAlign=o.al||'center';X.fillStyle=col;shadow(14,5,.5);X.fillText(s,0,0);X.restore()}
+function box(x,y,w,hh,r,col,line){X.beginPath();X.roundRect(x,y,w,hh,r);X.fillStyle=col;X.fill();if(line){nosh();X.strokeStyle=line;X.lineWidth=5;X.stroke()}}
+function img(n,x,y,hh,r=0,s=1,a=1){if(s<=0)return;const i=IM[n],w=hh*i.width/i.height;X.save();X.globalAlpha*=a;X.translate(x,y);X.rotate(r);X.scale(s,s);shadow(24,12);X.drawImage(i,-w/2,-hh/2,w,hh);X.restore()}
+function stage(t,glowX,glowY,c1,c2){let g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,c1);g.addColorStop(1,c2);X.fillStyle=g;X.fillRect(0,0,W,H);
+ g=X.createRadialGradient(glowX,glowY,0,glowX,glowY,1000);g.addColorStop(0,'rgba(96,150,255,.42)');g.addColorStop(1,'rgba(96,150,255,0)');X.fillStyle=g;X.fillRect(0,0,W,H)}
+function pill(s,x,y,col,fg,a=1){X.save();X.globalAlpha=a;X.font='700 34px UI';const w=X.measureText(s).width+44;shadow(12,6);box(x-w/2,y-34,w,54,12,col);nosh();X.fillStyle=fg;X.textAlign='center';X.fillText(s,x,y+4);X.restore()}
+// ---- A: every sheet is one billion dollars
+const BASE=880,TH=6.6;
+function sheet(cx,i,k,red){const y=BASE-i*TH,off=(h(i,3)-.5)*26,rot=(h(i,5)-.5)*.03;X.save();X.globalAlpha=cl(k*4);X.translate(cx+off+(1-k)*(h(i,7)-.5)*700,y-(1-k)*620);X.rotate(rot+(1-k)*(h(i,9)-.5)*2);
+ X.fillStyle=red?['#F6D27A','#FFC83D','#EDB62C'][i%3]:['#D5DEEE','#BFCBE2','#E4EAF5'][i%3];X.beginPath();X.moveTo(-170,0);X.lineTo(-130,-30);X.lineTo(190,-30);X.lineTo(150,0);X.closePath();X.fill();X.fillStyle='rgba(20,28,50,.45)';X.fillRect(-170,0,320,3);X.restore()}
+function A(t){const cam=io((t-6.7)/1.9);X.save();stage(t,960,300,'#24407A','#101A2E');
+ X.fillStyle='#0C1424';X.fillRect(0,BASE+4,W,H);X.fillStyle='rgba(255,255,255,.10)';X.fillRect(0,BASE+4,W,4);
+ // single bill first
+ const out=io((t-6.5)/.6);if(out<1){const s=spring(t-.9);X.save();X.globalAlpha=1-out;img('invoice_unpaid',960,470-out*60,600,-.05+.02*Math.sin(t*1.6),s);
+  txt('MONEY CUSTOMERS OWE',430,440,72,INK,{a:cl((t-3)/.3)});txt('NOT PAID YET',1480,470,96,Y,{a:cl((t-4.7)/.25),s:lerp(1.5,1,ease((t-4.7)/.3)),r:-.04});X.restore()}
+ if(t>6.5){const bx=lerp(960,1270,io((t-9.9)/.8));let n=0;for(let i=0;i<81;i++){const k=ease((t-6.75-i*.022)/.55);if(k>0){sheet(bx,i,k,1);if(k>.9)n=i+1}}
+  const top=BASE-n*TH;if(n)txt('$'+n+'B',bx+215,Math.min(840,top+110),170,Y,{al:'left'});txt('latest quarter',bx,950,42,INK,{f:'UI',w:600,a:cl((t-8.9)/.3)});
+  if(t>10.1){let m=0;for(let i=0;i<33;i++){const k=ease((t-10.3-i*.03)/.5);if(k>0){sheet(480,i,k,0);if(k>.9)m=i+1}}
+   if(m)txt(m>=33?'$33.3B':'$'+m+'B',480+215,Math.min(840,BASE-m*TH+80),120,INK,{al:'left'});txt('a year earlier',480,950,42,INK,{f:'UI',w:600,a:cl((t-12.4)/.3)})}
+  }
+ X.restore();pill('Nvidia receivables, per Ed Zitron',330,70,'rgba(12,20,36,.85)',INK,cl((t-1.7)/.3));
+ if(t>9.2)pill('1 sheet = $1 billion',1690,70,Y,'#1B2130',cl((t-9.2)/.3))}
+// ---- B: the loan loop
+function tower(x,name,col,s){if(s<=0)return;X.save();X.translate(x,800);X.scale(1,s);shadow(34,16);box(-190,-430,380,430,14,col,INK);nosh();
+ for(let r=0;r<4;r++)for(let c=0;c<4;c++){X.fillStyle=h(r*4+c,x)>.3?'#FFE08A':'rgba(10,18,36,.55)';X.fillRect(-145+c*80,-300+r*68,50,40)}X.restore();txt(name,x,472,80,INK,{a:cl(s*2-1)})}
+const q=(a,b,c,k)=>(1-k)*(1-k)*a+2*(1-k)*k*b+k*k*c;
+function road(x0,y0,cx,cy,x1,y1,col,k,dash,off){X.save();X.strokeStyle=col;X.lineWidth=12;X.lineCap='round';if(dash)X.setLineDash([26,30]),X.lineDashOffset=-off;X.beginPath();for(let i=0;i<=60*cl(k);i++){const u=i/60;X[i?'lineTo':'moveTo'](q(x0,cx,x1,u),q(y0,cy,y1,u))}X.stroke();X.restore()}
+function B(t){stage(t,960,480,'#1E3A6E','#0E182B');X.fillStyle='#0C1424';X.fillRect(0,800,W,H);X.fillStyle='rgba(255,255,255,.1)';X.fillRect(0,800,W,4);
+ tower(330,'NVIDIA','#2F7D5B',spring(t-1.9));tower(1590,'ORACLE','#A33B40',spring(t-2.8));
+ const fr=cl((t-14.3)/.5),run=t<14.6?t:14.6;
+ // step 1 loan (top), shown as the deal terms first
+ if(t>3){const k=ease((t-3.2)/1);road(540,430,960,-70,1380,430,Y,k,fr>.5||t<11,run*60);}
+ if(t>11&&fr<1)for(let i=0;i<4;i++){const u=((run-11)*.42+i*.25);if(u>i*.25&&u<9){const v=u%1;img('money_bag',q(540,960,1380,v),q(430,-70,430,v),130,.1*Math.sin(t*4+i),1,(1-fr)*cl(v*8)*cl((1-v)*8))}}
+ if(t>3.3&&t<10.2){const o=1-cl((t-9.8)/.4);txt('$15.7B',960,470,210,Y,{s:lerp(1.35,1,ease((t-3.4)/.35)),a:cl((t-3.4)/.2)*o});txt('VENDOR FINANCING',960,570,64,INK,{a:cl((t-5.5)/.3)*o});txt('fixed 5.5% rate',960,640,50,INK,{f:'UI',w:600,a:cl((t-7.5)/.3)*o})}
+ if(t>10.8&&fr<1){txt('1. NVIDIA LENDS THE MONEY',960,425,50,Y,{a:cl((t-10.9)/.3)*(1-fr)})}
+ // step 2 chips and payment (bottom)
+ if(t>12.4){const k=ease((t-12.5)/.7);road(540,700,960,700,1380,700,BLUE,k,1,-run*60);
+  if(fr<1)for(let i=0;i<3;i++){const v=((run-12.6)*.45+i*.33)%1;img('chip_crate',lerp(560,1360,v),690,140,0,1,(1-fr)*cl(v*8)*cl((1-v)*8)*cl((t-12.7)/.3))}
+  txt('2. ORACLE BUYS NVIDIA CHIPS',960,570,56,INK,{a:cl((t-12.7)/.3)*(1-fr)})}
+ if(fr>0){X.save();X.globalAlpha=fr;X.translate(960,520);const s=lerp(1.7,1,ease((t-14.9)/.25));X.globalAlpha=cl((t-14.9)/.12);X.scale(s,s);X.rotate(-.06);shadow(30,14);box(-380,-105,760,190,18,'#F4ECD8',RED);X.font='400 124px Display';X.textAlign='center';X.fillStyle=RED;X.fillText('NOT DRAWN YET',0,38);X.restore()}
+ pill('Semafor, as Ed Zitron cites it',310,70,'rgba(12,20,36,.85)',INK,cl((t-.7)/.3))}
+function caps(t){let i=WORDS.findIndex((w,j)=>t<(WORDS[j+1]?.[1]??99));if(i<0)return;let a=0,g=[];for(let j=0;j<WORDS.length;j++){g.push(j);if(g.length>=6||/[.,:]$/.test(WORDS[j][0])||j==WORDS.length-1){if(g.includes(i))break;g=[]}}
+ if(t<WORDS[g[0]][1]-.1)return;X.font='700 44px UI';const ws=g.map(j=>X.measureText(WORDS[j][0]).width),sp=13,tw=ws.reduce((p,c)=>p+c,0)+sp*(g.length-1);let x=960-tw/2;X.fillStyle='rgba(8,12,22,.88)';X.beginPath();X.roundRect(x-22,988,tw+44,66,12);X.fill();
+ g.forEach((j,m)=>{const on=j==i;if(on){X.fillStyle=Y;X.beginPath();X.roundRect(x-6,994,ws[m]+12,54,8);X.fill()}X.fillStyle=on?'#101A2E':j<i?INK:'#97A1B5';X.textAlign='left';X.fillText(WORDS[j][0],x,1036);x+=ws[m]+sp})}
+window.draw=t=>{X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;nosh();
+ const z=1+.035*(t<13.6?t/13.6:(t-13.6)/16.3);X.save();X.translate(960,540);X.scale(z,z);X.translate(-960,-540);if(t<13.6)A(t);else B(t-13.6);X.restore();const w=1-Math.abs(t-13.6)/.3;if(w>0){X.fillStyle=Y;X.fillRect(t<13.6?W*(1-w):0,0,W*w,H)}caps(t);return X.canvas.toDataURL('image/jpeg',.93).slice(23)};
+window.ready=Promise.all([...['money_bag','chip_crate','invoice_unpaid'].map(load),...['400 50px Display','700 40px UI','600 40px UI'].map(f=>document.fonts.load(f))]);
+</script>
