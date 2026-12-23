@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:00,975
+You're the banker.
+
+2
+00:00:01,207 --> 00:00:03,181
+OpenAI is across the desk,
+
+3
+00:00:03,379 --> 00:00:05,979
+asking for billions of dollars to buy chips.
+
+4
+00:00:06,467 --> 00:00:08,522
+Would you lend OpenAI the money?
+
+5
+00:00:08,882 --> 00:00:11,587
+Some real lenders reportedly have an answer:
+
+6
+00:00:12,156 --> 00:00:15,174
+maybe, but pay us back in three years,
+
+7
+00:00:15,337 --> 00:00:16,115
+not five.
+
+8
+00:00:16,788 --> 00:00:19,877
+Steve Eisman, the investor from The Big Short,
+
+9
+00:00:20,004 --> 00:00:22,257
+says that if OpenAI fails,
+
+10
+00:00:22,617 --> 00:00:24,277
+"Oracle's really in trouble."
+
+11
+00:00:24,950 --> 00:00:27,551
+A man who finances data centers says this
+
+12
+00:00:27,655 --> 00:00:29,966
+boom rests on the "best credit ratings on
+
+13
+00:00:30,001 --> 00:00:30,720
+the planet."
+
+14
+00:00:31,150 --> 00:00:32,369
+In the next ten minutes,
+
+15
+00:00:32,439 --> 00:00:33,611
+you'll open the file,
+
+16
+00:00:33,971 --> 00:00:35,143
+inspect the collateral,
+
+17
+00:00:35,167 --> 00:00:36,815
+and meet a surprise co-signer.
+
+18
+00:00:37,245 --> 00:00:38,406
+Then you pick a stamp:
+
+19
+00:00:38,975 --> 00:00:40,449
+yes, or no.

@@ -1,0 +1,1139 @@
+1
+00:00:00,000 --> 00:00:00,975
+You're the banker.
+
+2
+00:00:01,207 --> 00:00:03,181
+OpenAI is across the desk,
+
+3
+00:00:03,379 --> 00:00:05,979
+asking for billions of dollars to buy chips.
+
+4
+00:00:06,467 --> 00:00:08,522
+Would you lend OpenAI the money?
+
+5
+00:00:08,882 --> 00:00:11,587
+Some real lenders reportedly have an answer:
+
+6
+00:00:12,156 --> 00:00:15,174
+maybe, but pay us back in three years,
+
+7
+00:00:15,337 --> 00:00:16,115
+not five.
+
+8
+00:00:16,788 --> 00:00:19,877
+Steve Eisman, the investor from The Big Short,
+
+9
+00:00:20,004 --> 00:00:22,257
+says that if OpenAI fails,
+
+10
+00:00:22,617 --> 00:00:24,277
+"Oracle's really in trouble."
+
+11
+00:00:24,950 --> 00:00:27,551
+A man who finances data centers says this
+
+12
+00:00:27,655 --> 00:00:29,966
+boom rests on the "best credit ratings on
+
+13
+00:00:30,001 --> 00:00:30,720
+the planet."
+
+14
+00:00:31,150 --> 00:00:32,369
+In the next ten minutes,
+
+15
+00:00:32,439 --> 00:00:33,611
+you'll open the file,
+
+16
+00:00:33,971 --> 00:00:35,143
+inspect the collateral,
+
+17
+00:00:35,167 --> 00:00:36,815
+and meet a surprise co-signer.
+
+18
+00:00:37,245 --> 00:00:38,406
+Then you pick a stamp:
+
+19
+00:00:38,975 --> 00:00:40,449
+yes, or no.
+
+20
+00:00:40,500 --> 00:00:41,893
+Start with who's in the room.
+
+21
+00:00:42,253 --> 00:00:43,182
+Three money men,
+
+22
+00:00:43,379 --> 00:00:44,680
+on separate shows.
+
+23
+00:00:45,040 --> 00:00:46,758
+They never debated each other.
+
+24
+00:00:47,025 --> 00:00:48,499
+We're putting them at one desk.
+
+25
+00:00:49,173 --> 00:00:51,564
+Eisman made his name betting against the housing
+
+26
+00:00:51,611 --> 00:00:52,040
+bubble.
+
+27
+00:00:52,528 --> 00:00:54,734
+Alan Waxman runs Sixth Street,
+
+28
+00:00:54,966 --> 00:00:57,230
+an investment firm that looked at lending to
+
+29
+00:00:57,312 --> 00:00:59,866
+this boom, and mostly passed.
+
+30
+00:01:00,435 --> 00:01:02,943
+Marc Lipschultz co-runs Blue Owl,
+
+31
+00:01:03,140 --> 00:01:05,659
+which owns and finances data centers.
+
+32
+00:01:06,089 --> 00:01:07,830
+So he needs this boom to work.
+
+33
+00:01:08,144 --> 00:01:10,687
+And both lenders spoke on a podcast run
+
+34
+00:01:10,756 --> 00:01:12,382
+by a16z,
+
+35
+00:01:12,869 --> 00:01:14,889
+an investor in OpenAI.
+
+36
+00:01:15,156 --> 00:01:16,039
+Keep that in mind.
+
+37
+00:01:16,817 --> 00:01:17,920
+Now, the applicant.
+
+38
+00:01:18,233 --> 00:01:19,824
+On paper, it's a star.
+
+39
+00:01:20,311 --> 00:01:25,002
+OpenAI says 1.2 billion people use ChatGPT every
+
+40
+00:01:25,071 --> 00:01:25,489
+week.
+
+41
+00:01:26,058 --> 00:01:27,300
+Then, in early December,
+
+42
+00:01:27,382 --> 00:01:30,029
+one report landed on every banker's desk.
+
+43
+00:01:30,459 --> 00:01:33,860
+The Wall Street Journal said OpenAI's annualized revenue
+
+44
+00:01:33,884 --> 00:01:36,113
+was about $50 billion at the end of
+
+45
+00:01:36,182 --> 00:01:36,798
+November.
+
+46
+00:01:37,158 --> 00:01:38,040
+That's huge.
+
+47
+00:01:38,470 --> 00:01:40,675
+It's also the same as two months earlier,
+
+48
+00:01:40,780 --> 00:01:43,636
+and nearly 20% below the company's own target.
+
+49
+00:01:44,124 --> 00:01:45,494
+OpenAI's answer:
+
+50
+00:01:45,982 --> 00:01:47,224
+it's still very early,
+
+51
+00:01:47,247 --> 00:01:49,767
+and its enterprise revenue run rate doubled in
+
+52
+00:01:49,790 --> 00:01:50,591
+the third quarter.
+
+53
+00:01:51,264 --> 00:01:52,704
+Eisman's answer to that:
+
+54
+00:01:53,064 --> 00:01:54,364
+"I say nonsense."
+
+55
+00:01:54,852 --> 00:01:56,466
+He suspects a price war.
+
+56
+00:01:56,953 --> 00:01:58,938
+Cheap Chinese models came in at what he
+
+57
+00:01:58,985 --> 00:02:00,959
+says is about one-tenth of the cost,
+
+58
+00:02:01,388 --> 00:02:04,105
+and customers stopped spending like money was free.
+
+59
+00:02:04,534 --> 00:02:06,520
+So you have a famous customer,
+
+60
+00:02:06,752 --> 00:02:08,180
+with giant sales,
+
+61
+00:02:08,308 --> 00:02:09,747
+that may have stopped growing.
+
+62
+00:02:10,061 --> 00:02:12,638
+So you do what any banker does next.
+
+63
+00:02:13,068 --> 00:02:14,357
+You ask to see the numbers.
+
+64
+00:02:14,589 --> 00:02:16,876
+If you want the AI money story explained
+
+65
+00:02:16,899 --> 00:02:18,466
+from both sides every week,
+
+66
+00:02:18,629 --> 00:02:20,533
+subscribe. It's free.
+
+67
+00:02:20,600 --> 00:02:21,726
+You open the file.
+
+68
+00:02:22,214 --> 00:02:23,085
+Money in:
+
+69
+00:02:23,514 --> 00:02:27,520
+about $35 billion of revenue expected this year.
+
+70
+00:02:28,297 --> 00:02:29,052
+Money out:
+
+71
+00:02:29,412 --> 00:02:31,281
+the company is on pace to burn about
+
+72
+00:02:31,316 --> 00:02:33,406
+$45 billion in cash.
+
+73
+00:02:34,079 --> 00:02:37,005
+Both figures come from press reports citing unnamed
+
+74
+00:02:37,040 --> 00:02:37,783
+sources.
+
+75
+00:02:38,270 --> 00:02:40,244
+OpenAI hasn't published them.
+
+76
+00:02:40,604 --> 00:02:42,171
+So you check the savings account.
+
+77
+00:02:42,310 --> 00:02:45,213
+Reports put it between $100 billion and $130
+
+78
+00:02:45,283 --> 00:02:45,643
+billion
+
+79
+00:02:46,002 --> 00:02:47,222
+at the end of September.
+
+80
+00:02:48,127 --> 00:02:49,694
+Divide it by this year's burn,
+
+81
+00:02:49,799 --> 00:02:51,622
+and you get somewhere between two and three
+
+82
+00:02:51,657 --> 00:02:53,711
+years. That's our arithmetic,
+
+83
+00:02:53,874 --> 00:02:54,872
+not a forecast.
+
+84
+00:02:55,778 --> 00:02:57,020
+Now look at that loan again.
+
+85
+00:02:57,252 --> 00:03:00,248
+The Financial Times reported that some lenders want
+
+86
+00:03:00,294 --> 00:03:02,883
+chip loans tied to OpenAI repaid in as
+
+87
+00:03:02,964 --> 00:03:04,172
+little as three years,
+
+88
+00:03:04,532 --> 00:03:05,693
+when five is typical.
+
+89
+00:03:06,122 --> 00:03:07,562
+The report didn't name them,
+
+90
+00:03:07,829 --> 00:03:09,884
+and OpenAI declined to comment.
+
+91
+00:03:10,372 --> 00:03:12,055
+But sitting in your chair,
+
+92
+00:03:12,288 --> 00:03:14,412
+you can see why somebody would ask.
+
+93
+00:03:14,842 --> 00:03:16,107
+Then you turn the page,
+
+94
+00:03:16,467 --> 00:03:18,046
+and find the promises.
+
+95
+00:03:18,719 --> 00:03:22,760
+Eisman says OpenAI and Anthropic together have made
+
+96
+00:03:22,783 --> 00:03:23,967
+"$2 trillion
+
+97
+00:03:24,327 --> 00:03:25,894
+in compute commitments."
+
+98
+00:03:26,382 --> 00:03:27,415
+In plain words:
+
+99
+00:03:27,543 --> 00:03:29,005
+go build a data center,
+
+100
+00:03:29,110 --> 00:03:30,515
+and we'll rent it from you.
+
+101
+00:03:30,944 --> 00:03:31,653
+To be fair,
+
+102
+00:03:31,676 --> 00:03:33,313
+there's another line in this file.
+
+103
+00:03:33,882 --> 00:03:35,321
+Even Ed Zitron,
+
+104
+00:03:35,449 --> 00:03:37,597
+one of OpenAI's loudest critics,
+
+105
+00:03:37,794 --> 00:03:40,441
+points out that "OpenAI has not missed a
+
+106
+00:03:40,511 --> 00:03:40,987
+bill."
+
+107
+00:03:41,347 --> 00:03:45,619
+And OpenAI reportedly expects about $105 billion
+
+108
+00:03:45,979 --> 00:03:47,105
+of revenue next year.
+
+109
+00:03:47,674 --> 00:03:49,520
+That would be triple this year's.
+
+110
+00:03:49,880 --> 00:03:50,809
+If that happens,
+
+111
+00:03:50,832 --> 00:03:52,005
+this loan looks easy.
+
+112
+00:03:52,202 --> 00:03:52,992
+If it doesn't,
+
+113
+00:03:53,189 --> 00:03:54,396
+you need something to grab.
+
+114
+00:03:54,965 --> 00:03:56,405
+So what's the collateral?
+
+115
+00:03:56,467 --> 00:03:57,849
+The collateral is chips.
+
+116
+00:03:58,208 --> 00:04:00,171
+And here's where Alan Waxman walks you down
+
+117
+00:04:00,194 --> 00:04:00,925
+to the warehouse.
+
+118
+00:04:01,413 --> 00:04:04,048
+He isn't talking about OpenAI by name.
+
+119
+00:04:04,478 --> 00:04:06,568
+He's describing the whole system.
+
+120
+00:04:07,055 --> 00:04:10,120
+His firm estimates that about $200 billion of
+
+121
+00:04:10,190 --> 00:04:12,837
+chips are "sitting in warehouses,"
+
+122
+00:04:13,266 --> 00:04:15,519
+waiting for data centers that aren't ready.
+
+123
+00:04:16,087 --> 00:04:18,456
+If those chips lasted 20 years,
+
+124
+00:04:18,491 --> 00:04:20,290
+he says, "we're fine."
+
+125
+00:04:20,964 --> 00:04:23,123
+But people argue over whether they hold their
+
+126
+00:04:23,170 --> 00:04:24,551
+value for two years,
+
+127
+00:04:24,632 --> 00:04:25,619
+three, or four.
+
+128
+00:04:26,107 --> 00:04:28,626
+So picture your collateral as a truck full
+
+129
+00:04:28,696 --> 00:04:29,323
+of ice.
+
+130
+00:04:29,752 --> 00:04:31,308
+It's valuable today.
+
+131
+00:04:31,668 --> 00:04:32,539
+And it's parked,
+
+132
+00:04:32,574 --> 00:04:34,629
+waiting for someone to plug in the freezer.
+
+133
+00:04:34,988 --> 00:04:36,649
+The missing piece is power.
+
+134
+00:04:37,078 --> 00:04:38,994
+Waxman says that in a lot of these
+
+135
+00:04:39,040 --> 00:04:41,409
+contracts, if the power is six months late,
+
+136
+00:04:41,896 --> 00:04:43,974
+the tenant has the right to walk away.
+
+137
+00:04:44,543 --> 00:04:46,865
+"Now they probably won't," he adds.
+
+138
+00:04:46,935 --> 00:04:47,759
+But they can.
+
+139
+00:04:48,188 --> 00:04:49,837
+And what do you earn for taking that
+
+140
+00:04:49,918 --> 00:04:50,464
+risk?
+
+141
+00:04:51,242 --> 00:04:52,844
+He says a bank makes,
+
+142
+00:04:52,983 --> 00:04:54,516
+let's say, 6%.
+
+143
+00:04:55,085 --> 00:04:56,699
+So if everything goes right,
+
+144
+00:04:57,012 --> 00:04:58,359
+you get 6%.
+
+145
+00:04:58,719 --> 00:04:59,880
+If it goes wrong,
+
+146
+00:05:00,112 --> 00:05:01,923
+you own a building without power,
+
+147
+00:05:02,190 --> 00:05:04,048
+or chips that are aging in a box.
+
+148
+00:05:04,477 --> 00:05:06,938
+His firm looked at lending on data centers
+
+149
+00:05:06,973 --> 00:05:07,809
+and on chips.
+
+150
+00:05:08,297 --> 00:05:10,967
+His verdict: "to make 6 percent,
+
+151
+00:05:11,106 --> 00:05:12,256
+not that interesting."
+
+152
+00:05:12,743 --> 00:05:14,485
+And he has a warning for the companies
+
+153
+00:05:14,531 --> 00:05:15,611
+placing these orders.
+
+154
+00:05:16,099 --> 00:05:18,107
+"You could have the best company,
+
+155
+00:05:18,467 --> 00:05:19,732
+the best idea,"
+
+156
+00:05:20,220 --> 00:05:22,484
+but if you make a bad compute decision,
+
+157
+00:05:22,751 --> 00:05:24,597
+"you could lose your company."
+
+158
+00:05:25,027 --> 00:05:27,105
+He's not calling for a collapse.
+
+159
+00:05:27,592 --> 00:05:29,485
+He says the market is "going to figure
+
+160
+00:05:29,520 --> 00:05:31,992
+this out," and that it's about getting through
+
+161
+00:05:32,027 --> 00:05:33,211
+a three-year bridge.
+
+162
+00:05:33,699 --> 00:05:34,999
+There's that number again.
+
+163
+00:05:35,231 --> 00:05:36,137
+Three years.
+
+164
+00:05:36,567 --> 00:05:38,413
+So the borrower is burning cash,
+
+165
+00:05:38,482 --> 00:05:40,177
+and the collateral is melting.
+
+166
+00:05:40,537 --> 00:05:42,906
+Why would anyone still say yes?
+
+167
+00:05:42,967 --> 00:05:45,092
+Because of the name on the contract.
+
+168
+00:05:45,452 --> 00:05:47,286
+This is Marc Lipschultz's case,
+
+169
+00:05:47,309 --> 00:05:48,447
+and it's a strong one.
+
+170
+00:05:49,120 --> 00:05:51,198
+Go back to the dot-com years,
+
+171
+00:05:51,233 --> 00:05:51,976
+he says.
+
+172
+00:05:52,406 --> 00:05:54,345
+You could build fiber and sign a customer
+
+173
+00:05:54,391 --> 00:05:55,796
+with no credit worthiness,
+
+174
+00:05:56,028 --> 00:05:58,943
+and that contract "wasn't worth anything when there
+
+175
+00:05:58,966 --> 00:05:59,930
+was a problem."
+
+176
+00:06:00,417 --> 00:06:02,019
+This time, he argues,
+
+177
+00:06:02,286 --> 00:06:04,016
+look at who stands in the middle,
+
+178
+00:06:04,283 --> 00:06:07,557
+supplying the computing power to companies like OpenAI
+
+179
+00:06:07,592 --> 00:06:08,509
+and Anthropic.
+
+180
+00:06:08,997 --> 00:06:10,297
+They're some of the biggest,
+
+181
+00:06:10,425 --> 00:06:12,387
+most profitable companies on earth.
+
+182
+00:06:12,816 --> 00:06:15,614
+"I feel extremely confident that Microsoft is paying
+
+183
+00:06:15,649 --> 00:06:16,369
+its bills."
+
+184
+00:06:17,274 --> 00:06:18,598
+Follow the chain back,
+
+185
+00:06:18,621 --> 00:06:21,373
+he says, and "it actually does land somewhere
+
+186
+00:06:21,454 --> 00:06:23,184
+with someone who actually can afford it."
+
+187
+00:06:23,857 --> 00:06:24,972
+So you breathe out.
+
+188
+00:06:25,285 --> 00:06:26,887
+You pick up the yes stamp.
+
+189
+00:06:27,201 --> 00:06:28,896
+Then you look at the signature line.
+
+190
+00:06:29,325 --> 00:06:31,299
+This time, the company that has to keep
+
+191
+00:06:31,380 --> 00:06:33,157
+paying isn't Microsoft.
+
+192
+00:06:33,389 --> 00:06:37,220
+It's OpenAI. And OpenAI has no credit rating
+
+193
+00:06:37,290 --> 00:06:38,555
+from a major agency.
+
+194
+00:06:39,333 --> 00:06:41,933
+Lipschultz recorded his interview in mid-November,
+
+195
+00:06:42,096 --> 00:06:44,592
+before the reports about flat revenue and shorter
+
+196
+00:06:44,662 --> 00:06:45,242
+loans.
+
+197
+00:06:45,730 --> 00:06:47,773
+His comfort comes from the giants in the
+
+198
+00:06:47,820 --> 00:06:48,249
+middle.
+
+199
+00:06:48,737 --> 00:06:50,861
+So what happens when the giant isn't in
+
+200
+00:06:50,908 --> 00:06:51,465
+the middle?
+
+201
+00:06:52,034 --> 00:06:53,497
+You ask for a co-signer.
+
+202
+00:06:53,926 --> 00:06:55,331
+And that, reportedly,
+
+203
+00:06:55,366 --> 00:06:56,376
+is what happened.
+
+204
+00:06:56,736 --> 00:06:59,151
+The Financial Times reported that Broadcom,
+
+205
+00:06:59,348 --> 00:07:01,914
+which is working with OpenAI on a chip
+
+206
+00:07:01,984 --> 00:07:03,342
+called Jalapeño,
+
+207
+00:07:03,772 --> 00:07:06,175
+agreed to backstop most of the financing for
+
+208
+00:07:06,221 --> 00:07:06,465
+it.
+
+209
+00:07:06,825 --> 00:07:08,590
+A backstop is a promise:
+
+210
+00:07:08,857 --> 00:07:10,610
+if the borrower can't pay,
+
+211
+00:07:10,807 --> 00:07:11,980
+we cover losses.
+
+212
+00:07:12,340 --> 00:07:13,966
+Neither company has confirmed it,
+
+213
+00:07:14,012 --> 00:07:15,788
+and no amount was reported.
+
+214
+00:07:16,102 --> 00:07:16,949
+If it's true,
+
+215
+00:07:16,996 --> 00:07:18,284
+the risk didn't disappear.
+
+216
+00:07:18,331 --> 00:07:19,144
+It moved.
+
+217
+00:07:19,503 --> 00:07:21,593
+The company that profits from the chips would
+
+218
+00:07:21,628 --> 00:07:23,602
+also be standing behind the loan for them.
+
+219
+00:07:23,962 --> 00:07:26,295
+It's like the car dealer co-signing your car
+
+220
+00:07:26,388 --> 00:07:26,794
+loan.
+
+221
+00:07:27,224 --> 00:07:29,325
+So now it's not only your problem.
+
+222
+00:07:29,523 --> 00:07:31,020
+If this loan goes bad,
+
+223
+00:07:31,090 --> 00:07:32,425
+who else gets hit?
+
+224
+00:07:32,500 --> 00:07:34,125
+Eisman has drawn that map,
+
+225
+00:07:34,149 --> 00:07:36,238
+and the first domino is Oracle.
+
+226
+00:07:36,807 --> 00:07:39,907
+Oracle's backlog jumped to well over $300 billion,
+
+227
+00:07:40,337 --> 00:07:43,019
+he says, and almost all of the increase
+
+228
+00:07:43,053 --> 00:07:44,470
+came from OpenAI.
+
+229
+00:07:44,899 --> 00:07:47,396
+The stock ran to about 330.
+
+230
+00:07:47,709 --> 00:07:49,009
+By early December,
+
+231
+00:07:49,091 --> 00:07:51,076
+he had it barely above 100.
+
+232
+00:07:51,505 --> 00:07:53,049
+"If OpenAI fails,
+
+233
+00:07:53,131 --> 00:07:54,802
+Oracle's really in trouble."
+
+234
+00:07:55,371 --> 00:07:56,439
+Then he keeps going.
+
+235
+00:07:56,927 --> 00:07:59,342
+The big cloud companies would slow their building.
+
+236
+00:07:59,702 --> 00:08:01,269
+They'd buy fewer chips,
+
+237
+00:08:01,350 --> 00:08:02,744
+so Nvidia gets hurt.
+
+238
+00:08:03,231 --> 00:08:05,286
+Then the companies selling the equipment,
+
+239
+00:08:05,716 --> 00:08:06,946
+the power, the cooling.
+
+240
+00:08:07,376 --> 00:08:09,651
+He says more than half of US economic
+
+241
+00:08:09,674 --> 00:08:11,811
+growth now comes from AI spending.
+
+242
+00:08:12,124 --> 00:08:13,088
+That's his figure.
+
+243
+00:08:13,517 --> 00:08:14,469
+If he's right,
+
+244
+00:08:14,632 --> 00:08:16,861
+your one loan file matters to people who've
+
+245
+00:08:16,931 --> 00:08:18,579
+never opened ChatGPT.
+
+246
+00:08:19,253 --> 00:08:20,577
+Now the other side of the desk.
+
+247
+00:08:20,809 --> 00:08:24,605
+Eisman himself calls this "just one news report
+
+248
+00:08:24,686 --> 00:08:25,871
+on a Friday morning."
+
+249
+00:08:26,544 --> 00:08:27,763
+What the industry needs,
+
+250
+00:08:27,786 --> 00:08:29,098
+he says, is time:
+
+251
+00:08:29,586 --> 00:08:31,606
+time for more customers to show up,
+
+252
+00:08:31,629 --> 00:08:33,475
+so it doesn't lean on two companies.
+
+253
+00:08:33,835 --> 00:08:35,240
+And that's the strange part.
+
+254
+00:08:35,728 --> 00:08:38,247
+The skeptic says AI needs time.
+
+255
+00:08:38,735 --> 00:08:41,196
+Waxman says it's a bridge to cross.
+
+256
+00:08:41,556 --> 00:08:43,785
+And the lenders in that report want to
+
+257
+00:08:43,855 --> 00:08:45,178
+make the bridge shorter.
+
+258
+00:08:45,233 --> 00:08:46,963
+So, back to your desk.
+
+259
+00:08:47,323 --> 00:08:48,704
+Two stamps. Yes,
+
+260
+00:08:48,774 --> 00:08:49,575
+or no.
+
+261
+00:08:49,935 --> 00:08:51,502
+Here's the one lesson to keep.
+
+262
+00:08:52,071 --> 00:08:54,022
+It works far beyond AI.
+
+263
+00:08:54,335 --> 00:08:56,541
+When someone shows you a giant deal,
+
+264
+00:08:56,808 --> 00:08:59,095
+don't stop at how big the borrower is.
+
+265
+00:08:59,455 --> 00:09:01,522
+Ask: if they can't pay,
+
+266
+00:09:01,603 --> 00:09:02,462
+who does?
+
+267
+00:09:02,892 --> 00:09:04,924
+If the answer is a strong company with
+
+268
+00:09:04,959 --> 00:09:05,864
+its name in writing,
+
+269
+00:09:06,062 --> 00:09:07,606
+that's one kind of risk.
+
+270
+00:09:07,919 --> 00:09:09,417
+If the answer is the seller,
+
+271
+00:09:09,487 --> 00:09:11,077
+or nobody, that's another.
+
+272
+00:09:11,855 --> 00:09:13,515
+Three things to watch next year.
+
+273
+00:09:13,945 --> 00:09:16,441
+Does OpenAI's revenue start growing again?
+
+274
+00:09:16,801 --> 00:09:18,786
+Do its lenders settle on three years,
+
+275
+00:09:18,821 --> 00:09:19,553
+or five?
+
+276
+00:09:20,040 --> 00:09:22,502
+Does Broadcom confirm that backstop?
+
+277
+00:09:23,279 --> 00:09:24,452
+These are their views,
+
+278
+00:09:24,522 --> 00:09:26,008
+not financial advice.
+
+279
+00:09:26,495 --> 00:09:28,725
+So, would you lend OpenAI the money?
+
+280
+00:09:29,212 --> 00:09:30,965
+Write your stamp in the comments:
+
+281
+00:09:31,047 --> 00:09:31,964
+yes or no,
+
+282
+00:09:32,010 --> 00:09:32,823
+and why.
+
+283
+00:09:33,311 --> 00:09:35,215
+If you want more of the AI money
+
+284
+00:09:35,249 --> 00:09:36,515
+story told like this,
+
+285
+00:09:36,643 --> 00:09:37,757
+subscribe.

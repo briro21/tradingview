@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:01,625
+Eisman has drawn that map,
+
+2
+00:00:01,649 --> 00:00:03,738
+and the first domino is Oracle.
+
+3
+00:00:04,307 --> 00:00:07,407
+Oracle's backlog jumped to well over $300 billion,
+
+4
+00:00:07,837 --> 00:00:10,519
+he says, and almost all of the increase
+
+5
+00:00:10,553 --> 00:00:11,970
+came from OpenAI.
+
+6
+00:00:12,399 --> 00:00:14,896
+The stock ran to about 330.
+
+7
+00:00:15,209 --> 00:00:16,509
+By early December,
+
+8
+00:00:16,591 --> 00:00:18,576
+he had it barely above 100.
+
+9
+00:00:19,005 --> 00:00:20,549
+"If OpenAI fails,
+
+10
+00:00:20,631 --> 00:00:22,302
+Oracle's really in trouble."
+
+11
+00:00:22,871 --> 00:00:23,939
+Then he keeps going.
+
+12
+00:00:24,427 --> 00:00:26,842
+The big cloud companies would slow their building.
+
+13
+00:00:27,202 --> 00:00:28,769
+They'd buy fewer chips,
+
+14
+00:00:28,850 --> 00:00:30,244
+so Nvidia gets hurt.
+
+15
+00:00:30,731 --> 00:00:32,786
+Then the companies selling the equipment,
+
+16
+00:00:33,216 --> 00:00:34,446
+the power, the cooling.
+
+17
+00:00:34,876 --> 00:00:37,151
+He says more than half of US economic
+
+18
+00:00:37,174 --> 00:00:39,311
+growth now comes from AI spending.
+
+19
+00:00:39,624 --> 00:00:40,588
+That's his figure.
+
+20
+00:00:41,017 --> 00:00:41,969
+If he's right,
+
+21
+00:00:42,132 --> 00:00:44,361
+your one loan file matters to people who've
+
+22
+00:00:44,431 --> 00:00:46,079
+never opened ChatGPT.
+
+23
+00:00:46,753 --> 00:00:48,077
+Now the other side of the desk.
+
+24
+00:00:48,309 --> 00:00:52,105
+Eisman himself calls this "just one news report
+
+25
+00:00:52,186 --> 00:00:53,371
+on a Friday morning."
+
+26
+00:00:54,044 --> 00:00:55,263
+What the industry needs,
+
+27
+00:00:55,286 --> 00:00:56,598
+he says, is time:
+
+28
+00:00:57,086 --> 00:00:59,106
+time for more customers to show up,
+
+29
+00:00:59,129 --> 00:01:00,975
+so it doesn't lean on two companies.
+
+30
+00:01:01,335 --> 00:01:02,740
+And that's the strange part.
+
+31
+00:01:03,228 --> 00:01:05,747
+The skeptic says AI needs time.
+
+32
+00:01:06,235 --> 00:01:08,696
+Waxman says it's a bridge to cross.
+
+33
+00:01:09,056 --> 00:01:11,285
+And the lenders in that report want to
+
+34
+00:01:11,355 --> 00:01:12,678
+make the bridge shorter.

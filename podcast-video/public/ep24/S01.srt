@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:01,393
+Start with who's in the room.
+
+2
+00:00:01,753 --> 00:00:02,682
+Three money men,
+
+3
+00:00:02,879 --> 00:00:04,180
+on separate shows.
+
+4
+00:00:04,540 --> 00:00:06,258
+They never debated each other.
+
+5
+00:00:06,525 --> 00:00:07,999
+We're putting them at one desk.
+
+6
+00:00:08,673 --> 00:00:11,064
+Eisman made his name betting against the housing
+
+7
+00:00:11,111 --> 00:00:11,540
+bubble.
+
+8
+00:00:12,028 --> 00:00:14,234
+Alan Waxman runs Sixth Street,
+
+9
+00:00:14,466 --> 00:00:16,730
+an investment firm that looked at lending to
+
+10
+00:00:16,812 --> 00:00:19,366
+this boom, and mostly passed.
+
+11
+00:00:19,935 --> 00:00:22,443
+Marc Lipschultz co-runs Blue Owl,
+
+12
+00:00:22,640 --> 00:00:25,159
+which owns and finances data centers.
+
+13
+00:00:25,589 --> 00:00:27,330
+So he needs this boom to work.
+
+14
+00:00:27,644 --> 00:00:30,187
+And both lenders spoke on a podcast run
+
+15
+00:00:30,256 --> 00:00:31,882
+by a16z,
+
+16
+00:00:32,369 --> 00:00:34,389
+an investor in OpenAI.
+
+17
+00:00:34,656 --> 00:00:35,539
+Keep that in mind.
+
+18
+00:00:36,317 --> 00:00:37,420
+Now, the applicant.
+
+19
+00:00:37,733 --> 00:00:39,324
+On paper, it's a star.
+
+20
+00:00:39,811 --> 00:00:44,502
+OpenAI says 1.2 billion people use ChatGPT every
+
+21
+00:00:44,571 --> 00:00:44,989
+week.
+
+22
+00:00:45,558 --> 00:00:46,800
+Then, in early December,
+
+23
+00:00:46,882 --> 00:00:49,529
+one report landed on every banker's desk.
+
+24
+00:00:49,959 --> 00:00:53,360
+The Wall Street Journal said OpenAI's annualized revenue
+
+25
+00:00:53,384 --> 00:00:55,613
+was about $50 billion at the end of
+
+26
+00:00:55,682 --> 00:00:56,298
+November.
+
+27
+00:00:56,658 --> 00:00:57,540
+That's huge.
+
+28
+00:00:57,970 --> 00:01:00,175
+It's also the same as two months earlier,
+
+29
+00:01:00,280 --> 00:01:03,136
+and nearly 20% below the company's own target.
+
+30
+00:01:03,624 --> 00:01:04,994
+OpenAI's answer:
+
+31
+00:01:05,482 --> 00:01:06,724
+it's still very early,
+
+32
+00:01:06,747 --> 00:01:09,267
+and its enterprise revenue run rate doubled in
+
+33
+00:01:09,290 --> 00:01:10,091
+the third quarter.
+
+34
+00:01:10,764 --> 00:01:12,204
+Eisman's answer to that:
+
+35
+00:01:12,564 --> 00:01:13,864
+"I say nonsense."
+
+36
+00:01:14,352 --> 00:01:15,966
+He suspects a price war.
+
+37
+00:01:16,453 --> 00:01:18,438
+Cheap Chinese models came in at what he
+
+38
+00:01:18,485 --> 00:01:20,459
+says is about one-tenth of the cost,
+
+39
+00:01:20,888 --> 00:01:23,605
+and customers stopped spending like money was free.
+
+40
+00:01:24,034 --> 00:01:26,020
+So you have a famous customer,
+
+41
+00:01:26,252 --> 00:01:27,680
+with giant sales,
+
+42
+00:01:27,808 --> 00:01:29,247
+that may have stopped growing.
+
+43
+00:01:29,561 --> 00:01:32,138
+So you do what any banker does next.
+
+44
+00:01:32,568 --> 00:01:33,857
+You ask to see the numbers.
+
+45
+00:01:34,089 --> 00:01:36,376
+If you want the AI money story explained
+
+46
+00:01:36,399 --> 00:01:37,966
+from both sides every week,
+
+47
+00:01:38,129 --> 00:01:40,033
+subscribe. It's free.
