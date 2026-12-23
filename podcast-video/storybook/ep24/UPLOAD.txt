@@ -1,0 +1,57 @@
+=== TITLE ===
+You're the Banker. Would You Lend OpenAI the Money?
+
+(backup titles)
+OpenAI Wants Billions. Some Lenders Want It Back in 3 Years, Not 5
+Would You Lend OpenAI the Money? Some Lenders Say 3 Years, Not 5
+
+=== GUEST ===
+Steve Eisman
+
+=== CATEGORY ===
+Science & Technology
+
+=== THUMBNAIL ===
+Main: thumbnails/ep24/A.png ("LEND OPENAI BILLIONS?", illustrated Eisman, YES / NO)
+Test & Compare: A + B ("YOU'RE THE BANKER. LEND THE MONEY?") + C ("PAY US BACK IN 3 YEARS. NOT 5.")
+
+=== DESCRIPTION (copy everything between the lines) ===
+--------------------------------------------------------------------------------
+You're the banker. OpenAI is across the desk, asking for billions of dollars to buy chips. Would you lend the money? Some lenders reportedly want it back in three years, not five. Steve Eisman, the investor from The Big Short, says that if OpenAI fails, "Oracle's really in trouble." Marc Lipschultz of Blue Owl, which finances data centers, sees some of the "best credit ratings on the planet" behind this boom. Alan Waxman of Sixth Street looked at lending to this boom, and mostly passed. Open the file, check the collateral, meet the co-signer, and pick a stamp. (They never debated each other: these are separate podcasts.)
+
+In this video:
+- The applicant: 1.2 billion weekly users, and revenue reported flat for two months
+- The file: about $35B expected in, about $45B burned, and $2 trillion of compute commitments (OpenAI and Anthropic together)
+- The collateral: an estimated $200B of chips waiting in warehouses
+- The signature: why Microsoft's name matters, and Broadcom's reported backstop
+- The dominoes: Oracle, Nvidia and the US economy, as Eisman sees it
+
+0:00 You're the banker
+0:40 The applicant
+2:20 The file
+3:56 The collateral
+5:43 The signature
+7:32 The dominoes
+8:45 Your decision
+
+This is an independent animated summary and commentary. "You're the banker" is a storytelling device. Views and predictions are attributed to the people who stated them, not presented as established fact. Reports by the Wall Street Journal, Financial Times, The Information and Bloomberg cite unnamed sources, and we read several of them through other outlets. OpenAI declined to comment on the loan report, and neither OpenAI nor Broadcom has confirmed the backstop. The "two to three years" of cash is our own arithmetic, not a forecast. Marc Lipschultz was recorded in mid-November, before those reports. a16z, which hosts two of the interviews, is an investor in OpenAI. Not financial advice. Characters are illustrated, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io). All credit for the original conversations goes to the sources below:
+▶ The Real Eisman Playbook, "OpenAI Growth Slows & What it Means to the Market": https://www.youtube.com/watch?v=Bh0huqOUkNI
+▶ a16z, "Alan Waxman on Power, Chips, and the Capital Behind the AI Boom": https://www.youtube.com/watch?v=1VSE7szTivg
+▶ a16z, "Blue Owl's CEO on Where the Trillions to Build AI Will Come From": https://www.youtube.com/watch?v=TBuAG_EuwH4
+▶ The Tech Report, "OpenAI has stopped growing" (Ed Zitron): https://shows.acast.com/6981ee67d77e5e94dcca521a
+News: CNBC https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html | TNW https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft
+
+Yes or no? Write your stamp in the comments, and why.
+We listen to the long podcasts so you don't have to. Subscribe.
+
+#OpenAI #AIBubble #SteveEisman
+--------------------------------------------------------------------------------
+
+=== TAGS ===
+OpenAI, Steve Eisman, The Big Short, AI bubble, OpenAI revenue, OpenAI loan, Sam Altman, Oracle, Broadcom, Blue Owl, Marc Lipschultz, Alan Waxman, Sixth Street, a16z, Ed Zitron, private credit, data centers, AI chips, Nvidia, AI debt, is AI a bubble
+
+=== PINNED COMMENT ===
+Yes or no: would you lend OpenAI the money? (Three things to watch in 2027: whether revenue grows again, whether loans settle at three or five years, and whether Broadcom confirms the backstop.)
+
+=== END SCREEN ===
+Link Ep19 ("Recession the Next Day? The Big Short Investor on OpenAI and Anthropic") and Ep23 ("Is Nvidia Having Its Dot-Com Moment?").

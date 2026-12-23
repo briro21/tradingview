@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Display;src:url(fonts/display.woff2)}@font-face{font-family:UI;src:url(fonts/ui.woff2);font-weight:100 900}@font-face{font-family:Mono;src:url(fonts/mono.woff2);font-weight:800}</style><canvas id="c" width="1920" height="1080"></canvas>
+<script src="words.js"></script><script src="img/list.js"></script><script src="engine.js"></script><script src="scenes.js"></script><script src="main.js"></script><script>
+const big=(s,x,y,size,c=INK,al='center',r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.font=fnt(size);X.textAlign=al;X.lineJoin='round';X.strokeStyle='#0A1020';X.lineWidth=size*.16;X.strokeText(s,0,0);X.fillStyle=c;X.fillText(s,0,0);X.restore()};
+const st=(s,x,y,c,r,z)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(z,z);T=9;stamp(s,0,0,c,0,{r:0});X.restore()};
+const TH={
+A(){stage('#2F63C4','#0E1B38',1200,420);who('steve_eisman_warning',520,1010,{base:1100});big('LEND OPENAI',1360,330,220);big('BILLIONS?',1360,590,270,Y);st('YES',1120,850,GRN,-.08,1.35);st('NO',1630,850,RED,.07,1.35)},
+B(){stage('#2F63C4','#0E1B38');desk();big("YOU'RE THE BANKER",960,225,205);folder(960,640,760,-.03);for(const[q,x,c]of[['YES',330,GRN],['NO',1590,RED]]){X.save();X.translate(x,640);X.scale(1.75,1.75);tool(q,0,20,c);X.restore()}big('LEND THE MONEY?',960,1030,225,Y)},
+C(){stage('#8C2F3A','#1E0D18',960,300);bridge(690,3,-9,{at:-9});im('money_bag',190,585,210);folder(1735,560,330,.04);big('PAY US BACK IN',960,225,190);big('3 YEARS. NOT 5.',960,490,250,Y)}};
+window.thumb=n=>{T=9;G=1;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;TH[n]();return X.canvas.toDataURL('image/png').slice(22)};
+</script>
