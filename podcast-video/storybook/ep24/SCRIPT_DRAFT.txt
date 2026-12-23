@@ -1,0 +1,113 @@
+EP24 SCRIPT DRAFT: Would You Lend OpenAI the Money?
+Times are estimates.
+
+
+=== HOOK (~0:00) ===
+
+You're the banker. OpenAI is across the desk, asking for billions of dollars to buy chips. Would you lend OpenAI the money?
+
+Some real lenders reportedly have an answer: maybe, but pay us back in three years, not five. Steve Eisman, the investor from The Big Short, says that if OpenAI fails, "Oracle's really in trouble." A man who finances data centers says this boom rests on the "best credit ratings on the planet."
+
+In the next ten minutes, you'll open the file, inspect the collateral, and meet a surprise co-signer. Then you pick a stamp: yes, or no.
+
+
+=== PART 1 · THE APPLICANT (~0:41) ===
+
+Start with who's in the room. Three money men, on separate shows. They never debated each other. We're putting them at one desk.
+
+Eisman made his name betting against the housing bubble. Alan Waxman runs Sixth Street, an investment firm that looked at lending to this boom, and mostly passed. Marc Lipschultz co-runs Blue Owl, which owns and finances data centers. So he needs this boom to work. And both lenders spoke on a podcast run by a16z, an investor in OpenAI. Keep that in mind.
+
+Now, the applicant. On paper, it's a star. OpenAI says 1.2 billion people use ChatGPT every week. Then, in early December, one report landed on every banker's desk. The Wall Street Journal said OpenAI's annualized revenue was about $50 billion at the end of November. That's huge. It's also the same as two months earlier, and nearly 20% below the company's own target.
+
+OpenAI's answer: it's still very early, and its enterprise revenue run rate doubled in the third quarter.
+
+Eisman's answer to that: "I say nonsense." He suspects a price war. Cheap Chinese models came in at what he says is about one-tenth of the cost, and customers stopped spending like money was free.
+
+So you have a famous customer, with giant sales, that may have stopped growing. So you do what any banker does next. You ask to see the numbers.
+
+If you want the AI money story explained from both sides every week, subscribe. It's free.
+
+
+=== PART 2 · THE FILE (~2:24) ===
+
+You open the file.
+
+Money in: about $35 billion of revenue expected this year. Money out: the company is on pace to burn about $45 billion in cash. Both figures come from press reports citing unnamed sources. OpenAI hasn't published them.
+
+So you check the savings account. Reports put it between $100 billion and $130 billion at the end of September. Divide it by this year's burn, and you get somewhere between two and three years. That's our arithmetic, not a forecast.
+
+Now look at that loan again. The Financial Times reported that some lenders want chip loans tied to OpenAI repaid in as little as three years, when five is typical. The report didn't name them, and OpenAI declined to comment. But sitting in your chair, you can see why somebody would ask.
+
+Then you turn the page, and find the promises. Eisman says OpenAI and Anthropic together have made "$2 trillion in compute commitments." In plain words: go build a data center, and we'll rent it from you.
+
+To be fair, there's another line in this file. Even Ed Zitron, one of OpenAI's loudest critics, points out that "OpenAI has not missed a bill." And OpenAI reportedly expects about $105 billion of revenue next year. That would be triple this year's.
+
+If that happens, this loan looks easy. If it doesn't, you need something to grab. So what's the collateral?
+
+
+=== PART 3 · THE COLLATERAL (~4:02) ===
+
+The collateral is chips. And here's where Alan Waxman walks you down to the warehouse.
+
+He isn't talking about OpenAI by name. He's describing the whole system. His firm estimates that about $200 billion of chips are "sitting in warehouses," waiting for data centers that aren't ready.
+
+If those chips lasted 20 years, he says, "we're fine." But people argue over whether they hold their value for two years, three, or four. So picture your collateral as a truck full of ice. It's valuable today. And it's parked, waiting for someone to plug in the freezer.
+
+The missing piece is power. Waxman says that in a lot of these contracts, if the power is six months late, the tenant has the right to walk away. "Now they probably won't," he adds. But they can.
+
+And what do you earn for taking that risk? He says a bank makes, let's say, 6%. So if everything goes right, you get 6%. If it goes wrong, you own a building without power, or chips that are aging in a box.
+
+His firm looked at lending on data centers and on chips. His verdict: "to make 6 percent, not that interesting." And he has a warning for the companies placing these orders. "You could have the best company, the best idea," but if you make a bad compute decision, "you could lose your company."
+
+He's not calling for a collapse. He says the market is "going to figure this out," and that it's about getting through a three-year bridge. There's that number again. Three years.
+
+So the borrower is burning cash, and the collateral is melting. Why would anyone still say yes?
+
+
+=== PART 4 · THE SIGNATURE (turning point) (~5:59) ===
+
+Because of the name on the contract.
+
+This is Marc Lipschultz's case, and it's a strong one. Go back to the dot-com years, he says. You could build fiber and sign a customer with no credit worthiness, and that contract "wasn't worth anything when there was a problem."
+
+This time, he argues, look at who stands in the middle, supplying the computing power to companies like OpenAI and Anthropic. They're some of the biggest, most profitable companies on earth. "I feel extremely confident that Microsoft is paying its bills." Follow the chain back, he says, and "it actually does land somewhere with someone who actually can afford it."
+
+So you breathe out. You pick up the yes stamp. Then you look at the signature line.
+
+This time, the company that has to keep paying isn't Microsoft. It's OpenAI.
+
+And OpenAI has no credit rating from a major agency. Lipschultz recorded his interview in mid-November, before the reports about flat revenue and shorter loans. His comfort comes from the giants in the middle. So what happens when the giant isn't in the middle?
+
+You ask for a co-signer. And that, reportedly, is what happened.
+
+The Financial Times reported that Broadcom, which is working with OpenAI on a chip called Jalapeño, agreed to backstop most of the financing for it. A backstop is a promise: if the borrower can't pay, we cover losses. Neither company has confirmed it, and no amount was reported.
+
+If it's true, the risk didn't disappear. It moved. The company that profits from the chips would also be standing behind the loan for them. It's like the car dealer co-signing your car loan.
+
+So now it's not only your problem. If this loan goes bad, who else gets hit?
+
+
+=== PART 5 · THE DOMINOES (~8:01) ===
+
+Eisman has drawn that map, and the first domino is Oracle.
+
+Oracle's backlog jumped to well over $300 billion, he says, and almost all of the increase came from OpenAI. The stock ran to about 330. By early December, he had it barely above 100. "If OpenAI fails, Oracle's really in trouble."
+
+Then he keeps going. The big cloud companies would slow their building. They'd buy fewer chips, so Nvidia gets hurt. Then the companies selling the equipment, the power, the cooling. He says more than half of US economic growth now comes from AI spending. That's his figure. If he's right, your one loan file matters to people who've never opened ChatGPT.
+
+Now the other side of the desk. Eisman himself calls this "just one news report on a Friday morning." What the industry needs, he says, is time: time for more customers to show up, so it doesn't lean on two companies.
+
+And that's the strange part. The skeptic says AI needs time. Waxman says it's a bridge to cross. And the lenders in that report want to make the bridge shorter.
+
+
+=== ENDING · THE LESSON (~9:19) ===
+
+So, back to your desk. Two stamps. Yes, or no.
+
+Here's the one lesson to keep, and it works far beyond AI. When someone shows you a giant deal, don't stop at how big the borrower is. Ask: if they can't pay, who does? If the answer is a strong company with its name in writing, that's one kind of risk. If the answer is the seller, or nobody, that's another.
+
+Three things to watch next year. Does OpenAI's revenue start growing again? Do its lenders settle on three years, or five? And does Broadcom confirm that backstop?
+
+These are their views, not financial advice.
+
+So, would you lend OpenAI the money? Write your stamp in the comments: yes or no, and why. And if you want more of the AI money story told like this, subscribe.
