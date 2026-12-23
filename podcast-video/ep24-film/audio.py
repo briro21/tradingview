@@ -21,10 +21,10 @@ SK = sorted(glob.glob('/root/.claude/plugins/synced/*/*/skills/motion-reel'))[0]
 P.append(subprocess.Popen(['node', SK + '/scripts/sfx.mjs', 'ep24-film'], cwd=R))
 assert not any(p.wait() for p in P)
 # S02: the voice says "dollars" like "doors". Drop that word (the script has "$2 trillion in compute") and
-# give the 0.44 s back as pause after the sentence, so everything later keeps its timing.
+# give the 0.66 s back as pause after the sentence, so everything later keeps its timing.
 import soundfile as sf, numpy as np
 x, sr = sf.read(F / 'audio/vo.wav', dtype='float32'); o = sum(t[k]['frames'] for k in K[:2]) / 30
-a, b, e, n = (int(round(v * sr)) for v in (o + 63.02, o + 63.46, o + 65.42, .012)); f = np.linspace(0, 1, n)[:, None]
+a, b, e, n = (int(round(v * sr)) for v in (o + 63.02, o + 63.68, o + 65.42, .012)); f = np.linspace(0, 1, n)[:, None]
 y = np.concatenate([x[:a - n], x[a - n:a] * (1 - f) + x[b - n:b] * f, x[b:e], np.zeros((b - a, 2), 'float32'), x[e:]])
 assert len(y) == len(x) and abs(x[e - 480:e + 480]).max() < .02; sf.write(F / 'audio/vo.wav', y.astype('float32'), sr, subtype='PCM_16')
 subprocess.run(['node', SK + '/scripts/mix.mjs', 'ep24-film', '--music-db', '-4', '--sfx-db', '-2', '--vo-db', '2', '--no-mux'], cwd=R, check=True)
