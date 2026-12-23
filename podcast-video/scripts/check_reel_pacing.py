@@ -8,6 +8,8 @@ Reads <ep>-reel/data.js + film.json and warns when:
   - two body shots in a row share a scene kind (claim card, photo, counter, bars, line, sheet,
     flow, timeline, list)
   - a "NEXT" teaser gap is longer than 100 s, or there are none
+  - a teaser sits on a quote card or a title (HIT), or its words are already shown/said, or come up less
+    than 10 s later (LATE), so it no longer teases anything
   - there is no subscribe moment between 1:30 and 2:00 (on-screen ctaAt or the spoken word)
   - the first part card lands before 0:30 (a title card inside the first 30 s)
   - the narration is longer than targetDurationSeconds (film.json, default 510)
@@ -97,6 +99,32 @@ def main():
     for x, y in zip(marks, marks[1:]):
         if y - x > 100:
             flags.append(f"NEXT gap {mmss(x)}-{mmss(y)} ({y - x:.0f}s)")
+
+    # 3b) teasers must not cover anything and must come before what they promise. The stage camera re-centres
+    # shots, so the vertical test is deliberately strict: any title high on the right side counts as a hit.
+    flat = lambda x: re.sub(r"[^a-z0-9$% ]", "", x.lower()).strip()
+    said = [(flat(w[0]), w[1]) for w in data["words"]]
+    for t, label, text in cfg.get("nexts", []):
+        left = 1880 - (len(text) * 20 + (len(label) + 2) * 16 + 84)
+        for i, s in enumerate(shots):
+            t1 = shots[i + 1]["t0"] if i + 1 < len(shots) else end
+            if t1 <= t + 0.4 or s["t0"] >= t + 4.6:
+                continue
+            for it in s["items"]:
+                if it["t"] >= t + 4.6:
+                    continue
+                if it["k"] == "quote":
+                    flags.append(f"TEASER HIT {mmss(t)} '{text}' over the quote card in {s['id']}")
+                elif it["k"] == "text" and it["y"] <= 260:
+                    right = 960 + (it["x"] - 800) * 1.1 + len(it["text"]) * it.get("size", 60) * 0.25
+                    if right > left:
+                        flags.append(f"TEASER HIT {mmss(t)} '{text}' over '{it['text']}' in {s['id']}")
+        key = flat(text).split()
+        when = [it["t"] for s in shots for it in s["items"] if it.get("text") and " ".join(key) in flat(it["text"])]
+        when += [said[i][1] for i in range(len(said) - len(key)) if [w for w, _ in said[i:i + len(key)]] == key]
+        when = [w for w in when if w > t - 60]   # a promise made in the hook is fine
+        if when and min(when) < t + 10:
+            flags.append(f"TEASER LATE {mmss(t)} '{text}': already on screen or spoken at {mmss(min(when))}")
 
     # 4) subscribe moment 1:30-2:00
     spoken = [w for w in data["words"] if re.sub(r"[^a-z]", "", w[0].lower()).startswith("subscrib") and 85 <= w[1] <= 125]
