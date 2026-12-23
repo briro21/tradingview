@@ -1,0 +1,19 @@
+Because of the name on the contract.
+
+This is Marc Lipschultz's case, and it's a strong one. Go back to the dot-com years, he says. You could build fiber and sign a customer with no credit worthiness, and that contract "wasn't worth anything when there was a problem."
+
+This time, he argues, look at who stands in the middle, supplying the computing power to companies like OpenAI and Anthropic. They're some of the biggest, most profitable companies on earth. "I feel extremely confident that Microsoft is paying its bills." Follow the chain back, he says, and "it actually does land somewhere with someone who actually can afford it."
+
+So you breathe out. You pick up the yes stamp. Then you look at the signature line.
+
+This time, the company that has to keep paying isn't Microsoft. It's OpenAI.
+
+And OpenAI has no credit rating from a major agency. Lipschultz recorded his interview in mid-November, before the reports about flat revenue and shorter loans. His comfort comes from the giants in the middle. So what happens when the giant isn't in the middle?
+
+You ask for a co-signer. And that, reportedly, is what happened.
+
+The Financial Times reported that Broadcom, which is working with OpenAI on a chip called Jalapeño, agreed to backstop most of the financing for it. A backstop is a promise: if the borrower can't pay, we cover losses. Neither company has confirmed it, and no amount was reported.
+
+If it's true, the risk didn't disappear. It moved. The company that profits from the chips would also be standing behind the loan for them. It's like the car dealer co-signing your car loan.
+
+So now it's not only your problem. If this loan goes bad, who else gets hit?

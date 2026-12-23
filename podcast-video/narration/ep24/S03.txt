@@ -1,0 +1,15 @@
+The collateral is chips. And here's where Alan Waxman walks you down to the warehouse.
+
+He isn't talking about OpenAI by name. He's describing the whole system. His firm estimates that about $200 billion of chips are "sitting in warehouses," waiting for data centers that aren't ready.
+
+If those chips lasted 20 years, he says, "we're fine." But people argue over whether they hold their value for two years, three, or four. So picture your collateral as a truck full of ice. It's valuable today. And it's parked, waiting for someone to plug in the freezer.
+
+The missing piece is power. Waxman says that in a lot of these contracts, if the power is six months late, the tenant has the right to walk away. "Now they probably won't," he adds. But they can.
+
+And what do you earn for taking that risk? He says a bank makes, let's say, 6%. So if everything goes right, you get 6%. If it goes wrong, you own a building without power, or chips that are aging in a box.
+
+His firm looked at lending on data centers and on chips. His verdict: "to make 6 percent, not that interesting." And he has a warning for the companies placing these orders. "You could have the best company, the best idea," but if you make a bad compute decision, "you could lose your company."
+
+He's not calling for a collapse. He says the market is "going to figure this out," and that it's about getting through a three-year bridge. There's that number again. Three years.
+
+So the borrower is burning cash, and the collateral is melting. Why would anyone still say yes?

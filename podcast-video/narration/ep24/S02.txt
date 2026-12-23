@@ -1,0 +1,13 @@
+You open the file.
+
+Money in: about $35 billion of revenue expected this year. Money out: the company is on pace to burn about $45 billion in cash. Both figures come from press reports citing unnamed sources. OpenAI hasn't published them.
+
+So you check the savings account. Reports put it between $100 billion and $130 billion at the end of September. Divide it by this year's burn, and you get somewhere between two and three years. That's our arithmetic, not a forecast.
+
+Now look at that loan again. The Financial Times reported that some lenders want chip loans tied to OpenAI repaid in as little as three years, when five is typical. The report didn't name them, and OpenAI declined to comment. But sitting in your chair, you can see why somebody would ask.
+
+Then you turn the page, and find the promises. Eisman says OpenAI and Anthropic together have made "$2 trillion in compute commitments." In plain words: go build a data center, and we'll rent it from you.
+
+To be fair, there's another line in this file. Even Ed Zitron, one of OpenAI's loudest critics, points out that "OpenAI has not missed a bill." And OpenAI reportedly expects about $105 billion of revenue next year. That would be triple this year's.
+
+If that happens, this loan looks easy. If it doesn't, you need something to grab. So what's the collateral?
