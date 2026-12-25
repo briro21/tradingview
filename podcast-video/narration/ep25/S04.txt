@@ -1,0 +1,11 @@
+Nvidia.
+
+According to Bloomberg, Nscale had been counting on support from Nvidia, and struggled to get it. A backstop, like the one we saw last episode: if the builder can't pay, somebody bigger does. Nvidia is already an investor in Nscale. It also sells the chips. But by December, there was no deal.
+
+Zitron's explanation is simple. Nvidia used to step in and fill the gaps. Then came the scandal around its CEO, Jensen Huang, and now, he says, investors know Huang "is no longer stepping in."
+
+How big was that habit? Look at Nvidia's own filing. The most it could owe on guarantees like these is $118 billion. Now, most of that is tied to one giant campus for OpenAI. Only a small slice covers neoclouds like Nscale. And Nvidia says it hasn't had to pay anything so far.
+
+But Zitron's point is about what it means. If this industry is so big, so powerful, he asks, why does somebody always need holding up? "Nvidia has been holding up the world," he says. And like any unstable thing, "the moment enough bits move, the whole thing falls apart."
+
+And that leads him to the question underneath all of this. "If Nvidia doesn't have the demand for AI, does anyone else?"

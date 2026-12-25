@@ -4,11 +4,11 @@ Times are estimates.
 
 === HOOK (~0:00) ===
 
-This AI data center has a customer. The customer is Anthropic. The contract is worth up to about $45 billion. And construction has stopped, because the money to finish it isn't there.
+"This is wrapping up." That's Ed Zitron, on a data center that just stopped halfway.
 
-Ed Zitron, one of the loudest critics of the AI boom, says he's been waiting for this. "That is a landmark moment," he says. "It means that this is wrapping up."
+It was being built for Anthropic, under a contract worth up to about $45 billion. It had the customer. It didn't have the money to finish.
 
-Is he right? In the next nine minutes, we'll walk the site, follow the money, and find the one signature that was missing. And at the end, you'll hear Zitron say something that surprised us.
+Zitron has been waiting for this one. He calls it "a landmark moment." So how does a $45 billion customer leave you short of cash? And why does Zitron himself say it isn't over yet?
 
 
 === PART 1 · THE SITE (~0:36) ===

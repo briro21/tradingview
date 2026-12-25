@@ -29,5 +29,8 @@ Times = RSS audio downloaded Dec 25 (dynamic ads shift them). Quotes checked wit
 - Nvidia 10-Q (quarter to Oct 25 2026): maximum guarantee exposure $118.0B, of which $105.0B SB Energy campus for an OpenAI affiliate, $3.5B neocloud land/power/shell; no payments so far: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm (confirmed Dec 25 in the filing table and by Motley Fool on Yahoo Finance)
 - No Anthropic statement found.
 
+## Quote check
+"Full financing for Monarch is not yet secured" is Nscale's statement (Construction Dive, ENR), so check_script.py does not find it in the podcast transcript.
+
 ## Left out on purpose
 Huang's private life, smuggling allegations, insults, Musk's claim about Meta, the disputed "nobody will lend" reading.

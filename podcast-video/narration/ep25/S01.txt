@@ -1,0 +1,13 @@
+Picture a construction site in Mason County, West Virginia. More than two thousand acres. It's called Monarch.
+
+The company building it is Nscale, from Britain. It's a "neocloud." In plain words: a company that builds data centers, fills them with Nvidia chips, and rents them out.
+
+In August, Nscale landed the kind of customer everybody wants. Anthropic, the company behind Claude, signed up to rent computing power at Monarch, for up to $44.6 billion.
+
+Then came December. Early in the month, high winds hit the site, and part of a steel frame came down on construction equipment. The Financial Times reported that weeks later. Nobody was hurt, according to a person familiar with the site.
+
+And on December 9, Nscale announced it was pausing construction. You'd think the wind did it. That same person says no: the collapse had nothing to do with the pause. The company's own reason was shorter. "Full financing for Monarch is not yet secured."
+
+One small correction before we go on. In his interview, Zitron places this site in Wyoming. It's West Virginia. The rest of his argument doesn't depend on the map. It depends on one question.
+
+If you have a $45 billion customer, how do you run short of money?

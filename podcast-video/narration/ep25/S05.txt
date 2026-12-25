@@ -1,0 +1,13 @@
+So is the money gone?
+
+No. And you can hear it in Zitron's own interview. In the same breath, he mentions another neocloud that just raised about $4 billion. How? It had a partner like Meta. Investment grade, he says. In plain words: a customer lenders already trust to pay.
+
+So the bank didn't close. It got picky. A year ago, "AI" on the application was enough. Now they want to know exactly who pays, and what happens if they don't.
+
+And there is an answer to that second question in this contract. If Nscale misses its delivery terms, Anthropic can walk away from that part of the deal. The Financial Times reported that Anthropic gave Nscale until February to find the financing. Neither company has confirmed that date.
+
+So put yourself in the lender's chair. The rent only comes if the building is finished. The building only gets finished if you lend. And if it's late, the tenant can leave.
+
+Who would sign that first?
+
+Zitron thinks the first money never had a good reason to begin with. "Why did billions of dollars go into GPUs? Because billions of dollars already went into GPUs." And: "Why are we building AI data centers? Because everyone's building AI data centers."
