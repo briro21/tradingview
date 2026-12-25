@@ -1,0 +1,113 @@
+EP25 SCRIPT DRAFT: The $45 Billion Data Center That Stopped (Ed Zitron)
+Times are estimates.
+
+
+=== HOOK (~0:00) ===
+
+This AI data center has a customer. The customer is Anthropic. The contract is worth up to about $45 billion. And construction has stopped, because the money to finish it isn't there.
+
+Ed Zitron, one of the loudest critics of the AI boom, says he's been waiting for this. "That is a landmark moment," he says. "It means that this is wrapping up."
+
+Is he right? In the next nine minutes, we'll walk the site, follow the money, and find the one signature that was missing. And at the end, you'll hear Zitron say something that surprised us.
+
+
+=== PART 1 · THE SITE (~0:36) ===
+
+Picture a construction site in Mason County, West Virginia. More than two thousand acres. It's called Monarch.
+
+The company building it is Nscale, from Britain. It's a "neocloud." In plain words: a company that builds data centers, fills them with Nvidia chips, and rents them out.
+
+In August, Nscale landed the kind of customer everybody wants. Anthropic, the company behind Claude, signed up to rent computing power at Monarch, for up to $44.6 billion.
+
+Then came December. Early in the month, high winds hit the site, and part of a steel frame came down on construction equipment. The Financial Times reported that weeks later. Nobody was hurt, according to a person familiar with the site.
+
+And on December 9, Nscale announced it was pausing construction. You'd think the wind did it. That same person says no: the collapse had nothing to do with the pause. The company's own reason was shorter. "Full financing for Monarch is not yet secured."
+
+One small correction before we go on. In his interview, Zitron places this site in Wyoming. It's West Virginia. The rest of his argument doesn't depend on the map. It depends on one question.
+
+If you have a $45 billion customer, how do you run short of money?
+
+
+=== PART 2 · THE RENT (~2:00) ===
+
+Because a customer isn't cash. Not yet.
+
+Think of it like building an apartment block. A tenant signs a lease for years. Wonderful. But the tenant pays rent when there's an apartment. Until then, you're the one buying the concrete.
+
+Now put numbers on it. Nscale's filing says the first building at Monarch costs about $10 billion. By the end of September, it had spent about one. Then come the chips and equipment to put inside: more than $20 billion on top. So the company still needs roughly $30 billion before this works the way it's meant to.
+
+And here's the number to remember from this whole story. Nscale says its signed contracts add up to $105.8 billion. In the first nine months of this year, it estimates it brought in about $307 million.
+
+$105 billion in promises. Three tenths of a billion in revenue.
+
+To be fair, that's how building works. You sign first, you build, and the money comes later. But somebody has to carry you across that gap. Normally, that's a lender. And this is where Zitron says something changed.
+
+If you want these AI money stories explained in plain English, subscribe. It's free.
+
+
+=== PART 3 · THREE PALE HORSES (~3:27) ===
+
+Zitron has a list. He calls it his three pale horses: three signs that the boom is ending.
+
+Number one: a data center that hasn't started gets canceled. Number two: a data center in the middle of construction. Number three: a finished one.
+
+"And this is number two," he says.
+
+A careful word here. Nscale says paused, not canceled. It expects to close the financing in the first quarter of 2027, then start again. It also denied reports that it was selling the site.
+
+Zitron isn't buying it. If the company was going to raise that money, he argues, it would have raised it already.
+
+But why does this one matter more than the others? Here's his logic. When AI data centers fall apart, he says, it's usually because they never really had a tenant. The builder went to the bank and said: trust me, I'll find somebody.
+
+This time there was somebody. Zitron calls Anthropic "ostensibly the largest AI lab." So if lenders hesitate even with that name on the lease, he sees only two explanations. Investors "either don't believe that Nscale can deliver, or that Anthropic will pay, or maybe a little both."
+
+That's his reading. We found no public statement from Anthropic about the pause. And there's a third explanation. It has to do with a name that isn't on the lease at all.
+
+
+=== PART 4 · THE MISSING SIGNATURE (~5:00) ===
+
+Nvidia.
+
+According to Bloomberg, Nscale had been counting on support from Nvidia, and struggled to get it. A backstop, like the one we saw last episode: if the builder can't pay, somebody bigger does. Nvidia is already an investor in Nscale. It also sells the chips. But by December, there was no deal.
+
+Zitron's explanation is simple. Nvidia used to step in and fill the gaps. Then came the scandal around its CEO, Jensen Huang, and now, he says, investors know Huang "is no longer stepping in."
+
+How big was that habit? Look at Nvidia's own filing. The most it could owe on guarantees like these is $118 billion. Now, most of that is tied to one giant campus for OpenAI. Only a small slice covers neoclouds like Nscale. And Nvidia says it hasn't had to pay anything so far.
+
+But Zitron's point is about what it means. If this industry is so big, so powerful, he asks, why does somebody always need holding up? "Nvidia has been holding up the world," he says. And like any unstable thing, "the moment enough bits move, the whole thing falls apart."
+
+And that leads him to the question underneath all of this. "If Nvidia doesn't have the demand for AI, does anyone else?"
+
+
+=== PART 5 · WHO STILL GETS THE MONEY (turning point) (~6:22) ===
+
+So is the money gone?
+
+No. And you can hear it in Zitron's own interview. In the same breath, he mentions another neocloud that just raised about $4 billion. How? It had a partner like Meta. Investment grade, he says. In plain words: a customer lenders already trust to pay.
+
+So the bank didn't close. It got picky. A year ago, "AI" on the application was enough. Now they want to know exactly who pays, and what happens if they don't.
+
+And there is an answer to that second question in this contract. If Nscale misses its delivery terms, Anthropic can walk away from that part of the deal. The Financial Times reported that Anthropic gave Nscale until February to find the financing. Neither company has confirmed that date.
+
+So put yourself in the lender's chair. The rent only comes if the building is finished. The building only gets finished if you lend. And if it's late, the tenant can leave.
+
+Who would sign that first?
+
+Zitron thinks the first money never had a good reason to begin with. "Why did billions of dollars go into GPUs? Because billions of dollars already went into GPUs." And: "Why are we building AI data centers? Because everyone's building AI data centers."
+
+
+=== ENDING · WHAT HE ADMITS (~7:44) ===
+
+Now, the part that surprised us.
+
+This is the man who said it's all wrapping up. But later in the same interview, he talks about the moment the picture finally breaks. And he adds: "It hasn't yet. It really hasn't. We still have a lot further to go."
+
+So even the loudest critic isn't telling you it's over. He's telling you which sign to watch.
+
+One stalled site in West Virginia doesn't prove a crash. Nscale could close its financing in the spring, and this could look like a bad winter. But it does teach you something you can use anywhere. A signed contract is a promise. It isn't money. So when you see a giant number in a headline, ask one thing: who has to pay before that number becomes real?
+
+Three things to watch. Does Nscale find its financing by February? Does another data center stop halfway? And does his third horse ever show up: a finished building, with nobody to pay for it?
+
+These are Zitron's views and public reports, not financial advice.
+
+So what do you think? Is this a pause, or the start of something bigger? Write "pause" or "pop" in the comments, and tell us why. And if you want the next chapter of the AI money story, subscribe.
