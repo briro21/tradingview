@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Display;src:url(fonts/display.woff2)}@font-face{font-family:UI;src:url(fonts/ui.woff2);font-weight:100 900}@font-face{font-family:Mono;src:url(fonts/mono.woff2);font-weight:800}</style><canvas id="c" width="1920" height="1080"></canvas>
+<script src="words.js"></script><script src="img/list.js"></script><script src="engine.js"></script><script src="engine2.js"></script><script src="scenes.js"></script><script src="main.js"></script><script>
+const big=(s,x,y,size,c=INK,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.font=fnt(size);X.textAlign='center';X.lineJoin='round';X.strokeStyle='#0A1020';X.lineWidth=size*.15;shadow(30,12);X.strokeText(s,0,0);nosh();X.fillStyle=c;X.fillText(s,0,0);X.restore()};
+const st=(s,x,y,c,r,z)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(z,z);stamp(s,0,0,c,0,{r:0,nohand:1});X.restore()};
+const tint=(c,a,m='source-atop')=>{X.save();X.globalCompositeOperation=m;X.globalAlpha=a;X.fillStyle=c;X.fillRect(0,0,W,H);X.restore()};
+const glow=(x,y,r,c)=>{const g=X.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c);g.addColorStop(1,'rgba(0,0,0,0)');X.save();X.globalCompositeOperation='screen';X.fillStyle=g;X.fillRect(0,0,W,H);X.restore()};
+const face=(n,h,flip=1,x)=>{const i=IM[n],w=h*i.width/i.height;X.save();X.translate(x??w/2-14,1100);if(flip)X.scale(-1,1);shadow(50,10,.7);X.drawImage(i,-w/2,-h,w,h);X.restore()};
+const TH={
+// the gate is shut on a $45B project, and he points at you
+A(){cover('site_gate',1.35,-250,-10);tint('#0B1C4A',.18,'multiply');glow(430,520,900,'rgba(255,120,40,.75)');face('zitron_pointing',1010);big('$45 BILLION',1385,330,225,Y);st('STOPPED',1400,640,RED,-.06,1.85)},
+// three horses, the second one lit
+B(){cover('site_storm',1.12,0,30);tint('#0B1C4A',.35,'multiply');glow(980,680,620,'rgba(255,190,60,.7)');G=.42;horse(330,665,400,{ph:0});horse(1610,665,400,{ph:3.4});glow(970,640,520,'rgba(255,200,80,.45)');horse(970,640,560,{ph:1.4});big('SIGN #2 OF 3',960,285,250,Y);big('JUST SHOWED UP',960,1045,140)},
+// finished steel, no money
+C(){cover('site_spring',1.1,60,60);tint('#FF9A3C',.16,'multiply');const g=X.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(9,18,42,.62)');g.addColorStop(.6,'rgba(9,18,42,0)');X.fillStyle=g;X.fillRect(0,0,W,H);face('zitron_shocked',960,1,440);big('$45B DEAL.',1400,300,220);big('WHERE IS',1400,560,200,Y);big('THE MONEY?',1400,790,200,Y)}};
+window.thumb=n=>{T=9;G=1;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;TH[n]();return X.canvas.toDataURL('image/png').slice(22)};
+</script>

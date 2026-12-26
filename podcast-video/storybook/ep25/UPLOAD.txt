@@ -1,0 +1,49 @@
+=== TITLE ===
+Ed Zitron: "This Is Wrapping Up." A $45B AI Data Center Just Stopped
+
+=== BACKUP TITLES ===
+Anthropic's $45 Billion Data Center Stopped. Ed Zitron Says He Saw It Coming
+Why Did a $45 Billion AI Data Center Stop Halfway? Ed Zitron Explains
+
+=== DESCRIPTION ===
+A data center being built for Anthropic, under a contract worth up to about $45 billion, just stopped halfway. Ed Zitron, one of the loudest critics of the AI boom, calls it "a landmark moment" and says "this is wrapping up." The builder, Nscale, says the project is paused, not canceled, because "full financing for Monarch is not yet secured."
+
+So how does a $45 billion customer leave you short of cash? And why does Zitron himself say it isn't over yet?
+
+In this video:
+- What stopped in Mason County, West Virginia, and why it reportedly wasn't the wind
+- $105.8 billion in signed contracts, next to about $0.3 billion in revenue
+- Zitron's three pale horses, and why he says this is number two
+- Nvidia, and the backstop that didn't come
+- Who can still raise money for AI data centers
+- The part where Zitron says "it hasn't yet"
+
+0:00 "This is wrapping up"
+0:31 The site
+1:55 The rent
+3:13 Three pale horses
+4:44 The missing signature
+6:10 Who still gets the money
+7:37 What he admits
+
+Pause or pop? Write one word in the comments, and why.
+We listen to the long podcasts so you don't have to. Subscribe.
+
+SOURCES
+Interview: The Tech Report, "This is a sign it's wrapping up" (Ed Zitron, Dec 14, 2026): https://www.youtube.com/watch?v=MXVMvVw9QTA
+Construction Dive: https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/
+ENR: https://www.enr.com/articles/64537-uk-based-nscale-pauses-ai-campus-in-us-with-up-to-95b-in-spending-seen-ahead
+West Virginia Public Broadcasting: https://wvpublic.org/story/energy-environment/part-of-structure-collapsed-at-mason-county-data-center-before-work-pause/
+Nscale filing (S-1/A): https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
+Nvidia filing (10-Q): https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm
+
+NOTES
+This is an independent animated summary and commentary. Opinions and predictions belong to the people who stated them and are not presented as established fact. Reports by the Financial Times and Bloomberg were read through other outlets. The cause of the frame collapse and the February deadline come from unnamed sources; neither company has confirmed the deadline. The $0.3 billion is Nscale's own preliminary estimate for nine months. "Roughly $30 billion" still needed is our own sum from the filing. In the interview, Zitron places the site in Wyoming; it is in West Virginia. We found no public statement from Anthropic about the pause. This video was made with the help of Claude, an AI made by Anthropic. Not financial advice. Characters are illustrated likenesses, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io).
+
+#EdZitron #Anthropic #AIBubble
+
+=== TAGS ===
+Ed Zitron, Anthropic, Nscale, AI bubble, AI data center, data center paused, Monarch data center, West Virginia data center, Nvidia, Jensen Huang, neocloud, AI debt, AI spending, Claude AI, OpenAI, CoreWeave, Better Offline, The Tech Report, is AI a bubble, AI crash, data centers explained
+
+=== PINNED COMMENT ===
+Pause or pop? One word, and why. Three things to watch: does Nscale find its financing by February, does another data center stop halfway, and does the third horse show up: a finished building with nobody to pay for it?
