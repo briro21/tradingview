@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:00,975
+Nvidia.
+
+2
+00:00:01,335 --> 00:00:02,508
+According to Bloomberg,
+
+3
+00:00:02,577 --> 00:00:05,201
+Nscale had been counting on support from Nvidia,
+
+4
+00:00:05,515 --> 00:00:06,687
+and struggled to get it.
+
+5
+00:00:07,047 --> 00:00:09,033
+A backstop, like the one we saw last
+
+6
+00:00:09,079 --> 00:00:09,752
+episode:
+
+7
+00:00:10,240 --> 00:00:11,738
+if the builder can't pay,
+
+8
+00:00:11,970 --> 00:00:13,328
+somebody bigger does.
+
+9
+00:00:13,897 --> 00:00:16,660
+Nvidia is already an investor in Nscale.
+
+10
+00:00:17,020 --> 00:00:18,436
+It also sells the chips.
+
+11
+00:00:18,866 --> 00:00:20,224
+But by December,
+
+12
+00:00:20,306 --> 00:00:21,327
+there was no deal.
+
+13
+00:00:22,105 --> 00:00:24,265
+Zitron's explanation is simple.
+
+14
+00:00:24,625 --> 00:00:26,668
+Nvidia used to step in and fill the
+
+15
+00:00:26,703 --> 00:00:29,988
+gaps. Then came the scandal around its CEO,
+
+16
+00:00:30,093 --> 00:00:31,138
+Jensen Huang,
+
+17
+00:00:31,567 --> 00:00:32,612
+and now, he says,
+
+18
+00:00:32,647 --> 00:00:33,739
+investors know
+
+19
+00:00:34,226 --> 00:00:36,548
+Huang "is no longer stepping in."
+
+20
+00:00:37,036 --> 00:00:38,464
+How big was that habit?
+
+21
+00:00:38,893 --> 00:00:40,635
+Look at Nvidia's own filing.
+
+22
+00:00:40,948 --> 00:00:43,154
+The most it could owe on guarantees like
+
+23
+00:00:43,189 --> 00:00:45,650
+these is $118 billion.
+
+24
+00:00:46,080 --> 00:00:47,682
+Now, most of that is tied to one
+
+25
+00:00:47,717 --> 00:00:49,598
+giant campus for OpenAI.
+
+26
+00:00:49,958 --> 00:00:53,534
+Only a small slice covers neoclouds like Nscale.
+
+27
+00:00:53,963 --> 00:00:55,949
+And Nvidia says it hasn't had to pay
+
+28
+00:00:56,018 --> 00:00:57,191
+anything so far.
+
+29
+00:00:57,621 --> 00:01:00,047
+But Zitron's point is about what it means.
+
+30
+00:01:00,477 --> 00:01:02,532
+If this industry is so big,
+
+31
+00:01:02,555 --> 00:01:04,354
+so powerful, he asks,
+
+32
+00:01:04,587 --> 00:01:06,560
+why does somebody always need holding up?
+
+33
+00:01:07,129 --> 00:01:10,287
+"Nvidia has been holding up the world," he
+
+34
+00:01:10,368 --> 00:01:10,937
+says.
+
+35
+00:01:11,297 --> 00:01:13,143
+And like any unstable thing,
+
+36
+00:01:13,306 --> 00:01:15,454
+"the moment enough bits move,
+
+37
+00:01:15,767 --> 00:01:17,636
+the whole thing falls apart."
+
+38
+00:01:17,996 --> 00:01:20,063
+And that leads him to the question underneath
+
+39
+00:01:20,098 --> 00:01:20,783
+all of this.
+
+40
+00:01:21,270 --> 00:01:24,138
+"If Nvidia doesn't have the demand for AI,
+
+41
+00:01:24,231 --> 00:01:25,682
+does anyone else?"

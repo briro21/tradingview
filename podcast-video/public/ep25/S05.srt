@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:01,161
+So is the money gone?
+
+2
+00:00:01,834 --> 00:00:02,438
+No.
+
+3
+00:00:02,798 --> 00:00:04,748
+And you can hear it in Zitron's own
+
+4
+00:00:04,795 --> 00:00:05,375
+interview.
+
+5
+00:00:05,805 --> 00:00:06,873
+In the same breath,
+
+6
+00:00:06,920 --> 00:00:09,416
+he mentions another neocloud that just raised about
+
+7
+00:00:09,451 --> 00:00:10,066
+$4 billion.
+
+8
+00:00:10,971 --> 00:00:13,538
+How? It had a partner like Meta.
+
+9
+00:00:13,967 --> 00:00:15,929
+Investment grade, he says.
+
+10
+00:00:16,289 --> 00:00:17,520
+In plain words:
+
+11
+00:00:17,566 --> 00:00:20,608
+a customer lenders already trust to pay.
+
+12
+00:00:20,968 --> 00:00:22,442
+So the bank didn't close.
+
+13
+00:00:22,802 --> 00:00:23,975
+It got picky.
+
+14
+00:00:25,217 --> 00:00:26,320
+A year ago,
+
+15
+00:00:26,634 --> 00:00:29,269
+"AI" on the application was enough.
+
+16
+00:00:29,838 --> 00:00:32,195
+Now they want to know exactly who pays,
+
+17
+00:00:32,357 --> 00:00:34,041
+and what happens if they don't.
+
+18
+00:00:34,714 --> 00:00:36,316
+And there is an answer to that second
+
+19
+00:00:36,363 --> 00:00:37,709
+question in this contract.
+
+20
+00:00:38,139 --> 00:00:40,902
+If Nscale misses its delivery terms,
+
+21
+00:00:41,065 --> 00:00:43,212
+Anthropic can walk away from that part of
+
+22
+00:00:43,235 --> 00:00:43,723
+the deal.
+
+23
+00:00:44,396 --> 00:00:48,518
+The Financial Times reported that Anthropic gave Nscale
+
+24
+00:00:48,564 --> 00:00:51,444
+until February to find the financing.
+
+25
+00:00:52,117 --> 00:00:54,509
+Neither company has confirmed that date.
+
+26
+00:00:54,996 --> 00:00:56,912
+So put yourself in the lender's chair.
+
+27
+00:00:57,144 --> 00:00:59,257
+The rent only comes if the building is
+
+28
+00:00:59,327 --> 00:00:59,803
+finished.
+
+29
+00:01:00,232 --> 00:01:02,879
+The building only gets finished if you lend.
+
+30
+00:01:03,239 --> 00:01:04,296
+And if it's late,
+
+31
+00:01:04,424 --> 00:01:05,643
+the tenant can leave.
+
+32
+00:01:06,003 --> 00:01:07,558
+Who would sign that first?
+
+33
+00:01:07,988 --> 00:01:10,391
+Zitron thinks the first money never had a
+
+34
+00:01:10,437 --> 00:01:11,819
+good reason to begin with.
+
+35
+00:01:12,388 --> 00:01:15,545
+"Why did billions of dollars go into GPUs?
+
+36
+00:01:15,812 --> 00:01:19,423
+Because billions of dollars already went into GPUs."
+
+37
+00:01:19,911 --> 00:01:23,231
+And: "Why are we building AI data centers?
+
+38
+00:01:23,591 --> 00:01:26,331
+Because everyone's building AI data centers."

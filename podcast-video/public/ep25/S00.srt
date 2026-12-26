@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:01,533
+"This is wrapping up."
+
+2
+00:00:01,892 --> 00:00:03,251
+That's Ed Zitron,
+
+3
+00:00:03,297 --> 00:00:05,933
+on a data center that just stopped halfway.
+
+4
+00:00:06,420 --> 00:00:08,359
+It was being built for Anthropic,
+
+5
+00:00:08,440 --> 00:00:11,076
+under a contract worth up to about $45
+
+6
+00:00:11,157 --> 00:00:12,074
+billion.
+
+7
+00:00:12,748 --> 00:00:13,932
+It had the customer.
+
+8
+00:00:14,292 --> 00:00:16,022
+It didn't have the money to finish.
+
+9
+00:00:16,928 --> 00:00:19,110
+Zitron has been waiting for this one.
+
+10
+00:00:19,540 --> 00:00:21,931
+He calls it "a landmark moment."
+
+11
+00:00:22,500 --> 00:00:25,867
+So how does a $45 billion customer leave
+
+12
+00:00:25,902 --> 00:00:27,028
+you short of cash?
+
+13
+00:00:27,516 --> 00:00:30,267
+And why does Zitron himself say it isn't
+
+14
+00:00:30,302 --> 00:00:31,208
+over yet?

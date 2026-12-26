@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:02,067
+Picture a construction site in Mason County,
+
+2
+00:00:02,101 --> 00:00:02,961
+West Virginia.
+
+3
+00:00:03,320 --> 00:00:05,004
+More than two thousand acres.
+
+4
+00:00:05,027 --> 00:00:06,211
+It's called Monarch.
+
+5
+00:00:06,699 --> 00:00:09,021
+The company building it is Nscale,
+
+6
+00:00:09,044 --> 00:00:09,810
+from Britain.
+
+7
+00:00:10,170 --> 00:00:11,564
+It's a "neocloud."
+
+8
+00:00:12,051 --> 00:00:13,108
+In plain words:
+
+9
+00:00:13,131 --> 00:00:15,279
+a company that builds data centers,
+
+10
+00:00:15,511 --> 00:00:17,334
+fills them with Nvidia chips,
+
+11
+00:00:17,404 --> 00:00:18,425
+and rents them out.
+
+12
+00:00:18,994 --> 00:00:21,572
+In August, Nscale landed the kind of customer
+
+13
+00:00:21,676 --> 00:00:22,814
+everybody wants.
+
+14
+00:00:23,174 --> 00:00:25,670
+Anthropic, the company behind Claude,
+
+15
+00:00:25,983 --> 00:00:28,271
+signed up to rent computing power at Monarch,
+
+16
+00:00:28,584 --> 00:00:31,011
+for up to $44.6 billion.
+
+17
+00:00:31,916 --> 00:00:33,147
+Then came December.
+
+18
+00:00:33,507 --> 00:00:34,563
+Early in the month,
+
+19
+00:00:34,726 --> 00:00:36,490
+high winds hit the site,
+
+20
+00:00:36,920 --> 00:00:38,963
+and part of a steel frame came down
+
+21
+00:00:38,998 --> 00:00:40,449
+on construction equipment.
+
+22
+00:00:40,879 --> 00:00:43,758
+The Financial Times reported that weeks later.
+
+23
+00:00:44,536 --> 00:00:45,500
+Nobody was hurt,
+
+24
+00:00:45,535 --> 00:00:47,648
+according to a person familiar with the site.
+
+25
+00:00:48,077 --> 00:00:49,610
+And on December 9,
+
+26
+00:00:49,749 --> 00:00:52,234
+Nscale announced it was pausing construction.
+
+27
+00:00:52,431 --> 00:00:53,754
+You'd think the wind did it.
+
+28
+00:00:54,114 --> 00:00:56,193
+That same person says no:
+
+29
+00:00:56,761 --> 00:00:58,782
+the collapse had nothing to do with the
+
+30
+00:00:58,828 --> 00:00:59,536
+pause.
+
+31
+00:01:00,024 --> 00:01:02,740
+The company's own reason was shorter.
+
+32
+00:01:03,170 --> 00:01:06,467
+"Full financing for Monarch is not yet secured."
+
+33
+00:01:07,140 --> 00:01:09,323
+One small correction before we go on.
+
+34
+00:01:09,996 --> 00:01:10,739
+In his interview,
+
+35
+00:01:10,763 --> 00:01:12,992
+Zitron places this site in Wyoming.
+
+36
+00:01:13,352 --> 00:01:14,513
+It's West Virginia.
+
+37
+00:01:15,081 --> 00:01:16,939
+The rest of his argument doesn't depend on
+
+38
+00:01:16,962 --> 00:01:17,554
+the map.
+
+39
+00:01:17,914 --> 00:01:19,459
+It depends on one question.
+
+40
+00:01:19,888 --> 00:01:22,675
+If you have a $45 billion customer,
+
+41
+00:01:22,872 --> 00:01:24,335
+how do you run short of money?

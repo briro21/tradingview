@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:01,173
+Zitron has a list.
+
+2
+00:00:01,254 --> 00:00:03,460
+He calls it his three pale horses:
+
+3
+00:00:03,657 --> 00:00:05,410
+three signs that the boom is ending.
+
+4
+00:00:05,770 --> 00:00:08,893
+Number one: a data center that hasn't started
+
+5
+00:00:08,940 --> 00:00:09,764
+gets canceled.
+
+6
+00:00:10,194 --> 00:00:12,574
+Number two: a data center in the middle
+
+7
+00:00:12,597 --> 00:00:13,526
+of construction.
+
+8
+00:00:13,886 --> 00:00:15,894
+Number three: a finished one.
+
+9
+00:00:16,161 --> 00:00:18,530
+"And this is number two," he says.
+
+10
+00:00:18,727 --> 00:00:20,120
+A careful word here.
+
+11
+00:00:20,689 --> 00:00:22,558
+Nscale says paused,
+
+12
+00:00:22,663 --> 00:00:23,569
+not canceled.
+
+13
+00:00:24,056 --> 00:00:26,239
+It expects to close the financing in the
+
+14
+00:00:26,274 --> 00:00:28,224
+first quarter of 2027,
+
+15
+00:00:28,456 --> 00:00:29,385
+then start again.
+
+16
+00:00:29,699 --> 00:00:31,742
+It also denied reports that it was selling
+
+17
+00:00:31,777 --> 00:00:32,381
+the site.
+
+18
+00:00:32,950 --> 00:00:34,378
+Zitron isn't buying it.
+
+19
+00:00:34,738 --> 00:00:36,491
+If the company was going to raise that
+
+20
+00:00:36,584 --> 00:00:37,745
+money, he argues,
+
+21
+00:00:37,977 --> 00:00:39,521
+it would have raised it already.
+
+22
+00:00:40,090 --> 00:00:41,762
+But why does this one matter more than
+
+23
+00:00:41,785 --> 00:00:42,493
+the others?
+
+24
+00:00:43,399 --> 00:00:44,490
+Here's his logic.
+
+25
+00:00:44,978 --> 00:00:47,311
+When AI data centers fall apart,
+
+26
+00:00:47,346 --> 00:00:50,469
+he says, it's usually because they never really
+
+27
+00:00:50,516 --> 00:00:51,305
+had a tenant.
+
+28
+00:00:52,083 --> 00:00:53,673
+The builder went to the bank and said:
+
+29
+00:00:53,697 --> 00:00:55,937
+trust me, I'll find somebody.
+
+30
+00:00:56,367 --> 00:00:58,062
+This time there was somebody.
+
+31
+00:00:58,422 --> 00:01:02,741
+Zitron calls Anthropic "ostensibly the largest AI lab."
+
+32
+00:01:03,310 --> 00:01:06,166
+So if lenders hesitate even with that name
+
+33
+00:01:06,213 --> 00:01:06,956
+on the lease,
+
+34
+00:01:07,269 --> 00:01:09,359
+he sees only two explanations.
+
+35
+00:01:09,788 --> 00:01:10,601
+Investors
+
+36
+00:01:11,275 --> 00:01:14,432
+"either don't believe that Nscale can deliver,
+
+37
+00:01:14,665 --> 00:01:16,499
+or that Anthropic will pay,
+
+38
+00:01:16,813 --> 00:01:18,299
+or maybe a little both."
+
+39
+00:01:18,786 --> 00:01:19,796
+That's his reading.
+
+40
+00:01:20,226 --> 00:01:22,954
+We found no public statement from Anthropic about
+
+41
+00:01:22,977 --> 00:01:23,720
+the pause.
+
+42
+00:01:24,080 --> 00:01:26,054
+And there's a third explanation.
+
+43
+00:01:26,321 --> 00:01:27,981
+It has to do with a name that
+
+44
+00:01:28,086 --> 00:01:30,234
+isn't on the lease at all.

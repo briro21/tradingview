@@ -1,0 +1,1015 @@
+1
+00:00:00,000 --> 00:00:01,533
+"This is wrapping up."
+
+2
+00:00:01,892 --> 00:00:03,251
+That's Ed Zitron,
+
+3
+00:00:03,297 --> 00:00:05,933
+on a data center that just stopped halfway.
+
+4
+00:00:06,420 --> 00:00:08,359
+It was being built for Anthropic,
+
+5
+00:00:08,440 --> 00:00:11,076
+under a contract worth up to about $45
+
+6
+00:00:11,157 --> 00:00:12,074
+billion.
+
+7
+00:00:12,748 --> 00:00:13,932
+It had the customer.
+
+8
+00:00:14,292 --> 00:00:16,022
+It didn't have the money to finish.
+
+9
+00:00:16,928 --> 00:00:19,110
+Zitron has been waiting for this one.
+
+10
+00:00:19,540 --> 00:00:21,931
+He calls it "a landmark moment."
+
+11
+00:00:22,500 --> 00:00:25,867
+So how does a $45 billion customer leave
+
+12
+00:00:25,902 --> 00:00:27,028
+you short of cash?
+
+13
+00:00:27,516 --> 00:00:30,267
+And why does Zitron himself say it isn't
+
+14
+00:00:30,302 --> 00:00:31,208
+over yet?
+
+15
+00:00:31,267 --> 00:00:33,334
+Picture a construction site in Mason County,
+
+16
+00:00:33,368 --> 00:00:34,228
+West Virginia.
+
+17
+00:00:34,587 --> 00:00:36,271
+More than two thousand acres.
+
+18
+00:00:36,294 --> 00:00:37,478
+It's called Monarch.
+
+19
+00:00:37,966 --> 00:00:40,288
+The company building it is Nscale,
+
+20
+00:00:40,311 --> 00:00:41,077
+from Britain.
+
+21
+00:00:41,437 --> 00:00:42,831
+It's a "neocloud."
+
+22
+00:00:43,318 --> 00:00:44,375
+In plain words:
+
+23
+00:00:44,398 --> 00:00:46,546
+a company that builds data centers,
+
+24
+00:00:46,778 --> 00:00:48,601
+fills them with Nvidia chips,
+
+25
+00:00:48,671 --> 00:00:49,692
+and rents them out.
+
+26
+00:00:50,261 --> 00:00:52,839
+In August, Nscale landed the kind of customer
+
+27
+00:00:52,943 --> 00:00:54,081
+everybody wants.
+
+28
+00:00:54,441 --> 00:00:56,937
+Anthropic, the company behind Claude,
+
+29
+00:00:57,250 --> 00:00:59,538
+signed up to rent computing power at Monarch,
+
+30
+00:00:59,851 --> 00:01:02,278
+for up to $44.6 billion.
+
+31
+00:01:03,183 --> 00:01:04,414
+Then came December.
+
+32
+00:01:04,774 --> 00:01:05,830
+Early in the month,
+
+33
+00:01:05,993 --> 00:01:07,757
+high winds hit the site,
+
+34
+00:01:08,187 --> 00:01:10,230
+and part of a steel frame came down
+
+35
+00:01:10,265 --> 00:01:11,716
+on construction equipment.
+
+36
+00:01:12,146 --> 00:01:15,025
+The Financial Times reported that weeks later.
+
+37
+00:01:15,803 --> 00:01:16,767
+Nobody was hurt,
+
+38
+00:01:16,802 --> 00:01:18,915
+according to a person familiar with the site.
+
+39
+00:01:19,344 --> 00:01:20,877
+And on December 9,
+
+40
+00:01:21,016 --> 00:01:23,501
+Nscale announced it was pausing construction.
+
+41
+00:01:23,698 --> 00:01:25,021
+You'd think the wind did it.
+
+42
+00:01:25,381 --> 00:01:27,460
+That same person says no:
+
+43
+00:01:28,028 --> 00:01:30,049
+the collapse had nothing to do with the
+
+44
+00:01:30,095 --> 00:01:30,803
+pause.
+
+45
+00:01:31,291 --> 00:01:34,007
+The company's own reason was shorter.
+
+46
+00:01:34,437 --> 00:01:37,734
+"Full financing for Monarch is not yet secured."
+
+47
+00:01:38,407 --> 00:01:40,590
+One small correction before we go on.
+
+48
+00:01:41,263 --> 00:01:42,006
+In his interview,
+
+49
+00:01:42,030 --> 00:01:44,259
+Zitron places this site in Wyoming.
+
+50
+00:01:44,619 --> 00:01:45,780
+It's West Virginia.
+
+51
+00:01:46,348 --> 00:01:48,206
+The rest of his argument doesn't depend on
+
+52
+00:01:48,229 --> 00:01:48,821
+the map.
+
+53
+00:01:49,181 --> 00:01:50,726
+It depends on one question.
+
+54
+00:01:51,155 --> 00:01:53,942
+If you have a $45 billion customer,
+
+55
+00:01:54,139 --> 00:01:55,602
+how do you run short of money?
+
+56
+00:01:55,667 --> 00:01:57,861
+Because a customer isn't cash.
+
+57
+00:01:57,943 --> 00:01:58,732
+Not yet.
+
+58
+00:01:59,220 --> 00:02:01,321
+Think of it like building an apartment block.
+
+59
+00:02:01,681 --> 00:02:03,817
+A tenant signs a lease for years.
+
+60
+00:02:04,131 --> 00:02:07,010
+Wonderful. But the tenant pays rent when there's
+
+61
+00:02:07,033 --> 00:02:07,776
+an apartment.
+
+62
+00:02:08,136 --> 00:02:11,143
+Until then, you're the one buying the concrete.
+
+63
+00:02:11,631 --> 00:02:12,850
+Now put numbers on it.
+
+64
+00:02:13,523 --> 00:02:16,356
+Nscale's filing says the first building at Monarch
+
+65
+00:02:16,519 --> 00:02:17,842
+costs about $10 billion.
+
+66
+00:02:18,748 --> 00:02:20,094
+By the end of September,
+
+67
+00:02:20,292 --> 00:02:21,569
+it had spent about one.
+
+68
+00:02:21,929 --> 00:02:23,601
+Then come the chips and equipment to put
+
+69
+00:02:23,647 --> 00:02:24,228
+inside:
+
+70
+00:02:24,715 --> 00:02:26,793
+more than $20 billion on top.
+
+71
+00:02:27,153 --> 00:02:30,067
+So the company still needs roughly $30 billion
+
+72
+00:02:30,427 --> 00:02:32,459
+before this works the way it's meant to.
+
+73
+00:02:32,889 --> 00:02:34,607
+And here's the number to remember from this
+
+74
+00:02:34,653 --> 00:02:35,466
+whole story.
+
+75
+00:02:36,035 --> 00:02:38,612
+Nscale says its signed contracts add up to
+
+76
+00:02:38,705 --> 00:02:41,352
+$105.8 billion.
+
+77
+00:02:41,712 --> 00:02:43,791
+In the first nine months of this year,
+
+78
+00:02:44,058 --> 00:02:46,310
+it estimates it brought in a little over
+
+79
+00:02:46,391 --> 00:02:47,901
+$307 million.
+
+80
+00:02:48,574 --> 00:02:51,511
+$105 billion in promises.
+
+81
+00:02:51,941 --> 00:02:54,031
+Three tenths of a billion in revenue.
+
+82
+00:02:54,158 --> 00:02:54,913
+To be fair,
+
+83
+00:02:54,936 --> 00:02:56,167
+that's how building works.
+
+84
+00:02:56,597 --> 00:02:57,653
+You sign first,
+
+85
+00:02:57,758 --> 00:02:59,986
+you build, and the money comes later.
+
+86
+00:03:00,300 --> 00:03:02,680
+But somebody has to carry you across that
+
+87
+00:03:02,749 --> 00:03:04,862
+gap. Normally, that's a lender.
+
+88
+00:03:05,292 --> 00:03:07,951
+And this is where Zitron says something changed.
+
+89
+00:03:08,520 --> 00:03:10,737
+If you want these AI money stories explained
+
+90
+00:03:10,760 --> 00:03:11,666
+in plain English,
+
+91
+00:03:11,979 --> 00:03:14,104
+subscribe. It's free.
+
+92
+00:03:14,167 --> 00:03:15,340
+Zitron has a list.
+
+93
+00:03:15,421 --> 00:03:17,627
+He calls it his three pale horses:
+
+94
+00:03:17,824 --> 00:03:19,577
+three signs that the boom is ending.
+
+95
+00:03:19,937 --> 00:03:23,060
+Number one: a data center that hasn't started
+
+96
+00:03:23,107 --> 00:03:23,931
+gets canceled.
+
+97
+00:03:24,361 --> 00:03:26,741
+Number two: a data center in the middle
+
+98
+00:03:26,764 --> 00:03:27,693
+of construction.
+
+99
+00:03:28,053 --> 00:03:30,061
+Number three: a finished one.
+
+100
+00:03:30,328 --> 00:03:32,697
+"And this is number two," he says.
+
+101
+00:03:32,894 --> 00:03:34,287
+A careful word here.
+
+102
+00:03:34,856 --> 00:03:36,725
+Nscale says paused,
+
+103
+00:03:36,830 --> 00:03:37,736
+not canceled.
+
+104
+00:03:38,223 --> 00:03:40,406
+It expects to close the financing in the
+
+105
+00:03:40,441 --> 00:03:42,391
+first quarter of 2027,
+
+106
+00:03:42,623 --> 00:03:43,552
+then start again.
+
+107
+00:03:43,866 --> 00:03:45,909
+It also denied reports that it was selling
+
+108
+00:03:45,944 --> 00:03:46,548
+the site.
+
+109
+00:03:47,117 --> 00:03:48,545
+Zitron isn't buying it.
+
+110
+00:03:48,905 --> 00:03:50,658
+If the company was going to raise that
+
+111
+00:03:50,751 --> 00:03:51,912
+money, he argues,
+
+112
+00:03:52,144 --> 00:03:53,688
+it would have raised it already.
+
+113
+00:03:54,257 --> 00:03:55,929
+But why does this one matter more than
+
+114
+00:03:55,952 --> 00:03:56,660
+the others?
+
+115
+00:03:57,566 --> 00:03:58,657
+Here's his logic.
+
+116
+00:03:59,145 --> 00:04:01,478
+When AI data centers fall apart,
+
+117
+00:04:01,513 --> 00:04:04,636
+he says, it's usually because they never really
+
+118
+00:04:04,683 --> 00:04:05,472
+had a tenant.
+
+119
+00:04:06,250 --> 00:04:07,840
+The builder went to the bank and said:
+
+120
+00:04:07,864 --> 00:04:10,104
+trust me, I'll find somebody.
+
+121
+00:04:10,534 --> 00:04:12,229
+This time there was somebody.
+
+122
+00:04:12,589 --> 00:04:16,908
+Zitron calls Anthropic "ostensibly the largest AI lab."
+
+123
+00:04:17,477 --> 00:04:20,333
+So if lenders hesitate even with that name
+
+124
+00:04:20,380 --> 00:04:21,123
+on the lease,
+
+125
+00:04:21,436 --> 00:04:23,526
+he sees only two explanations.
+
+126
+00:04:23,955 --> 00:04:24,768
+Investors
+
+127
+00:04:25,442 --> 00:04:28,599
+"either don't believe that Nscale can deliver,
+
+128
+00:04:28,832 --> 00:04:30,666
+or that Anthropic will pay,
+
+129
+00:04:30,980 --> 00:04:32,466
+or maybe a little both."
+
+130
+00:04:32,953 --> 00:04:33,963
+That's his reading.
+
+131
+00:04:34,393 --> 00:04:37,121
+We found no public statement from Anthropic about
+
+132
+00:04:37,144 --> 00:04:37,887
+the pause.
+
+133
+00:04:38,247 --> 00:04:40,221
+And there's a third explanation.
+
+134
+00:04:40,488 --> 00:04:42,148
+It has to do with a name that
+
+135
+00:04:42,253 --> 00:04:44,401
+isn't on the lease at all.
+
+136
+00:04:44,467 --> 00:04:45,442
+Nvidia.
+
+137
+00:04:45,802 --> 00:04:46,975
+According to Bloomberg,
+
+138
+00:04:47,044 --> 00:04:49,668
+Nscale had been counting on support from Nvidia,
+
+139
+00:04:49,982 --> 00:04:51,154
+and struggled to get it.
+
+140
+00:04:51,514 --> 00:04:53,500
+A backstop, like the one we saw last
+
+141
+00:04:53,546 --> 00:04:54,219
+episode:
+
+142
+00:04:54,707 --> 00:04:56,205
+if the builder can't pay,
+
+143
+00:04:56,437 --> 00:04:57,795
+somebody bigger does.
+
+144
+00:04:58,364 --> 00:05:01,127
+Nvidia is already an investor in Nscale.
+
+145
+00:05:01,487 --> 00:05:02,903
+It also sells the chips.
+
+146
+00:05:03,333 --> 00:05:04,691
+But by December,
+
+147
+00:05:04,773 --> 00:05:05,794
+there was no deal.
+
+148
+00:05:06,572 --> 00:05:08,732
+Zitron's explanation is simple.
+
+149
+00:05:09,092 --> 00:05:11,135
+Nvidia used to step in and fill the
+
+150
+00:05:11,170 --> 00:05:14,455
+gaps. Then came the scandal around its CEO,
+
+151
+00:05:14,560 --> 00:05:15,605
+Jensen Huang,
+
+152
+00:05:16,034 --> 00:05:17,079
+and now, he says,
+
+153
+00:05:17,114 --> 00:05:18,206
+investors know
+
+154
+00:05:18,693 --> 00:05:21,015
+Huang "is no longer stepping in."
+
+155
+00:05:21,503 --> 00:05:22,931
+How big was that habit?
+
+156
+00:05:23,360 --> 00:05:25,102
+Look at Nvidia's own filing.
+
+157
+00:05:25,415 --> 00:05:27,621
+The most it could owe on guarantees like
+
+158
+00:05:27,656 --> 00:05:30,117
+these is $118 billion.
+
+159
+00:05:30,547 --> 00:05:32,149
+Now, most of that is tied to one
+
+160
+00:05:32,184 --> 00:05:34,065
+giant campus for OpenAI.
+
+161
+00:05:34,425 --> 00:05:38,001
+Only a small slice covers neoclouds like Nscale.
+
+162
+00:05:38,430 --> 00:05:40,416
+And Nvidia says it hasn't had to pay
+
+163
+00:05:40,485 --> 00:05:41,658
+anything so far.
+
+164
+00:05:42,088 --> 00:05:44,514
+But Zitron's point is about what it means.
+
+165
+00:05:44,944 --> 00:05:46,999
+If this industry is so big,
+
+166
+00:05:47,022 --> 00:05:48,821
+so powerful, he asks,
+
+167
+00:05:49,054 --> 00:05:51,027
+why does somebody always need holding up?
+
+168
+00:05:51,596 --> 00:05:54,754
+"Nvidia has been holding up the world," he
+
+169
+00:05:54,835 --> 00:05:55,404
+says.
+
+170
+00:05:55,764 --> 00:05:57,610
+And like any unstable thing,
+
+171
+00:05:57,773 --> 00:05:59,921
+"the moment enough bits move,
+
+172
+00:06:00,234 --> 00:06:02,103
+the whole thing falls apart."
+
+173
+00:06:02,463 --> 00:06:04,530
+And that leads him to the question underneath
+
+174
+00:06:04,565 --> 00:06:05,250
+all of this.
+
+175
+00:06:05,737 --> 00:06:08,605
+"If Nvidia doesn't have the demand for AI,
+
+176
+00:06:08,698 --> 00:06:10,149
+does anyone else?"
+
+177
+00:06:10,200 --> 00:06:11,361
+So is the money gone?
+
+178
+00:06:12,034 --> 00:06:12,638
+No.
+
+179
+00:06:12,998 --> 00:06:14,948
+And you can hear it in Zitron's own
+
+180
+00:06:14,995 --> 00:06:15,575
+interview.
+
+181
+00:06:16,005 --> 00:06:17,073
+In the same breath,
+
+182
+00:06:17,120 --> 00:06:19,616
+he mentions another neocloud that just raised about
+
+183
+00:06:19,651 --> 00:06:20,266
+$4 billion.
+
+184
+00:06:21,171 --> 00:06:23,738
+How? It had a partner like Meta.
+
+185
+00:06:24,167 --> 00:06:26,129
+Investment grade, he says.
+
+186
+00:06:26,489 --> 00:06:27,720
+In plain words:
+
+187
+00:06:27,766 --> 00:06:30,808
+a customer lenders already trust to pay.
+
+188
+00:06:31,168 --> 00:06:32,642
+So the bank didn't close.
+
+189
+00:06:33,002 --> 00:06:34,175
+It got picky.
+
+190
+00:06:35,417 --> 00:06:36,520
+A year ago,
+
+191
+00:06:36,834 --> 00:06:39,469
+"AI" on the application was enough.
+
+192
+00:06:40,038 --> 00:06:42,395
+Now they want to know exactly who pays,
+
+193
+00:06:42,557 --> 00:06:44,241
+and what happens if they don't.
+
+194
+00:06:44,914 --> 00:06:46,516
+And there is an answer to that second
+
+195
+00:06:46,563 --> 00:06:47,909
+question in this contract.
+
+196
+00:06:48,339 --> 00:06:51,102
+If Nscale misses its delivery terms,
+
+197
+00:06:51,265 --> 00:06:53,412
+Anthropic can walk away from that part of
+
+198
+00:06:53,435 --> 00:06:53,923
+the deal.
+
+199
+00:06:54,596 --> 00:06:58,718
+The Financial Times reported that Anthropic gave Nscale
+
+200
+00:06:58,764 --> 00:07:01,644
+until February to find the financing.
+
+201
+00:07:02,317 --> 00:07:04,709
+Neither company has confirmed that date.
+
+202
+00:07:05,196 --> 00:07:07,112
+So put yourself in the lender's chair.
+
+203
+00:07:07,344 --> 00:07:09,457
+The rent only comes if the building is
+
+204
+00:07:09,527 --> 00:07:10,003
+finished.
+
+205
+00:07:10,432 --> 00:07:13,079
+The building only gets finished if you lend.
+
+206
+00:07:13,439 --> 00:07:14,496
+And if it's late,
+
+207
+00:07:14,624 --> 00:07:15,843
+the tenant can leave.
+
+208
+00:07:16,203 --> 00:07:17,758
+Who would sign that first?
+
+209
+00:07:18,188 --> 00:07:20,591
+Zitron thinks the first money never had a
+
+210
+00:07:20,637 --> 00:07:22,019
+good reason to begin with.
+
+211
+00:07:22,588 --> 00:07:25,745
+"Why did billions of dollars go into GPUs?
+
+212
+00:07:26,012 --> 00:07:29,623
+Because billions of dollars already went into GPUs."
+
+213
+00:07:30,111 --> 00:07:33,431
+And: "Why are we building AI data centers?
+
+214
+00:07:33,791 --> 00:07:36,531
+Because everyone's building AI data centers."
+
+215
+00:07:36,567 --> 00:07:38,587
+Now, the part that surprised us.
+
+216
+00:07:38,947 --> 00:07:40,514
+This is the man who said it's all
+
+217
+00:07:40,584 --> 00:07:41,432
+wrapping up.
+
+218
+00:07:41,791 --> 00:07:43,428
+But later in the same interview,
+
+219
+00:07:43,591 --> 00:07:45,600
+he talks about the moment the picture finally
+
+220
+00:07:45,646 --> 00:07:47,422
+breaks. And he adds:
+
+221
+00:07:47,689 --> 00:07:48,908
+"It hasn't yet.
+
+222
+00:07:49,175 --> 00:07:50,371
+It really hasn't.
+
+223
+00:07:50,603 --> 00:07:52,345
+We still have a lot further to go."
+
+224
+00:07:53,019 --> 00:07:55,375
+So even the loudest critic isn't telling you
+
+225
+00:07:55,457 --> 00:07:58,185
+it's over. He's telling you which sign to
+
+226
+00:07:58,266 --> 00:07:58,847
+watch.
+
+227
+00:07:59,625 --> 00:08:02,446
+One stalled site in West Virginia doesn't prove
+
+228
+00:08:02,469 --> 00:08:03,201
+a crash.
+
+229
+00:08:03,769 --> 00:08:06,591
+Nscale could close its financing in the spring,
+
+230
+00:08:06,858 --> 00:08:09,041
+and this could look like a bad winter.
+
+231
+00:08:09,401 --> 00:08:11,119
+But it does teach you something you can
+
+232
+00:08:11,200 --> 00:08:11,990
+use anywhere.
+
+233
+00:08:12,349 --> 00:08:14,660
+A signed contract is a promise.
+
+234
+00:08:14,788 --> 00:08:15,774
+It isn't money.
+
+235
+00:08:16,134 --> 00:08:17,887
+So when you see a giant number in
+
+236
+00:08:17,934 --> 00:08:19,989
+a headline, ask one thing:
+
+237
+00:08:20,476 --> 00:08:22,799
+who has to pay before that number becomes
+
+238
+00:08:22,903 --> 00:08:23,426
+real?
+
+239
+00:08:24,204 --> 00:08:25,492
+Three things to watch.
+
+240
+00:08:25,852 --> 00:08:28,604
+Does Nscale find its financing by February?
+
+241
+00:08:29,173 --> 00:08:31,564
+Does another data center stop halfway?
+
+242
+00:08:31,994 --> 00:08:34,467
+And does his third horse ever show up:
+
+243
+00:08:34,827 --> 00:08:36,348
+a finished building,
+
+244
+00:08:36,580 --> 00:08:38,194
+with nobody to pay for it?
+
+245
+00:08:38,867 --> 00:08:41,409
+These are Zitron's views and public reports,
+
+246
+00:08:41,479 --> 00:08:42,930
+not financial advice.
+
+247
+00:08:43,359 --> 00:08:44,370
+So what do you think?
+
+248
+00:08:44,729 --> 00:08:45,949
+Is this a pause,
+
+249
+00:08:45,972 --> 00:08:47,504
+or the start of something bigger?
+
+250
+00:08:48,073 --> 00:08:50,825
+Write "pause" or "pop" in the comments,
+
+251
+00:08:50,848 --> 00:08:51,928
+and tell us why.
+
+252
+00:08:52,357 --> 00:08:54,226
+And if you want the next chapter of
+
+253
+00:08:54,261 --> 00:08:55,480
+the AI money story,
+
+254
+00:08:55,573 --> 00:08:56,676
+subscribe.
