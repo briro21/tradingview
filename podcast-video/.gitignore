@@ -17,3 +17,5 @@ transcripts/
 public/characters/
 ep24-film/audio/*.wav
 ep25-film/audio/*.wav
+ep26-film/audio/*.wav
+ep26-film/three/node_modules
