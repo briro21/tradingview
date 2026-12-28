@@ -11,9 +11,9 @@ Podcast quotes were read from our own transcription of the RSS audio (small.en f
 - Dan Ives, The Pomp Podcast, Dec 21 2026 | https://www.youtube.com/watch?v=RaVBwRr_y84
   - "a massive growth scare in a continued tech bull market" | 39:05. "we definitely have been wrong in terms of underestimating the perfect storm" | 39:25
   - Huang as the architect of the city | 3:40. Hyperscalers need to "double down" in January | 8:15. Fixed income investors run the AI trade | 41:45. "year three of an eight, ten year build out" | 45:50
-- Michael Cembalest (Chairman of Market and Investment Strategy, J.P. Morgan Asset & Wealth Management), The Diary Of A CEO, Dec 3 2026 (recorded about Nov 23) | https://www.youtube.com/@TheDiaryOfACEO
+- Michael Cembalest (Chairman of Market and Investment Strategy, J.P. Morgan Asset & Wealth Management), The Diary Of A CEO, Dec 3 2026 (recorded about Nov 23) | https://www.youtube.com/watch?v=H09zz0PMOIQ (title and channel checked)
   - "from using their money to using other people's money" | 5:20. "still a lot of shoes left to drop in 2027" | 8:08. Some AI stocks "will kind of do okay next year" | 54:45. "this is a 2028 issue, not 2027" | 73:20
-- Steve Eisman, The Weekly Wrap, Dec 18 2026 | https://www.youtube.com/@RealEismanPlaybook
+- Steve Eisman, The Weekly Wrap, Dec 18 2026 | https://www.youtube.com/watch?v=C2mgqN2cSlM (title, channel and Dec 18 date checked)
   - "the unwind of the AI trade": debt costs, midterm results, Huang's exit and return | 9:15. "not inconceivable that a credit crunch due to slower AI leads us into a recession" | 27:30
 
 ## News and data
@@ -33,3 +33,6 @@ Podcast quotes were read from our own transcription of the RSS audio (small.en f
 
 ## Update just before voice-over
 S&P 500, Nvidia and Anthropic prices are as of Dec 24. The script says "Christmas Eve", so they stay true.
+
+## Price lines in the film
+Daily closes for the S&P 500, Nasdaq 100, Nvidia and Anthropic from Yahoo Finance, saved in ep26-film/market.json. The 3-D S&P 500 wall starts at 6,200, not zero, and the film says so.
