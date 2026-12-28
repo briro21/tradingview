@@ -1,0 +1,116 @@
+EP26 SCRIPT DRAFT: The AI Bubble in 2026, in Five Turns. And Three Pictures of 2027
+Times are estimates (157 words a minute).
+
+
+=== HOOK (~0:00) ===
+
+"I think they run out of cash." That's Ed Zitron, on OpenAI. He puts it in 2027.
+
+But when Bloomberg asked 50 fund managers and strategists about next year, only two expected global stocks to end it lower.
+
+So somebody is badly wrong about 2027. To see who, look back at 2026 like a kaleidoscope. Same pieces. One small turn. Completely different picture. Here are five turns.
+
+
+=== TURN 1 · THE BIGGEST CHECK (~0:26) ===
+
+Turn one. March 31. OpenAI closes a funding round of $122 billion. The company is now valued at $852 billion.
+
+Look at it one way, and it's a victory. Nobody in Silicon Valley had ever raised that much. Amazon, Nvidia and SoftBank all put money in.
+
+Now turn it. In August, Zitron sat down with Steven Bartlett on The Diary Of A CEO and looked at the same check. To him it isn't a trophy. It's a fuel bill. By his estimate, OpenAI needs to raise at least $100 billion a year just to survive.
+
+Same $122 billion. One person sees proof of belief. The other sees a countdown.
+
+Hold on to that check. It comes back at the end.
+
+
+=== TURN 2 · THE FALSE ALARM (~1:12) ===
+
+Turn two. Summer. Between June 2 and July 29, the Nasdaq 100, packed with big tech, drops 11.3%. Chip stocks get hit hardest. Investors are asking how long this spending can last.
+
+If you stopped watching there, you'd say: that was it. The bubble popped.
+
+Turn it again. Less than a week later, on August 4, the S&P 500 is back at a record high. Even the Nasdaq is almost there.
+
+That's the trap with bubbles. From the inside, a false alarm and the real thing look exactly the same. And the next one didn't bounce back in a week.
+
+If you want these AI money stories explained in plain English, subscribe. It's free.
+
+
+=== TURN 3 · THE UNWIND (~1:53) ===
+
+Turn three. October 6. The S&P 500 closes at another record. Then the floor starts to move.
+
+In November, voters in ten states decide on 41 local measures tied to data centers. 40 of them go against the data centers. By November 20, the S&P 500 is more than 10% below its peak.
+
+Steve Eisman, the investor from The Big Short, calls it "the unwind of the AI trade." He names three causes. Debt got more expensive for AI companies. The election. And a drama at Nvidia we'll get to in a second.
+
+So that's the crash picture. Now turn it.
+
+On Christmas Eve, the S&P 500 closed within 5% of its record. And for the whole year? It was up about 8.5%.
+
+Think about that. The AI trade came apart, and the market still had a decent year. Which one of those is the real 2026?
+
+
+=== TURN 4 · ONE MAN (~2:49) ===
+
+Turn four. One man.
+
+In November, Jensen Huang resigned as CEO of Nvidia. The company said he had violated its code of conduct and its conflict of interest policy. Then, on November 23, the board brought him back. The stock jumped 31% in a single day.
+
+What do you see? A company so strong that it can survive anything? Or a company, and maybe a whole boom, leaning on one person?
+
+Here's the surprise. Dan Ives, one of the loudest AI optimists on Wall Street, gives the critics this point. On The Pomp Podcast, he compares Huang to the architect who put the whole city together. Lose him, and people start asking if the buildings still get built.
+
+And that one-day jump didn't last. By Christmas Eve, Nvidia was still about 40% below its October record.
+
+
+=== TURN 5 · THE TWO RIVALS (~3:41) ===
+
+Turn five, and this one flips twice. Anthropic, the company behind Claude, goes public at $83 a share. Within days, it briefly trades below $74. Headline: the AI IPO is a flop.
+
+By Christmas Eve, it closes at $157. Almost double the offer price.
+
+And its rival? The Wall Street Journal reported that OpenAI's revenue pace was stuck near $50 billion, almost 20% below its own internal outlook. Its own stock market debut is now expected in 2027.
+
+This is where Zitron's August interview gets interesting. He said Anthropic would likely go public first, and that once it did, it would be "borderline impossible" for OpenAI to follow.
+
+The first half happened. The second half is a bet on 2027. And to be fair, he also called Anthropic "unsustainable." So far, the stock market disagrees with him.
+
+Five turns. Five pieces. So what picture do they make next year?
+
+
+=== 2027 · THREE PICTURES (~4:38) ===
+
+Picture one: it breaks. That's Zitron. "I think sometime in 2027, things are going to start running out of steam." OpenAI runs out of cash, he says. Then the giants admit they won't grow as fast. "And what happens then? Well, I think we enter a tech depression."
+
+Picture two: it booms. That's Dan Ives. He calls this "a massive growth scare in a continued tech bull market." He says we're in year three of a build-out that lasts eight to ten. He also admits his side has been wrong about how hard this fall would hit.
+
+Picture three: it bends. That's Michael Cembalest, a top strategist at J.P. Morgan's asset management arm. He says there are "still a lot of shoes left to drop in 2027." But he expects some AI stocks to "kind of do okay next year." Why not a crash? Because most data centers due in 2027 are already being built. The fight is about what comes after. "This is a 2028 issue, not 2027."
+
+So even the date is in dispute.
+
+But put all three pictures on top of each other, and one piece never moves. Borrowed money.
+
+Cembalest says the danger started when the giants went "from using their money to using other people's money." Ives says stock investors are no longer running the AI trade. The lenders are. Zitron's whole story starts with OpenAI asking for more, and struggling to get it. And Eisman says it's "not inconceivable that a credit crunch due to slower AI leads us into a recession."
+
+A critic, an optimist, a banker, and the man from The Big Short. They disagree about the ending. They're all watching the same door.
+
+
+=== ENDING · WHAT TO WATCH (~6:23) ===
+
+So remember that $122 billion check from turn one. In 2026, the question was: how big can the check get? In 2027, it's: who writes the next one?
+
+You can watch it happen, on three dates.
+
+Late January. Big Tech reports earnings, and tells us what it plans to spend. Ives says he needs them to double down.
+
+By the end of March. Nscale, the builder of the paused $45 billion data center from our last episode, says it expects to have its financing.
+
+And the first half of the year. Does OpenAI make it to the stock market, or was Zitron right?
+
+If the checks keep coming, turn the glass toward Ives. If they stop, turn it toward Zitron. And if they just get smaller, Cembalest called it.
+
+These are their views, not ours, and not financial advice.
+
+Break, bend, or boom? Pick one word for 2027, write it in the comments, and come back in a year to see if you were right. We listen to the long podcasts so you don't have to. Subscribe, and happy new year.
