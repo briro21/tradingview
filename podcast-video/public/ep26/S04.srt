@@ -1,0 +1,111 @@
+1
+00:00:00,000 --> 00:00:01,080
+Turn four.
+
+2
+00:00:01,509 --> 00:00:02,299
+One man.
+
+3
+00:00:03,204 --> 00:00:05,968
+In November, Jensen Huang resigned as CEO of
+
+4
+00:00:06,060 --> 00:00:06,687
+Nvidia.
+
+5
+00:00:07,175 --> 00:00:09,183
+The company said he had violated its code
+
+6
+00:00:09,207 --> 00:00:12,040
+of conduct and its conflict of interest policy.
+
+7
+00:00:12,527 --> 00:00:14,547
+Then, on November 23,
+
+8
+00:00:14,779 --> 00:00:15,929
+the board brought him back.
+
+9
+00:00:16,358 --> 00:00:19,249
+The stock jumped 31% in a single day.
+
+10
+00:00:19,923 --> 00:00:21,002
+What do you see?
+
+11
+00:00:21,269 --> 00:00:23,963
+A company so strong that it can survive
+
+12
+00:00:23,998 --> 00:00:24,567
+anything?
+
+13
+00:00:25,240 --> 00:00:26,285
+Or a company,
+
+14
+00:00:26,424 --> 00:00:27,875
+and maybe a whole boom,
+
+15
+00:00:28,305 --> 00:00:29,710
+leaning on one person?
+
+16
+00:00:30,766 --> 00:00:32,020
+Here's the surprise.
+
+17
+00:00:32,287 --> 00:00:35,050
+Dan Ives, one of the loudest AI optimists
+
+18
+00:00:35,132 --> 00:00:36,119
+on Wall Street,
+
+19
+00:00:36,351 --> 00:00:37,686
+gives the critics this point.
+
+20
+00:00:38,174 --> 00:00:39,648
+On The Pomp Podcast,
+
+21
+00:00:39,683 --> 00:00:41,924
+he compares Huang to the architect who put
+
+22
+00:00:41,959 --> 00:00:43,155
+the whole city together.
+
+23
+00:00:43,584 --> 00:00:45,871
+Lose him, and people start asking if the
+
+24
+00:00:45,918 --> 00:00:47,125
+buildings still get built.
+
+25
+00:00:47,555 --> 00:00:49,946
+And that one-day jump didn't last.
+
+26
+00:00:50,376 --> 00:00:51,398
+By Christmas Eve,
+
+27
+00:00:51,421 --> 00:00:54,463
+Nvidia was still about 40% below its October
+
+28
+00:00:54,544 --> 00:00:55,217
+record.

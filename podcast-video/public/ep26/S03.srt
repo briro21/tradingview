@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:00,917
+Turn three.
+
+2
+00:00:01,405 --> 00:00:02,519
+October 6.
+
+3
+00:00:02,879 --> 00:00:05,944
+The S&P 500 closes at another record.
+
+4
+00:00:06,304 --> 00:00:07,860
+Then the floor starts to move.
+
+5
+00:00:08,290 --> 00:00:10,809
+In November, voters in ten states decide on
+
+6
+00:00:10,913 --> 00:00:13,351
+41 local measures tied to data centers.
+
+7
+00:00:13,920 --> 00:00:16,022
+40 of them go against the data centers.
+
+8
+00:00:16,509 --> 00:00:17,670
+By November 20,
+
+9
+00:00:17,717 --> 00:00:20,294
+the S&P 500 is more than 10% below
+
+10
+00:00:20,340 --> 00:00:20,921
+its peak.
+
+11
+00:00:21,281 --> 00:00:24,090
+Steve Eisman, the investor from The Big Short,
+
+12
+00:00:24,404 --> 00:00:27,016
+calls it "the unwind of the AI trade."
+
+13
+00:00:27,283 --> 00:00:28,630
+He names three causes.
+
+14
+00:00:29,059 --> 00:00:31,672
+Debt got more expensive for AI companies.
+
+15
+00:00:32,345 --> 00:00:35,143
+The election. And a drama at Nvidia we'll
+
+16
+00:00:35,178 --> 00:00:36,049
+get to in a second.
+
+17
+00:00:36,408 --> 00:00:37,999
+So that's the crash picture.
+
+18
+00:00:38,196 --> 00:00:39,044
+Now turn it.
+
+19
+00:00:39,613 --> 00:00:40,727
+On Christmas Eve,
+
+20
+00:00:40,751 --> 00:00:44,176
+the S&P 500 closed within 5% of its
+
+21
+00:00:44,245 --> 00:00:44,710
+record.
+
+22
+00:00:45,197 --> 00:00:46,405
+And for the whole year?
+
+23
+00:00:46,544 --> 00:00:48,947
+It was up about 8.5%.
+
+24
+00:00:49,853 --> 00:00:50,805
+Think about that.
+
+25
+00:00:51,072 --> 00:00:52,988
+The AI trade came apart,
+
+26
+00:00:53,011 --> 00:00:55,101
+and the market still had a decent year.
+
+27
+00:00:55,589 --> 00:00:58,189
+Which one of those is the real 2026?

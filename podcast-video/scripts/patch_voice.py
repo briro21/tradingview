@@ -3,7 +3,7 @@
     python3 scripts/patch_voice.py ep25 S03 "Zitron has a list. ..." ["Zitron=Zit-tron"]
 
 The optional respelling is used for the voice only. Respell by INSERTING characters, so the
-timings of the inserted ones can be dropped. Run generate_voiceover_el.py afterwards (0 characters).
+timings of the inserted ones can be dropped, or by swapping letters one for one (Cembalest=Sembalest). Run generate_voiceover_el.py afterwards (0 characters).
 """
 import base64
 import json
@@ -37,9 +37,11 @@ tmp.write_bytes(base64.b64decode(d["audio_base64"]))
 n = d["alignment"]
 keep, k = [], 0
 for q, ch in enumerate(n["characters"]):   # drop the characters the respelling inserted
-    if k < len(phrase) and ch == phrase[k]:
+    if k < len(phrase) and ch.lower() == phrase[k].lower():
         keep.append(q)
         k += 1
+if len(say) == len(phrase) == len(n["characters"]):   # letter-for-letter swap
+    keep, k = list(range(len(phrase))), len(phrase)
 assert k == len(phrase), "respelling must only insert characters"
 ns, ne = n["character_start_times_seconds"], n["character_end_times_seconds"]
 a0 = ST[i]                                   # old passage: a0..a1 (+ its following pause stays)

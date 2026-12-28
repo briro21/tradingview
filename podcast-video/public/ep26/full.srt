@@ -1,0 +1,919 @@
+1
+00:00:00,000 --> 00:00:01,509
+"I think they run out of cash."
+
+2
+00:00:01,997 --> 00:00:03,332
+That's Ed Zitron,
+
+3
+00:00:03,425 --> 00:00:06,745
+on OpenAI. He puts it in 2027.
+
+4
+00:00:07,105 --> 00:00:09,439
+But when Bloomberg asked 50 fund managers and
+
+5
+00:00:09,485 --> 00:00:11,180
+strategists about next year,
+
+6
+00:00:11,540 --> 00:00:14,094
+only two expected global stocks to end it
+
+7
+00:00:14,164 --> 00:00:14,651
+lower.
+
+8
+00:00:15,011 --> 00:00:17,902
+So somebody is badly wrong about 2027.
+
+9
+00:00:18,332 --> 00:00:19,133
+To see who,
+
+10
+00:00:19,203 --> 00:00:22,105
+look back at 2026 like a kaleidoscope.
+
+11
+00:00:22,465 --> 00:00:23,452
+Same pieces.
+
+12
+00:00:23,812 --> 00:00:25,077
+One small turn.
+
+13
+00:00:25,309 --> 00:00:26,714
+Completely different picture.
+
+14
+00:00:26,912 --> 00:00:28,467
+Here are five turns.
+
+15
+00:00:28,500 --> 00:00:30,694
+Turn one. March 31.
+
+16
+00:00:30,729 --> 00:00:34,177
+OpenAI closes a funding round of $122 billion.
+
+17
+00:00:34,537 --> 00:00:38,055
+The company is now valued at $852 billion.
+
+18
+00:00:38,485 --> 00:00:39,669
+Look at it one way,
+
+19
+00:00:39,704 --> 00:00:40,795
+and it's a victory.
+
+20
+00:00:41,283 --> 00:00:43,675
+Nobody in Silicon Valley had ever raised that
+
+21
+00:00:43,721 --> 00:00:44,162
+much.
+
+22
+00:00:44,731 --> 00:00:48,783
+Amazon, Nvidia and SoftBank all put money in.
+
+23
+00:00:49,352 --> 00:00:50,281
+Now turn it.
+
+24
+00:00:51,058 --> 00:00:53,938
+In August, Zitron sat down with Steven Bartlett
+
+25
+00:00:53,973 --> 00:00:55,354
+on The Diary Of A CEO
+
+26
+00:00:55,842 --> 00:00:57,444
+and looked at the same check.
+
+27
+00:00:58,117 --> 00:00:59,789
+To him it isn't a trophy.
+
+28
+00:00:59,858 --> 00:01:00,938
+It's a fuel bill.
+
+29
+00:01:01,298 --> 00:01:02,343
+By his estimate,
+
+30
+00:01:02,413 --> 00:01:05,524
+OpenAI needs to raise at least $100 billion
+
+31
+00:01:05,594 --> 00:01:07,057
+a year just to survive.
+
+32
+00:01:07,544 --> 00:01:09,425
+Same $122 billion.
+
+33
+00:01:10,098 --> 00:01:12,200
+One person sees proof of belief.
+
+34
+00:01:12,513 --> 00:01:13,988
+The other sees a countdown.
+
+35
+00:01:14,301 --> 00:01:15,602
+Hold on to that check.
+
+36
+00:01:15,729 --> 00:01:17,331
+It comes back at the end.
+
+37
+00:01:17,400 --> 00:01:19,049
+Turn two. Summer.
+
+38
+00:01:19,409 --> 00:01:21,882
+Between June 2 and July 29,
+
+39
+00:01:21,928 --> 00:01:23,078
+the Nasdaq 100,
+
+40
+00:01:23,113 --> 00:01:24,239
+packed with big tech,
+
+41
+00:01:24,506 --> 00:01:26,561
+drops 11.3%.
+
+42
+00:01:27,234 --> 00:01:28,894
+Chip stocks get hit hardest.
+
+43
+00:01:29,208 --> 00:01:31,448
+Investors are asking how long this spending can
+
+44
+00:01:31,495 --> 00:01:32,017
+last.
+
+45
+00:01:32,447 --> 00:01:34,154
+If you stopped watching there,
+
+46
+00:01:34,467 --> 00:01:35,640
+you'd say: that was it.
+
+47
+00:01:35,907 --> 00:01:36,824
+The bubble popped.
+
+48
+00:01:37,184 --> 00:01:37,962
+Turn it again.
+
+49
+00:01:38,275 --> 00:01:39,297
+Less than a week later,
+
+50
+00:01:39,320 --> 00:01:40,307
+on August 4,
+
+51
+00:01:40,446 --> 00:01:42,292
+the S&P 500 is back at a record
+
+52
+00:01:42,327 --> 00:01:42,699
+high.
+
+53
+00:01:43,128 --> 00:01:45,114
+Even the Nasdaq is almost there.
+
+54
+00:01:45,474 --> 00:01:46,994
+That's the trap with bubbles.
+
+55
+00:01:47,354 --> 00:01:48,272
+From the inside,
+
+56
+00:01:48,295 --> 00:01:50,245
+a false alarm and the real thing look
+
+57
+00:01:50,315 --> 00:01:51,604
+exactly the same.
+
+58
+00:01:51,964 --> 00:01:53,566
+And the next one didn't bounce back in
+
+59
+00:01:53,589 --> 00:01:54,100
+a week.
+
+60
+00:01:54,669 --> 00:01:57,025
+If you want these AI money stories explained
+
+61
+00:01:57,060 --> 00:01:57,861
+in plain English,
+
+62
+00:01:58,221 --> 00:02:00,195
+subscribe. It's free.
+
+63
+00:02:00,267 --> 00:02:01,184
+Turn three.
+
+64
+00:02:01,672 --> 00:02:02,786
+October 6.
+
+65
+00:02:03,146 --> 00:02:06,211
+The S&P 500 closes at another record.
+
+66
+00:02:06,571 --> 00:02:08,127
+Then the floor starts to move.
+
+67
+00:02:08,557 --> 00:02:11,076
+In November, voters in ten states decide on
+
+68
+00:02:11,180 --> 00:02:13,618
+41 local measures tied to data centers.
+
+69
+00:02:14,187 --> 00:02:16,289
+40 of them go against the data centers.
+
+70
+00:02:16,776 --> 00:02:17,937
+By November 20,
+
+71
+00:02:17,984 --> 00:02:20,561
+the S&P 500 is more than 10% below
+
+72
+00:02:20,607 --> 00:02:21,188
+its peak.
+
+73
+00:02:21,548 --> 00:02:24,357
+Steve Eisman, the investor from The Big Short,
+
+74
+00:02:24,671 --> 00:02:27,283
+calls it "the unwind of the AI trade."
+
+75
+00:02:27,550 --> 00:02:28,897
+He names three causes.
+
+76
+00:02:29,326 --> 00:02:31,939
+Debt got more expensive for AI companies.
+
+77
+00:02:32,612 --> 00:02:35,410
+The election. And a drama at Nvidia we'll
+
+78
+00:02:35,445 --> 00:02:36,316
+get to in a second.
+
+79
+00:02:36,675 --> 00:02:38,266
+So that's the crash picture.
+
+80
+00:02:38,463 --> 00:02:39,311
+Now turn it.
+
+81
+00:02:39,880 --> 00:02:40,994
+On Christmas Eve,
+
+82
+00:02:41,018 --> 00:02:44,443
+the S&P 500 closed within 5% of its
+
+83
+00:02:44,512 --> 00:02:44,977
+record.
+
+84
+00:02:45,464 --> 00:02:46,672
+And for the whole year?
+
+85
+00:02:46,811 --> 00:02:49,214
+It was up about 8.5%.
+
+86
+00:02:50,120 --> 00:02:51,072
+Think about that.
+
+87
+00:02:51,339 --> 00:02:53,255
+The AI trade came apart,
+
+88
+00:02:53,278 --> 00:02:55,368
+and the market still had a decent year.
+
+89
+00:02:55,856 --> 00:02:58,456
+Which one of those is the real 2026?
+
+90
+00:02:58,500 --> 00:02:59,580
+Turn four.
+
+91
+00:03:00,009 --> 00:03:00,799
+One man.
+
+92
+00:03:01,704 --> 00:03:04,468
+In November, Jensen Huang resigned as CEO of
+
+93
+00:03:04,560 --> 00:03:05,187
+Nvidia.
+
+94
+00:03:05,675 --> 00:03:07,683
+The company said he had violated its code
+
+95
+00:03:07,707 --> 00:03:10,540
+of conduct and its conflict of interest policy.
+
+96
+00:03:11,027 --> 00:03:13,047
+Then, on November 23,
+
+97
+00:03:13,279 --> 00:03:14,429
+the board brought him back.
+
+98
+00:03:14,858 --> 00:03:17,749
+The stock jumped 31% in a single day.
+
+99
+00:03:18,423 --> 00:03:19,502
+What do you see?
+
+100
+00:03:19,769 --> 00:03:22,463
+A company so strong that it can survive
+
+101
+00:03:22,498 --> 00:03:23,067
+anything?
+
+102
+00:03:23,740 --> 00:03:24,785
+Or a company,
+
+103
+00:03:24,924 --> 00:03:26,375
+and maybe a whole boom,
+
+104
+00:03:26,805 --> 00:03:28,210
+leaning on one person?
+
+105
+00:03:29,266 --> 00:03:30,520
+Here's the surprise.
+
+106
+00:03:30,787 --> 00:03:33,550
+Dan Ives, one of the loudest AI optimists
+
+107
+00:03:33,632 --> 00:03:34,619
+on Wall Street,
+
+108
+00:03:34,851 --> 00:03:36,186
+gives the critics this point.
+
+109
+00:03:36,674 --> 00:03:38,148
+On The Pomp Podcast,
+
+110
+00:03:38,183 --> 00:03:40,424
+he compares Huang to the architect who put
+
+111
+00:03:40,459 --> 00:03:41,655
+the whole city together.
+
+112
+00:03:42,084 --> 00:03:44,371
+Lose him, and people start asking if the
+
+113
+00:03:44,418 --> 00:03:45,625
+buildings still get built.
+
+114
+00:03:46,055 --> 00:03:48,446
+And that one-day jump didn't last.
+
+115
+00:03:48,876 --> 00:03:49,898
+By Christmas Eve,
+
+116
+00:03:49,921 --> 00:03:52,963
+Nvidia was still about 40% below its October
+
+117
+00:03:53,044 --> 00:03:53,717
+record.
+
+118
+00:03:53,767 --> 00:03:56,426
+Turn five, and this one flips twice.
+
+119
+00:03:56,855 --> 00:03:59,026
+Anthropic, the company behind Claude,
+
+120
+00:03:59,259 --> 00:04:01,940
+goes public at $83 a share.
+
+121
+00:04:02,370 --> 00:04:06,225
+Within days, it briefly trades below $74.
+
+122
+00:04:06,584 --> 00:04:09,766
+Headline: the AI IPO is a flop.
+
+123
+00:04:10,195 --> 00:04:11,170
+By Christmas Eve,
+
+124
+00:04:11,193 --> 00:04:13,260
+it closes at $157.
+
+125
+00:04:13,574 --> 00:04:15,431
+Almost double the offer price.
+
+126
+00:04:15,791 --> 00:04:16,674
+And its rival?
+
+127
+00:04:17,103 --> 00:04:20,041
+The Wall Street Journal reported that OpenAI's revenue
+
+128
+00:04:20,064 --> 00:04:21,910
+pace was stuck near $50 billion,
+
+129
+00:04:22,270 --> 00:04:24,987
+almost 20% below its own internal outlook.
+
+130
+00:04:25,474 --> 00:04:28,435
+Its own stock market debut is now expected
+
+131
+00:04:28,481 --> 00:04:30,072
+in 2027.
+
+132
+00:04:30,641 --> 00:04:33,799
+This is where Zitron's August interview gets interesting.
+
+133
+00:04:34,286 --> 00:04:37,073
+He said Anthropic would likely go public first,
+
+134
+00:04:37,386 --> 00:04:38,524
+and that once it did,
+
+135
+00:04:38,547 --> 00:04:42,193
+it would be "borderline impossible" for OpenAI to
+
+136
+00:04:42,274 --> 00:04:42,774
+follow.
+
+137
+00:04:43,551 --> 00:04:44,991
+The first half happened.
+
+138
+00:04:45,258 --> 00:04:47,998
+The second half is a bet on 2027.
+
+139
+00:04:48,312 --> 00:04:49,078
+And to be fair,
+
+140
+00:04:49,113 --> 00:04:51,702
+he also called Anthropic "unsustainable."
+
+141
+00:04:52,189 --> 00:04:55,069
+So far, the stock market disagrees with him.
+
+142
+00:04:55,498 --> 00:04:57,043
+Five turns. Five pieces.
+
+143
+00:04:57,066 --> 00:04:59,005
+So what picture do they make next year?
+
+144
+00:04:59,467 --> 00:05:00,767
+Picture one: it breaks.
+
+145
+00:05:00,791 --> 00:05:01,928
+That's Zitron.
+
+146
+00:05:02,358 --> 00:05:04,749
+"I think sometime in 2027,
+
+147
+00:05:04,796 --> 00:05:06,073
+things are going to start running out of
+
+148
+00:05:06,119 --> 00:05:06,735
+steam."
+
+149
+00:05:07,222 --> 00:05:08,801
+OpenAI runs out of cash,
+
+150
+00:05:08,836 --> 00:05:11,007
+he says. Then the giants admit they won't
+
+151
+00:05:11,042 --> 00:05:11,913
+grow as fast.
+
+152
+00:05:12,400 --> 00:05:13,805
+"And what happens then?
+
+153
+00:05:14,072 --> 00:05:16,661
+Well, I think we enter a tech depression."
+
+154
+00:05:17,149 --> 00:05:18,078
+Picture two:
+
+155
+00:05:18,565 --> 00:05:21,131
+it booms. That's Dan Ives.
+
+156
+00:05:21,491 --> 00:05:23,662
+He calls this "a massive growth scare in
+
+157
+00:05:23,697 --> 00:05:25,415
+a continued tech bull market."
+
+158
+00:05:25,845 --> 00:05:27,296
+He says we're in year three of a
+
+159
+00:05:27,366 --> 00:05:29,153
+build-out that lasts eight to ten.
+
+160
+00:05:29,583 --> 00:05:31,731
+He also admits his side has been wrong
+
+161
+00:05:31,778 --> 00:05:33,508
+about how hard this fall would hit.
+
+162
+00:05:34,285 --> 00:05:36,445
+Picture three: it bends.
+
+163
+00:05:36,805 --> 00:05:38,314
+That's Michael Cembalest,
+
+164
+00:05:38,384 --> 00:05:40,172
+a top strategist at J.P.
+
+165
+00:05:40,195 --> 00:05:41,960
+Morgan's asset management arm.
+
+166
+00:05:42,390 --> 00:05:44,596
+He says there are "still a lot of
+
+167
+00:05:44,642 --> 00:05:46,789
+shoes left to drop in 2027."
+
+168
+00:05:47,219 --> 00:05:49,471
+But he expects some AI stocks to "kind
+
+169
+00:05:49,541 --> 00:05:51,027
+of do okay next year."
+
+170
+00:05:51,515 --> 00:05:52,548
+Why not a crash?
+
+171
+00:05:52,583 --> 00:05:56,263
+Because most data centers due in 2027 are
+
+172
+00:05:56,298 --> 00:05:57,413
+already being built.
+
+173
+00:05:57,772 --> 00:05:59,677
+The fight is about what comes after.
+
+174
+00:05:59,909 --> 00:06:01,732
+"This is a 2028 issue,
+
+175
+00:06:01,755 --> 00:06:03,160
+not 2027."
+
+176
+00:06:03,520 --> 00:06:05,343
+So even the date is in dispute.
+
+177
+00:06:05,703 --> 00:06:07,851
+But put all three pictures on top of
+
+178
+00:06:07,920 --> 00:06:10,370
+each other, and one piece never moves.
+
+179
+00:06:11,276 --> 00:06:12,274
+Borrowed money.
+
+180
+00:06:12,704 --> 00:06:15,664
+Cembalest says the danger started when the giants
+
+181
+00:06:15,734 --> 00:06:18,311
+went "from using their money to using other
+
+182
+00:06:18,381 --> 00:06:19,240
+people's money."
+
+183
+00:06:20,146 --> 00:06:23,048
+Ives says stock investors are no longer running
+
+184
+00:06:23,095 --> 00:06:24,105
+the AI trade.
+
+185
+00:06:24,534 --> 00:06:25,533
+The lenders are.
+
+186
+00:06:26,102 --> 00:06:29,341
+Zitron's whole story starts with OpenAI asking for
+
+187
+00:06:29,410 --> 00:06:31,372
+more, and struggling to get it.
+
+188
+00:06:31,732 --> 00:06:34,403
+And Eisman says it's "not inconceivable that a
+
+189
+00:06:34,472 --> 00:06:36,911
+credit crunch due to slower AI leads us
+
+190
+00:06:36,957 --> 00:06:37,909
+into a recession."
+
+191
+00:06:38,339 --> 00:06:39,987
+A critic, an optimist,
+
+192
+00:06:40,185 --> 00:06:42,124
+a banker, and the man from The Big
+
+193
+00:06:42,205 --> 00:06:42,658
+Short.
+
+194
+00:06:43,018 --> 00:06:44,504
+They disagree about the ending.
+
+195
+00:06:44,608 --> 00:06:46,524
+They're all watching the same door.
+
+196
+00:06:46,600 --> 00:06:50,129
+So remember that $122 billion check from turn
+
+197
+00:06:50,234 --> 00:06:50,617
+one.
+
+198
+00:06:51,047 --> 00:06:53,403
+In 2026, the question was:
+
+199
+00:06:53,636 --> 00:06:55,029
+how big can the check get?
+
+200
+00:06:55,458 --> 00:06:57,037
+In 2027, it's:
+
+201
+00:06:57,072 --> 00:06:58,523
+who writes the next one?
+
+202
+00:06:59,196 --> 00:07:00,311
+You can watch it happen,
+
+203
+00:07:00,346 --> 00:07:01,263
+on three dates.
+
+204
+00:07:01,692 --> 00:07:02,795
+Late January.
+
+205
+00:07:03,155 --> 00:07:04,839
+Big Tech reports earnings,
+
+206
+00:07:05,071 --> 00:07:07,079
+and tells us what it plans to spend.
+
+207
+00:07:07,312 --> 00:07:09,506
+Ives says he needs them to double down.
+
+208
+00:07:09,866 --> 00:07:10,922
+By the end of March.
+
+209
+00:07:11,596 --> 00:07:15,415
+Nscale, the builder of the paused $45 billion
+
+210
+00:07:15,543 --> 00:07:17,819
+data center from our last episode,
+
+211
+00:07:18,179 --> 00:07:20,419
+says it expects to have its financing.
+
+212
+00:07:20,779 --> 00:07:22,405
+And the first half of the year.
+
+213
+00:07:22,834 --> 00:07:25,516
+Does OpenAI make it to the stock market,
+
+214
+00:07:25,714 --> 00:07:27,269
+or was Zitron right?
+
+215
+00:07:27,943 --> 00:07:29,382
+If the checks keep coming,
+
+216
+00:07:29,429 --> 00:07:30,950
+turn the glass toward Ives.
+
+217
+00:07:31,263 --> 00:07:32,111
+If they stop,
+
+218
+00:07:32,134 --> 00:07:33,516
+turn it toward Zitron.
+
+219
+00:07:33,829 --> 00:07:35,524
+And if they just get smaller,
+
+220
+00:07:35,756 --> 00:07:37,173
+Cembalest called it.
+
+221
+00:07:37,661 --> 00:07:38,880
+These are their views,
+
+222
+00:07:38,950 --> 00:07:41,202
+not ours, and not financial advice.
+
+223
+00:07:41,690 --> 00:07:43,501
+Break, bend, or boom?
+
+224
+00:07:43,930 --> 00:07:46,345
+Pick one word for 2027,
+
+225
+00:07:46,578 --> 00:07:47,785
+write it in the comments,
+
+226
+00:07:47,820 --> 00:07:49,329
+and come back in a year to see
+
+227
+00:07:49,364 --> 00:07:50,142
+if you were right.
+
+228
+00:07:50,502 --> 00:07:52,429
+We listen to the long podcasts so you
+
+229
+00:07:52,464 --> 00:07:53,230
+don't have to.
+
+230
+00:07:53,660 --> 00:07:55,784
+Subscribe, and happy new year.

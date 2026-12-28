@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:02,659
+Turn five, and this one flips twice.
+
+2
+00:00:03,088 --> 00:00:05,259
+Anthropic, the company behind Claude,
+
+3
+00:00:05,492 --> 00:00:08,173
+goes public at $83 a share.
+
+4
+00:00:08,603 --> 00:00:12,458
+Within days, it briefly trades below $74.
+
+5
+00:00:12,817 --> 00:00:15,999
+Headline: the AI IPO is a flop.
+
+6
+00:00:16,428 --> 00:00:17,403
+By Christmas Eve,
+
+7
+00:00:17,426 --> 00:00:19,493
+it closes at $157.
+
+8
+00:00:19,807 --> 00:00:21,664
+Almost double the offer price.
+
+9
+00:00:22,024 --> 00:00:22,907
+And its rival?
+
+10
+00:00:23,336 --> 00:00:26,274
+The Wall Street Journal reported that OpenAI's revenue
+
+11
+00:00:26,297 --> 00:00:28,143
+pace was stuck near $50 billion,
+
+12
+00:00:28,503 --> 00:00:31,220
+almost 20% below its own internal outlook.
+
+13
+00:00:31,707 --> 00:00:34,668
+Its own stock market debut is now expected
+
+14
+00:00:34,714 --> 00:00:36,305
+in 2027.
+
+15
+00:00:36,874 --> 00:00:40,032
+This is where Zitron's August interview gets interesting.
+
+16
+00:00:40,519 --> 00:00:43,306
+He said Anthropic would likely go public first,
+
+17
+00:00:43,619 --> 00:00:44,757
+and that once it did,
+
+18
+00:00:44,780 --> 00:00:48,426
+it would be "borderline impossible" for OpenAI to
+
+19
+00:00:48,507 --> 00:00:49,007
+follow.
+
+20
+00:00:49,784 --> 00:00:51,224
+The first half happened.
+
+21
+00:00:51,491 --> 00:00:54,231
+The second half is a bet on 2027.
+
+22
+00:00:54,545 --> 00:00:55,311
+And to be fair,
+
+23
+00:00:55,346 --> 00:00:57,935
+he also called Anthropic "unsustainable."
+
+24
+00:00:58,422 --> 00:01:01,302
+So far, the stock market disagrees with him.
+
+25
+00:01:01,731 --> 00:01:03,276
+Five turns. Five pieces.
+
+26
+00:01:03,299 --> 00:01:05,238
+So what picture do they make next year?
