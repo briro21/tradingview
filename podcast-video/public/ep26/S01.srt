@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:02,194
+Turn one. March 31.
+
+2
+00:00:02,229 --> 00:00:05,677
+OpenAI closes a funding round of $122 billion.
+
+3
+00:00:06,037 --> 00:00:09,555
+The company is now valued at $852 billion.
+
+4
+00:00:09,985 --> 00:00:11,169
+Look at it one way,
+
+5
+00:00:11,204 --> 00:00:12,295
+and it's a victory.
+
+6
+00:00:12,783 --> 00:00:15,175
+Nobody in Silicon Valley had ever raised that
+
+7
+00:00:15,221 --> 00:00:15,662
+much.
+
+8
+00:00:16,231 --> 00:00:20,283
+Amazon, Nvidia and SoftBank all put money in.
+
+9
+00:00:20,852 --> 00:00:21,781
+Now turn it.
+
+10
+00:00:22,558 --> 00:00:25,438
+In August, Zitron sat down with Steven Bartlett
+
+11
+00:00:25,473 --> 00:00:26,854
+on The Diary Of A CEO
+
+12
+00:00:27,342 --> 00:00:28,944
+and looked at the same check.
+
+13
+00:00:29,617 --> 00:00:31,289
+To him it isn't a trophy.
+
+14
+00:00:31,358 --> 00:00:32,438
+It's a fuel bill.
+
+15
+00:00:32,798 --> 00:00:33,843
+By his estimate,
+
+16
+00:00:33,913 --> 00:00:37,024
+OpenAI needs to raise at least $100 billion
+
+17
+00:00:37,094 --> 00:00:38,557
+a year just to survive.
+
+18
+00:00:39,044 --> 00:00:40,925
+Same $122 billion.
+
+19
+00:00:41,598 --> 00:00:43,700
+One person sees proof of belief.
+
+20
+00:00:44,013 --> 00:00:45,488
+The other sees a countdown.
+
+21
+00:00:45,801 --> 00:00:47,102
+Hold on to that check.
+
+22
+00:00:47,229 --> 00:00:48,831
+It comes back at the end.
