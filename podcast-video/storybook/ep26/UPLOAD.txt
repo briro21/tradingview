@@ -1,0 +1,54 @@
+=== TITLE ===
+Will the AI Bubble Break in 2027? Ed Zitron vs J.P. Morgan vs Dan Ives
+
+=== BACKUP TITLES ===
+The AI Bubble in 2026, and Three Pictures of 2027
+Break, Bend, or Boom? Three Experts on the AI Bubble in 2027
+
+=== DESCRIPTION ===
+Ed Zitron says OpenAI runs out of cash in 2027. Dan Ives calls this year's fall "a massive growth scare in a continued tech bull market." J.P. Morgan's Michael Cembalest says "this is a 2028 issue, not 2027." They are all talking about the same AI boom.
+
+So we turned it like a kaleidoscope: five moments from 2026, each with two completely different readings, and then three pictures of what comes next.
+
+In this video:
+- The $122 billion check: a victory, or a fuel bill?
+- The summer the bubble "popped," and was back at a record within days
+- The November fall, and a year that still ended up about 8.5% by Christmas Eve
+- The Nvidia CEO who resigned, and came back
+- The Anthropic IPO that flipped twice
+- Break, boom, or bend: 2027 according to Zitron, Ives and Cembalest
+- The one piece all of them are watching, and three dates to check in 2027
+
+0:00 "I think they run out of cash"
+0:28 Turn 1: The check
+1:17 Turn 2: The false alarm
+2:00 Turn 3: The fall
+2:58 Turn 4: One man
+3:53 Turn 5: The flip
+4:59 Three pictures of 2027
+6:46 Three dates to watch
+
+Break, bend, or boom? Pick one word for 2027, write it in the comments, and come back in a year.
+We listen to the long podcasts so you don't have to. Subscribe.
+
+SOURCES
+Ed Zitron, The Diary Of A CEO (Aug 27, 2026): https://www.youtube.com/watch?v=Lf5oqGOCRCM
+Dan Ives, The Pomp Podcast (Dec 21, 2026): https://www.youtube.com/watch?v=RaVBwRr_y84
+Michael Cembalest, The Diary Of A CEO (Dec 3, 2026): https://www.youtube.com/watch?v=H09zz0PMOIQ
+Steve Eisman, The Weekly Wrap (Dec 18, 2026): https://www.youtube.com/watch?v=C2mgqN2cSlM
+OpenAI funding round: https://openai.com/index/accelerating-the-next-phase-ai/
+Data center ballot measures (CNBC): https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html
+Nvidia filing: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm
+Jensen Huang's return (CNBC): https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html
+Anthropic IPO price (TechCrunch): https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/
+
+NOTES
+This is an independent animated summary and commentary. Opinions and predictions belong to the people who stated them and are not presented as established fact. The Bloomberg survey and the Wall Street Journal report on OpenAI were read through other outlets. Market prices are daily closes through December 24, 2026; the 3D S&P 500 chart starts at 6,200, not at zero. Counts of the ballot measures differ slightly between outlets. This video was made with the help of Claude, an AI made by Anthropic, one of the companies discussed. Not financial advice. Characters are illustrated likenesses, not photos. Narration is AI-generated (voice by ElevenLabs, elevenlabs.io).
+
+#AIBubble #EdZitron #DanIves
+
+=== TAGS ===
+AI bubble, AI bubble 2027, Ed Zitron, Dan Ives, Michael Cembalest, Steve Eisman, OpenAI, Anthropic IPO, Nvidia, Jensen Huang, stock market 2027, 2027 predictions, is AI a bubble, AI crash, S&P 500, J.P. Morgan, AI stocks, AI debt, The Diary Of A CEO, The Big Short
+
+=== PINNED COMMENT ===
+Break, bend, or boom? One word for 2027, and why. Three dates to check: Big Tech earnings in late January, Nscale's financing by the end of March, and whether OpenAI reaches the stock market in the first half of the year.
