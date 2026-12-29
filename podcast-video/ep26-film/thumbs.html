@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Display;src:url(fonts/display.woff2)}@font-face{font-family:UI;src:url(fonts/ui.woff2);font-weight:100 900}@font-face{font-family:Mono;src:url(fonts/mono.woff2);font-weight:800}</style><canvas id="c" width="1920" height="1080"></canvas>
+<script src="words.js"></script><script src="market.js"></script><script src="img/list.js"></script><script src="engine.js"></script><script src="engine2.js"></script><script src="engine3.js"></script><script src="scenes.js"></script><script src="main.js"></script><script>
+const big=(s,x,y,size,c=INK,r=0)=>{X.save();X.translate(x,y);X.rotate(r);X.font=fnt(size);X.textAlign='center';X.lineJoin='round';X.strokeStyle='#0A1020';X.lineWidth=size*.15;shadow(30,12);X.strokeText(s,0,0);nosh();X.fillStyle=c;X.fillText(s,0,0);X.restore()};
+const st=(s,x,y,c,r,z)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(z,z);stamp(s,0,0,c,0,{r:0,nohand:1});X.restore()};
+const tint=(c,a,m='source-atop')=>{X.save();X.globalCompositeOperation=m;X.globalAlpha=a;X.fillStyle=c;X.fillRect(0,0,W,H);X.restore()};
+const glow=(x,y,r,c)=>{const g=X.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c);g.addColorStop(1,'rgba(0,0,0,0)');X.save();X.globalCompositeOperation='screen';X.fillStyle=g;X.fillRect(0,0,W,H);X.restore()};
+const face=(n,h,flip=1,x)=>{const i=IM[n],w=h*i.width/i.height;X.save();X.translate(x??w/2-14,1100);if(flip)X.scale(-1,1);shadow(50,10,.7);X.drawImage(i,-w/2,-h,w,h);X.restore()};
+const half=(n,left,z,dx)=>{X.save();X.beginPath();left?(X.moveTo(0,0),X.lineTo(1040,0),X.lineTo(880,1080),X.lineTo(0,1080)):(X.moveTo(1040,0),X.lineTo(1920,0),X.lineTo(1920,1080),X.lineTo(880,1080));X.clip();cover(n,z,dx,0)};
+const TH={
+// storm against sunrise, one man on each side
+A(){half('city_breaks',1,1.15,-260);tint('#0B1C4A',.25,'multiply');X.restore();half('city_booms',0,1.15,260);X.restore();
+X.save();X.strokeStyle='#F7F0DF';X.lineWidth=16;shadow(30,0,.8);X.beginPath();X.moveTo(1040,-20);X.lineTo(880,1100);X.stroke();X.restore();
+face('zitron_pointing',830,1,350);face('ives_neutral',820,0,1590);big('BREAK?',400,215,215,'#FF5A55');big('BOOM?',1530,215,215,Y);big('2027',985,960,215)},
+// his own forecast, as a quote
+B(){cover('city_breaks',1.25,-150,0);tint('#0B1C4A',.3,'multiply');glow(430,520,900,'rgba(255,90,60,.6)');face('zitron_shocked',1000,1,430);big('OPENAI',1390,310,260,Y);big('OUT OF CASH',1390,560,200);st('IN 2027?',1400,810,RED,-.05,1.6)},
+// three men, three words
+C(){cover('city_bends',1.1);tint('#0B1C4A',.55,'multiply');face('zitron_pointing',660,1,300);face('cem_neutral',640,0,975);face('ives_neutral',650,0,1620);big('AI IN 2027',960,215,200);big('BREAK',310,400,150,'#FF5A55');big('BEND',975,425,150,Y);big('BOOM',1610,400,150,'#5BE39A')}};
+window.thumb=n=>{T=9;G=1;X.setTransform(1,0,0,1,0,0);X.globalAlpha=1;TH[n]();return X.canvas.toDataURL('image/png').slice(22)};
+</script>
