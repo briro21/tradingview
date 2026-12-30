@@ -8,7 +8,15 @@ const NAV=['#2A4F92','#13213D'],TEAL=['#1F6B74','#0E2A38'],ICE=['#3C7FB0','#1532
 const ZT='Ed Zitron, The Diary Of A CEO, Aug 27',PO='Dan Ives, The Pomp Podcast, Dec 21',CB='Michael Cembalest, The Diary Of A CEO, Dec 3',EI='Steve Eisman, The Weekly Wrap, Dec 18',SP='S&P 500 daily closes',PINK='#FFB0B0',MINT='#9CF0C4';
 
 // ---------- HOOK
-S('S00',"I think they",a=>{scn('bg_podcast_studio',WARM);ed('warning',470,740,{at:-1,pl:a("That's Ed")});tx('"I THINK THEY',1310,330,140,{at:-1});tx('RUN OUT',1310,530,210,{at:a('run out'),c:Y});tx('OF CASH."',1310,730,210,{at:a('of cash'),c:Y});ui('on OpenAI, in 2027',1310,830,56,{at:a('on OpenAI')})},ZT);
+// works on mute: whose money, how much, watch it go, then who says so and when
+const bill=(x,y,r,z=1)=>{X.save();X.translate(x,y);X.rotate(r);X.scale(z,z);shadow(8,5);box(-85,-24,170,48,7,'#7FCB9B','#2E7D55',4);nosh();X.fillStyle='#2E7D55';X.beginPath();X.arc(0,0,14,0,7);X.fill();X.restore()};
+S('S00',"I think they",a=>{scn('bg_podcast_studio',WARM);const y27=a('in 2027'),q=1.5,nm=a("That's Ed");
+for(let i=0;i<9;i++){const u=(T*.16+rnd(i,3))%1;X.globalAlpha=cl((T-.9)*2)*.55;bill(820+rnd(i,4)*1040,-60+u*1040,Math.sin(T*1.5+i)*.5,.8);X.globalAlpha=1}
+if(T<y27)ed('warning',430,740,{at:-1,pl:nm});else ed('pointing',430,740,{at:-1,pl:-1});
+for(let i=0;i<60;i++){const c=i%5,l=i/5|0,t=.12+(59-i)*.019+rnd(i)*.05,u=T-t,x=980+c*178,y=850-l*34;if(u<=0)bill(x,y,(rnd(i,2)-.5)*.05);else if(u<1)bill(x+u*(300+rnd(i,5)*700),y-u*500-rnd(i,6)*u*500+u*u*250,u*(rnd(i,7)-.3)*7)}
+hit(.12,'riser');tx('OPENAI',1340,235,210,{at:-1,c:Y});tx('RAISED $122 BILLION',1340,365,112,{at:-1});
+tx('"I THINK THEY RUN',1340,560,140,{at:q});tx('OUT OF CASH."',1340,705,140,{at:q+.12,c:'#FF7A70'});
+stamp('IN 2027',1340,835,RED,y27,{r:-.04,nohand:1})},'Ed Zitron, The Diary Of A CEO, Aug 27  |  OpenAI, March 31');
 S('S00',"But when Bloomberg",a=>{scn('bg_trading_wall',NAV);const t=a('only two'),n=a('50 fund');for(let i=0;i<50;i++){const k=spring((T-n-i*.022)*1.4);if(k<=0)continue;const on=T>t&&(i==17||i==36),x=330+(i%10)*140,y=400+(i/10|0)*112;X.save();X.translate(x,y);X.scale(k*(on?1.25:1),k*(on?1.25:1));X.globalAlpha*=T>t&&!on?.45:1;shadow(10,5);X.fillStyle=on?RED:CREAM;X.beginPath();X.arc(0,-22,17,0,7);X.fill();X.beginPath();X.roundRect(-27,0,54,42,[24,24,6,6]);X.fill();X.restore()}hit(n,'riser');tx('50 FUND MANAGERS AND STRATEGISTS',960,230,104,{at:n,out:t-.1});tx('ONLY 2 EXPECT A LOWER 2027',960,230,120,{at:t,c:Y});ui('global stocks, end of 2027',960,310,46,{at:a('expected global')})},'Bloomberg survey, Dec 10');
 S('S00',"So somebody",a=>{scn('scene_three_roads',PLUM);const b=a('badly wrong');tx('SOMEBODY IS',960,420,170,{at:.1});tx('BADLY WRONG',960,630,220,{at:b,c:Y});tx('ABOUT 2027',960,790,120,{at:a('about 2027')})});
 C3('S00',"To see who",a=>{clip('open');const s=a('Same pieces'),o=a('One small'),c=a('Completely'),f=a('Here are');const L=(t,at,out)=>{if(T>at&&T<out)tag(t,960,860,1100,at,{size:92,h:150})};L('2026, LIKE A KALEIDOSCOPE',a('kaleidoscope'),s-.05);L('SAME PIECES.',s,o-.05);L('ONE SMALL TURN.',o,c-.05);L('COMPLETELY DIFFERENT PICTURE.',c,f-.05);if(T>f)tag('FIVE TURNS',960,860,1100,f,{size:110,h:160,bg:Y})});
