@@ -33,3 +33,10 @@ Ini aturan praktis, bukan jaminan. Angka channel sendiri selalu menang.
 - CTR baik, durasi rendah: masalah isi, cek grafik retensi di detik 30
 - Impressions sangat rendah: data belum cukup, jangan menyimpulkan
 - [ ] Tulis 1 hal dihentikan, 1 dipertahankan, 1 diperbaiki
+
+## Lessons from Studio, Dec 31 2026 (Ep23, Ep25)
+- [ ] 0:00-0:20 is where ~40 points of viewers go. Say by second 5 what this video gives that the original interview does not ("52 minutes in 9, checked against the filings"), and show it on screen.
+- [ ] No "That's <name>, on..." line: the name tag already says it. No recap of the topic, no "in the next ten minutes".
+- [ ] The first number and its consequence on screen by second 3; the open question by second 8; the first real answer by second 20.
+- [ ] Put the person's name first in the title (search brought 76.5% of Ep25's views).
+- [ ] Target: retention at 0:30 above 55% (Ep25 46.0%, Ep23 50.4%).
