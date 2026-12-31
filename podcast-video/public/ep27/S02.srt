@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:01,579
+It's called STRC,
+
+2
+00:00:01,625 --> 00:00:02,473
+or Stretch.
+
+3
+00:00:02,833 --> 00:00:04,214
+It's a preferred stock,
+
+4
+00:00:04,296 --> 00:00:06,455
+and it pays 12% a year.
+
+5
+00:00:07,129 --> 00:00:10,426
+Saylor describes the buyer as a retiree "who
+
+6
+00:00:10,507 --> 00:00:14,083
+wants to put in $100,000 and collect $12,000
+
+7
+00:00:14,118 --> 00:00:14,652
+a year."
+
+8
+00:00:15,139 --> 00:00:16,324
+What people want,
+
+9
+00:00:16,417 --> 00:00:18,797
+he says, is "a bank account that pays
+
+10
+00:00:18,843 --> 00:00:19,923
+them 10%."
+
+11
+00:00:20,353 --> 00:00:21,932
+But this isn't a bank account.
+
+12
+00:00:22,245 --> 00:00:24,486
+It's a promise from a company whose main
+
+13
+00:00:24,567 --> 00:00:25,786
+asset just crashed.
+
+14
+00:00:26,216 --> 00:00:27,028
+To be fair,
+
+15
+00:00:27,133 --> 00:00:28,480
+the promise has held.
+
+16
+00:00:28,909 --> 00:00:29,803
+By his count,
+
+17
+00:00:30,035 --> 00:00:33,832
+STRC returned 14.4% in a year when Bitcoin
+
+18
+00:00:33,878 --> 00:00:34,296
+sank.
+
+19
+00:00:34,726 --> 00:00:36,258
+Here's the idea underneath it.
+
+20
+00:00:36,456 --> 00:00:39,904
+Saylor says Bitcoin will grow "20% to 30%
+
+21
+00:00:40,101 --> 00:00:40,728
+a year."
+
+22
+00:00:41,088 --> 00:00:41,796
+If it does,
+
+23
+00:00:41,831 --> 00:00:43,712
+paying 12% is easy.
+
+24
+00:00:44,141 --> 00:00:47,450
+In 2026, Bitcoin fell more than 40%.
+
+25
+00:00:47,810 --> 00:00:48,727
+So look at the bill.
+
+26
+00:00:49,041 --> 00:00:51,769
+In the first nine months of 2026,
+
+27
+00:00:52,001 --> 00:00:56,866
+Strategy's preferred dividends came to about $1.05 billion.
+
+28
+00:00:57,295 --> 00:00:58,747
+In those same nine months,
+
+29
+00:00:58,874 --> 00:01:01,243
+its operations brought in about $14 million.
+
+30
+00:01:01,382 --> 00:01:01,614
+So
+
+31
+00:01:01,974 --> 00:01:03,344
+who's paying the difference?

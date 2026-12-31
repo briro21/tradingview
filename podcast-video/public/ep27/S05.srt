@@ -1,0 +1,99 @@
+1
+00:00:00,000 --> 00:00:01,985
+The interview happened on December 3.
+
+2
+00:00:02,345 --> 00:00:03,111
+The night before,
+
+3
+00:00:03,135 --> 00:00:05,875
+the National Security Agency had warned that AI
+
+4
+00:00:05,968 --> 00:00:07,906
+labs had found weaknesses in some of the
+
+5
+00:00:07,953 --> 00:00:09,927
+encryption protecting the internet.
+
+6
+00:00:10,414 --> 00:00:12,701
+Bitcoin fell about 10% that day.
+
+7
+00:00:13,479 --> 00:00:14,687
+Saylor waved it off.
+
+8
+00:00:15,000 --> 00:00:17,462
+"There isn't a credible threat," he said.
+
+9
+00:00:17,694 --> 00:00:19,412
+"No one's even alleged one."
+
+10
+00:00:20,086 --> 00:00:21,978
+He compared it to a man who pulls
+
+11
+00:00:22,024 --> 00:00:23,952
+a fire alarm to empty a bank.
+
+12
+00:00:24,625 --> 00:00:26,390
+Then came December 30.
+
+13
+00:00:26,819 --> 00:00:28,758
+The agencies published a list.
+
+14
+00:00:29,188 --> 00:00:32,044
+It covers the family of encryption that Bitcoin's
+
+15
+00:00:32,078 --> 00:00:35,306
+belongs to, though the examples they named don't
+
+16
+00:00:35,352 --> 00:00:37,140
+include Bitcoin's own version.
+
+17
+00:00:37,918 --> 00:00:39,137
+So was he wrong?
+
+18
+00:00:39,915 --> 00:00:40,821
+Not proven.
+
+19
+00:00:41,390 --> 00:00:43,665
+Officials said this month there was no "immediate
+
+20
+00:00:43,700 --> 00:00:44,965
+and widespread threat,"
+
+21
+00:00:45,325 --> 00:00:47,450
+and nobody has publicly shown an attack on
+
+22
+00:00:47,520 --> 00:00:48,193
+Bitcoin.
+
+23
+00:00:48,623 --> 00:00:49,830
+But the list is real.
+
+24
+00:00:50,190 --> 00:00:52,663
+And Saylor himself is funding work on an
+
+25
+00:00:52,710 --> 00:00:54,753
+upgrade. Now, the date.
