@@ -1,0 +1,9 @@
+The interview happened on December 3. The night before, the National Security Agency had warned that AI labs had found weaknesses in some of the encryption protecting the internet. Bitcoin fell about 10% that day.
+
+Saylor waved it off. "There isn't a credible threat," he said. "No one's even alleged one." He compared it to a man who pulls a fire alarm to empty a bank.
+
+Then came December 30. The agencies published a list. It covers the family of encryption that Bitcoin's belongs to, though the examples they named don't include Bitcoin's own version.
+
+So was he wrong? Not proven. Officials said this month there was no "immediate and widespread threat," and nobody has publicly shown an attack on Bitcoin. But the list is real. And Saylor himself is funding work on an upgrade.
+
+Now, the date.
