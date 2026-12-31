@@ -59,45 +59,45 @@ now, with the dividends still running.
 So what price breaks him?
 
 16
-00:00:35,283 --> 00:00:37,744
+00:00:35,283 --> 00:00:37,303
 Strategy published its own number:
 
 17
-00:00:38,058 --> 00:00:41,924
-$16,152 per Bitcoin.
+00:00:37,570 --> 00:00:40,763
+just over $16,000 per Bitcoin.
 
 18
-00:00:42,411 --> 00:00:43,294
+00:00:41,250 --> 00:00:42,133
 At that price,
 
 19
-00:00:43,317 --> 00:00:45,720
+00:00:42,156 --> 00:00:44,559
 its Bitcoin and cash would only just cover
 
 20
-00:00:45,790 --> 00:00:47,520
+00:00:44,629 --> 00:00:46,359
 its debts and preferred shares.
 
 21
-00:00:48,193 --> 00:00:50,875
+00:00:47,032 --> 00:00:49,714
 Nothing would be left for ordinary shareholders.
 
 22
-00:00:51,363 --> 00:00:53,743
+00:00:50,202 --> 00:00:52,582
 It isn't an automatic bankruptcy.
 
 23
-00:00:54,173 --> 00:00:56,030
+00:00:53,012 --> 00:00:54,869
 And Bitcoin would have to fall about two
 
 24
-00:00:56,111 --> 00:00:57,319
+00:00:54,950 --> 00:00:56,158
 thirds more to get there.
 
 25
-00:00:57,806 --> 00:01:00,326
+00:00:56,645 --> 00:00:59,165
 So the danger isn't one terrible day.
 
 26
-00:01:00,523 --> 00:01:02,834
+00:00:59,362 --> 00:01:01,673
 It's a low price that stays low.

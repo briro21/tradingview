@@ -28,3 +28,7 @@
 - NSA Dec 2 and Dec 30 (any prime-field elliptic curve other than P-384 or P-521; examples P-256, Ed25519; Bitcoin's secp256k1 is a prime-field curve but is not named in the coverage read) | https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries , https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096
 - "do not present an immediate and widespread threat": Dec 2 joint statement, as quoted in Dec 30 coverage
 - Quotes from Schiff, Jain and the agencies come from articles, not the interview, so check_script.py reports them as missing. Checked by hand Dec 31.
+
+## Changes made for the voice
+- Spoken rounding: $1.05 billion -> "just over one billion dollars"; $1.29 billion -> $1.3 billion; $16,152 -> "just over $16,000". Exact figures go on screen.
+- Saylor quotes rechecked with medium.en on Dec 31; BTC $50,778 at that time.

@@ -223,565 +223,569 @@ In 2026, Bitcoin fell more than 40%.
 So look at the bill.
 
 57
-00:02:00,941 --> 00:02:03,669
+00:02:00,941 --> 00:02:03,704
 In the first nine months of 2026,
 
 58
-00:02:03,901 --> 00:02:08,766
-Strategy's preferred dividends came to about $1.05 billion.
+00:02:04,064 --> 00:02:07,152
+Strategy's preferred dividends came to just over one
 
 59
-00:02:09,195 --> 00:02:10,647
-In those same nine months,
+00:02:07,187 --> 00:02:08,279
+billion dollars.
 
 60
-00:02:10,774 --> 00:02:13,143
-its operations brought in about $14 million.
+00:02:08,708 --> 00:02:10,160
+In those same nine months,
 
 61
-00:02:13,282 --> 00:02:13,514
-So
+00:02:10,287 --> 00:02:12,656
+its operations brought in about $14 million.
 
 62
-00:02:13,874 --> 00:02:15,244
-who's paying the difference?
+00:02:12,795 --> 00:02:13,027
+So
 
 63
-00:02:15,300 --> 00:02:17,065
-Follow three weeks in December.
+00:02:13,387 --> 00:02:14,757
+who's paying the difference?
 
 64
-00:02:17,262 --> 00:02:20,478
-Strategy sold about 21 million new shares of
+00:02:14,833 --> 00:02:16,598
+Follow three weeks in December.
 
 65
-00:02:20,524 --> 00:02:21,511
-its own stock,
+00:02:16,795 --> 00:02:19,883
+Strategy sold about 21 million new shares of
 
 66
-00:02:21,778 --> 00:02:24,031
-for roughly $1.29 billion.
+00:02:19,918 --> 00:02:20,870
+its own stock,
 
 67
-00:02:24,704 --> 00:02:26,480
-You'd expect that to buy Bitcoin.
+00:02:21,184 --> 00:02:23,482
+for roughly $1.3 billion.
 
 68
-00:02:26,550 --> 00:02:28,593
-About $92 million did.
+00:02:24,155 --> 00:02:25,931
+You'd expect that to buy Bitcoin.
 
 69
-00:02:28,907 --> 00:02:33,017
-$878 million went to buying back STRC.
+00:02:26,001 --> 00:02:28,044
+About $92 million did.
 
 70
-00:02:33,586 --> 00:02:35,362
-Read that again as a shareholder.
+00:02:28,358 --> 00:02:32,468
+$878 million went to buying back STRC.
 
 71
-00:02:35,676 --> 00:02:37,325
-Your slice got smaller,
+00:02:33,037 --> 00:02:34,813
+Read that again as a shareholder.
 
 72
-00:02:37,371 --> 00:02:38,880
-and two thirds of the money went to
+00:02:35,127 --> 00:02:36,776
+Your slice got smaller,
 
 73
-00:02:38,927 --> 00:02:40,215
-protect somebody else's.
+00:02:36,822 --> 00:02:38,331
+and two thirds of the money went to
 
 74
-00:02:41,121 --> 00:02:44,337
-Investor Richard Galvin calls it a "three-body problem."
+00:02:38,378 --> 00:02:39,666
+protect somebody else's.
 
 75
-00:02:44,825 --> 00:02:46,891
-Saylor can't hold up the Bitcoin,
+00:02:40,572 --> 00:02:43,788
+Investor Richard Galvin calls it a "three-body problem."
 
 76
-00:02:47,123 --> 00:02:49,433
-the preferred shares and the stock forever.
+00:02:44,276 --> 00:02:46,342
+Saylor can't hold up the Bitcoin,
 
 77
-00:02:50,490 --> 00:02:51,802
-One gets thrown out.
+00:02:46,574 --> 00:02:48,884
+the preferred shares and the stock forever.
 
 78
-00:02:52,162 --> 00:02:54,042
-Galvin says it's the stock.
+00:02:49,941 --> 00:02:51,253
+One gets thrown out.
 
 79
-00:02:54,402 --> 00:02:56,933
-It's down almost 60% this year.
+00:02:51,613 --> 00:02:53,493
+Galvin says it's the stock.
 
 80
-00:02:57,711 --> 00:02:59,546
-Saylor's answer is a hurricane.
+00:02:53,853 --> 00:02:56,384
+It's down almost 60% this year.
 
 81
-00:02:59,905 --> 00:03:02,030
-An insurer pays its claims in the bad
+00:02:57,162 --> 00:02:58,997
+Saylor's answer is a hurricane.
 
 82
-00:03:02,100 --> 00:03:02,483
-year,
+00:02:59,356 --> 00:03:01,481
+An insurer pays its claims in the bad
 
 83
-00:03:02,843 --> 00:03:05,002
-or it stops being an insurer.
+00:03:01,551 --> 00:03:01,934
+year,
 
 84
-00:03:05,676 --> 00:03:07,208
-The company, he says,
+00:03:02,294 --> 00:03:04,453
+or it stops being an insurer.
 
 85
-00:03:07,406 --> 00:03:10,645
-"will move heaven and earth" to get STRC
+00:03:05,127 --> 00:03:06,659
+The company, he says,
 
 86
-00:03:10,877 --> 00:03:12,375
-back to $100.
+00:03:06,857 --> 00:03:10,096
+"will move heaven and earth" to get STRC
 
 87
-00:03:13,048 --> 00:03:16,067
-Peter Schiff, a longtime Bitcoin critic,
+00:03:10,328 --> 00:03:11,826
+back to $100.
 
 88
-00:03:16,264 --> 00:03:17,588
-has a harsher one.
+00:03:12,499 --> 00:03:15,518
+Peter Schiff, a longtime Bitcoin critic,
 
 89
-00:03:18,156 --> 00:03:21,024
-He says Strategy should "admit its business model
+00:03:15,715 --> 00:03:17,039
+has a harsher one.
 
 90
-00:03:21,117 --> 00:03:23,648
-failed" and sell Bitcoin now,
+00:03:17,607 --> 00:03:20,475
+He says Strategy should "admit its business model
 
 91
-00:03:23,753 --> 00:03:26,017
-"while the price is still high."
+00:03:20,568 --> 00:03:23,099
+failed" and sell Bitcoin now,
 
 92
-00:03:26,690 --> 00:03:29,047
-But Saylor had already changed something bigger.
+00:03:23,204 --> 00:03:25,468
+"while the price is still high."
 
 93
-00:03:29,100 --> 00:03:30,946
-For years, the plan was simple.
+00:03:26,141 --> 00:03:28,498
+But Saylor had already changed something bigger.
 
 94
-00:03:31,434 --> 00:03:32,548
-Buy Bitcoin.
+00:03:28,533 --> 00:03:30,379
+For years, the plan was simple.
 
 95
-00:03:32,978 --> 00:03:33,593
-Keep it.
+00:03:30,867 --> 00:03:31,981
+Buy Bitcoin.
 
 96
-00:03:34,371 --> 00:03:36,020
-Now listen to what he told Adami.
+00:03:32,411 --> 00:03:33,026
+Keep it.
 
 97
-00:03:36,379 --> 00:03:39,154
-Strategy had to show the market that "we're
+00:03:33,804 --> 00:03:35,453
+Now listen to what he told Adami.
 
 98
-00:03:39,236 --> 00:03:41,499
-willing to monetize the Bitcoin,
+00:03:35,812 --> 00:03:38,587
+Strategy had to show the market that "we're
 
 99
-00:03:41,662 --> 00:03:42,927
-and we're not just going to hold it
+00:03:38,669 --> 00:03:40,932
+willing to monetize the Bitcoin,
 
 100
-00:03:42,962 --> 00:03:43,601
-forever."
+00:03:41,095 --> 00:03:42,360
+and we're not just going to hold it
 
 101
-00:03:43,961 --> 00:03:44,832
-And it did.
+00:03:42,395 --> 00:03:43,034
+forever."
 
 102
-00:03:45,261 --> 00:03:46,445
-By the end of September,
+00:03:43,394 --> 00:03:44,265
+And it did.
 
 103
-00:03:46,515 --> 00:03:50,509
-Strategy had sold about 6,900 Bitcoin this year,
+00:03:44,694 --> 00:03:45,878
+By the end of September,
 
 104
-00:03:50,869 --> 00:03:53,028
-for roughly $432 million.
+00:03:45,948 --> 00:03:49,942
+Strategy had sold about 6,900 Bitcoin this year,
 
 105
-00:03:54,085 --> 00:03:56,221
-The money helped pay dividends and buy back
+00:03:50,302 --> 00:03:52,461
+for roughly $432 million.
 
 106
-00:03:56,302 --> 00:03:57,185
-STRC.
+00:03:53,518 --> 00:03:55,654
+The money helped pay dividends and buy back
 
 107
-00:03:57,672 --> 00:03:59,530
-That's under 1% of the pile.
+00:03:55,735 --> 00:03:56,618
+STRC.
 
 108
-00:03:59,959 --> 00:04:02,200
-But one of Bitcoin's biggest believers now has
+00:03:57,105 --> 00:03:58,963
+That's under 1% of the pile.
 
 109
-00:04:02,270 --> 00:04:03,338
-a selling program.
+00:03:59,392 --> 00:04:01,633
+But one of Bitcoin's biggest believers now has
 
 110
-00:04:03,768 --> 00:04:06,032
-His own team admits a mistake,
+00:04:01,703 --> 00:04:02,771
+a selling program.
 
 111
-00:04:06,067 --> 00:04:06,670
-too.
+00:04:03,201 --> 00:04:05,465
+His own team admits a mistake,
 
 112
-00:04:07,030 --> 00:04:10,827
-Strategy's head of investor relations said the company
+00:04:05,500 --> 00:04:06,103
+too.
 
 113
-00:04:10,908 --> 00:04:13,973
-did "over-issue STRC when the markets were a
+00:04:06,463 --> 00:04:10,260
+Strategy's head of investor relations said the company
 
 114
-00:04:14,043 --> 00:04:15,273
-bit enthusiastic."
+00:04:10,341 --> 00:04:13,406
+did "over-issue STRC when the markets were a
 
 115
-00:04:15,703 --> 00:04:17,549
-Saylor calls it learning.
+00:04:13,476 --> 00:04:14,706
+bit enthusiastic."
 
 116
-00:04:17,909 --> 00:04:20,672
-He says the bear market "forced us to
+00:04:15,136 --> 00:04:16,982
+Saylor calls it learning.
 
 117
-00:04:20,765 --> 00:04:22,239
-build" something stronger,
+00:04:17,342 --> 00:04:20,105
+He says the bear market "forced us to
 
 118
-00:04:22,471 --> 00:04:25,246
-with years of dividends sitting in cash.
+00:04:20,198 --> 00:04:21,672
+build" something stronger,
 
 119
-00:04:26,302 --> 00:04:27,638
-That cash matters.
+00:04:21,904 --> 00:04:24,679
+with years of dividends sitting in cash.
 
 120
-00:04:27,998 --> 00:04:29,344
-It's about to meet the date.
+00:04:25,735 --> 00:04:27,071
+That cash matters.
 
 121
-00:04:29,913 --> 00:04:33,419
-First, though, the one threat cash can't fix.
+00:04:27,431 --> 00:04:28,777
+It's about to meet the date.
 
 122
-00:04:33,467 --> 00:04:35,452
-The interview happened on December 3.
+00:04:29,346 --> 00:04:32,852
+First, though, the one threat cash can't fix.
 
 123
-00:04:35,812 --> 00:04:36,578
-The night before,
+00:04:32,900 --> 00:04:34,885
+The interview happened on December 3.
 
 124
-00:04:36,602 --> 00:04:39,342
-the National Security Agency had warned that AI
+00:04:35,245 --> 00:04:36,011
+The night before,
 
 125
-00:04:39,435 --> 00:04:41,373
-labs had found weaknesses in some of the
+00:04:36,035 --> 00:04:38,775
+the National Security Agency had warned that AI
 
 126
-00:04:41,420 --> 00:04:43,394
-encryption protecting the internet.
+00:04:38,868 --> 00:04:40,806
+labs had found weaknesses in some of the
 
 127
-00:04:43,881 --> 00:04:46,168
-Bitcoin fell about 10% that day.
+00:04:40,853 --> 00:04:42,827
+encryption protecting the internet.
 
 128
-00:04:46,946 --> 00:04:48,154
-Saylor waved it off.
+00:04:43,314 --> 00:04:45,601
+Bitcoin fell about 10% that day.
 
 129
-00:04:48,467 --> 00:04:50,929
-"There isn't a credible threat," he said.
+00:04:46,379 --> 00:04:47,587
+Saylor waved it off.
 
 130
-00:04:51,161 --> 00:04:52,879
-"No one's even alleged one."
+00:04:47,900 --> 00:04:50,362
+"There isn't a credible threat," he said.
 
 131
-00:04:53,553 --> 00:04:55,445
-He compared it to a man who pulls
+00:04:50,594 --> 00:04:52,312
+"No one's even alleged one."
 
 132
-00:04:55,491 --> 00:04:57,419
-a fire alarm to empty a bank.
+00:04:52,986 --> 00:04:54,878
+He compared it to a man who pulls
 
 133
-00:04:58,092 --> 00:04:59,857
-Then came December 30.
+00:04:54,924 --> 00:04:56,852
+a fire alarm to empty a bank.
 
 134
-00:05:00,286 --> 00:05:02,225
-The agencies published a list.
+00:04:57,525 --> 00:04:59,290
+Then came December 30.
 
 135
-00:05:02,655 --> 00:05:05,511
-It covers the family of encryption that Bitcoin's
+00:04:59,719 --> 00:05:01,658
+The agencies published a list.
 
 136
-00:05:05,545 --> 00:05:08,773
-belongs to, though the examples they named don't
+00:05:02,088 --> 00:05:04,944
+It covers the family of encryption that Bitcoin's
 
 137
-00:05:08,819 --> 00:05:10,607
-include Bitcoin's own version.
+00:05:04,978 --> 00:05:08,206
+belongs to, though the examples they named don't
 
 138
-00:05:11,385 --> 00:05:12,604
-So was he wrong?
+00:05:08,252 --> 00:05:10,040
+include Bitcoin's own version.
 
 139
-00:05:13,382 --> 00:05:14,288
-Not proven.
+00:05:10,818 --> 00:05:12,037
+So was he wrong?
 
 140
-00:05:14,857 --> 00:05:17,132
-Officials said this month there was no "immediate
+00:05:12,815 --> 00:05:13,721
+Not proven.
 
 141
-00:05:17,167 --> 00:05:18,432
-and widespread threat,"
+00:05:14,290 --> 00:05:16,565
+Officials said this month there was no "immediate
 
 142
-00:05:18,792 --> 00:05:20,917
-and nobody has publicly shown an attack on
+00:05:16,600 --> 00:05:17,865
+and widespread threat,"
 
 143
-00:05:20,987 --> 00:05:21,660
-Bitcoin.
+00:05:18,225 --> 00:05:20,350
+and nobody has publicly shown an attack on
 
 144
-00:05:22,090 --> 00:05:23,297
-But the list is real.
+00:05:20,420 --> 00:05:21,093
+Bitcoin.
 
 145
-00:05:23,657 --> 00:05:26,130
-And Saylor himself is funding work on an
+00:05:21,523 --> 00:05:22,730
+But the list is real.
 
 146
-00:05:26,177 --> 00:05:28,220
-upgrade. Now, the date.
+00:05:23,090 --> 00:05:25,563
+And Saylor himself is funding work on an
 
 147
-00:05:28,267 --> 00:05:30,810
-September 15, 2027.
+00:05:25,610 --> 00:05:27,653
+upgrade. Now, the date.
 
 148
-00:05:31,587 --> 00:05:32,180
-On that day,
+00:05:27,700 --> 00:05:30,243
+September 15, 2027.
 
 149
-00:05:32,214 --> 00:05:35,291
-holders of about $1 billion of Strategy's notes
+00:05:31,020 --> 00:05:31,613
+On that day,
 
 150
-00:05:35,326 --> 00:05:36,557
-can ask for their money back.
+00:05:31,647 --> 00:05:34,724
+holders of about $1 billion of Strategy's notes
 
 151
-00:05:36,916 --> 00:05:37,903
-In cash.
+00:05:34,759 --> 00:05:35,990
+can ask for their money back.
 
 152
-00:05:38,333 --> 00:05:39,308
-Can he pay?
+00:05:36,349 --> 00:05:37,336
+In cash.
 
 153
-00:05:39,668 --> 00:05:40,806
-Today, yes.
+00:05:37,766 --> 00:05:38,741
+Can he pay?
 
 154
-00:05:41,375 --> 00:05:44,985
-Strategy reported about $4.8 billion in cash and
+00:05:39,101 --> 00:05:40,239
+Today, yes.
 
 155
-00:05:45,031 --> 00:05:46,877
-reserves on December 27.
+00:05:40,808 --> 00:05:44,418
+Strategy reported about $4.8 billion in cash and
 
 156
-00:05:47,307 --> 00:05:49,118
-But turn one more page.
+00:05:44,464 --> 00:05:46,310
+reserves on December 27.
 
 157
-00:05:49,432 --> 00:05:53,751
-In 2028, holders of another $4.9 billion
+00:05:46,740 --> 00:05:48,551
+But turn one more page.
 
 158
-00:05:54,110 --> 00:05:55,364
-get the same right.
+00:05:48,865 --> 00:05:53,184
+In 2028, holders of another $4.9 billion
 
 159
-00:05:56,038 --> 00:05:58,000
-That's more than all the cash he has
+00:05:53,543 --> 00:05:54,797
+get the same right.
 
 160
-00:05:58,093 --> 00:06:00,763
-now, with the dividends still running.
+00:05:55,471 --> 00:05:57,433
+That's more than all the cash he has
 
 161
-00:06:01,436 --> 00:06:02,876
-So what price breaks him?
+00:05:57,526 --> 00:06:00,196
+now, with the dividends still running.
 
 162
-00:06:03,550 --> 00:06:06,011
-Strategy published its own number:
+00:06:00,869 --> 00:06:02,309
+So what price breaks him?
 
 163
-00:06:06,325 --> 00:06:10,191
-$16,152 per Bitcoin.
+00:06:02,983 --> 00:06:05,003
+Strategy published its own number:
 
 164
-00:06:10,678 --> 00:06:11,561
-At that price,
+00:06:05,270 --> 00:06:08,463
+just over $16,000 per Bitcoin.
 
 165
-00:06:11,584 --> 00:06:13,987
-its Bitcoin and cash would only just cover
+00:06:08,950 --> 00:06:09,833
+At that price,
 
 166
-00:06:14,057 --> 00:06:15,787
-its debts and preferred shares.
+00:06:09,856 --> 00:06:12,259
+its Bitcoin and cash would only just cover
 
 167
-00:06:16,460 --> 00:06:19,142
-Nothing would be left for ordinary shareholders.
+00:06:12,329 --> 00:06:14,059
+its debts and preferred shares.
 
 168
-00:06:19,630 --> 00:06:22,010
-It isn't an automatic bankruptcy.
+00:06:14,732 --> 00:06:17,414
+Nothing would be left for ordinary shareholders.
 
 169
-00:06:22,440 --> 00:06:24,297
-And Bitcoin would have to fall about two
+00:06:17,902 --> 00:06:20,282
+It isn't an automatic bankruptcy.
 
 170
-00:06:24,378 --> 00:06:25,586
-thirds more to get there.
+00:06:20,712 --> 00:06:22,569
+And Bitcoin would have to fall about two
 
 171
-00:06:26,073 --> 00:06:28,593
-So the danger isn't one terrible day.
+00:06:22,650 --> 00:06:23,858
+thirds more to get there.
 
 172
-00:06:28,790 --> 00:06:31,101
-It's a low price that stays low.
+00:06:24,345 --> 00:06:26,865
+So the danger isn't one terrible day.
 
 173
-00:06:31,167 --> 00:06:32,015
-So, now what?
+00:06:27,062 --> 00:06:29,373
+It's a low price that stays low.
 
 174
-00:06:32,688 --> 00:06:34,894
-Nothing in these filings can force Michael Saylor
+00:06:29,433 --> 00:06:30,281
+So, now what?
 
 175
-00:06:34,940 --> 00:06:35,904
-to sell next week.
+00:06:30,954 --> 00:06:33,160
+Nothing in these filings can force Michael Saylor
 
 176
-00:06:36,333 --> 00:06:37,448
-The bill can push him,
+00:06:33,206 --> 00:06:34,170
+to sell next week.
 
 177
-00:06:37,529 --> 00:06:40,501
-slowly. He can keep paying it three ways.
+00:06:34,599 --> 00:06:35,714
+The bill can push him,
 
 178
-00:06:40,931 --> 00:06:42,046
-Spend the cash.
+00:06:35,795 --> 00:06:38,767
+slowly. He can keep paying it three ways.
 
 179
-00:06:42,405 --> 00:06:43,613
-Sell more stock.
+00:06:39,197 --> 00:06:40,312
+Spend the cash.
 
 180
-00:06:43,973 --> 00:06:45,203
-Or sell Bitcoin.
+00:06:40,671 --> 00:06:41,879
+Sell more stock.
 
 181
-00:06:45,633 --> 00:06:48,744
-If Bitcoin recovers before 2028,
+00:06:42,239 --> 00:06:43,469
+Or sell Bitcoin.
 
 182
-00:06:48,976 --> 00:06:50,776
-he looks like the most patient man in
+00:06:43,899 --> 00:06:47,010
+If Bitcoin recovers before 2028,
 
 183
-00:06:50,846 --> 00:06:51,554
-finance.
+00:06:47,242 --> 00:06:49,042
+he looks like the most patient man in
 
 184
-00:06:51,914 --> 00:06:52,866
-If it doesn't,
+00:06:49,112 --> 00:06:49,820
+finance.
 
 185
-00:06:53,028 --> 00:06:54,746
-those three doors start to close.
+00:06:50,180 --> 00:06:51,132
+If it doesn't,
 
 186
-00:06:55,234 --> 00:06:56,523
-You can watch it yourself.
+00:06:51,294 --> 00:06:53,012
+those three doors start to close.
 
 187
-00:06:57,428 --> 00:07:00,598
-Most Mondays, Strategy files one number:
+00:06:53,500 --> 00:06:54,789
+You can watch it yourself.
 
 188
-00:07:00,830 --> 00:07:02,502
-how many Bitcoin it owns.
+00:06:55,694 --> 00:06:58,864
+Most Mondays, Strategy files one number:
 
 189
-00:07:02,931 --> 00:07:04,232
-On December 28,
+00:06:59,096 --> 00:07:00,768
+how many Bitcoin it owns.
 
 190
-00:07:04,278 --> 00:07:06,762
-it was 855,000.
+00:07:01,197 --> 00:07:02,404
+On December 28,
 
 191
-00:07:07,122 --> 00:07:08,748
-If that number starts falling,
+00:07:02,428 --> 00:07:04,726
+the count was 855,000.
 
 192
-00:07:08,980 --> 00:07:10,338
-you'll know which door he picked.
+00:07:05,086 --> 00:07:06,712
+If that number starts falling,
 
 193
-00:07:10,768 --> 00:07:12,904
-That's one interview and a stack of filings,
+00:07:06,944 --> 00:07:08,302
+you'll know which door he picked.
 
 194
-00:07:13,101 --> 00:07:14,216
-not financial advice.
+00:07:08,732 --> 00:07:10,868
+That's one interview and a stack of filings,
 
 195
-00:07:14,251 --> 00:07:14,924
-So tell me:
+00:07:11,065 --> 00:07:12,180
+not financial advice.
 
 196
-00:07:15,354 --> 00:07:17,246
-would you take the 12%,
+00:07:12,215 --> 00:07:12,888
+So tell me:
 
 197
-00:07:17,409 --> 00:07:18,674
+00:07:13,318 --> 00:07:15,210
+would you take the 12%,
+
+198
+00:07:15,373 --> 00:07:16,638
 the stock, or neither?

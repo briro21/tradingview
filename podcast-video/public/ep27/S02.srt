@@ -99,25 +99,29 @@ In 2026, Bitcoin fell more than 40%.
 So look at the bill.
 
 26
-00:00:49,041 --> 00:00:51,769
+00:00:49,041 --> 00:00:51,804
 In the first nine months of 2026,
 
 27
-00:00:52,001 --> 00:00:56,866
-Strategy's preferred dividends came to about $1.05 billion.
+00:00:52,164 --> 00:00:55,252
+Strategy's preferred dividends came to just over one
 
 28
-00:00:57,295 --> 00:00:58,747
-In those same nine months,
+00:00:55,287 --> 00:00:56,379
+billion dollars.
 
 29
-00:00:58,874 --> 00:01:01,243
-its operations brought in about $14 million.
+00:00:56,808 --> 00:00:58,260
+In those same nine months,
 
 30
-00:01:01,382 --> 00:01:01,614
-So
+00:00:58,387 --> 00:01:00,756
+its operations brought in about $14 million.
 
 31
-00:01:01,974 --> 00:01:03,344
+00:01:00,895 --> 00:01:01,127
+So
+
+32
+00:01:01,487 --> 00:01:02,857
 who's paying the difference?
